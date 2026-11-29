@@ -1,0 +1,331 @@
+{
+  "slug": "samsung-testuje-funkciu-recompose-na-upravu-perspektivy-hotovych-zaberov",
+  "datum_sprav": "2026-11-28",
+  "dovod_vyberu": "Ručný redakčný výber. Test Samsungu ukazuje, ako by generatívne úpravy mohli zmeniť perspektívu už zhotovenej fotografie. Odlíš test od dostupnej funkcie.",
+  "poznamky_pre_editora": "Doplnila som detaily o aplikácii Photo Editor a jej prepojení s funkciami na mazanie a presúvanie objektov zo zdroja The Verge, čím sa predĺžilo telo článku. Zdroje viac informácií neponúkajú.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú presnú oporu v zdrojovom článku. V texte sa nenachádzajú žiadne závažné chyby ani nepodložené špekulácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 13,
+        "potvrdenych": 13,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Samsung testuje funkciu Recompose na úpravu perspektívy hotových záberov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "One UI 9.5",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Android Authority found code in the beta for One UI 9.5",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Android Authority",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Android Authority found code in the beta for One UI 9.5",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Recompose",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "referring to a feature called Recompose",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Photo Editor",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The code is part of Samsung’s Photo Editor app",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nadväzuje na už existujúci nástroj na presúvanie objektov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "builds on the existing Move tool",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "potiahnutím jedného prsta meniť perspektívu záberu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Drag with one finger to change the perspective",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Použitie dvoch prstov potom poslúži na posúvanie, približovanie a otáčanie obrazu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Use two fingers to pan, zoom, and rotate",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "špeciálny posuvník poslúži na to, aby sa objekty v pozadí zdali bližšie alebo naopak vzdialenejšie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Move this slider to make background objects appear closer or farther away",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spatial Core",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "works by using a separate Spatial Core app",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "premeniť na trojrozmerný render pomocou vytvorenia hĺbkovej mapy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "to turn the photo into a 3D rendering using a depth map",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Photo Editor odošle upravený obrázok do cloudu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "before Photo Editor sends the image to the cloud",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "generatívna umelá inteligencia, ktorej úlohou bude doplniť chýbajúce časti obrazu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "where generative AI would be used to fill in the missing parts of the image",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "rozhrania One UI 9.5 objavil zdrojový kód, ktorý odhaľuje nástroj s názvom Recompose. Táto funkcija by mala",
+        "opravene": "rozhrania One UI 9.5 objavil zdrojový kód, ktorý odhaľuje nástroj s názvom Recompose. Táto funkcia by mala",
+        "dovod": "pravopis",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Technologické pozadie a zapojenie umelej inteligencije",
+        "opravene": "Technologické pozadie a zapojenie umelej inteligencie",
+        "dovod": "pravopis",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "možné",
+        "kontext": "ógie.\n\nPodľa zverejnených reťazcov bude možné jednoduchým potiahnutím jedného prsta m",
+        "navrhy": [
+          "možným"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (možné) \"možným\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "render",
+        "kontext": "úcu fotografiu premeniť na trojrozmerný render pomocou vytvorenia hĺbkovej mapy. Použí",
+        "navrhy": [
+          "tender",
+          "ren der"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudu",
+        "kontext": "Photo Editor odošle upravený obrázok do cloudu. Práve v cloudovom prostredí sa o slovo",
+        "navrhy": [
+          "clou du"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovom",
+        "kontext": "šle upravený obrázok do cloudu. Práve v cloudovom prostredí sa o slovo prihlási generatív",
+        "navrhy": [
+          "chodovom",
+          "clonovom",
+          "loďovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosť Samsung pripravuje novú zaujímavú funkciu pre svoje mobilné zariadenia. Podľa zistení portálu Android Authority sa v beta verzii používateľského rozhrania One UI 9.5 objavil zdrojový kód, ktorý odhaľuje nástroj s názvom Recompose. Táto funkcija by mala používateľom umožniť dodatočne meniť uhol pohľadu a perspektívu na fotografiách, ktoré už boli úspešne zaznamenané. ## Súčasť editora a prácu s hĺbkou\n+Spoločnosť Samsung pripravuje novú zaujímavú funkciu pre svoje mobilné zariadenia. Podľa zistení portálu Android Authority sa v beta verzii používateľského rozhrania One UI 9.5 objavil zdrojový kód, ktorý odhaľuje nástroj s názvom Recompose. Táto funkcia by mala používateľom umožniť dodatočne meniť uhol pohľadu a perspektívu na fotografiách, ktoré už boli úspešne zaznamenané. ## Súčasť editora a prácu s hĺbkou\n@@ -9 +9 @@\n-Podľa zverejnených reťazcov bude možné jednoduchým potiahnutím jedného prsta meniť perspektívu záberu. Použitie dvoch prstov potom poslúži na posúvanie, približovanie a otáčanie obrazu. V nastaveniach asistenta pre úpravu fotografií sa navyše uvádza, že používatelia budú môcť meniť uhol a perspektívu svojich snímok, pričom špeciálny posuvník poslúži na to, aby sa objekty v pozadí zdali bližšie alebo naopak vzdialenejšie. ## Technologické pozadie a zapojenie umelej inteligencije\n+Podľa zverejnených reťazcov bude možné jednoduchým potiahnutím jedného prsta meniť perspektívu záberu. Použitie dvoch prstov potom poslúži na posúvanie, približovanie a otáčanie obrazu. V nastaveniach asistenta pre úpravu fotografií sa navyše uvádza, že používatelia budú môcť meniť uhol a perspektívu svojich snímok, pričom špeciálny posuvník poslúži na to, aby sa objekty v pozadí zdali bližšie alebo naopak vzdialenejšie. ## Technologické pozadie a zapojenie umelej inteligencie"
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Smartphone_Samsung_Galaxy_J3_2016.jpg/1280px-Smartphone_Samsung_Galaxy_J3_2016.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,10.741906587151,100,78.516186825698",
+        "zdroj_clanku": "The Verge",
+        "alt": "Photo of blue Galaxy S26 Plus cameras",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Samsung Galaxy smartphone",
+      "smartphone camera",
+      "mobile phone"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Smartphone_Samsung_Galaxy_J3_2016.jpg/1280px-Smartphone_Samsung_Galaxy_J3_2016.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Smartphone_Samsung_Galaxy_J3_2016.jpg/1280px-Smartphone_Samsung_Galaxy_J3_2016.jpg",
+        "nazov": "Smartphone Samsung Galaxy J3 2016.jpg",
+        "autor": "Gzen92",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Smartphone_Samsung_Galaxy_J3_2016.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Samsung Galaxy smartphone"
+      },
+      {
+        "url": "https://live.staticflickr.com/7522/15419766384_38bfb236ce_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/62431238-c9aa-4380-a1e9-ebd056e13069/thumb/",
+        "nazov": "Zoopla property search on a Samsung Galaxy smartphone",
+        "autor": "myonlineestateagent",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/129146418@N05/15419766384",
+        "povod": "openverse",
+        "dopyt": "Samsung Galaxy smartphone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/IPhone_camera.jpeg/1280px-IPhone_camera.jpeg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/IPhone_camera.jpeg/1280px-IPhone_camera.jpeg",
+        "nazov": "IPhone camera.jpeg",
+        "autor": "IPHONE MAX",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IPhone_camera.jpeg",
+        "povod": "wikimedia",
+        "dopyt": "smartphone camera"
+      },
+      {
+        "url": "https://live.staticflickr.com/1707/24542881012_845585e536_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9aa567fb-1107-41a5-af13-8e972e2d18a2/thumb/",
+        "nazov": "Smartphone camera test",
+        "autor": "sovraskin",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/58261233@N07/24542881012",
+        "povod": "openverse",
+        "dopyt": "smartphone camera"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mobile_phone_PHS_Japan_1997-2003.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mobile_phone_PHS_Japan_1997-2003.jpg",
+        "nazov": "Mobile phone PHS Japan 1997-2003.jpg",
+        "autor": "Marus",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Mobile_phone_PHS_Japan_1997-2003.jpg",
+        "povod": "wikimedia",
+        "dopyt": "mobile phone"
+      },
+      {
+        "url": "https://live.staticflickr.com/8283/7631777498_0ee6aa1310_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/102f8640-eb15-4f7a-91f8-60db75edb977/thumb/",
+        "nazov": "mobile phone mast",
+        "autor": "osde8info",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/8764442@N07/7631777498",
+        "povod": "openverse",
+        "dopyt": "mobile phone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Samsung_i7500.png/1280px-Samsung_i7500.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Samsung_i7500.png/1280px-Samsung_i7500.png",
+        "nazov": "Samsung i7500.png",
+        "autor": "Sertion",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Samsung_i7500.png",
+        "povod": "wikimedia",
+        "dopyt": "Samsung Galaxy smartphone"
+      },
+      {
+        "url": "https://live.staticflickr.com/7525/16042042075_7e9227c4fb_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a1327cc6-90b7-4895-84e1-bc7d4f555019/thumb/",
+        "nazov": "Browsing property to buy on a white Samsung Galaxy smartphone",
+        "autor": "myonlineestateagent",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/129146418@N05/16042042075",
+        "povod": "openverse",
+        "dopyt": "Samsung Galaxy smartphone"
+      }
+    ],
+    "prompt_ilustracie": "A smartphone displaying a 3D grid and depth map over a photo, symbolizing AI image perspective editing."
+  },
+  "prompt_ilustracie": "A smartphone displaying a 3D grid and depth map over a photo, symbolizing AI image perspective editing.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/52817ed4815891052957cc10c2d6c4f4",
+  "text_agentov": {
+    "titulok": "Samsung testuje funkciu Recompose na úpravu perspektívy hotových záberov",
+    "perex": "Nová funkcia v pripravovanom používateľskom rozhraní One UI 9.5 má využiť umelú inteligenciu na dodatočnú zmenu uhla a perspektívy už hotových fotografií.",
+    "telo": "Spoločnosť Samsung pripravuje novú zaujímavú funkciu pre svoje mobilné zariadenia. Podľa zistení portálu Android Authority sa v beta verzii používateľského rozhrania One UI 9.5 objavil zdrojový kód, ktorý odhaľuje nástroj s názvom Recompose. Táto funkcia by mala používateľom umožniť dodatočne meniť uhol pohľadu a perspektívu na fotografiách, ktoré už boli úspešne zaznamenané. ## Súčasť editora a prácu s hĺbkou\n\nNový kód sa nachádza priamo v aplikácii Photo Editor od spoločnosti Samsung a priamo nadväzuje na už existujúci nástroj na presúvanie objektov. Používatelia by mali mať možnosť jednoducho prepínať medzi dvoma režimami, pričom funkcia Recompose prináša pokročilé možnosti úprav. Súčasťou softvéru sú textové reťazce, ktoré bližšie popisujú ovládanie celej technológie.\n\nPodľa zverejnených reťazcov bude možné jednoduchým potiahnutím jedného prsta meniť perspektívu záberu. Použitie dvoch prstov potom poslúži na posúvanie, približovanie a otáčanie obrazu. V nastaveniach asistenta pre úpravu fotografií sa navyše uvádza, že používatelia budú môcť meniť uhol a perspektívu svojich snímok, pričom špeciálny posuvník poslúži na to, aby sa objekty v pozadí zdali bližšie alebo naopak vzdialenejšie. ## Technologické pozadie a zapojenie umelej inteligencie\n\nAko informoval portál Android Authority, celá technológia funguje na základe špeciálnej aplikácie Spatial Core. Táto aplikácia dokáže existujúcu fotografiu premeniť na trojrozmerný render pomocou vytvorenia hĺbkovej mapy. Používateľ následne môže zmeniť perspektívu v priestore 3D.\n\nPo úprave perspektívy aplikácia Photo Editor odošle upravený obrázok do cloudu. Práve v cloudovom prostredí sa o slovo prihlási generatívna umelá inteligencia, ktorej úlohou bude doplniť chýbajúce časti obrazu, ktoré sa v dôsledku zmeny uhla a perspektívy odkryjú.\n\n## Vývoj a čo bude nasledovať\n\nKeďže sa zmienky o funkcii našli v testovacej beta verzii rozhrania One UI 9.5, ide o funkciu, ktorú výrobca zatiaľ iba testuje. Dostupnosť pre bežných používateľov a finálne podrobnosti o fungovaní zatiaľ spoločnosť oficiálne nepotvrdila. Pre technologických nadšencov to však znamená, že mobilná fotografia na zariadeniach tohto kórejského výrobcu by mohla čoskoro získať nové pokročilé možnosti dodatočných úprav priamo v galérii. Aplikácia Photo Editor totiž rozširuje svoje doterajšie možnosti, kedy funkcie na presúvanie a mazanie objektov dostávajú práve schopnosť meniť celkový uhol pohľadu na záber, ktorý už bol definitívne vyhotovený."
+  }
+}
