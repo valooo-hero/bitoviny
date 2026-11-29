@@ -1,0 +1,271 @@
+{
+  "slug": "nastroje-q-dir-a-desktopok-boli-kompromitovane-na-sirenie-malveru",
+  "datum_sprav": "2026-11-28",
+  "dovod_vyberu": "Ručný redakčný výber. Narušenie distribúcie zasiahlo aj aktualizácie existujúcich inštalácií Windows nástrojov. Pokry používateľský dosah a obranné kroky bez technického návodu na útok.",
+  "poznamky_pre_editora": "Opravené podľa nálezu 1: vypustená veta o regióne Európskej únie, ktorú zdroje nepodporujú. Ostatné tvrdenia a štruktúra ponechané bez zmeny.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý, pretože všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. Nevyskytujú sa v ňom žiadne nepodložené informácie ani rozpory.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 8,
+        "potvrdenych": 7,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 7,
+        "potvrdenych": 7,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nástroje Q-Dir a DesktopOK boli kompromitované na šírenie malvéru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Q-Dir a DesktopOK",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "AhnLab ASEC",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "AhnLab ASEC potvrdil, že niektoré inštalátory Q-Dir a DesktopOK",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SoftwareOK",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "z oficiálnej stránky SoftwareOK",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zasiahnuté boli priame stiahnutia aj aktualizácie existujúcich inštalácií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Zasiahnuté boli priame stiahnutia aj aktualizácie existujúcich inštalácií",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Python RAT",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "push Python RAT",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci odporúčajú overiť kontrolné súčty aj preveriť systémy po nedávnej inštalácii alebo aktualizácii",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Výskumníci odporúčajú overiť kontrolné súčty aj preveriť systémy po nedávnej inštalácii alebo aktualizácii",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "prístupový trójsky kôň.",
+        "opravene": "prístupový trójsky kôň,",
+        "dovod": "gramatická zhoda v páde",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ktorý spolieha na",
+        "opravene": "ktorý sa spolieha na",
+        "dovod": "zvratné sloveso",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "malvéru",
+        "kontext": "esktopOK boli kompromitované na šírenie malvéru",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "alený prístupový trójsky kôň, označovaný ako Python RAT. Tento typ malvéru poskytuje",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "ň, označovaný ako Python RAT. Tento typ malvéru poskytuje útočníkom veľmi široké možnos",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeže",
+        "kontext": "e používateľskej aktivity a potenciálne krádeže citlivých údajov či prihlasovacích údaj",
+        "navrhy": [
+          "kadeže",
+          "krádež",
+          "krádež e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "integritných",
+        "kontext": "opatrnosť je na mieste aj pri overovaní integritných znakov softvéru pred jeho samotným spus",
+        "navrhy": [
+          "integračných",
+          "integritách",
+          "integrálnych"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Populárne nástroje pre systém Windows boli napadnuté útočníkmi. Inštalačné súbory z oficiálnych stránok šírili vzdialený prístupový trójsky kôň.\n+Populárne nástroje pre systém Windows boli napadnuté útočníkmi. Inštalačné súbory z oficiálnych stránok šírili vzdialený prístupový trójsky kôň,\n@@ -5 +5 @@\n-Bezpečnostní experti odhalili závažný bezpečnostný incident, ktorý zasiahol populárne utility určené pre operačný systém Windows. Podľa zistení spoločnosti AhnLab ASEC boli inštalačné súbory a aktualizácie nástrojov Q-Dir a DesktopOK neoprávnene pozmenené. Útočníci takýmto spôsobom dokázali ohroziť používateľov, ktorí si softvér sťahovali priamo z oficiálnych zdrojov, konkrétne z internetovej stránky SoftwareOK. Ide o sofistikovaný útok na dodávateľský reťazec softvéru, ktorý spolieha na dôveru používateľov v overené a dlhodobo používané nástroje.\n+Bezpečnostní experti odhalili závažný bezpečnostný incident, ktorý zasiahol populárne utility určené pre operačný systém Windows. Podľa zistení spoločnosti AhnLab ASEC boli inštalačné súbory a aktualizácie nástrojov Q-Dir a DesktopOK neoprávnene pozmenené. Útočníci takýmto spôsobom dokázali ohroziť používateľov, ktorí si softvér sťahovali priamo z oficiálnych zdrojov, konkrétne z internetovej stránky SoftwareOK. Ide o sofistikovaný útok na dodávateľský reťazec softvéru, ktorý sa spolieha na dôveru používateľov v overené a dlhodobo používané nástroje."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg/1280px-20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [],
+    "dopyty": [
+      "Q-Dir screenshot",
+      "DesktopOK screenshot",
+      "Windows desktop"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg/1280px-20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg/1280px-20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg",
+        "nazov": "20151025Microsoft Windows 7 Desktop computer in South KoreaDSC04568.jpg",
+        "autor": "최광모 (Choe Kwangmo)",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:20151025Microsoft_Windows_7_Desktop_computer_in_South_KoreaDSC04568.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows desktop"
+      },
+      {
+        "url": "https://live.staticflickr.com/25/46793224_96b8a1bb99_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f22ce887-4f04-41a5-ac21-57f9f72514dd/thumb/",
+        "nazov": "New Windows Desktop",
+        "autor": "me vs gutenberg",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/69482780@N00/46793224",
+        "povod": "openverse",
+        "dopyt": "Windows desktop"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Desktop_of_111111.png/1280px-Desktop_of_111111.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Desktop_of_111111.png/1280px-Desktop_of_111111.png",
+        "nazov": "Desktop of 111111.png",
+        "autor": "RockaHeller",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Desktop_of_111111.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows desktop"
+      },
+      {
+        "url": "https://live.staticflickr.com/3103/3136961659_4dd69f32e4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e240b5bb-f60f-4b3d-9aad-29029b36b5ca/thumb/",
+        "nazov": "Antarctica: Ivan the Windows Desktop",
+        "autor": "eliduke",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/80547277@N00/3136961659",
+        "povod": "openverse",
+        "dopyt": "Windows desktop"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Windows_desktop_-_panoramio.jpg/1280px-Windows_desktop_-_panoramio.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Windows_desktop_-_panoramio.jpg/1280px-Windows_desktop_-_panoramio.jpg",
+        "nazov": "Windows desktop - panoramio.jpg",
+        "autor": "Scott Thompson",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Windows_desktop_-_panoramio.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows desktop"
+      },
+      {
+        "url": "https://live.staticflickr.com/3244/3146335858_89196654dc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c94f1635-2fe6-43a3-9df9-29377c813b1a/thumb/",
+        "nazov": "Antarctica: Ivan the Windows Desktop",
+        "autor": "eliduke",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/80547277@N00/3146335858",
+        "povod": "openverse",
+        "dopyt": "Windows desktop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Windows_Embedded_Compact_%28previously_known_as_Windows_CE%29_2013_%288.0%29_Minimal_Shell_desktop_on_OMAP_3530_EVM_%28emulated_on_CE_Runtime_Foundation%29.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Windows_Embedded_Compact_%28previously_known_as_Windows_CE%29_2013_%288.0%29_Minimal_Shell_desktop_on_OMAP_3530_EVM_%28emulated_on_CE_Runtime_Foundation%29.png",
+        "nazov": "Windows Embedded Compact (previously known as Windows CE) 2013 (8.0) Minimal Shell desktop on OMAP 3530 EVM (emulated on CE Runtime Foundation).png",
+        "autor": "Software: Microsoft Screenshot: user3412",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Windows_Embedded_Compact_(previously_known_as_Windows_CE)_2013_(8.0)_Minimal_Shell_desktop_on_OMAP_3530_EVM_(emulated_on_CE_Runtime_Foundation).png",
+        "povod": "wikimedia",
+        "dopyt": "Windows desktop"
+      }
+    ],
+    "prompt_ilustracie": "Priestor pre ilustračný obrázok, vytvorené AI. Motív: bezpečnostný incident a kompromitované inštalátory nástrojov pre Windows, bez zobrazenia skutočnej osoby a bez dokumentárneho charakteru."
+  },
+  "prompt_ilustracie": "Priestor pre ilustračný obrázok, vytvorené AI. Motív: bezpečnostný incident a kompromitované inštalátory nástrojov pre Windows, bez zobrazenia skutočnej osoby a bez dokumentárneho charakteru.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/29b299c2c217a3bbd0381c7dd7478956",
+  "text_agentov": {
+    "titulok": "Nástroje Q-Dir a DesktopOK boli kompromitované na šírenie malvéru",
+    "perex": "Populárne nástroje pre systém Windows boli napadnuté útočníkmi. Inštalačné súbory z oficiálnych stránok šírili vzdialený prístupový trójsky kôň,",
+    "telo": "Bezpečnostní experti odhalili závažný bezpečnostný incident, ktorý zasiahol populárne utility určené pre operačný systém Windows. Podľa zistení spoločnosti AhnLab ASEC boli inštalačné súbory a aktualizácie nástrojov Q-Dir a DesktopOK neoprávnene pozmenené. Útočníci takýmto spôsobom dokázali ohroziť používateľov, ktorí si softvér sťahovali priamo z oficiálnych zdrojov, konkrétne z internetovej stránky SoftwareOK. Ide o sofistikovaný útok na dodávateľský reťazec softvéru, ktorý sa spolieha na dôveru používateľov v overené a dlhodobo používané nástroje.\n\n## Kompromitácia oficiálnych inštalátorov\n\nAnalýza, ktorú zverejnila spoločnosť AhnLab ASEC, ukázala, že útok nezasiahol len samotné webové stránky projektu, ale priamo distribuované súbory určené na stiahnutie. Ohrozené boli priame sťahovania inštalátorov, ako aj proces aktualizácie už existujúcich inštalácií v počítačoch používateľov. Softvér, ktorý si ľudia bežne inštalujú na efektívnu správu súborov alebo organizáciu pracovnej plochy, sa tak stal neúmyselným nosičom škodlivého kódu. Bezpečnostní analytici v tejto súvislosti jednoznačne potvrdili, že upravené inštalátory viedli k nasadeniu nebezpečného nástroja typu RAT, ktorý bol napísaný v populárnom programovacom jazyku Python. \n\nPo úspešnom spustení kompromitovaného inštalátora sa do operačného systému dostal vzdialený prístupový trójsky kôň, označovaný ako Python RAT. Tento typ malvéru poskytuje útočníkom veľmi široké možnosti kontroly nad napadnutým počítačom. Umožňuje vzdialený prístup, sledovanie používateľskej aktivity a potenciálne krádeže citlivých údajov či prihlasovacích údajov. Keďže škodlivý kód prichádzal prostredníctvom inštalátorov, ktoré pôsobili úplne dôveryhodne a pochádzali z legitímnych zdrojov, bežný používateľ si hrozbu nemusel vôbec všimnúť. Útočníci tak využili dôveru v overenú platformu SoftwareOK na šírenie škodlivého softvéru.\n\n## Odporúčania pre postihnutých používateľov\n\nVýskumníci z AhnLab ASEC dôrazne odporúčajú všade tam, kde v poslednom období prebehla inštalácia alebo automatická či manuálna aktualizácia dotknutých utilít Q-Dir a DesktopOK, vykonať dôkladnú a okamžitú kontrolu celého systému. Používatelia by si mali dôsledne overiť kontrolné súčty sťahovaných súborov a preveriť svoje zariadenia pomocou spoľahlivého bezpečnostného softvéru. Odborníci pripomínajú, že opatrnosť je na mieste aj pri overovaní integritných znakov softvéru pred jeho samotným spustením v produkčnom prostredí."
+  }
+}
