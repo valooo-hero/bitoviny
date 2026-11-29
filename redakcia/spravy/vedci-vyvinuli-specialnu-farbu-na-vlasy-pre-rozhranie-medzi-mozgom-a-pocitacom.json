@@ -1,0 +1,564 @@
+{
+  "slug": "vedci-vyvinuli-specialnu-farbu-na-vlasy-pre-rozhranie-medzi-mozgom-a-pocitacom",
+  "datum_sprav": "2026-11-28",
+  "dovod_vyberu": "Ručný redakčný výber. Výskum vodivého povlaku na vlasoch ukazuje nový spôsob merania EEG. Odlíš experiment od hotového medicínskeho produktu.",
+  "poznamky_pre_editora": "Mám k dispozícii len jeden zdroj (Tom's Hardware), takže všetky fakty, mená univerzít a detaily pochádzajú z neho. Žiadne konflikty medzi zdrojmi nevznikli.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné informácie zo zdrojového článku. Žiadne zásadné chyby ani nepodložené tvrdenia sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 12,
+        "potvrdenych": 12,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Vedci tento postup prirovnávajú k bežným technikám domáceho farbenia vlasov, takže nie je príliš zložitý.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „likening it to routine household hair coloring techniques. This task isn't very complicated“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Vedci vyvinuli špeciálnu farbu na vlasy pre rozhranie medzi mozgom a počítačom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Hair dye that turns your head into a brain-computer interface",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová vodivá farba na vlasy s názvom eHAIR dokáže premeniť ľudské vlasy na funkčné bioelektronické rozhranie bez potreby chirurgických zásahov alebo gélov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "eHAIR is claimed to transform hair \"from a barrier into a functional bioelectronic interface.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci z univerzity v Gente v Belgicku a Linköpingskej univerzity vo Švédsku",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Researchers based at Ghent University in Belgium and Linköping University in Sweden",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "eHAIR, čo je skratka pre elektronické vlasy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The idea has been dubbed eHAIR, for short.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvý spočíva v použití vysoko vodivých povlakov s nízkou impedanciou, ktoré sa dajú jednoducho naniesť a opäť odstrániť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "One approach that was tested uses highly conductive, low-impedance coatings that are readily applied and removed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Druhý prístup funguje zdola nahor a zahŕňa rast vodivých polymérov priamo na jednotlivých vlasových prameňoch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Another bottom-up strategy grows conductive polymers directly on single hair strands.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "technológia umožňuje snímanie EEG bez použitia gélov, pričom je pohodlná a priamo kompatibilná s bežným hardvérom, ľudskými vlasmi aj pokožkou.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "\"that enable gel-free, comfortable EEG acquisition and direct compatibility with conventional hardware and human hair and skin,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Organické elektrochemické tranzistory z jednotlivých vlasov alebo ich zväzkov, ktoré môžu pomôcť pri zosilňovaní signálov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "organic electrochemical transistors (OECTs) can be formed using individual hairs or hair bundles... used to amplify signals",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testovanie ukázalo, že eHAIR dosahuje lepšiu amplitúdu signálu, spektrálny výkon a pomer signálu k šumu v porovnaní s bežnými elektródami na báze gélu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Testing has shown that eHAIR facilitates improved signal amplitude, spectral power, and SNR compared to conventional gel-based electrodes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade, že vlasy rastú a elektrický kontakt sa zhoršuje, medicínski pracovníci môžu náter jednoducho zopakovať alebo proces polymerizácie zopakovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Medical professionals just have to reapply the coating or repeat the polymerization process if hair grows and degrades the electrical contact.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vedci tento postup prirovnávajú k bežným technikám domáceho farbenia vlasov, takže nie je príliš zložitý.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "likening it to routine household hair coloring techniques. This task isn't very complicated",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zariadenia od spoločnosti Neuralink umiestňujú elektródy pod lebku priamo do mozgového tkaniva.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Neuralink implants place electrodes under the skull, actually within brain tissue.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "z univerzity v Gente v Belgicku",
+        "opravene": "z Univerzity v Gente v Belgicku",
+        "dovod": "veľké písmeno v názve inštitúcie",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "budúcnasť a porovnanie s implantátmi",
+        "opravene": "budúcnosť a porovnanie s implantátmi",
+        "dovod": "pravopis preklepu",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "eHAIR",
+        "kontext": "Nová vodivá farba na vlasy s názvom eHAIR dokáže premeniť ľudské vlasy na funkčné",
+        "navrhy": [
+          "Air",
+          "Elvír",
+          "Zair"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "bioelektronické",
+        "kontext": "dokáže premeniť ľudské vlasy na funkčné bioelektronické rozhranie bez potreby chirurgických zás",
+        "navrhy": [
+          "elektronické",
+          "mikroelektronické",
+          "neelektronické"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "elektroencefalografie",
+        "kontext": "ičné snímanie mozgovej aktivity pomocou elektroencefalografie, známej ako EEG, naráža na prekážky v p",
+        "navrhy": [
+          "elektroencefalografia",
+          "elektroencefalograf ie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ty pomocou elektroencefalografie, známej ako EEG, naráža na prekážky v podobe ľudske",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "šenie tohto problému.\n\n## Farba na vlasy ako vodivé rozhranie\n\nNová technológia dost",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "eHAIR",
+        "kontext": "zhranie\n\nNová technológia dostala názov eHAIR, čo je skratka pre elektronické vlasy. ",
+        "navrhy": [
+          "Air",
+          "Elvír",
+          "Zair"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bioelektronické",
+        "kontext": " vlasy z prirodzenej bariéry na funkčné bioelektronické rozhranie pomocou špeciálnych polymérov",
+        "navrhy": [
+          "elektronické",
+          "mikroelektronické",
+          "neelektronické"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "elektrofyziológie",
+        "kontext": "rajú dvere k novým možnostiam v oblasti elektrofyziológie, mozgovo-počítačových rozhraní a nosite",
+        "navrhy": [
+          "elektrofyziológia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mozgovo-počítačových",
+        "kontext": "možnostiam v oblasti elektrofyziológie, mozgovo-počítačových rozhraní a nositeľného monitorovania zd",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nositeľného",
+        "kontext": "ológie, mozgovo-počítačových rozhraní a nositeľného monitorovania zdravia.\n\n## Zosilnenie s",
+        "navrhy": [
+          "nositeľ ného"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "é tranzistory. Vlasy tak vedia slúžiť aj ako tranzistorové kanály a môžu pomôcť pri ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "eHAIR",
+        "kontext": "ňovaní signálov. Testovanie ukázalo, že eHAIR dosahuje lepšiu amplitúdu signálu, spek",
+        "navrhy": [
+          "Air",
+          "Elvír",
+          "Zair"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neinvazívnym",
+        "kontext": "Nový objav by takisto mohol pomôcť iným neinvazívnym projektom, ktoré sa v súčasnosti stretá",
+        "navrhy": [
+          "neevazívnym",
+          "neinvalidným"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "eHAIR",
+        "kontext": "ho materiálu je dôležité poznamenať, že eHAIR funguje inak ako invazívne systémy. Nap",
+        "navrhy": [
+          "Air",
+          "Elvír",
+          "Zair"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ležité poznamenať, že eHAIR funguje inak ako invazívne systémy. Napríklad zariadenia",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "invazívne",
+        "kontext": "é poznamenať, že eHAIR funguje inak ako invazívne systémy. Napríklad zariadenia od spoloč",
+        "navrhy": [
+          "evazívne",
+          "invalidné",
+          "invázie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stále",
+        "kontext": "om, rozdiel v hĺbke umiestnenia zostáva stále významný. Technológia eHAIR však predst",
+        "navrhy": [
+          "stály"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (stále) \"stály\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "eHAIR",
+        "kontext": "nia zostáva stále významný. Technológia eHAIR však predstavuje zaujímavý posun smerom",
+        "navrhy": [
+          "Air",
+          "Elvír",
+          "Zair"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neinvazívnym",
+        "kontext": " smerom k používateľsky prívetivejším a neinvazívnym alternatívam v oblasti merania mozgovej",
+        "navrhy": [
+          "neevazívnym",
+          "neinvalidným"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sold_out_home_hair_dye_products_-_Covid-19.jpg/1280px-Sold_out_home_hair_dye_products_-_Covid-19.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/grGbj64RsmzUetCWGbeU4a.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "eHAIR application",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/grGbj64RsmzUetCWGbeU4a.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "eHAIR application",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/56vqMYLDaKRHPhHZgbADFR.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Mark Tyson",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/grGbj64RsmzUetCWGbeU4a-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "eHAIR application",
+        "popisok": "eHAIR application",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/grGbj64RsmzUetCWGbeU4a.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "eHAIR application",
+        "popisok": "eHAIR application",
+        "kredit": "(Image credit: Getty Images)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/oPZMNukEykRB67BAAGbB8a.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "eHAIR diagram",
+        "popisok": "<p>A: electrodes vs eHAIR</p>",
+        "kredit": "(Image credit: Science Advances )",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Science Advances."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/oPZMNukEykRB67BAAGbB8a-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "eHAIR diagram",
+        "popisok": "A: electrodes vs eHAIR",
+        "kredit": "(Image credit: Science Advances )",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Science Advances."
+      }
+    ],
+    "dopyty": [
+      "eHAIR hair dye",
+      "conductive hair dye",
+      "BCI headset"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sold_out_home_hair_dye_products_-_Covid-19.jpg/1280px-Sold_out_home_hair_dye_products_-_Covid-19.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sold_out_home_hair_dye_products_-_Covid-19.jpg/1280px-Sold_out_home_hair_dye_products_-_Covid-19.jpg",
+        "nazov": "Sold out home hair dye products - Covid-19.jpg",
+        "autor": "Vera de Kok",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sold_out_home_hair_dye_products_-_Covid-19.jpg",
+        "povod": "wikimedia",
+        "dopyt": "eHAIR hair dye"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/2024-Galea-xr-3-3-4-white-small.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/f/fb/2024-Galea-xr-3-3-4-white-small.png",
+        "nazov": "2024-Galea-xr-3-3-4-white-small.png",
+        "autor": "Carillons",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2024-Galea-xr-3-3-4-white-small.png",
+        "povod": "wikimedia",
+        "dopyt": "BCI headset"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52840423842_448693a769_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4d3ae382-017d-4941-ad0c-ead76f9b22de/thumb/",
+        "nazov": "Demo of the Galea BCI Headset at TED 2023",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/52840423842",
+        "povod": "openverse",
+        "dopyt": "BCI headset"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Circassian_hair_dye_LCCN2003680965.jpg/1280px-Circassian_hair_dye_LCCN2003680965.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Circassian_hair_dye_LCCN2003680965.jpg/1280px-Circassian_hair_dye_LCCN2003680965.jpg",
+        "nazov": "Circassian hair dye LCCN2003680965.jpg",
+        "autor": "Popular Graphic Arts",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Circassian_hair_dye_LCCN2003680965.jpg",
+        "povod": "wikimedia",
+        "dopyt": "eHAIR hair dye"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Neurosky_Mindplay_%287973437584%29.jpg/1280px-Neurosky_Mindplay_%287973437584%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Neurosky_Mindplay_%287973437584%29.jpg/1280px-Neurosky_Mindplay_%287973437584%29.jpg",
+        "nazov": "Neurosky Mindplay (7973437584).jpg",
+        "autor": "Digital Game Museum",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Neurosky_Mindplay_(7973437584).jpg",
+        "povod": "wikimedia",
+        "dopyt": "BCI headset"
+      },
+      {
+        "url": "https://live.staticflickr.com/8179/7973437584_74e52dddfc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/528e5e59-fe2c-4467-b4d6-c45e82127a91/thumb/",
+        "nazov": "Neurosky Mindplay",
+        "autor": "Digital Game Museum",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/63776567@N03/7973437584",
+        "povod": "openverse",
+        "dopyt": "BCI headset"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Circassian_hair_dye_LCCN2003680965_%28cropped%29.jpg/1280px-Circassian_hair_dye_LCCN2003680965_%28cropped%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Circassian_hair_dye_LCCN2003680965_%28cropped%29.jpg/1280px-Circassian_hair_dye_LCCN2003680965_%28cropped%29.jpg",
+        "nazov": "Circassian hair dye LCCN2003680965 (cropped).jpg",
+        "autor": "Popular Graphic Arts",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Circassian_hair_dye_LCCN2003680965_(cropped).jpg",
+        "povod": "wikimedia",
+        "dopyt": "eHAIR hair dye"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Neurosky_Mindplay_%287973437584%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/25045380-4266-415d-8c19-b0c48a9a9e04/thumb/",
+        "nazov": "Neurosky Mindplay (7973437584)",
+        "autor": "Digital Game Museum",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=79734502",
+        "povod": "openverse",
+        "dopyt": "BCI headset"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract digital illustration of glowing conductive hair strands acting as a neural interface connection, tech style, no text, no people."
+  },
+  "prompt_ilustracie": "A symbolic abstract digital illustration of glowing conductive hair strands acting as a neural interface connection, tech style, no text, no people.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/2ccf011001110c5e9a334f9a23bfcfd9",
+  "text_agentov": {
+    "titulok": "Vedci vyvinuli špeciálnu farbu na vlasy pre rozhranie medzi mozgom a počítačom",
+    "perex": "Nová vodivá farba na vlasy s názvom eHAIR dokáže premeniť ľudské vlasy na funkčné bioelektronické rozhranie bez potreby chirurgických zásahov alebo gélov.",
+    "telo": "Tradičné snímanie mozgovej aktivity pomocou elektroencefalografie, známej ako EEG, naráža na prekážky v podobe ľudskej pokožky a vlasov. Vedci preto často musia pacientom vlasy oholiť a pokožku abrazívne pripraviť na meranie. Súčasné pokročilé rozhrania medzi mozgom a počítačom niekedy vyžadujú dokonca chirurgické vloženie zariadení priamo do ľudskej hlavy, aby sa dosiahla čo najlepšia kvalita signálu. Výskumníci z univerzity v Gente v Belgicku a Linköpingskej univerzity vo Švédsku však teraz publikovali štúdiu, ktorá prináša netradičné riešenie tohto problému.\n\n## Farba na vlasy ako vodivé rozhranie\n\nNová technológia dostala názov eHAIR, čo je skratka pre elektronické vlasy. Odborníci v štúdii popisujú spôsob, akým premeniť vlasy z prirodzenej bariéry na funkčné bioelektronické rozhranie pomocou špeciálnych polymérových farieb. V rámci výskumu vyskúšali dva prístupy. Prvý spočíva v použití vysoko vodivých povlakov s nízkou impedanciou, ktoré sa dajú jednoducho naniesť a opäť odstrániť. Druhý prístup funguje zdola nahor a zahŕňa rast vodivých polymérov priamo na jednotlivých vlasových prameňoch.\n\nTieto doplňujúce sa metódy vytvárajú stabilné a vysoko vodivé rozhrania. Ako uviedli samotní vedci v publikovanej práci, technológia umožňuje snímanie EEG bez použitia gélov, pričom je pohodlná a priamo kompatibilná s bežným hardvérom, ľudskými vlasmi aj pokožkou. Tieto vlastnosti otvárajú dvere k novým možnostiam v oblasti elektrofyziológie, mozgovo-počítačových rozhraní a nositeľného monitorovania zdravia.\n\n## Zosilnenie signálu a využitie tranzistorov\n\nMožnosti využitia tohto objavu však presahujú bežné pasívne elektródy. Výskumníci poukázali na fakt, že z jednotlivých vlasov alebo ich zväzkov je možné vytvoriť organické elektrochemické tranzistory. Vlasy tak vedia slúžiť aj ako tranzistorové kanály a môžu pomôcť pri zosilňovaní signálov. Testovanie ukázalo, že eHAIR dosahuje lepšiu amplitúdu signálu, spektrálny výkon a pomer signálu k šumu v porovnaní s bežnými elektródami na báze gélu.\n\nV prípade, že vlasy rastú a elektrický kontakt sa zhoršuje, medicínski pracovníci môžu náter jednoducho zopakovať alebo proces polymerizácie zopakovať. Vedci tento postup prirovnávajú k bežným technikám domáceho farbenia vlasov, takže nie je príliš zložitý. Nový objav by takisto mohol pomôcť iným neinvazívnym projektom, ktoré sa v súčasnosti stretávajú s obmedzeniami spôsobenými ľudskými vlasmi, pokožkou a lebkou.\n\n## Budúcnasť a porovnanie s implantátmi\n\nNapriek sľubným vlastnostiam nového materiálu je dôležité poznamenať, že eHAIR funguje inak ako invazívne systémy. Napríklad zariadenia od spoločnosti Neuralink umiestňujú elektródy pod lebku priamo do mozgového tkaniva. Hoci nová vodivá farba na vlasy zmenšuje priepasť medzi vonkajšími snímačmi a mozgom, rozdiel v hĺbke umiestnenia zostáva stále významný. Technológia eHAIR však predstavuje zaujímavý posun smerom k používateľsky prívetivejším a neinvazívnym alternatívam v oblasti merania mozgovej aktivity."
+  }
+}
