@@ -1,29 +1,33 @@
 ---
 title: Vedci vyvinuli špeciálnu farbu na vlasy pre rozhranie medzi mozgom a počítačom
-perex: Nová vodivá farba na vlasy s názvom eHAIR dokáže premeniť ľudské vlasy na funkčné bioelektronické rozhranie bez potreby chirurgických zásahov alebo gélov.
+perex: Výskumníci v štúdii predstavili vodivý povlak eHAIR, ktorý umožnil zaznamenávať EEG signály cez vlasy bez použitia gélu.
 sekcia: veda
 tagy:
 - veda
 - mozog
 - technológie
 - zdravie
-publikovane: '2026-11-29T08:12:33+00:00'
+publikovane: '2026-11-29T08:21:53Z'
 obrazok:
-  src: /obrazky/zastupny.jpg
-  alt: Zástupný obrázok, čaká na výber editora
-  popisok: Obrázok čaká na výber editora.
-  kredit: Bitoviny
-  licencia: vlastná ilustrácia
+  src: /obrazky/vedci-vyvinuli-specialnu-farbu-na-vlasy-pre-rozhranie-medzi-mozgom-a-pocitacom.webp
+  alt: Vlasové vlákna v laboratóriu na meranie EEG.
+  popisok: Ilustračný obrázok. Vlasové vlákna v laboratóriu na meranie EEG.
+  kredit: Bitoviny / OpenAI ImageGen
+  licencia: vygenerované AI
+  ai: true
 redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
 - nazov: 'Tom''s Hardware: Hair dye that turns your head into a brain-computer interface'
   url: https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery
+- nazov: 'Science: Electronic hair'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13753996/
 ---
 
-Tradičné snímanie mozgovej aktivity pomocou elektroencefalografie, známej ako EEG, naráža na prekážky v podobe ľudskej pokožky a vlasov. Vedci preto často musia pacientom vlasy oholiť a pokožku abrazívne pripraviť na meranie. Súčasné pokročilé rozhrania medzi mozgom a počítačom niekedy vyžadujú dokonca chirurgické vloženie zariadení priamo do ľudskej hlavy, aby sa dosiahla čo najlepšia kvalita signálu. Výskumníci z univerzity v Gente v Belgicku a Linköpingskej univerzity vo Švédsku však teraz publikovali štúdiu, ktorá prináša netradičné riešenie tohto problému.
+Tradičné snímanie mozgovej aktivity pomocou elektroencefalografie, známej ako EEG, naráža na prekážky v podobe ľudskej pokožky a vlasov. Súčasné pokročilé rozhrania medzi mozgom a počítačom niekedy vyžadujú dokonca chirurgické vloženie zariadení priamo do ľudskej hlavy, aby sa dosiahla čo najlepšia kvalita signálu. Výskumníci z univerzity v Gente v Belgicku a Linköpingskej univerzity vo Švédsku však teraz publikovali štúdiu, ktorá prináša netradičné riešenie tohto problému.
 
 ## Farba na vlasy ako vodivé rozhranie
 
@@ -35,7 +39,7 @@ Tieto doplňujúce sa metódy vytvárajú stabilné a vysoko vodivé rozhrania. 
 
 Možnosti využitia tohto objavu však presahujú bežné pasívne elektródy. Výskumníci poukázali na fakt, že z jednotlivých vlasov alebo ich zväzkov je možné vytvoriť organické elektrochemické tranzistory. Vlasy tak vedia slúžiť aj ako tranzistorové kanály a môžu pomôcť pri zosilňovaní signálov. Testovanie ukázalo, že eHAIR dosahuje lepšiu amplitúdu signálu, spektrálny výkon a pomer signálu k šumu v porovnaní s bežnými elektródami na báze gélu.
 
-V prípade, že vlasy rastú a elektrický kontakt sa zhoršuje, medicínski pracovníci môžu náter jednoducho zopakovať alebo proces polymerizácie zopakovať. Vedci tento postup prirovnávajú k bežným technikám domáceho farbenia vlasov, takže nie je príliš zložitý. Nový objav by takisto mohol pomôcť iným neinvazívnym projektom, ktoré sa v súčasnosti stretávajú s obmedzeniami spôsobenými ľudskými vlasmi, pokožkou a lebkou.
+Autori uvádzajú, že po odrastení vlasov by sa povlak dal obnoviť. Štúdia predstavuje experimentálny postup a jeho možné využitie v ďalšom výskume.
 
 ## Budúcnasť a porovnanie s implantátmi
 
