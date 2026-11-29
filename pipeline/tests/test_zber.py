@@ -67,6 +67,23 @@ def test_obrazok_z_rss_ma_popisok_a_kredit():
     assert "Getty Images" in o.kredit
 
 
+def test_rss_preskoci_obrazkovu_prilohu_bez_url():
+    prilohy = """
+      <enclosure type="image/jpeg" />
+      <enclosure type="image/jpeg" url="" />
+      <enclosure type="image/jpeg" url="https://example.com/priloha.jpg" />
+    """
+    kanal = KANAL.replace("</item>", prilohy + "</item>", 1)
+
+    spravy = spravy_z_kanala(ZDROJ, kanal, date(2026, 11, 11))
+
+    assert [s.url for s in spravy] == ["https://example.com/a"]
+    assert {o.url for o in spravy[0].obrazky} == {
+        "https://example.com/a.jpg",
+        "https://example.com/priloha.jpg",
+    }
+
+
 def test_obrazky_zo_stranky():
     html = """<html><head>
       <meta property="og:image" content="/img/hero.jpg"/>

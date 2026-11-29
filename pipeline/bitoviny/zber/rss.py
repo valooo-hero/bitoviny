@@ -60,8 +60,9 @@ def _obrazky_z_polozky(polozka, obsah_html: str) -> list[Obrazok]:
         if m.get("url"):
             najdene.append(Obrazok(url=m["url"], povod="rss"))
     for odkaz in polozka.get("links", []) or []:
-        if odkaz.get("rel") == "enclosure" and str(odkaz.get("type", "")).startswith("image"):
-            najdene.append(Obrazok(url=odkaz["href"], povod="rss"))
+        url = (odkaz.get("href") or "").strip()
+        if url and odkaz.get("rel") == "enclosure" and str(odkaz.get("type", "")).startswith("image"):
+            najdene.append(Obrazok(url=url, povod="rss"))
 
     kredit = ""
     kredity = polozka.get("media_credit")
