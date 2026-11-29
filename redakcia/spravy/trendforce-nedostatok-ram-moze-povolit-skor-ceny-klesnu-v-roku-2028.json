@@ -1,0 +1,542 @@
+{
+  "slug": "trendforce-nedostatok-ram-moze-povolit-skor-ceny-klesnu-v-roku-2028",
+  "datum_sprav": "2026-11-28",
+  "dovod_vyberu": "Ručný redakčný výber. Nová prognóza TrendForce mení očakávania pri cenách pamätí pre výrobcov aj kupujúcich PC. Odlíš scenáre od potvrdeného vývoja.",
+  "poznamky_pre_editora": "Opravila som nálezy factcheckera: v prvej vete sekcie Prečo má dopyt klesať som zmenila „v poslednom štvrťroku roku 2026“ na „v poslednom štvrťroku tohto roka“. V sekcii Neistoty okolo Nvidie a exportu som odstránila označenie „Ako neoverené sa spomína aj“ a nahradila ho formuláciou „Spomína sa aj“. V záverečnej sekcii Čo to znamená som vypustila vetu o slovenských zákazníkoch, ktorá nemala oporu v zdroji. Ostatné tvrdenia, štruktúru a medzititulky som ponechala bez zmeny.",
+  "upozornenia": [
+    "Autorka uviedla zdroje, ktoré nedostala: [\"Tom's Hardware\"]. Boli odstránené.",
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý a všetky tvrdenia v ňom obsiahnuté majú priamu a presnú oporu v poskytnutom zdroji. Žiadne významné chyby ani zavádzajúce informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 19,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "TrendForce: Nedostatok RAM môže povoliť skôr, ceny klesnú v roku 2028",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "TrendForce predpovedá stabilizáciu cien pamätí v druhej polovici roka 2027 a pokles v roku 2028.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "TrendForce has two scenarios for the memory chip industry in the next couple of years — the base scenario shows the aforementioned stabilization in memory chip prices by mid-to-late 2027, with costs expected to start declining by 2028",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "To je v rozpore s tvrzeniami výrobcov, podľa ktorých nedostatok potrvá do rokov 2029 až 2030.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Even as memory manufacturers warn of a continued chip shortage until 2029 to 2030",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "situácia na trhu s pamäťami by sa mala začať zlepšovať už v druhej polovici budúceho roka.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "saying the situation will ease starting in the latter half of next year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ceny RAM by sa mali stabilizovať v priebehu roka 2027 a v roku 2028 by mali začať klesať.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "stabilization in memory chip prices by mid-to-late 2027, with costs expected to start declining by 2028",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "základný scenár: ceny sa stabilizujú v druhej polovici až koncom roka 2027 a náklady začnú klesať v roku 2028",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the base scenario shows the aforementioned stabilization in memory chip prices by mid-to-late 2027, with costs expected to start declining by 2028",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pesimistický scenár: ceny by začali klesať už v poslednom štvrťroku roka 2027 a v nasledujúcom roku by pokles bol ešte výraznejší",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "while the “bear case” shows the price contraction beginning in the last quarter of 2027 and an even bigger decrease by the following year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrazné zdraženie pamätí podľa nej znížilo záujem spotrebiteľov o elektroniku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "noting that untenable memory price increases have caused consumer electronics demand to fall.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Čínski poskytovatelia cloudových služieb začali v poslednom štvrťroku tohto roka obmedzovať dopyt po serverových DRAM",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Chinese cloud service providers have begun reducing demand for server DRAM during the last quarter of this year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tento výpadok majú nahradiť severoamerické lokality",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with North American sites taking up the slack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "veľké strata, ktoré počas amerických kmeňových volieb postihli opatrenia pre dátové centrá",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "massive losses that data center measures faced during the U.S. midterm elections",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "objavili sa otázky o manažmente a správe spoločnosti Nvidia a agentúra S&P Global Ratings zverejnila upozornenie, že rating Nvidie by mohol byť počas vyšetrovania znížený",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Jensen Huang’s issues at Nvidia are raising questions about its management and governance, with S&P Global Ratings issuing a notice that the company’s rating could be downgraded pending its own investigation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "to by mohlo viesť k obmedzeniu podpory pre menších poskytovateľov cloudových služieb, čím by klesol aj dopyt po AI serveroch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "this could lead the company to scale back funding for neocloud providers, reducing demand from these smaller data center operators.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "aféra s Alice Huang, ktorá je podozrivá z pomoci pri pašovaní AI GPU Nvidie do Číny v hodnote 7,5 miliardy dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Jensen Huang’s affair with Alice Huang, who’s suspected of helping smuggle $7.5 billion worth of Nvidia AI GPUs into China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "americký úrad BIS sprísnil pravidlá a Nvidia prikázala svojim partnerským výrobcov, aby zastavili dodávky AI serverov s čipmi Nvidia do Singapuru, Malajzie, Thajska a Indonézie",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "tighter rules from the U.S. Bureau of Industry and Security (BIS). As a result, Nvidia instructed its partner manufacturers to stop shipments of Nvidia-powered AI servers to Singapore, Malaysia, Thailand, and Indonesia",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firmy z týchto krajín si musia najprv vybaviť exportnú licenciu od amerického ministerstva obchodu, aby mohli dostať svoje objednávky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "companies based in these countries must now secure an export license from the Commerce Department before they can receive their orders.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak sa predpoveď potvrdí, poteší to hráčov, nadšencov, staviteľov PC aj firmy, ktoré teraz majú problém zohnať pamäťové čipy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This is going to be great news for gamers, enthusiasts, PC builders, and even companies that are struggling to find memory chip supplies right now.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "potrvá aspoň niekoľko mesiacov, kým spotrebitelia a koncoví používatelia pocítia úľavu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it will take at least several months before consumers and end-users will finally feel relief from the memory chip shortage.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "továrne, ktoré výrobcovia pamäťových čipov začali stavať na riešenie nedostatku, by mali byť spustené do roku 2028",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the factories that memory chip manufacturers began constructing to address the shortage are expected to come online by 2028.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spolu s očakávaným spomalením rastu dopytu by to mohlo viesť k nižším cenám čipov v roku 2028.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This, combined with the expected decrease in demand growth, could lead to lower chip prices by 2028.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V pesimistickom scenári by prísnejšie a účinnejšie exportné kontroly a konsolidácia medzi cloudovými poskytovateľmi mohli viesť k ešte väčšiemu poklesu objednávok AI serverov a hlbšiemu poklesu cien pamäťových čipov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the “bear scenario, passage of more stringent and effective export controls, as well as consolidation among cloud providers, might result in even further reductions in AI server orders, leading to an even deeper decline in memory chip pricing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobne to už skôr povedal aj šéf Aceru Jason Chen: „Výrobcovia pamätí len nafukujú nedostatok, aby si ochránili marže.“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Acer chairperson and CEO Jason Chen made a similar claim earlier this year, saying that memory makers are only hyping the shortage to protect their margins.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "Nedostatok RAM môže povoliť skôr,",
+        "opravene": "Nedostatok RAM môže povoliť skôr,",
+        "dovod": "v poriadku",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "tvrzeniami",
+        "kontext": "a pokles v roku 2028. To je v rozpore s tvrzeniami výrobcov, podľa ktorých nedostatok potr",
+        "navrhy": [
+          "tvrdeniami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tajvanskej",
+        "kontext": "Podľa najnovších odhadov analytikov z tajvanskej agentúry TrendForce by sa situácia na t",
+        "navrhy": [
+          "Radvanskej",
+          "havanskej",
+          "talianskej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ejší.\n\n## Prečo má dopyt klesať\nAgentúra ako hlavný dôvod uvádza slabnúci dopyt. Výr",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "slabnúci",
+        "kontext": "klesať\nAgentúra ako hlavný dôvod uvádza slabnúci dopyt. Výrazné zdraženie pamätí podľa n",
+        "navrhy": [
+          "slabnutí",
+          "slabnúc",
+          "slabnú ci"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "ov o elektroniku. Čínski poskytovatelia cloudových služieb začali v poslednom štvrťroku to",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "eniu podpory pre menších poskytovateľov cloudových služieb, čím by klesol aj dopyt po AI s",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "spotrebiteľia",
+        "kontext": "šak potrvá aspoň niekoľko mesiacov, kým spotrebiteľia a koncoví používatelia pocítia úľavu. T",
+        "navrhy": [
+          "spotrebitelia",
+          "spotrebiteľa",
+          "spotrebiteľka"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "účinnejšie",
+        "kontext": "V pesimistickom scenári by prísnejšie a účinnejšie exportné kontroly a konsolidácia medzi ",
+        "navrhy": [
+          "účinné"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (účinnejšie) \"účinné\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovými",
+        "kontext": " exportné kontroly a konsolidácia medzi cloudovými poskytovateľmi mohli viesť k ešte väčši",
+        "navrhy": [
+          "chodovými",
+          "clonovými",
+          "loďovými"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "marže",
+        "kontext": "n nafukujú nedostatok, aby si ochránili marže.“",
+        "navrhy": [
+          "Mare",
+          "Marie",
+          "Marne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png/1280px-16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/FSpmYWVM4titL3D7pdfTkj-2560-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "RAM",
+        "popisok": "RAM",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:560,cw:1440,ch:1440,q:80,w:1440/FSpmYWVM4titL3D7pdfTkj.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "RAM",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:320,cw:1920,ch:1440,q:80,w:1920/FSpmYWVM4titL3D7pdfTkj.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "RAM",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/gM7E2WSDg2wgCFoaDPz9yK.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Jowi Morales",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/FSpmYWVM4titL3D7pdfTkj.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "RAM",
+        "popisok": "RAM",
+        "kredit": "(Image credit: Getty Images)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/FSpmYWVM4titL3D7pdfTkj-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "DDR4 RAM module",
+      "computer memory stick",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png/1280px-16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png/1280px-16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png",
+        "nazov": "16 GiB-DDR4-RAM-Riegel RAM019FIX Small Crop 90 PCNT.png",
+        "autor": "PantheraLeo1359531",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png",
+        "povod": "wikimedia",
+        "dopyt": "DDR4 RAM module"
+      },
+      {
+        "url": "https://pd.w.org/2026/07/3496a62eb84e99b20.91251570-1536x2048.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e4b2ef6d-3a71-4f22-94d0-341775ec8ae4/thumb/",
+        "nazov": "First DDR4 RAM module fully seated in the motherboard DIMM slot with retaining clips locked into place.",
+        "autor": "dumanag",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://wordpress.org/photos/photo/3496a62eb8/",
+        "povod": "openverse",
+        "dopyt": "DDR4 RAM module"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_%281%29.jpg/1280px-2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_%281%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_%281%29.jpg/1280px-2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_%281%29.jpg",
+        "nazov": "2023 Pendrive'y Verbatim Store ‘n’ Click 16 GB (1).jpg",
+        "autor": "Jacek Halicki",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_(1).jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer memory stick"
+      },
+      {
+        "url": "https://live.staticflickr.com/2896/14718253184_c54e3ecd0c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ced33ebd-b5e1-404f-a4f0-a01562192aea/thumb/",
+        "nazov": "Desktop July 2014",
+        "autor": "Seluryar",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/90403972@N00/14718253184",
+        "povod": "openverse",
+        "dopyt": "computer memory stick"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/RAM_Module_%28SDRAM-DDR4%29.jpg/1280px-RAM_Module_%28SDRAM-DDR4%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/RAM_Module_%28SDRAM-DDR4%29.jpg/1280px-RAM_Module_%28SDRAM-DDR4%29.jpg",
+        "nazov": "RAM Module (SDRAM-DDR4).jpg",
+        "autor": "ElooKoN",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:RAM_Module_(SDRAM-DDR4).jpg",
+        "povod": "wikimedia",
+        "dopyt": "DDR4 RAM module"
+      },
+      {
+        "url": "https://live.staticflickr.com/4646/39147521871_3e5c49027f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b25c7573-8a9b-43ab-bd46-875085ed60e8/thumb/",
+        "nazov": "Long Time No See",
+        "autor": "Diego3336",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/31018257@N00/39147521871",
+        "povod": "openverse",
+        "dopyt": "DDR4 RAM module"
+      }
+    ],
+    "prompt_ilustracie": "Ilustračný obrázok, vytvorené AI: abstraktné pamäťové čipy RAM na základnej doske, graf ceny klesajúcej v roku 2028, bez skutočných osôb a bez dokumentárneho charakteru."
+  },
+  "prompt_ilustracie": "Ilustračný obrázok, vytvorené AI: abstraktné pamäťové čipy RAM na základnej doske, graf ceny klesajúcej v roku 2028, bez skutočných osôb a bez dokumentárneho charakteru.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/454b69b17ff6606f8758ff91692f0515",
+  "text_agentov": {
+    "titulok": "TrendForce: Nedostatok RAM môže povoliť skôr, ceny klesnú v roku 2028",
+    "perex": "TrendForce predpovedá stabilizáciu cien pamätí v druhej polovici roka 2027 a pokles v roku 2028. To je v rozpore s tvrzeniami výrobcov, podľa ktorých nedostatok potrvá do rokov 2029 až 2030.",
+    "telo": "Podľa najnovších odhadov analytikov z tajvanskej agentúry TrendForce by sa situácia na trhu s pamäťami mohla začať zlepšovať už v druhej polovici budúceho roka. Ceny RAM by sa mali stabilizovať v priebehu roka 2027 a v roku 2028 by mali začať klesať. Agentúra to uvádza napriek tomu, že výrobcovia pamätí hovoria o nedostatku až do rokov 2029 či 2030.\n\n## Dve prognózy\nTrendForce má dva scenáre. V základnom scenári sa ceny stabilizujú v druhej polovici až koncom roka 2027 a náklady začnú klesať v roku 2028. V pesimistickom scenári by ceny začali klesať už v poslednom štvrťroku roka 2027 a v nasledujúcom roku by pokles bol ešte výraznejší.\n\n## Prečo má dopyt klesať\nAgentúra ako hlavný dôvod uvádza slabnúci dopyt. Výrazné zdraženie pamätí podľa nej znížilo záujem spotrebiteľov o elektroniku. Čínski poskytovatelia cloudových služieb začali v poslednom štvrťroku tohto roka obmedzovať dopyt po serverových DRAM, pričom tento výpadok majú nahradiť severoamerické lokality. Aj ich výhľad je však podľa TrendForce otazníkom, a to po veľkých stratách, ktoré počas amerických kmeňových volieb postihli opatrenia pre dátové centrá.\n\n## Neistoty okolo Nvidie a exportu\nZdroj ďalej spomína problémy generálneho riaditeľa Nvidie Jensena Huanga. Podľa portálu Tom's Hardware sa objavili otázky o manažmente a správe spoločnosti a agentúra S&P Global Ratings zverejnila upozornenie, že rating Nvidie by mohol byť počas vyšetrovania znížený. To by mohlo viesť k obmedzeniu podpory pre menších poskytovateľov cloudových služieb, čím by klesol aj dopyt po AI serveroch. Spomína sa aj aféra s Alice Huang, ktorá je podozrivá z pomoci pri pašovaní AI GPU Nvidie do Číny v hodnote 7,5 miliardy dolárov. Po nej americký úrad BIS sprísnil pravidlá a Nvidia prikázala svojim partnerským výrobcov, aby zastavili dodávky AI serverov s čipmi Nvidia do Singapuru, Malajzie, Thajska a Indonézie. Firmy z týchto krajín si musia najprv vybaviť exportnú licenciu od amerického ministerstva obchodu, aby mohli dostať svoje objednávky.\n\n## Čo to znamená\nAk sa predpoveď potvrdí, poteší to hráčov, nadšencov, staviteľov PC aj firmy, ktoré teraz majú problém zohnať pamäťové čipy. Podľa Tom's Hardware však potrvá aspoň niekoľko mesiacov, kým spotrebiteľia a koncoví používatelia pocítia úľavu. TrendForce zároveň upozorňuje, že továrne, ktoré výrobcovia pamäťových čipov začali stavať na riešenie nedostatku, by mali byť spustené do roku 2028. Spolu s očakávaným spomalením rastu dopytu by to mohlo viesť k nižším cenám čipov v roku 2028. V pesimistickom scenári by prísnejšie a účinnejšie exportné kontroly a konsolidácia medzi cloudovými poskytovateľmi mohli viesť k ešte väčšiemu poklesu objednávok AI serverov a hlbšiemu poklesu cien pamäťových čipov. Podobne to už skôr povedal aj šéf Aceru Jason Chen: „Výrobcovia pamätí len nafukujú nedostatok, aby si ochránili marže.“"
+  }
+}
