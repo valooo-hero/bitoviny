@@ -3,15 +3,15 @@ title: Irán údajne využil satelitný internet Starlink pri dronovom útoku
 perex: Podľa medializovaných informácií mala iránska armáda použiť terminály Starlink na riadenie útokov proti americkým silám. Spoločnosť SpaceX tieto obvinenia dôrazne odmieta.
 sekcia: bezpecnost
 tagy:
-- Starlink
-- Iran
-- SpaceX
-- Pentagon
-- Elon Musk
-publikovane: '2026-11-30T04:26:08+00:00'
+  - Starlink
+  - Iran
+  - SpaceX
+  - Pentagon
+  - Elon Musk
+publikovane: 2026-12-01T14:21:17Z
 obrazok:
   src: /obrazky/iran-udajne-vyuzil-satelitny-internet-starlink-pri-dronovom-utoku.webp
-  alt: 'Ilustrácia k článku: Irán údajne využil satelitný internet Starlink pri dronovom útoku'
+  alt: "Ilustrácia k článku: Irán údajne využil satelitný internet Starlink pri dronovom útoku"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East'
-  url: https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use
-- nazov: 'TechCrunch: SpaceX denies that Starlink was used by Iranian military against U.S.'
-  url: https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+  - nazov: "Tom's Hardware: Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East"
+    url: https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use
+  - nazov: "TechCrunch: SpaceX denies that Starlink was used by Iranian military against U.S."
+    url: https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/
 ---
 
 ## Podozrenia z využitia technológie
