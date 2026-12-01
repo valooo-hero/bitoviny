@@ -8,7 +8,7 @@ tagy:
   - GPU
   - fleet intelligence
   - Čína
-publikovane: 2026-12-01T12:03:04+00:00
+publikovane: 2026-12-01T14:20:45Z
 obrazok:
   src: /obrazky/nvidia-sprisnuje-kontrolu-cipov-a-zavadza-povinne-sledovanie-mx4satko.webp
   alt: Ilustračný obrázok.
@@ -20,6 +20,7 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
   - nazov: "The Register: Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate"
     url: https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464
