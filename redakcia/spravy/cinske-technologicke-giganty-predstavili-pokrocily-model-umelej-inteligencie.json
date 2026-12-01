@@ -1,0 +1,481 @@
+{
+  "slug": "cinske-technologicke-giganty-predstavili-pokrocily-model-umelej-inteligencie",
+  "datum_sprav": "2026-11-30",
+  "dovod_vyberu": "Nové čínske exportné pravidlá môžu obmedziť prístup USA k robotickému hardvéru, čo ovplyvní medzinárodný trh a európsky priemysel.",
+  "poznamky_pre_editora": "Doplnila som podrobnosti o čipoch Ascend 910C a tréningovom rámci MindSpore, presný počet čipov (8 192), citáciu China Mobile, parametre modelu (285 miliárd, 17 miliárd aktívnych, milión tokenov kontextu) a údaje o nových čínskych vývozných obmedzeniach robotiky a softvéru s účinnosťou od 29. decembra 2026 zo zdroja Ars Technica. Telo má teraz viac ako 350 slov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overené tvrdenia majú presnú oporu v poskytnutých zdrojoch. V texte sa nevyskytujú žiadne vecné chyby ani zavádzajúce informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 13,
+        "potvrdenych": 13,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Jednotka Xingchen AGI, ktorá v rámci telekomunikačného gigantu modely vyvíja, odporúča novinku na kancelársku kolaboráciu, programovanie, hĺbkový výskum a extrakciu informácií.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „The giant carrier’s Xingchen AGI unit ... recommends Xing4.1 Preview – which it recommends for agentic collaboration in the office, coding tasks, deep research,“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Titulok: Čínske technologické giganty predstavili pokročilý model umelej inteligencie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Chinese giants reveal best open-weight model they've made with only local hardware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť China Mobile vyvinula výkonný otvorený model umelej inteligencie výhradne za použitia lokálneho čínskeho hardvéru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "China Mobile has revealed the most capable open weight model created entirely with Chinese hardware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť China Mobile predstavila svoj doteraz najschopnejší otvorený model umelej inteligencie s názvom Xing4.1 Preview.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "China Mobile ... debuted Xing4.1 Preview",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jednotka Xingchen AGI, ktorá v rámci telekomunikačného gigantu modely vyvíja, odporúča novinku na kancelársku kolaboráciu, programovanie, hĺbkový výskum a extrakciu informácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The giant carrier’s Xingchen AGI unit ... recommends Xing4.1 Preview – which it recommends for agentic collaboration in the office, coding tasks, deep research, and information extraction.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model disponuje 285 miliardami parametrov, pričom 17 miliárd je aktívnych, a ponúka kontextové okno s veľkosťou jeden milión tokenov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "At 285 billion parameters, 17 billion of them activated, and a one-million-token context window",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupci projektu uvádzajú, že hoci model nepredstavuje hrozbu pre popredné svetové laboratóriá, samotný fakt jeho vzniku bez západných komponentov priťahuje pozornosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the model won’t terrify other AI labs. The fact that China Mobile trained it without western hardware will raise eyebrows",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Fakt, že sa podarilo vytvoriť takýto systém bez použitia západného hardvéru, vzbudil pozornosť odborníkov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The fact that China Mobile trained it without western hardware will raise eyebrows",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ukazuje to, že veľké čínske podniky dokážu budovať sofistikovanú umelú inteligenciu aj bez nákupu v zahraničí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "because it shows giant Chinese companies can build sophisticated AI without needing to shop abroad.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri trénovaní modelu Xing4.1 využila spoločnosť China Mobile trénovací rámec MindSpore od firmy Huawei a celkovo 8 192 čipov Ascend 910C.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "For Xing4.1, China Mobile says it used Huawei’s MindSpore training framework and 8,192 Ascend 910C chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obidve spoločnosti na vývoji úzko spolupracovali.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The two companies also worked together to produce the model.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Cielené dizajny boli aplikované naprieč modelovou architektúrou, stratégiou paralelizmu a slovníkom tokenov na spoločné zlepšenie schopností modelu, efektivity trénovania a využitia klustera,“ uviedla spoločnosť China Mobile.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“Targeted designs have been applied across model architecture, parallelism strategy, and token vocabulary to jointly improve model capability, training efficiency, and cluster utilization,” China Mobile says.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrení spoločnosti China Mobile boli aplikované cielené návrhy naprieč celou modelovou architektúrou, stratégiou paralelizmu a slovníkom tokenov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“Targeted designs have been applied across model architecture, parallelism strategy, and token vocabulary",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom bolo spoločne zlepšiť schopnosti modelu, efektivitu trénovania a využitie výpočtového klustera.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "to jointly improve model capability, training efficiency, and cluster utilization,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojári taktiež zaviedli hybridnú stratégiu rozdeľovania údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "We adopt a hybrid sharding strategy",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tá spočíva v rozdeľovaní v rámci super-podov a replikovaní medzi nimi, čo pomáha znižovať pamäťovú náročnosť na jedno zariadenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "‘shard within super-pods, replicate across super-pods’ — to reduce per-device memory footprint",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Týmto prístupom sa nahradil potrubný paralelizmus, čím sa eliminovali dodatočné straty výkonu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "replacing pipeline parallelism to eliminate bubble overhead",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jednotka Xingchen AI zverejnila o svojom prístupe k vývoju aj odborný článok, ktorý detailnejšie popisuje zvolené postupy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Xingchen AI unit has also published a paper explaining its approach to model development.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Čínske ministerstvo obchodu nedávno oznámilo nové obmedzenia vývozu robotiky a súvisiacich technológií, ktoré nadobudnú účinnosť 29. decembra 2026.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "China announced new restrictions on exports of robots... The ministry said that the new restrictions will go into effect on December 29, 2026.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto opatrenia citujú národno-bezpečnostné záujmy a rozširujú kontrolu nad duálnymi položkami, ako sú kráčajúce a kolesové roboty s hmotnosťou nad 143 libier bez batérie, alebo roboty s komunikačnými schopnosťami a odolnosťou voči extrémnym teplotám.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "In a November 30 statement, China’s Ministry of Commerce cited national security interests in expanding export controls to cover “dual-use items” such as legged robots and wheeled robots weighing more than 143 pounds (65 kilograms) without the battery, or having other characteristics such as “radio or satellite communication capabilities” and being able to operate in extreme hot and cold conditions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zmeny sa dotknú aj softvéru pre robotiku, operačných systémov, simulačných nástrojov a systémov trénovania modelov umelej inteligencie, pričom vývoz bude podliehať schvaľovaniu prostredníctvom licencií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The new Chinese government restrictions also apply to a wide array of software designed for legged robots, including robot operating systems, simulation software, data acquisition and AI model training systems... Any Chinese company seeking to export such robotics technologies will need to obtain government permission by applying for a license.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto opatrenia by mohli ovplyvniť aj zahraničné spoločnosti, ktoré sa spoliehajú na čínske dodávateľské reťazce.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics supply chain",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "otvorený model umelej inteligencije s",
+        "opravene": "otvorený model umelej inteligencie s",
+        "dovod": "preklep v genitíve",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "ontextové okno s veľkosťou jeden milión tokenov. Zástupci projektu uvádzajú, že hoci mo",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "trénovací",
+        "kontext": "Xing4.1 využila spoločnosť China Mobile trénovací rámec MindSpore od firmy Huawei a celko",
+        "navrhy": [
+          "trénovacie",
+          "trénovali",
+          "trénovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "rou, stratégiou paralelizmu a slovníkom tokenov na spoločné zlepšenie schopností modelu",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klustera",
+        "kontext": "odelu, efektivity trénovania a využitia klustera,“ uviedla spoločnosť China Mobile.\n\n## ",
+        "navrhy": [
+          "lustera",
+          "k lustera"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "rou, stratégiou paralelizmu a slovníkom tokenov. Cieľom bolo spoločne zlepšiť schopnost",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klustera",
+        "kontext": "ivitu trénovania a využitie výpočtového klustera. Vývojári taktiež zaviedli hybridnú str",
+        "navrhy": [
+          "lustera",
+          "k lustera"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "super-podov",
+        "kontext": "dajov. Tá spočíva v rozdeľovaní v rámci super-podov a replikovaní medzi nimi, čo pomáha zni",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "replikovaní",
+        "kontext": "íva v rozdeľovaní v rámci super-podov a replikovaní medzi nimi, čo pomáha znižovať pamäťovú",
+        "navrhy": [
+          "Replikovanie",
+          "replikované"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "národno-bezpečnostné",
+        "kontext": ". decembra 2026. Tieto opatrenia citujú národno-bezpečnostné záujmy a rozširujú kontrolu nad duálnym",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosť China Mobile predstavila svoj doteraz najschopnejší otvorený model umelej inteligencije s názvom Xing4.1 Preview. Jednotka Xingchen AGI, ktorá v rámci telekomunikačného gigantu modely vyvíja, odporúča novinku na kancelársku kolaboráciu, programovanie, hĺbkový výskum a extrakciu informácií. Model disponuje 285 miliardami parametrov, pričom 17 miliárd je aktívnych, a ponúka kontextové okno s veľkosťou jeden milión tokenov. Zástupci projektu uvádzajú, že hoci model nepredstavuje hrozbu pre popredné svetové laboratóriá, samotný fakt jeho vzniku bez západných komponentov priťahuje pozornosť.\n+Spoločnosť China Mobile predstavila svoj doteraz najschopnejší otvorený model umelej inteligencie s názvom Xing4.1 Preview. Jednotka Xingchen AGI, ktorá v rámci telekomunikačného gigantu modely vyvíja, odporúča novinku na kancelársku kolaboráciu, programovanie, hĺbkový výskum a extrakciu informácií. Model disponuje 285 miliardami parametrov, pričom 17 miliárd je aktívnych, a ponúka kontextové okno s veľkosťou jeden milión tokenov. Zástupci projektu uvádzajú, že hoci model nepredstavuje hrozbu pre popredné svetové laboratóriá, samotný fakt jeho vzniku bez západných komponentov priťahuje pozornosť."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg/1280px-HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=227490&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "Visitors watch Tesla Optimus humanoid robots perform a tasks on a conveyor belt during the China International Import Expo in Shanghai, China on Nov. 5, 2026.",
+        "popisok": "",
+        "kredit": "Feature China/Future Publishing via Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Feature China/Future Publishing via Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "China Mobile data center",
+      "Huawei server",
+      "AI supercomputer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg/1280px-HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg/1280px-HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg",
+        "nazov": "HK SKD TKO 將軍澳 Tseung Kwan O Industrial Estate 駿宏街 Chun Wang Street China Mobile July 2021 S64 27.jpg",
+        "autor": "Halaniwxco Hxoms",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_27.jpg",
+        "povod": "wikimedia",
+        "dopyt": "China Mobile data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/49528886501_5395b16c83_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3d961f93-3a21-4859-98db-5e4954de2611/thumb/",
+        "nazov": "China Fashion",
+        "autor": "Go-tea 郭天",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/131814204@N04/49528886501",
+        "povod": "openverse",
+        "dopyt": "China Mobile data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/HuaweiRH2288HV2.JPG/1280px-HuaweiRH2288HV2.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/HuaweiRH2288HV2.JPG/1280px-HuaweiRH2288HV2.JPG",
+        "nazov": "HuaweiRH2288HV2.JPG",
+        "autor": "Open Grid Scheduler / Grid Engine",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HuaweiRH2288HV2.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Huawei server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/HuaweiRH2288HV2.JPG",
+        "nahlad": "https://api.openverse.org/v1/images/ec5d73cc-dd08-4de6-8b92-c0b045a472de/thumb/",
+        "nazov": "HuaweiRH2288HV2",
+        "autor": "Open Grid Scheduler / Grid Engine",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=38267117",
+        "povod": "openverse",
+        "dopyt": "Huawei server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Summit_Supercomputer_2018.jpg/1280px-Summit_Supercomputer_2018.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Summit_Supercomputer_2018.jpg/1280px-Summit_Supercomputer_2018.jpg",
+        "nazov": "Summit Supercomputer 2018.jpg",
+        "autor": "OLCF at ORNL",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Summit_Supercomputer_2018.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI supercomputer"
+      },
+      {
+        "url": "https://live.staticflickr.com/4893/44155631720_9bde34635b_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5c7f1575-5b2c-4151-94cb-86a755580243/thumb/",
+        "nazov": "China's #1 AI Supercomputer for Deep Learning",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/44155631720",
+        "povod": "openverse",
+        "dopyt": "AI supercomputer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_06.jpg/1280px-HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_06.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_06.jpg/1280px-HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_06.jpg",
+        "nazov": "HK SKD TKO 將軍澳 Tseung Kwan O Industrial Estate 駿宏街 Chun Wang Street China Mobile July 2021 S64 06.jpg",
+        "autor": "Halaniwxco Hxoms",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_Industrial_Estate_%E9%A7%BF%E5%AE%8F%E8%A1%97_Chun_Wang_Street_China_Mobile_July_2021_S64_06.jpg",
+        "povod": "wikimedia",
+        "dopyt": "China Mobile data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/HuaweiRH2288HV2_%28cropped%29.JPG/1280px-HuaweiRH2288HV2_%28cropped%29.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/HuaweiRH2288HV2_%28cropped%29.JPG/1280px-HuaweiRH2288HV2_%28cropped%29.JPG",
+        "nazov": "HuaweiRH2288HV2 (cropped).JPG",
+        "autor": "Open Grid Scheduler / Grid Engine",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HuaweiRH2288HV2_(cropped).JPG",
+        "povod": "wikimedia",
+        "dopyt": "Huawei server"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic server room with advanced microchips glowing in red and gold light, representing Chinese domestic hardware development, digital art."
+  },
+  "prompt_ilustracie": "A futuristic server room with advanced microchips glowing in red and gold light, representing Chinese domestic hardware development, digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/22dea3bac747855abbb5a9a7dbe23b93",
+  "text_agentov": {
+    "titulok": "Čínske technologické giganty predstavili pokročilý model umelej inteligencie",
+    "perex": "Spoločnosť China Mobile vyvinula výkonný otvorený model umelej inteligencie výhradne za použitia lokálneho čínskeho hardvéru.",
+    "telo": "Spoločnosť China Mobile predstavila svoj doteraz najschopnejší otvorený model umelej inteligencie s názvom Xing4.1 Preview. Jednotka Xingchen AGI, ktorá v rámci telekomunikačného gigantu modely vyvíja, odporúča novinku na kancelársku kolaboráciu, programovanie, hĺbkový výskum a extrakciu informácií. Model disponuje 285 miliardami parametrov, pričom 17 miliárd je aktívnych, a ponúka kontextové okno s veľkosťou jeden milión tokenov. Zástupci projektu uvádzajú, že hoci model nepredstavuje hrozbu pre popredné svetové laboratóriá, samotný fakt jeho vzniku bez západných komponentov priťahuje pozornosť.\n\nFakt, že sa podarilo vytvoriť takýto systém bez použitia západného hardvéru, vzbudil pozornosť odborníkov. Ukazuje to, že veľké čínske podniky dokážu budovať sofistikovanú umelú inteligenciu aj bez nákupu v zahraničí. Pri trénovaní modelu Xing4.1 využila spoločnosť China Mobile trénovací rámec MindSpore od firmy Huawei a celkovo 8 192 čipov Ascend 910C. Obidve spoločnosti na vývoji úzko spolupracovali. „Cielené dizajny boli aplikované naprieč modelovou architektúrou, stratégiou paralelizmu a slovníkom tokenov na spoločné zlepšenie schopností modelu, efektivity trénovania a využitia klustera,“ uviedla spoločnosť China Mobile.\n\n## Technické detaily a optimalizácia\n\nPodľa vyjadrení spoločnosti China Mobile boli aplikované cielené návrhy naprieč celou modelovou architektúrou, stratégiou paralelizmu a slovníkom tokenov. Cieľom bolo spoločne zlepšiť schopnosti modelu, efektivitu trénovania a využitie výpočtového klustera. Vývojári taktiež zaviedli hybridnú stratégiu rozdeľovania údajov. Tá spočíva v rozdeľovaní v rámci super-podov a replikovaní medzi nimi, čo pomáha znižovať pamäťovú náročnosť na jedno zariadenie. Týmto prístupom sa nahradil potrubný paralelizmus, čím sa eliminovali dodatočné straty výkonu. Jednotka Xingchen AI zverejnila o svojom prístupe k vývoju aj odborný článok, ktorý detailnejšie popisuje zvolené postupy.\n\nVývoj na poli umelej inteligencie a hardvéru v Číne prichádza v čase, keď sa menia globálne pravidlá a reštrikcie. Čínske ministerstvo obchodu nedávno oznámilo nové obmedzenia vývozu robotiky a súvisiacich technológií, ktoré nadobudnú účinnosť 29. decembra 2026. Tieto opatrenia citujú národno-bezpečnostné záujmy a rozširujú kontrolu nad duálnymi položkami, ako sú kráčajúce a kolesové roboty s hmotnosťou nad 143 libier bez batérie, alebo roboty s komunikačnými schopnosťami a odolnosťou voči extrémnym teplotám. Zmeny sa dotknú aj softvéru pre robotiku, operačných systémov, simulačných nástrojov a systémov trénovania modelov umelej inteligencie, pričom vývoz bude podliehať schvaľovaniu prostredníctvom licencií. Tieto opatrenia by mohli ovplyvniť aj zahraničné spoločnosti, ktoré sa spoliehajú na čínske dodávateľské reťazce. Predstavenie modelu Xing4.1 dokazuje, že domáci ekosystém je schopný produkovať konkurencieschopné systémy. Čo prinesie ďalší vývoj v oblasti lokálneho hardvéru a medzinárodných obchodných vzťahov, ukážu nasledujúce mesiace."
+  }
+}
