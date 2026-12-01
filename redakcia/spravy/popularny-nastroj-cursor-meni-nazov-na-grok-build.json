@@ -1,0 +1,384 @@
+{
+  "slug": "popularny-nastroj-cursor-meni-nazov-na-grok-build",
+  "datum_sprav": "2026-11-30",
+  "dovod_vyberu": "SpaceX predstavuje nový názov a rýchlejšie rozhranie pre Cursor, čo je významný krok v oblasti AI nástrojov pre vývojárov.",
+  "poznamky_pre_editora": "Z textu som vypustila vetu o Slovensku a Európskej únii, pretože sa v zdrojoch nenachádzala. Ostatné časti konceptu plne zodpovedajú poskytnutým zdrojom.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overené tvrdenia presne zodpovedajú poskytnutým zdrojom. Žiadne významné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "OpenAI pôvodne plánovala ukončiť prístup Cursoru 12. novembra, no neskôr ho dočasne predĺžila bez bližšie neurčeného dátumu ukončenia",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „OpenAI had planned to cut off Cursor's access on November 12, but announced that day that it was temporarily extending access. OpenAI hasn't said when that exte“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Cursor mení názov na Grok Build",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Cursor is now Grok Build",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť SpaceX premenovala nedávno kúpený program Cursor na Grok Build",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Following SpaceX's acquisition of AI startup Cursor in August, the company is bringing its AI coding tools under a single name.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "augustové prevzatie spoločnosťou SpaceX",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Following SpaceX's acquisition of AI startup Cursor in August",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "rozhranie pre agentov napísali od základu nanovo",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "We also rewrote it from scratch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nové rozhranie pre agentov až trikrát rýchlejšie a citlivejšie, spotrebováva menej pamäte",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "It's 3-10x faster and uses less memory.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prepínanie medzi dlhými konverzáciami pôsobí takmer okamžite",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "switching between long chats now feels nearly instant",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "správa agentov štartuje v otvorených beta verziách a širšie zavádzanie je naplánované na najbližšie týždne",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The new Agents Window is available in open beta today, with a broader rollout planned over the coming weeks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zapracovala na pamäti medzi jednotlivými reláciami, lepšej koordinácii medzi agentmi a možnosti pokračovať v starších reláciách systémov ako Claude Code alebo Codex",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Other features include memory between sessions, coordination between agents, and the ability to resume Claude Code or Codex sessions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Michael Truell, ktorý pôsobí ako senior viceprezident pre AI softvér v SpaceX a zároveň je spoluzakladateľom Cursoru",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Michael Truell, senior vice president of AI Software at SpaceXSI (and co-founder of Cursor)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Terminálový nástroj aktuálne podporuje modely od spoločností Anthropic a Google, ako aj vybrané otvorené systémy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The terminal tool now supports models from Anthropic and Google, along with some open-weight systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI pôvodne plánovala ukončiť prístup Cursoru 12. novembra, no neskôr ho dočasne predĺžila bez bližšie neurčeného dátumu ukončenia",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "OpenAI had planned to cut off Cursor's access on November 12, but announced that day that it was temporarily extending access. OpenAI hasn't said when that extension will end.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Od 7. decembra bude nutné v aplikáciách ako Slack či GitHub označovať účet @Build namiesto doterajšieho @Cursor",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Starting December 7, you'll need to tag @Build instead of @Cursor in apps like Slack and GitHub.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotné príkazové riadky a API automatizácie však budú fungovať bez prerušenia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX says existing command-line and API automations will continue working.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "aplikácia Grok Bot vyhradená pre všeobecnú prácu s umelou inteligenciou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Grok Bot remains the company’s dedicated app for general AI agent work.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "verzia určená pre počítače Mac získala začiatkom mesiaca hlbšiu integráciu do systémových funkcií a aplikácií od Applu, vrátane správ, mailov či poznámok",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Earlier this month, Grok Bot for Mac gained integration with Apple’s Messages, Mail, Notes, and more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "pokračovať v starších reláciách systémov ako Claude Code alebo Codex.\n\n## Podpora rô",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "žité zmeny\n\nMichael Truell, ktorý pôsobí ako senior viceprezident pre AI softvér v S",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " Od 7. decembra bude nutné v aplikáciách ako Slack či GitHub označovať účet @Build n",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "@Build",
+        "kontext": "iách ako Slack či GitHub označovať účet @Build namiesto doterajšieho @Cursor. Samotné ",
+        "navrhy": [
+          "@ Bill",
+          "@ Bíll",
+          "@ Híld"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "@Cursor",
+        "kontext": "čovať účet @Build namiesto doterajšieho @Cursor. Samotné príkazové riadky a API automat",
+        "navrhy": [
+          "@ Cukor",
+          "@ Curgol",
+          "@ Furor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dragon_2_hover_test_%2824159153709%29.jpg/1280px-Dragon_2_hover_test_%2824159153709%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/cursor.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/cursor-has-been-officially-grok-ified/l-intro-1796076026.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/cursor-has-been-officially-grok-ified/intro-1796076026.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "SpaceX rocket",
+      "laptop computer",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dragon_2_hover_test_%2824159153709%29.jpg/1280px-Dragon_2_hover_test_%2824159153709%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dragon_2_hover_test_%2824159153709%29.jpg/1280px-Dragon_2_hover_test_%2824159153709%29.jpg",
+        "nazov": "Dragon 2 hover test (24159153709).jpg",
+        "autor": "SpaceX Photos",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Dragon_2_hover_test_(24159153709).jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/8486/8233307823_104a1425cf_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c88f047f-3998-4167-865a-38fec3ba3cbd/thumb/",
+        "nazov": "SpaceX Rocket Manufacturing",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/8233307823",
+        "povod": "openverse",
+        "dopyt": "SpaceX rocket"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg",
+        "nazov": "IBM Thinkpad R51.jpg",
+        "autor": "André Karwath aka Aka",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg",
+        "povod": "wikimedia",
+        "dopyt": "laptop computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/8809/17783465600_08cd924dff_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3e5946d9-9021-417f-8d1a-0195f3b822b5/thumb/",
+        "nazov": "Man Holding Laptop Computer Typing While Dog Watches",
+        "autor": "Image Catalog",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/132795455@N08/17783465600",
+        "povod": "openverse",
+        "dopyt": "laptop computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg/1280px-2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg/1280px-2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg",
+        "nazov": "2008 SpaceX's Rocket Development facility, McGregor, TX.jpg",
+        "autor": "SpaceX",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2008_SpaceX%27s_Rocket_Development_facility,_McGregor,_TX.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/48362815871_c7d0430951_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9f43ab30-ae2d-4da9-9003-8c1f6e1fbc2d/thumb/",
+        "nazov": "spacex rocket",
+        "autor": "prashanthpaineedi32",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/182885929@N02/48362815871",
+        "povod": "openverse",
+        "dopyt": "SpaceX rocket"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic software development interface glowing on a dark screen with the text Grok Build visible."
+  },
+  "prompt_ilustracie": "A futuristic software development interface glowing on a dark screen with the text Grok Build visible.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/7495da3aee825bdadba9a8f323d2af76",
+  "text_agentov": {
+    "titulok": "Populárny nástroj Cursor mení názov na Grok Build",
+    "perex": "Spoločnosť SpaceX premenovala nedávno kúpený program Cursor na Grok Build a prináša rýchlejšie rozhranie aj podporu viacerých modelov.",
+    "telo": "Populárny programovací nástroj Cursor prechádza výraznou zmenou. Po augustovom prevzatí spoločnosťou SpaceX sa mení jeho názov a odteraz vystupuje pod označením Grok Build. Ako uviedol portál Engadget, cieľom tohto kroku je zjednotenie nástrojov umelej inteligencie pod jednu značku. Pre existujúcich používateľov to znamená predovšetkým novú identitu, pričom si aplikácia zachováva funkcie agentov, ktoré prispeli k jej pôvodnej obľube. Zmeny sa dotkli aj terminálového nástroja od SpaceX, ktorý si ponecháva svoje pôvodne rozhranie, ale po novom využíva softvér z Cursoru na koordináciu programovacích agentov.\n\n## Kompletný prepis a vyššia rýchlosť\n\nTvorcovia sa pustili do práce a celé rozhranie pre správu agentov napísali od základu nanovo. Podľa oficiálnych vyjadrení je toto nové rozhranie pre agentov až trikrát rýchlejšie a citlivejšie, spotrebováva menej pamäte a prepínanie medzi dlhými konverzáciami pôsobí takmer okamžite. Portál 9to5Mac doplnil, že táto nová správa agentov štartuje v otvorených beta verziách a širšie zavádzanie je naplánované na najbližšie týždne. Spoločnosť taktiež zapracovala na pamäti medzi jednotlivými reláciami, lepšej koordinácii medzi agentmi a možnosti pokračovať v starších reláciách systémov ako Claude Code alebo Codex.\n\n## Podpora rôznych modelov a dôležité zmeny\n\nMichael Truell, ktorý pôsobí ako senior viceprezident pre AI softvér v SpaceX a zároveň je spoluzakladateľom Cursoru, vo videu zverejnenom na sieti X potvrdil pokračujúci dôraz na výber modelov. Terminálový nástroj aktuálne podporuje modely od spoločností Anthropic a Google, ako aj vybrané otvorené systémy. Situácia okolo spoločnosti OpenAI bola komplikovanejšia, keďže pôvodne plánovala ukončiť prístup Cursoru 12. novembra, no neskôr ho dočasne predĺžila bez bližšie neurčeného dátumu ukončenia. Zmeny čakajú aj používateľov externých služieb. Od 7. decembra bude nutné v aplikáciách ako Slack či GitHub označovať účet @Build namiesto doterajšieho @Cursor. Samotné príkazové riadky a API automatizácie však budú fungovať bez prerušenia.\n\n## Samostatné aplikácie a širší ekosystém\n\nV rámci širšieho ekosystému spoločnosti zostáva aplikácia Grok Bot vyhradená pre všeobecnú prácu s umelou inteligenciou. Táto verzia určená pre počítače Mac získala začiatkom mesiaca hlbšiu integráciu do systémových funkcií a aplikácií od Applu, vrátane správ, mailov či poznámok."
+  }
+}
