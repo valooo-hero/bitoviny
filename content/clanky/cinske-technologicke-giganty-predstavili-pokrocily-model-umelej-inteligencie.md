@@ -3,15 +3,15 @@ title: Čínske technologické giganty predstavili pokročilý model umelej inte
 perex: Spoločnosť China Mobile vyvinula výkonný otvorený model umelej inteligencie výhradne za použitia lokálneho čínskeho hardvéru.
 sekcia: biznis
 tagy:
-- umela inteligencia
-- China Mobile
-- Huawei
-- Čína
-- hardvér
-publikovane: '2026-12-01T12:06:20+00:00'
+  - umela inteligencia
+  - China Mobile
+  - Huawei
+  - Čína
+  - hardvér
+publikovane: 2026-12-01T14:19:23Z
 obrazok:
   src: /obrazky/cinske-technologicke-giganty-predstavili-pokrocily-model-umelej-inteligencie.webp
-  alt: 'Ilustrácia k článku: Čínske technologické giganty predstavili pokročilý model umelej inteligencie'
+  alt: "Ilustrácia k článku: Čínske technologické giganty predstavili pokročilý model umelej inteligencie"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Chinese giants reveal best open-weight model they''ve made with only local hardware'
-  url: https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-reveal-best-open-weight-model-theyve-made-with-only-local-hardware/5313239
-- nazov: 'Ars Technica: China’s new export rules may block US access to robotics hardware'
-  url: https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/
+  - nazov: "The Register: Chinese giants reveal best open-weight model they've made with only local hardware"
+    url: https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-reveal-best-open-weight-model-theyve-made-with-only-local-hardware/5313239
+  - nazov: "Ars Technica: China’s new export rules may block US access to robotics hardware"
+    url: https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/
 ---
 
 Spoločnosť China Mobile predstavila svoj doteraz najschopnejší otvorený model umelej inteligencie s názvom Xing4.1 Preview. Jednotka Xingchen AGI, ktorá v rámci telekomunikačného gigantu modely vyvíja, odporúča novinku na kancelársku kolaboráciu, programovanie, hĺbkový výskum a extrakciu informácií. Model disponuje 285 miliardami parametrov, pričom 17 miliárd je aktívnych, a ponúka kontextové okno s veľkosťou jeden milión tokenov. Zástupci projektu uvádzajú, že hoci model nepredstavuje hrozbu pre popredné svetové laboratóriá, samotný fakt jeho vzniku bez západných komponentov priťahuje pozornosť.
