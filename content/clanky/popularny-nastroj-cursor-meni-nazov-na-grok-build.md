@@ -3,14 +3,14 @@ title: Populárny nástroj Cursor mení názov na Grok Build
 perex: Spoločnosť SpaceX premenovala nedávno kúpený program Cursor na Grok Build a prináša rýchlejšie rozhranie aj podporu viacerých modelov.
 sekcia: softver
 tagy:
-- Cursor
-- Grok Build
-- SpaceX
-- AI
-publikovane: '2026-12-01T12:12:45+00:00'
+  - Cursor
+  - Grok Build
+  - SpaceX
+  - AI
+publikovane: 2026-12-01T14:16:45Z
 obrazok:
   src: /obrazky/popularny-nastroj-cursor-meni-nazov-na-grok-build.webp
-  alt: 'Ilustrácia k článku: Populárny nástroj Cursor mení názov na Grok Build'
+  alt: "Ilustrácia k článku: Populárny nástroj Cursor mení názov na Grok Build"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: Cursor has been officially Grok-ified'
-  url: https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/
-- nazov: '9to5Mac: SpaceX gives Cursor a new name and faster interface'
-  url: https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/
+  - nazov: "Engadget: Cursor has been officially Grok-ified"
+    url: https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/
+  - nazov: "9to5Mac: SpaceX gives Cursor a new name and faster interface"
+    url: https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/
 ---
 
 Populárny programovací nástroj Cursor prechádza výraznou zmenou. Po augustovom prevzatí spoločnosťou SpaceX sa mení jeho názov a odteraz vystupuje pod označením Grok Build. Ako uviedol portál Engadget, cieľom tohto kroku je zjednotenie nástrojov umelej inteligencie pod jednu značku. Pre existujúcich používateľov to znamená predovšetkým novú identitu, pričom si aplikácia zachováva funkcie agentov, ktoré prispeli k jej pôvodnej obľube. Zmeny sa dotkli aj terminálového nástroja od SpaceX, ktorý si ponecháva svoje pôvodne rozhranie, ale po novom využíva softvér z Cursoru na koordináciu programovacích agentov.
