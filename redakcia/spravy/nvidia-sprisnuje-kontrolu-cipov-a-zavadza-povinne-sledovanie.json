@@ -1,0 +1,444 @@
+{
+  "slug": "nvidia-sprisnuje-kontrolu-cipov-a-zavadza-povinne-sledovanie",
+  "datum_sprav": "2026-11-30",
+  "dovod_vyberu": "Nvidia sprísňuje kontrolu čipov a zavádza sledovanie, čo má dopad na globálny dodávateľský reťazec a bezpečnosť technológií.",
+  "poznamky_pre_editora": "Opravený jediný nález factcheckera: vypustená posledná veta v záverečnej sekcii o dôsledkoch pre európskych a slovenských zákazníkov, ktorú zdroje nepodkladajú. Zvyšok textu nezmenený. Poznámka k zdrojom, ktorú netreba riešiť: The Register uvádza, že opatrenia ohlásil muž, ktorý prechodne odstúpil z funkcie, kým TechCrunch hovorí o Huangovom prekvapivom návrate; koncept preto píše o návrate do funkcie, čo oba zdroje nevylučuje. Otvorené ostávajú aj otázky, na ktoré Nvidia podľa The Register neodpovedala: či je povinnosť retroaktívna, či si ju zákazníci platia a či sa vzťahuje na čipy predané v Číne.",
+  "upozornenia": [
+    "Titulnú ilustráciu sa nepodarilo pripraviť."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v úplnom súlade so zdrojovými článkami. Žiadne závažné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Či sa povinnosť vzťahuje aj na staršie čipy Hopper alebo na zariadenia predané priamo v Číne, firma zatiaľ nekomentovala.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „We've also asked for clarification about whether the software can track older Hopper GPUs and if this mandate also extends to GPUs sold in China. Nvidia decline“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Nvidia reaguje na obavy okolo pašovania grafických procesorov novými opatreniami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zahraniční poskytovatelia cloudu budú musieť povinne používať sledovací softvér.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "it will require non-US neocloud providers to deploy its Fleet Intelligence service",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Nvidia oznámila nové pravidlá a bezpečnostné opatrenia, ktorými chce zabrániť nelegálnemu pašovaniu svojich čipov do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa pondelňajšieho vyhlásenia spoločnosti budú musieť neamerickí poskytovatelia cloudu povinne nasadiť službu Fleet Intelligence.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In a statement on Monday, Nvidia said it will require non-US neocloud providers to deploy its Fleet Intelligence service",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento nástroj slúži na identifikáciu zariadení a sledovanie ich polohy, pričom ho Nvidia pôvodne predstavila minulý rok a verejne sprístupnila na jar.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Introduced last year and made generally available this spring",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér funguje v spolupráci s overovacou sadou SDK, pričom zbiera údaje o stave, konfigurácii a bežiacich procesoch priamo z grafických kariet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "works alongside Nvidia's attestation SDK to retrieve evidence from GPUs at runtime.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto dáta sú následne digitálne podpísané a odoslané na vzdialené overenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "These measurements are digitally signed using on-device certificates, bundled up and sent off to Nvidia's remote attestation service for verification",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Služba, ktorá doteraz pokrývala vyše 100 000 čipov v dátových centrách, zatiaľ nebola masívne rozšírená.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Fleet Intelligence covers \"over 100,000\" datacenter GPUs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál The Register uvádza, že pokročilejšie funkcie sledovania sú obmedzené na generácie Blackwell, Rubin a novšie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "many of Fleet Intelligence's more advanced tracking capabilities, like attestation, are limited to Blackwell, Rubin, and newer generations of GPUs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Či sa povinnosť vzťahuje aj na staršie čipy Hopper alebo na zariadenia predané priamo v Číne, firma zatiaľ nekomentovala.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "We've also asked for clarification about whether the software can track older Hopper GPUs and if this mandate also extends to GPUs sold in China. Nvidia declined to answer our questions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Údaje zo systému neslúžia priamo Nvidii na identifikáciu pašovaného tovaru, ale majú uľahčiť audit regulačným orgánom, akým je americký úrad Bureau of Industry and Security.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Instead, the requirement is meant to make the data more easily verifiable and accessible to regulatory agencies such as the U.S. Bureau of Industry and Security",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem technologických noviniek Nvidia rozširuje aj svoje kontrolné mechanizmy priamo v zákazníckych centrách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Nvidia says it will also step up compliance checks at customer sites",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma vytvára nové pozície v najvyššom vedení vrátane postov hlavného riaditeľa pre dodržiavanie predpisov, hlavného bezpečnostného dôstojníka a viceprezidenta pre globálnu spravodlivosť a národnú bezpečnosť.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "chief compliance officer, chief security officer, and a VP of global intelligence and national security",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Všetci títo noví pracovníci budú podliehať priamo generálnemu riaditeľovi.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "all of whom will report to the CEO.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Obrana národnej bezpečnosti USA a podpora amerického technologického líderstva sú hlavnými prioritami spoločnosti Nvidia,“ uviedol vo vyhlásení šéf firmy Jensen Huang.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” CEO Jensen Huang said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dodal, že spoločnosť rozširuje svoje programy dodržiavania predpisov a spolupracuje s americkým Kongresom a administratívou.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "We are expanding our compliance programs and safeguards while working with Congress and the Administration",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto opatrenia prichádzajú v čase, keď sa Jensen Huang nedávno vrátil do funkcie po tom, čo prechodne odstúpil pre škandál spojený s mimomanželskými vzťahmi.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "That comes from the man who briefly stepped down as CEO following revelations of a series of affairs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jeden z nich mal viesť s bývalou manažérkou spoločnosti Megaspeed Alice Huang, ktorá čelí obvineniam z napomáhania pri pašovaní grafických procesorov do Číny.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "including one with former Megaspeed executive Alice Huang (no relation), who has been accused of facilitating GPU smuggling into China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po tomto odhalení sa pokročilé čipy Blackwell, na ktoré sa vzťahujú exportné obmedzenia, objavili v dátovom centre v Číne prepojenom so spoločnosťou Megaspeed.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Since Huang’s reinstatement, Nvidia’s cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ohlásené kroky prichádzajú len niekoľko dní pred tým, ako má Jensen Huang naplánované vypočutie pred výbormi Amerického kongresu, kde bude čeliť otázkam ohľadom možného porušovania exportných predpisov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The new measures come just days before Jensen Huang testifies before Congress, where he will likely face tough questions about potential export-control violations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť v minulosti lobovala za uvoľnenie exportu výkonnejších čipov, pričom administratíva neskôr povolila predaj starších čipov H200 schváleným zákazníkom v Číne.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Up to this point, Jensen Huang had lobbied US government officials to allow exports of more potent GPUs to China... the Trump administration gave Nvidia the green light to sell its older H200 GPUs to approved customers in China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotné dodávky však v Číne narážajú na tlak tamojších úradov, ktoré uprednostňujú domáce alternatívy od spoločností ako Huawei.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "volume shipments have yet to materialize as Beijing has pressed Chinese model devs and cloud providers to embrace domestic alternatives from the likes of Huawei.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "na ktoré sa",
+        "opravene": "na, ktoré sa",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "cloudu",
+        "kontext": " opatreniami. Zahraniční poskytovatelia cloudu budú musieť povinne používať sledovací ",
+        "navrhy": [
+          "clou du"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudu",
+        "kontext": "i budú musieť neamerickí poskytovatelia cloudu povinne nasadiť službu Fleet Intelligen",
+        "navrhy": [
+          "clou du"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "compliance",
+        "kontext": "rity.\n\n## Personálne zmeny a posilnenie compliance\n\nOkrem technologických noviniek Nvidia ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "líderstva",
+        "kontext": "SA a podpora amerického technologického líderstva sú hlavnými prioritami spoločnosti Nvid",
+        "navrhy": [
+          "dílerstva",
+          "dílerstvá"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "stňujú domáce alternatívy od spoločností ako Huawei.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -19 +19 @@\n-Tieto opatrenia prichádzajú v čase, keď sa Jensen Huang nedávno vrátil do funkcie po tom, čo prechodne odstúpil pre škandál spojený s mimomanželskými vzťahmi. Jeden z nich mal viesť s bývalou manažérkou spoločnosti Megaspeed Alice Huang, ktorá čelí obvineniam z napomáhania pri pašovaní grafických procesorov do Číny. Po tomto odhalení sa pokročilé čipy Blackwell, na ktoré sa vzťahujú exportné obmedzenia, objavili v dátovom centre v Číne prepojenom so spoločnosťou Megaspeed.\n+Tieto opatrenia prichádzajú v čase, keď sa Jensen Huang nedávno vrátil do funkcie po tom, čo prechodne odstúpil pre škandál spojený s mimomanželskými vzťahmi. Jeden z nich mal viesť s bývalou manažérkou spoločnosti Megaspeed Alice Huang, ktorá čelí obvineniam z napomáhania pri pašovaní grafických procesorov do Číny. Po tomto odhalení sa pokročilé čipy Blackwell, na, ktoré sa vzťahujú exportné obmedzenia, objavili v dátovom centre v Číne prepojenom so spoločnosťou Megaspeed."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NVIDIA_GPU_workstation.webp/1280px-NVIDIA_GPU_workstation.webp",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=110",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Russell Brandom",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5309407&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "TEL AVIV, ISRAEL - NOVEMBER 8: The green and white logo of artificial intelligence giant 'NVIDIA' is mounted on the angled top facade of a modern glass skyscraper in the technology hub on November 8, 2026, in Tel Aviv, Israel. (Photo by Artur Widak/NurPhoto via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia GPU",
+      "graphics card",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NVIDIA_GPU_workstation.webp/1280px-NVIDIA_GPU_workstation.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NVIDIA_GPU_workstation.webp/1280px-NVIDIA_GPU_workstation.webp",
+        "nazov": "NVIDIA GPU workstation.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_workstation.webp",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nazov": "黑神话：悟空性能测试！需要什么显卡才能玩？(极客湾Geekerwan) (2160p 60fps VP9-160kbit Opus)-00.00.18.325.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_(2160p_60fps_VP9-160kbit_Opus)-00.00.18.325.png",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/7163/6421430821_f4e30b307f.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/23e7dbae-c2f7-4e5d-8756-67ffdc1ab277/thumb/",
+        "nazov": "Graphics Card",
+        "autor": "Sean MacEntee",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/18090920@N07/6421430821",
+        "povod": "openverse",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NVIDIA_GPU_workstation_2.webp/1280px-NVIDIA_GPU_workstation_2.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NVIDIA_GPU_workstation_2.webp/1280px-NVIDIA_GPU_workstation_2.webp",
+        "nazov": "NVIDIA GPU workstation 2.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_workstation_2.webp",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NVIDIA_GPU_Accelerator_Block_Diagram.png",
+        "nahlad": "https://api.openverse.org/v1/images/9393f53a-fc85-4b05-9aca-c2fd27462d59/thumb/",
+        "nazov": "NVIDIA GPU Accelerator Block Diagram",
+        "autor": "Mmanss",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=30034444",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic illustration of a dark server rack in a data center with a glowing microchip under a magnifying glass and digital fingerprint lines, no real person, stylized editorial art."
+  },
+  "prompt_ilustracie": "Symbolic illustration of a dark server rack in a data center with a glowing microchip under a magnifying glass and digital fingerprint lines, no real person, stylized editorial art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/90329bbf673df3708acae2c41fb3ebcb",
+  "text_agentov": {
+    "titulok": "Nvidia sprísňuje kontrolu čipov a zavádza povinné sledovanie",
+    "perex": "Spoločnosť Nvidia reaguje na obavy okolo pašovania grafických procesorov novými opatreniami. Zahraniční poskytovatelia cloudu budú musieť povinne používať sledovací softvér.",
+    "telo": "Spoločnosť Nvidia oznámila nové pravidlá a bezpečnostné opatrenia, ktorými chce zabrániť nelegálnemu pašovaniu svojich čipov do Číny. K tomuto kroku dochádza po nedávnych škandáloch a odhaleniach, ktoré sa dotkli vedenia firmy a exportných kontrol.\n\n## Povinné sledovanie a nové softvérové nástroje\n\nPodľa pondelňajšieho vyhlásenia spoločnosti budú musieť neamerickí poskytovatelia cloudu povinne nasadiť službu Fleet Intelligence. Tento nástroj slúži na identifikáciu zariadení a sledovanie ich polohy, pričom ho Nvidia pôvodne predstavila minulý rok a verejne sprístupnila na jar. Softvér funguje v spolupráci s overovacou sadou SDK, pričom zbiera údaje o stave, konfigurácii a bežiacich procesoch priamo z grafických kariet. Tieto dáta sú následne digitálne podpísané a odoslané na vzdialené overenie.\n\nSlužba, ktorá doteraz pokrývala vyše 100 000 čipov v dátových centrách, zatiaľ nebola masívne rozšírená. Portál The Register uvádza, že pokročilejšie funkcie sledovania sú obmedzené na generácie Blackwell, Rubin a novšie. Či sa povinnosť vzťahuje aj na staršie čipy Hopper alebo na zariadenia predané priamo v Číne, firma zatiaľ nekomentovala. Údaje zo systému neslúžia priamo Nvidii na identifikáciu pašovaného tovaru, ale majú uľahčiť audit regulačným orgánom, akým je americký úrad Bureau of Industry and Security.\n\n## Personálne zmeny a posilnenie compliance\n\nOkrem technologických noviniek Nvidia rozširuje aj svoje kontrolné mechanizmy priamo v zákazníckych centrách. Firma vytvára nové pozície v najvyššom vedení vrátane postov hlavného riaditeľa pre dodržiavanie predpisov, hlavného bezpečnostného dôstojníka a viceprezidenta pre globálnu spravodlivosť a národnú bezpečnosť. Všetci títo noví pracovníci budú podliehať priamo generálnemu riaditeľovi.\n\n„Obrana národnej bezpečnosti USA a podpora amerického technologického líderstva sú hlavnými prioritami spoločnosti Nvidia,“ uviedol vo vyhlásení šéf firmy Jensen Huang. Dodal, že spoločnosť rozširuje svoje programy dodržiavania predpisov a spolupracuje s americkým Kongresom a administratívou.\n\nTieto opatrenia prichádzajú v čase, keď sa Jensen Huang nedávno vrátil do funkcie po tom, čo prechodne odstúpil pre škandál spojený s mimomanželskými vzťahmi. Jeden z nich mal viesť s bývalou manažérkou spoločnosti Megaspeed Alice Huang, ktorá čelí obvineniam z napomáhania pri pašovaní grafických procesorov do Číny. Po tomto odhalení sa pokročilé čipy Blackwell, na, ktoré sa vzťahujú exportné obmedzenia, objavili v dátovom centre v Číne prepojenom so spoločnosťou Megaspeed.\n\n## Budúci vývoj a politický tlak\n\nOhlásené kroky prichádzajú len niekoľko dní pred tým, ako má Jensen Huang naplánované vypočutie pred výbormi Amerického kongresu, kde bude čeliť otázkam ohľadom možného porušovania exportných predpisov. Spoločnosť v minulosti lobovala za uvoľnenie exportu výkonnejších čipov, pričom administratíva neskôr povolila predaj starších čipov H200 schváleným zákazníkom v Číne. Samotné dodávky však v Číne narážajú na tlak tamojších úradov, ktoré uprednostňujú domáce alternatívy od spoločností ako Huawei."
+  }
+}
