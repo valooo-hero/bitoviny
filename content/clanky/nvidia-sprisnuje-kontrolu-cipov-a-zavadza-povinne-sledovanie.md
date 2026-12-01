@@ -3,27 +3,28 @@ title: Nvidia sprísňuje kontrolu čipov a zavádza povinné sledovanie
 perex: Spoločnosť Nvidia reaguje na obavy okolo pašovania grafických procesorov novými opatreniami. Zahraniční poskytovatelia cloudu budú musieť povinne používať sledovací softvér.
 sekcia: bezpecnost
 tagy:
-- Nvidia
-- exportné kontroly
-- GPU
-- fleet intelligence
-- Čína
-publikovane: '2026-12-01T12:03:04+00:00'
+  - Nvidia
+  - exportné kontroly
+  - GPU
+  - fleet intelligence
+  - Čína
+publikovane: 2026-12-01T12:03:04+00:00
 obrazok:
-  src: /obrazky/zastupny.jpg
-  alt: Zástupný obrázok, čaká na výber editora
-  popisok: Obrázok čaká na výber editora.
-  kredit: Bitoviny
-  licencia: vlastná ilustrácia
+  src: /obrazky/nvidia-sprisnuje-kontrolu-cipov-a-zavadza-povinne-sledovanie-mx4satko.webp
+  alt: Ilustračný obrázok.
+  popisok: Ilustračný obrázok.
+  kredit: Bitoviny / FLUX.1-schnell
+  licencia: vygenerované AI
+  ai: true
 redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
 zdroje:
-- nazov: 'The Register: Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate'
-  url: https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464
-- nazov: 'TechCrunch: Nvidia tightens chip controls with new hires and tracking requirements'
-  url: https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+  - nazov: "The Register: Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate"
+    url: https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464
+  - nazov: "TechCrunch: Nvidia tightens chip controls with new hires and tracking requirements"
+    url: https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
 ---
 
 Spoločnosť Nvidia oznámila nové pravidlá a bezpečnostné opatrenia, ktorými chce zabrániť nelegálnemu pašovaniu svojich čipov do Číny. K tomuto kroku dochádza po nedávnych škandáloch a odhaleniach, ktoré sa dotkli vedenia firmy a exportných kontrol.
