@@ -3,15 +3,15 @@ title: Spoločnosť Apple po trojročnej pauze uvádza na trh nové produkty v �
 perex: Pri príležitosti Svetového dňa boja proti AIDS a dvadsiatich rokov partnerstva s iniciatívou (RED) predstavila spoločnosť Apple novú kolekciu zariadení.
 sekcia: hardver
 tagy:
-- Apple
-- RED
-- HomePod
-- Apple Watch
-- AirTag
-publikovane: '2026-12-01T12:16:18+00:00'
+  - Apple
+  - RED
+  - HomePod
+  - Apple Watch
+  - AirTag
+publikovane: 2026-12-01T14:22:43Z
 obrazok:
   src: /obrazky/spolocnost-apple-po-trojrocnej-pauze-uvadza-na-trh-nove-produkty-v-cervenom-vyho.webp
-  alt: 'Ilustrácia k článku: Spoločnosť Apple po trojročnej pauze uvádza na trh nové produkty v červenom vyhotovení'
+  alt: "Ilustrácia k článku: Spoločnosť Apple po trojročnej pauze uvádza na trh nové produkty v červenom vyhotovení"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: '9to5Mac: Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more'
-  url: https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/
-- nazov: 'Ars Technica: Apple launches its first (RED) products in three years'
-  url: https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/
+  - nazov: "9to5Mac: Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more"
+    url: https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/
+  - nazov: "Ars Technica: Apple launches its first (RED) products in three years"
+    url: https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/
 ---
 
 Spoločnosť Apple po trojročnej pauze oficiálne predstavila novú sériu produktov v rámci iniciatívy (RED). Nová kolekcia prichádza pri príležitosti Svetového dňa boja proti AIDS a zároveň pripomína 20 rokov spolupráce medzi technologickým gigantom a organizáciou Global Fund. Ako uviedol portál 9to5Mac, Apple doteraz v rámci tejto spolupráce vyzbieral viac ako 250 miliónov dolárov. Tieto finančné prostriedky pomohli otestovať 225 miliónov ľudí a zabezpečiť prevenciu HIV pre viac ako 50 miliónov detí a mladých ľudí. Súčasná kolekcia prináša červené vyhotovenie viacerých populárnych zariadení, pričom ceny zostávajú rovnaké ako pri štandardných verziách.
