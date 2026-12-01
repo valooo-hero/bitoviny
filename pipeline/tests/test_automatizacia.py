@@ -12,10 +12,11 @@ from bitoviny.redakcia.archiv import Snimka
 from bitoviny.redakcia.factcheck import Factcheck, Tvrdenie
 from bitoviny.redakcia.modely import Koncept
 from bitoviny.redakcia.publikacia import GitHub
-from bitoviny.redakcia.titulny import MODEL, vygeneruj_titulny
+from bitoviny.redakcia.titulny import DEEPINFRA_MODEL, MODEL, vygeneruj_titulny
 
 
 def test_workers_ai_pripravi_webp(monkeypatch):
+    monkeypatch.setenv("DEEPINFRA_API_KEY", "deepinfra-test-token")
     monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "a" * 32)
     monkeypatch.setenv("CLOUDFLARE_API_TOKEN", "test-token")
     jpeg = BytesIO()
@@ -36,11 +37,63 @@ def test_workers_ai_pripravi_webp(monkeypatch):
 
 
 def test_workers_ai_zlyha_bez_konfiguracie(monkeypatch):
+    monkeypatch.delenv("DEEPINFRA_API_KEY", raising=False)
     monkeypatch.delenv("CLOUDFLARE_ACCOUNT_ID", raising=False)
     monkeypatch.delenv("CLOUDFLARE_API_TOKEN", raising=False)
     with pytest.raises(RuntimeError, match="CLOUDFLARE_ACCOUNT_ID"):
         vygeneruj_titulny("A blue square")
 
+
+
+@pytest.mark.parametrize("porucha", ["http500", "timeout", "neplatny_obrazok", "bez_konfiguracie"])
+def test_deepinfra_pripravi_webp_po_zlyhani_workers_ai(monkeypatch, porucha):
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "a" * 32)
+    monkeypatch.setenv("CLOUDFLARE_API_TOKEN", "test-token")
+    monkeypatch.setenv("DEEPINFRA_API_KEY", "deepinfra-test-token")
+    if porucha == "bez_konfiguracie":
+        monkeypatch.delenv("CLOUDFLARE_API_TOKEN")
+
+    jpeg = BytesIO()
+    Image.new("RGB", (500, 500), "blue").save(jpeg, "JPEG")
+    volania = []
+
+    def odpoved(req):
+        volania.append(req.url.host)
+        if req.url.host == "api.cloudflare.com":
+            if porucha == "timeout":
+                raise httpx.ReadTimeout("Timeout", request=req)
+            if porucha == "neplatny_obrazok":
+                return httpx.Response(200, json={"success": True, "result": {"image": "!"}})
+            return httpx.Response(500)
+
+        assert req.url == "https://api.deepinfra.com/v1/openai/images/generations"
+        assert req.headers["Authorization"] == "Bearer deepinfra-test-token"
+        assert json.loads(req.content) == {
+            "model": DEEPINFRA_MODEL, "prompt": "A blue square", "size": "1024x1024", "n": 1,
+        }
+        return httpx.Response(200, json={"data": [{"b64_json": base64.b64encode(jpeg.getvalue()).decode()}]})
+
+    with httpx.Client(transport=httpx.MockTransport(odpoved)) as klient:
+        with Image.open(BytesIO(vygeneruj_titulny("A blue square", klient=klient))) as obrazok:
+            assert obrazok.size == (1200, 675)
+            assert obrazok.format == "WEBP"
+
+    assert volania == (
+        ["api.deepinfra.com"] if porucha == "bez_konfiguracie" else ["api.cloudflare.com", "api.deepinfra.com"]
+    )
+
+
+def test_chyba_obsahuje_zlyhanie_oboch_generatorov(monkeypatch):
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "a" * 32)
+    monkeypatch.setenv("CLOUDFLARE_API_TOKEN", "test-token")
+    monkeypatch.setenv("DEEPINFRA_API_KEY", "deepinfra-test-token")
+
+    def odpoved(req):
+        return httpx.Response(500 if req.url.host == "api.cloudflare.com" else 503)
+
+    with httpx.Client(transport=httpx.MockTransport(odpoved)) as klient:
+        with pytest.raises(RuntimeError, match=r"Workers AI.*HTTP 500.*DeepInfra.*HTTP 503"):
+            vygeneruj_titulny("A blue square", klient=klient)
 
 def test_git_commit_obsahuje_clanok_a_obrazok_pred_vytvorenim_vetvy():
     zaznam = []
