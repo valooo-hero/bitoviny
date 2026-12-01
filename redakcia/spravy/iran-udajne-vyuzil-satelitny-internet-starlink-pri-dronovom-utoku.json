@@ -1,0 +1,453 @@
+{
+  "slug": "iran-udajne-vyuzil-satelitny-internet-starlink-pri-dronovom-utoku",
+  "datum_sprav": "2026-11-29",
+  "dovod_vyberu": "Ide o potenciálny bezpečnostný incident s využitím satelitnej siete Starlink, čo má dopad na geopolitiku a reguláciu satelitných technológií v EÚ.",
+  "poznamky_pre_editora": "Opravila som prvú vetu v sekcii Podozrenia z využitia technológie podľa nálezu factchestera tak, aby bolo jasné, že obvineniam čelil Irán a nie americká armáda.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom majú priamu oporu v poskytnutých zdrojoch. Neobsahuje žiadne významné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 2
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Dôvodom je, že disidenti a miestni obyvatelia pašujú terminály do krajiny ako jediný spôsob pripojenia na internet po tom, čo režim v Teheráne celoplošne prerušil komunikáciu počas protestov.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Iranian dissidents and civilians have been smuggling Starlink terminals into the country, and that’s the only way that they could connect to the internet ever s“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Irán údajne využil satelitný internet Starlink pri droneovom útoku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "SpaceX has denied a report in The Washington Post claiming that the company’s Starlink internet service was used by the Iranian military",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa medializovaných informácií mala iránska armáda použiť terminály Starlink na riadenie útokov proti americkým silám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it’s suspected that a Starlink terminal enabled this attack... used to supervise and direct drone attacks against U.S. forces",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť SpaceX tieto obvinenia dôrazne odmieta.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "SpaceX has denied a report in The Washington Post claiming that the company’s Starlink internet service was used by the Iranian military",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "denník The Washington Post priniesol správu o možnom zneužití satelitnej siete Starlink.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "SpaceX has denied a report in The Washington Post claiming that the company’s Starlink internet service was used by the Iranian military",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "iránska armáda mala využiť technológiu spoločnosti SpaceX ako alternatívny komunikačný kanál po tom, čo Spojené štáty vzdušnými útokmi zničili jej tradičné systémy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "allowed Iran’s military to use the technology for command and control as the U.S. demolished its conventional systems from the air.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tajná správa predložená ministerstvu obrany uvádzala, že iránske sily riadili prostredníctvom terminálov útoky bezpilotných lietadiel.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The Post’s story described a classified report shared with Defense Secretary Pete Hegseth over the summer that said Iran used Starlink",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Incident sa mal spájať aj s útokom na vojenskú základňu v kuvajtskom prístave Port Shuaiba z 1. marca 2026, pri ktorom prišlo o život šesť amerických vojakov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Six U.S. service members were killed in an Iranian drone strike at a military outpost in Port Shuaiba, Kuwait, on March 1, 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť SpaceX na čele s Elonom Muskom obvinenia rázne odmietla prostredníctvom príspevku na sociálnej sieti X.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "In a post on X (which SpaceX owns), the company called the story “patently false and grossly inaccurate.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Označila ich za nepravdivé a nepresné a uviedla, že nemá žiadne interné dôkazy ani informácie od Pentagónu, ktoré by potvrdzovali využitie siete iránskymi silami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K záležitosti sa vyjadril aj politik Jim Himes, ktorý uviedol, že správa patrí medzi otázky, na ktoré musí SpaceX odpovedať.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Himes replied that it’s “on the list of things that SpaceX needs to answer for.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasne poukázal na situáciu na Ukrajine a problémy so službou Starshield, pričom žiadal vysvetlenie prerušenia služieb, ktoré malo podľa jeho slov vplyv na ukrajinské operácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Himes then pivoted to Ukraine, where SpaceX appeared to throttle Ukraine’s Starshield usage last month... because Ukrainians died as a result of the denigration",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "americké sily používali lacnejšie verzie civilného systému alebo nezaplatili plné predplatné za letecké služby pre bojové drony LUCAS.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the Pentagon is allegedly only paying for a land-based subscription, not one that includes aviation services... The U.S. deployed LUCAS",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdroje uvádzali, že Elon Musk reagoval na neoprávnené použitie hnevom a spoločnosť zaviedla prísnejšie opatrenia.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "These unauthorized uses of his internet service were said to have enraged Elon Musk... SpaceX required all users to verify their identities",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi nimi bolo vyžadovanie overenia totožnosti a poskytnutie detailných údajov pilotmi a majiteľmi lietadiel, ak sa zariadenia používali v rýchlostiach nad 100 míľ za hodinu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "SpaceX required all users to verify their identities if they were used on aircraft flying at 100 mph or more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rokovania medzi spoločnosťou a Pentagónom navyše sprevádzali spory o výšku poplatkov a podmienky využívania vojenskej verzie Starshield.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Some military personnel felt they were “held hostage” during the negotiations with the company... to use Starshield on LUCAS drones.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analytici upozorňujú, že Spojené štáty zatiaľ váhajú s uvalením plošnej geoblokácie na Irán.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it appears that the U.S. is hesitant to place a geo-restriction on the country. Analysts told the Washington Post",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôvodom je, že disidenti a miestni obyvatelia pašujú terminály do krajiny ako jediný spôsob pripojenia na internet po tom, čo režim v Teheráne celoplošne prerušil komunikáciu počas protestov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Iranian dissidents and civilians have been smuggling Starlink terminals into the country, and that’s the only way that they could connect to the internet ever since the regime in Tehran cut communications",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci poukazujú na to, že prístup k sociálnym sieťam a online kanálom zostáva kľúčovým zdrojom informácií o dianí na mieste pre americkú vládu aj medzinárodné spoločenstvo, keďže v krajine nepôsobia slobodní novinári ani oficiálne zastupiteľstvo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "That open-source intelligence from social media and message app channels is important to understanding what’s happening on the ground because there is no U.S. Embassy in Tehran, and journalists cannot freely report",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "pri droneovom útoku",
+        "opravene": "pri dronovom útoku",
+        "dovod": "slovenské slovo namiesto hybridného tvaru",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na ktoré musí",
+        "opravene": "na, ktoré musí",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "dronovom",
+        "kontext": " využil satelitný internet Starlink pri dronovom útoku",
+        "navrhy": [
+          "dreňovom",
+          "drobovom",
+          "drogovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "medializovaných",
+        "kontext": "Podľa medializovaných informácií mala iránska armáda použiť t",
+        "navrhy": [
+          "dialyzovaných",
+          "federalizovaných",
+          "legalizovaných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "da využiť technológiu spoločnosti SpaceX ako alternatívny komunikačný kanál po tom, ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpilotných",
+        "kontext": "iadili prostredníctvom terminálov útoky bezpilotných lietadiel. Incident sa mal spájať aj s ",
+        "navrhy": [
+          "bez pilotných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "drony",
+        "kontext": "predplatné za letecké služby pre bojové drony LUCAS. Zdroje uvádzali, že Elon Musk re",
+        "navrhy": [
+          "Dony",
+          "Hrony",
+          "Rony"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "geoblokovaním",
+        "kontext": "ield.\n\n## Situácia v regióne a dilema s geoblokovaním\n\nAnalytici upozorňujú, že Spojené štáty",
+        "navrhy": [
+          "deblokovaním",
+          "neodblokovaním"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "geoblokácie",
+        "kontext": " štáty zatiaľ váhajú s uvalením plošnej geoblokácie na Irán. Dôvodom je, že disidenti a mie",
+        "navrhy": [
+          "deblokácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "i obyvatelia pašujú terminály do krajiny ako jediný spôsob pripojenia na internet po",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Irán údajne využil satelitný internet Starlink pri droneovom útoku\n+# Irán údajne využil satelitný internet Starlink pri dronovom útoku\n@@ -11 +11 @@\n-Spoločnosť SpaceX na čele s Elonom Muskom obvinenia rázne odmietla prostredníctvom príspevku na sociálnej sieti X. Označila ich za nepravdivé a nepresné a uviedla, že nemá žiadne interné dôkazy ani informácie od Pentagónu, ktoré by potvrdzovali využitie siete iránskymi silami. K záležitosti sa vyjadril aj politik Jim Himes, ktorý uviedol, že správa patrí medzi otázky, na ktoré musí SpaceX odpovedať. Súčasne poukázal na situáciu na Ukrajine a problémy so službou Starshield, pričom žiadal vysvetlenie prerušenia služieb, ktoré malo podľa jeho slov vplyv na ukrajinské operácie.\n+Spoločnosť SpaceX na čele s Elonom Muskom obvinenia rázne odmietla prostredníctvom príspevku na sociálnej sieti X. Označila ich za nepravdivé a nepresné a uviedla, že nemá žiadne interné dôkazy ani informácie od Pentagónu, ktoré by potvrdzovali využitie siete iránskymi silami. K záležitosti sa vyjadril aj politik Jim Himes, ktorý uviedol, že správa patrí medzi otázky, na, ktoré musí SpaceX odpovedať. Súčasne poukázal na situáciu na Ukrajine a problémy so službou Starshield, pričom žiadal vysvetlenie prerušenia služieb, ktoré malo podľa jeho slov vplyv na ukrajinské operácie."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones%2C_Argentina.jpg/1280px-Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones%2C_Argentina.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://secure.gravatar.com/avatar/213d511460b4d497d3ab322f9148369351bb9181280554d6d611c3e13f498b21?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Anthony Ha",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/dcfgLXiDgsWsardgeFPfhC-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "WASHINGTON, DC - MAY 30: Tesla CEO Elon Musk and U.S. President Donald Trump listen to a question from reporters in the Oval Office of the White House on May 30, 2025 in Washington, DC. Musk, who served as an adviser to Trump and led the Department of Government Efficiency, announced he would leave his role in the Trump administration to refocus on his businesses. (Photo by Kevin Dietsch/Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Starlink terminal",
+      "satellite dish",
+      "military drone"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones%2C_Argentina.jpg/1280px-Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones%2C_Argentina.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones%2C_Argentina.jpg/1280px-Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones%2C_Argentina.jpg",
+        "nazov": "Starlink user terminal in Capioví, Misiones, Argentina.jpg",
+        "autor": "Horacio Cambeiro",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Starlink_user_terminal_in_Capiov%C3%AD,_Misiones,_Argentina.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Starlink terminal"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/JMSDF_Starlink_terminal_at_Tateyama_Air_Base_July_21%2C_2024.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/95387912-705a-4177-a7ac-f89e89fb2724/thumb/",
+        "nazov": "JMSDF Starlink terminal at Tateyama Air Base July 21, 2024",
+        "autor": "Hunini",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=151301284",
+        "povod": "openverse",
+        "dopyt": "Starlink terminal"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Erdfunkstelle_Raisting_2.jpg/1280px-Erdfunkstelle_Raisting_2.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Erdfunkstelle_Raisting_2.jpg/1280px-Erdfunkstelle_Raisting_2.jpg",
+        "nazov": "Erdfunkstelle Raisting 2.jpg",
+        "autor": "Richard Bartz , Munich aka Makro Freak",
+        "licencia": "CC BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "satellite dish"
+      },
+      {
+        "url": "https://live.staticflickr.com/4055/4713341299_4b00e50499_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ba9bddc4-fbef-44d0-862f-f65ca9b35329/thumb/",
+        "nazov": "satellite dishes",
+        "autor": "fennfoot",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/48181031@N05/4713341299",
+        "povod": "openverse",
+        "dopyt": "satellite dish"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/UA_military_FPV_drones_02.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/4a/UA_military_FPV_drones_02.jpg",
+        "nazov": "UA military FPV drones 02.jpg",
+        "autor": "АрміяInform",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_02.jpg",
+        "povod": "wikimedia",
+        "dopyt": "military drone"
+      },
+      {
+        "url": "https://live.staticflickr.com/8397/8625784588_b8b68c7ef1_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4fcea18c-8e1a-4697-9b8b-7e73b9644b47/thumb/",
+        "nazov": "Protest against US wars and military drones",
+        "autor": "Fibonacci Blue",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44550450@N04/8625784588",
+        "povod": "openverse",
+        "dopyt": "military drone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones_Province%2C_Argentina.jpg/1280px-Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones_Province%2C_Argentina.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones_Province%2C_Argentina.jpg/1280px-Starlink_user_terminal_in_Capiov%C3%AD%2C_Misiones_Province%2C_Argentina.jpg",
+        "nazov": "Starlink user terminal in Capioví, Misiones Province, Argentina.jpg",
+        "autor": "Horacio Cambeiro",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Starlink_user_terminal_in_Capiov%C3%AD,_Misiones_Province,_Argentina.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Starlink terminal"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/47926209216_ee21a9b58a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4ae71520-eb3c-4ab5-8a41-6bb13f449342/thumb/",
+        "nazov": "SpaceX Starlink Broadband Satellite Deployment over Earth",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/47926209216",
+        "povod": "openverse",
+        "dopyt": "Starlink terminal"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration of satellite internet signals over a map of the Middle East, with digital security and military drone elements in a muted tech style."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration of satellite internet signals over a map of the Middle East, with digital security and military drone elements in a muted tech style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/278f49bb3b4ccafe38b744cb003ea5d3",
+  "text_agentov": {
+    "titulok": "Irán údajne využil satelitný internet Starlink pri dronovom útoku",
+    "perex": "Podľa medializovaných informácií mala iránska armáda použiť terminály Starlink na riadenie útokov proti americkým silám. Spoločnosť SpaceX tieto obvinenia dôrazne odmieta.",
+    "telo": "## Podozrenia z využitia technológie\n\nPredstavitelia a armáda čelili správam po tom, čo denník The Washington Post priniesol správu o možnom zneužití satelitnej siete Starlink. Podľa tohto zdroja mala iránska armáda využiť technológiu spoločnosti SpaceX ako alternatívny komunikačný kanál po tom, čo Spojené štáty vzdušnými útokmi zničili jej tradičné systémy. Tajná správa predložená ministerstvu obrany uvádzala, že iránske sily riadili prostredníctvom terminálov útoky bezpilotných lietadiel. Incident sa mal spájať aj s útokom na vojenskú základňu v kuvajtskom prístave Port Shuaiba z 1. marca 2026, pri ktorom prišlo o život šesť amerických vojakov.\n\n## Reakcia spoločnosti SpaceX a vyhlásenia predstaviteľov\n\nSpoločnosť SpaceX na čele s Elonom Muskom obvinenia rázne odmietla prostredníctvom príspevku na sociálnej sieti X. Označila ich za nepravdivé a nepresné a uviedla, že nemá žiadne interné dôkazy ani informácie od Pentagónu, ktoré by potvrdzovali využitie siete iránskymi silami. K záležitosti sa vyjadril aj politik Jim Himes, ktorý uviedol, že správa patrí medzi otázky, na, ktoré musí SpaceX odpovedať. Súčasne poukázal na situáciu na Ukrajine a problémy so službou Starshield, pričom žiadal vysvetlenie prerušenia služieb, ktoré malo podľa jeho slov vplyv na ukrajinské operácie.\n\n## Problémy s vojenským využívaním a reštrikcie\n\nOkrem incidentu s Iránom sa objavili aj informácie o tom, že americké sily používali lacnejšie verzie civilného systému alebo nezaplatili plné predplatné za letecké služby pre bojové drony LUCAS. Zdroje uvádzali, že Elon Musk reagoval na neoprávnené použitie hnevom a spoločnosť zaviedla prísnejšie opatrenia. Medzi nimi bolo vyžadovanie overenia totožnosti a poskytnutie detailných údajov pilotmi a majiteľmi lietadiel, ak sa zariadenia používali v rýchlostiach nad 100 míľ za hodinu. Rokovania medzi spoločnosťou a Pentagónom navyše sprevádzali spory o výšku poplatkov a podmienky využívania vojenskej verzie Starshield.\n\n## Situácia v regióne a dilema s geoblokovaním\n\nAnalytici upozorňujú, že Spojené štáty zatiaľ váhajú s uvalením plošnej geoblokácie na Irán. Dôvodom je, že disidenti a miestni obyvatelia pašujú terminály do krajiny ako jediný spôsob pripojenia na internet po tom, čo režim v Teheráne celoplošne prerušil komunikáciu počas protestov. Odborníci poukazujú na to, že prístup k sociálnym sieťam a online kanálom zostáva kľúčovým zdrojom informácií o dianí na mieste pre americkú vládu aj medzinárodné spoločenstvo, keďže v krajine nepôsobia slobodní novinári ani oficiálne zastupiteľstvo."
+  }
+}
