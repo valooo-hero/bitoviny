@@ -3,15 +3,15 @@ title: Amazon predstavil model Ergo, nový otvorený model s biliónom parametro
 perex: Spoločnosť Amazon uviedla na trh nový model umelej inteligencie Ergo s otvorenými váhami a 1,1 bilióna parametrov. Má pomôcť firmám s kódovaním a ochranou dát pred poskytovateľmi uzavretých systémov.
 sekcia: ai
 tagy:
-- Amazon
-- Ergo
-- AI
-- Open-weight
-- AWS
-publikovane: '2026-12-02T08:08:52+00:00'
+  - Amazon
+  - Ergo
+  - AI
+  - Open-weight
+  - AWS
+publikovane: 2026-12-02T08:31:23Z
 obrazok:
   src: /obrazky/amazon-predstavil-model-ergo-novy-otvoreny-model-s-bilionom-parametrov.webp
-  alt: 'Ilustrácia k článku: Amazon predstavil model Ergo, nový otvorený model s biliónom parametrov'
+  alt: "Ilustrácia k článku: Amazon predstavil model Ergo, nový otvorený model s biliónom parametrov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Wired: Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date'
-  url: https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/
-- nazov: 'TechCrunch: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’'
-  url: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+  - nazov: "Wired: Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date"
+    url: https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/
+  - nazov: "TechCrunch: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+    url: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
 ---
 
 Spoločnosť Amazon predstavila model umelej inteligencie s názvom Ergo. Ide o nový model s otvorenými váhami, ktorý je navrhnutý na zvládanie náročných viacrovinatých úloh a komplexného kódovania pre autonómnych agentov. Podľa vyjadrenia predstaviteľov firmy ide o jeden z najschopnejších modelov svojho druhu na trhu.
