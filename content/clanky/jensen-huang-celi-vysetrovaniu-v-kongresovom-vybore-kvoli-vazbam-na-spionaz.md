@@ -3,15 +3,15 @@ title: Jensen Huang čelí vyšetrovaniu v Kongresovom výbore kvôli väzbám n
 perex: Znovu dosadený šéf Nvidie Jensen Huang začal svoju sériu vypočutí v americkom Kongrese zatvorenými dverami. Odmieta obvinenia zo špionáže a nelegálneho vývozu čipov do Číny.
 sekcia: biznis
 tagy:
-- Nvidia
-- Jensen Huang
-- Kongres
-- USA
-- umela inteligencia
-publikovane: '2026-12-02T08:06:27+00:00'
+  - Nvidia
+  - Jensen Huang
+  - Kongres
+  - USA
+  - umela inteligencia
+publikovane: 2026-12-02T08:30:19Z
 obrazok:
   src: /obrazky/jensen-huang-celi-vysetrovaniu-v-kongresovom-vybore-kvoli-vazbam-na-spionaz.webp
-  alt: 'Ilustrácia k článku: Jensen Huang čelí vyšetrovaniu v Kongresovom výbore kvôli väzbám na špionáž'
+  alt: "Ilustrácia k článku: Jensen Huang čelí vyšetrovaniu v Kongresovom výbore kvôli väzbám na špionáž"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,17 +20,18 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Verge: Jensen Huang’s congressional gauntlet is just getting started'
-  url: https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill
-- nazov: 'Wired: Congress Wants to Know What Jensen Huang Knew, and When'
-  url: https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/
-- nazov: 'Tom''s Hardware: Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling'
-  url: https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china
-- nazov: 'TechCrunch: Huang defends China chip strategy, denies national security violations'
-  url: https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
-- nazov: 'Ars Technica: Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang'
-  url: https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/
+  - nazov: "The Verge: Jensen Huang’s congressional gauntlet is just getting started"
+    url: https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill
+  - nazov: "Wired: Congress Wants to Know What Jensen Huang Knew, and When"
+    url: https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/
+  - nazov: "Tom's Hardware: Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling"
+    url: https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china
+  - nazov: "TechCrunch: Huang defends China chip strategy, denies national security violations"
+    url: https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+  - nazov: 'Ars Technica: Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang'
+    url: https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/
 ---
 
 Šéf spoločnosti Nvidia Jensen Huang vstúpil do budovy Rayburn House Office Building na začiatok svojho náročného týždňa na Capitol Hille, kde ho privítal chaos a novinári pýtajúci sa na dodržiavanie kontrol vývozu čipov s umelou inteligenciou. Podľa portálu The Verge sa otázky týkali aj národnej bezpečnosti a jeho pomeru s osobou podozrivou z čínskej špionáže, ktorou je Alice Huang, bývalá manažérka spoločnosti Megaspeed. Táto firma je v súčasnosti predmetom vyšetrovania americkej vlády. 
