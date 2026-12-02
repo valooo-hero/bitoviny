@@ -3,14 +3,14 @@ title: Chyba v aplikácii Google Authenticator odrezala používateľov iOS od �
 perex: Nová aktualizácia aplikácie Google Authenticator spôsobovala okamžité pádanie na zariadeniach s operačným systémom iOS 27. Spoločnosť Google už problém odstránila.
 sekcia: softver
 tagy:
-- Google
-- iOS
-- bezpečnosť
-- aplikácie
-publikovane: '2026-12-02T08:12:01+00:00'
+  - Google
+  - iOS
+  - bezpečnosť
+  - aplikácie
+publikovane: 2026-12-02T08:28:47Z
 obrazok:
   src: /obrazky/chyba-v-aplikacii-google-authenticator-odrezala-pouzivatelov-ios-od-uctov.webp
-  alt: 'Ilustrácia k článku: Chyba v aplikácii Google Authenticator odrezala používateľov iOS od účtov'
+  alt: "Ilustrácia k článku: Chyba v aplikácii Google Authenticator odrezala používateľov iOS od účtov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,13 +19,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: New Google Authenticator update locks iOS 27 users out of accounts'
-  url: https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
-- nazov: 'TechCrunch: Google fixes Authenticator bug that locked iPhone users out of their accounts'
-  url: https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/
-- nazov: '9to5Mac: If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]'
-  url: https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/
+  - nazov: "BleepingComputer: New Google Authenticator update locks iOS 27 users out of accounts"
+    url: https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
+  - nazov: "TechCrunch: Google fixes Authenticator bug that locked iPhone users out of their accounts"
+    url: https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/
+  - nazov: "9to5Mac: If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]"
+    url: https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/
 ---
 
 Nová aktualizácia aplikácie Google Authenticator s označením 5.2.2 spôsobila vážne problémy používateľom iPhonov a iPadov. Aplikácia po spustení okamžite zlyhala a vypla sa, pričom na obrazovke krátko zobrazila svoje logo a následne spadla späť na domovskú obrazovku. To mnohým používateľom znemožnilo prístup k dvojfaktorovým overovacím kódom (2FA). Bez týchto kódov sa dotknuté osoby nemohli prihlásiť do svojich online účtov, bankových služieb či pracovných aplikácií.
