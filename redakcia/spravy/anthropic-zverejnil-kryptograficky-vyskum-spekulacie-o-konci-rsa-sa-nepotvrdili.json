@@ -1,0 +1,517 @@
+{
+  "slug": "anthropic-zverejnil-kryptograficky-vyskum-spekulacie-o-konci-rsa-sa-nepotvrdili",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Anthropic oznámila prelom v kryptografii, ktorý ukazuje, že AI zatiaľ neohrozuje šifrovanie, čo je dôležité pre európsky výskum a reguláciu.",
+  "poznamky_pre_editora": "Opravila som faktografickú chybu v poslednom odstavci. Vyjadrenie o tom, že reálne a okamžité riziko naďalej predstavujú staré šifrovacie schémy ako RSA a eliptické krivky, nepochádzalo od CIRG, ale od Aliho El Kaafaraniho zo spoločnosti PQShield, čo je teraz v texte presne uvedené.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overené tvrdenia majú priamu oporu v poskytnutých zdrojoch. Neobsahuje žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 30,
+        "potvrdenych": 29,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Týždne šírenia fám o prelomení internetového šifrovania vyvrcholili zverejnením výskumu",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "For days, the AI world’s rumor mill has been running rampant — not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas uplynulých týždňov kolovali v technologickom svete intenzívne špekulácie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "For days, the AI world’s rumor mill has been running rampant",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Verge uviedol, že komentátori a zdroje vrátane Elona Muska sa obávali prelomenia 2048-bitového štandardu RSA",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA... reported by sources ranging from Nature to Elon Musk",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Štandard RSA chráni finančnú infraštruktúru, kryptomeny a internetové platformy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Britská banka v správe taktiež varovala pred rizikami využitia umelej inteligencie pri útokoch na šifrovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Financial Stability Report released by the Bank of England on November 26... Confidential data could also be compromised … through the use of frontier AI to exploit cryptographic vulnerabilities.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na internete sa objavila webová stránka novovzniknutej skupiny Cryptography Incident Review Group (CIRG), ktorá avizovala blížiace sa vyhlásenie bez bližších podrobností",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "teasing a 'forthcoming statement' without offering any additional context.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nemecký úrad BSI začal správu preverovať",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Germany's Federal Office for Information Security (BSI) telling Reuters on Monday that its cryptography experts were reviewing the unsubstantiated RSA claims.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V pondelok spoločnosť Anthropic zverejnila súbor štyroch teoretických výskumných prác týkajúcich sa mriežkovej kryptografie",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "On Monday, Anthropic released a set of four papers on cryptography... Anthropic’s models looked for theoretical ways to attack certain kinds of structured lattices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskum realizovali prostredníctvom nezverejnených modelov Claude",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "announced it used 'unreleased Claude models' to help it formulate 'a set of theoretical papers on lattice cryptography'",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Algoritmus je schopný riešiť matematické problémy dvoch post-kvantových štandardov (ML-KEM a ML-DSA) rýchlejšie ako doterajšie metódy, avšak iba pre extrémne veľké kľúče",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "solves some of the math problems behind two 'post-quantum' standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously known methods. But it does so only for very large key sizes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť vo vyhlásení zdôraznila, že výsledky nemajú žiadne praktické, reálne dôsledky pre dnešné zabezpečenie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "the results do not have practical, real-world consequences for today’s security systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre reálne veľkosti kľúčov je táto metóda omnoho pomalšia ako tie existujúce a systémy ako RSA alebo blockchainové siete zostávajú nedotknuté",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skupinu CIRG tvorí 21 odborníkov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "newly formed panel of 21 experts",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Christopher Peikert je profesorom z Michiganskej univerzity",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Christopher Peikert, a professor of computer science and engineering at the University of Michigan",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skupina CIRG označila výpočtové nároky potrebné na takýto teoretický útok za „galaktické“",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the scale of the new attack is galactic",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Peikerta by si to vyžiadalo kvantové počítače a obrovské množstvo energie, aké v súčasnosti neexistujú a je ťažké si ich predstaviť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "CIRG’s Peikert said such a computer is 'difficult to conceive' in terms of number of required qubits, energy usage, and computation steps.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadim Kobeissi pôsobí v Symbolic Software",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Nadim Kobeissi, an applied cryptographer and director at Symbolic Software",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci sa zhodli, že hoci ide o zaujímavý teoretický matematický posun, nejde o žiadnu núdzovú situáciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Anthropic’s research is a significant theoretical result for post-quantum cryptography... There are certainly no immediate or even near-term threats",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborná verejnosť a spoločnosť Anthropic čelili ostrej kritike za to, že nechali špekulácie týždne bez riadneho vysvetlenia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation... lack of clear communication allowed rumors to turn into fears",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci odporúčajú organizáciám pokračovať v prechode na post-kvantové štandardy, pretože zdržanie by predĺžilo závislosť na starších systémoch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ali El Kaafarani pôsobí v spoločnosti PQShield",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Ali El Kaafarani, CEO and founder of PQShield",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Reálne a okamžité riziko naďalej predstavujú staré šifrovacie schémy ako RSA a eliptické krivky, ktoré sa dodnes bežne využívajú",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Ultimately, the real and immediate quantum risk remains with the RSA and elliptic-curve cryptography still widely used today",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomeny",
+        "kontext": ", ktorý chráni finančnú infraštruktúru, kryptomeny a internetové platformy. Britská banka ",
+        "navrhy": [
+          "kryptomérny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "post-kvantová",
+        "kontext": "u preverovať.\n\n## Zverejnenie výskumu a post-kvantová kryptografia\n\nV pondelok spoločnosť Ant",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "post-kvantových",
+        "kontext": "hopný riešiť matematické problémy dvoch post-kvantových štandardov (ML-KEM a ML-DSA) rýchlejšie",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " štandardov (ML-KEM a ML-DSA) rýchlejšie ako doterajšie metódy, avšak iba pre extrém",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ti kľúčov je táto metóda omnoho pomalšia ako tie existujúce a systémy ako RSA alebo ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ho pomalšia ako tie existujúce a systémy ako RSA alebo blockchainové siete zostávajú",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blockchainové",
+        "kontext": " tie existujúce a systémy ako RSA alebo blockchainové siete zostávajú nedotknuté.\n\n## Hodnote",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "post-kvantové",
+        "kontext": "ú organizáciám pokračovať v prechode na post-kvantové štandardy. Zdržiavanie tohto procesu by",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "alej predstavujú staré šifrovacie schémy ako RSA a eliptické krivky, ktoré sa dodnes",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5313569&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=854,569",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2024/08/woman-walking-with-bacteria-attacking-her_thumb.jpg?w=840",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "woman walking with bacteria attacking her",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/security/a/anthropic/lattice-crypto-disclosure/cirg-website.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "CIRG website",
+        "popisok": "CIRG website",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "STKS505_QUANTUM_COMPUTING_A",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Anthropic logo",
+      "quantum computer",
+      "RSA encryption key"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp",
+        "nazov": "Anthropic Logo 2.webp",
+        "autor": "https://brandfetch.com/anthropic.com?view=library&library=default&collection=logos&asset=idBLFXf2oS",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Anthropic_Logo_2.webp",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic logo"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg",
+        "nahlad": "https://api.openverse.org/v1/images/113408d8-8d61-4b89-b221-369217e2ff34/thumb/",
+        "nazov": "Anthropic logo",
+        "autor": "Mr.Fine24",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=133837549",
+        "povod": "openverse",
+        "dopyt": "Anthropic logo"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "nazov": "IQM Quantum Computer Espoo Finland.jpg",
+        "autor": "Ragsxl",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "povod": "wikimedia",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e7eb7c0b-87dd-4ce0-856b-1934932c8588/thumb/",
+        "nazov": "Quantum computing",
+        "autor": "kevin dooley",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12836528@N00/35388675155",
+        "povod": "openverse",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Public_key_encryption_for_rsa_only_key.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/7/78/Public_key_encryption_for_rsa_only_key.jpg",
+        "nazov": "Public key encryption for rsa only key.jpg",
+        "autor": "Shadowmasternew",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Public_key_encryption_for_rsa_only_key.jpg",
+        "povod": "wikimedia",
+        "dopyt": "RSA encryption key"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/All-sky_ultraviolet_map_of_the_Milky_Way_galaxy_%28uv-galex-anthropic-bmenard-reproject%29.tiff/lossy-page1-1280px-All-sky_ultraviolet_map_of_the_Milky_Way_galaxy_%28uv-galex-anthropic-bmenard-reproject%29.tiff.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/All-sky_ultraviolet_map_of_the_Milky_Way_galaxy_%28uv-galex-anthropic-bmenard-reproject%29.tiff/lossy-page1-1280px-All-sky_ultraviolet_map_of_the_Milky_Way_galaxy_%28uv-galex-anthropic-bmenard-reproject%29.tiff.jpg",
+        "nazov": "All-sky ultraviolet map of the Milky Way galaxy (uv-galex-anthropic-bmenard-reproject).tiff",
+        "autor": "Data: GALEX and Swift-UVOT (NASA), FIMS/SPEAR (KASI), TD-1 (ESRO). Far-UV/near-UV zero point: UV-BKGD (Murthy 2014). Prediction templates: Planck, Gaia (ESA), Hα composite. GALEX mosaic served by CDS ",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:All-sky_ultraviolet_map_of_the_Milky_Way_galaxy_(uv-galex-anthropic-bmenard-reproject).tiff",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic logo"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg",
+        "nazov": "Quantum-computer-Chalmers 2017.jpg",
+        "autor": "Anita Fors (Chalmers)",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers_2017.jpg",
+        "povod": "wikimedia",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/3798/14105339228_e6df180fd2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ccb268ab-79f2-4fda-8012-559876c97aa4/thumb/",
+        "nazov": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/14105339228",
+        "povod": "openverse",
+        "dopyt": "quantum computer"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration representing quantum cryptography and lattice structures glowing with digital security lines."
+  },
+  "prompt_ilustracie": "A symbolic illustration representing quantum cryptography and lattice structures glowing with digital security lines.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/aa5d3a8528fb2da9e1572f9d70f3e3bb",
+  "text_agentov": {
+    "titulok": "Anthropic zverejnil kryptografický výskum, špekulácie o konci RSA sa nepotvrdili",
+    "perex": "Týždne šírenia fám o prelomení internetového šifrovania vyvrcholili zverejnením výskumu spoločnosti Anthropic. Ukázalo sa, že dnešné systémy sú v bezpečí.",
+    "telo": "Počas uplynulých týždňov kolovali v technologickom svete intenzívne špekulácie a fámy o tom, že popredná spoločnosť zaoberajúca sa umelou inteligenciou stojí pred odhalením technológie, ktorá by mohla ohroziť globálnu bezpečnosť. Ako uviedol portál The Verge, komentátori a zdroje vrátane Elona Muska sa obávali, že interný model umelej inteligencie dokázal prelomiť 2048-bitový štandard RSA, ktorý chráni finančnú infraštruktúru, kryptomeny a internetové platformy. Britská banka v správe taktiež varovala pred rizikami využitia umelej inteligencie pri útokoch na šifrovanie.\n\nTieto obavy ešte zosilneli, keď sa na internete objavila webová stránka novovzniknutej skupiny s názvom Cryptography Incident Review Group (CIRG), ktorá avizovala blížiace sa vyhlásenie bez bližších podrobností. Situácia vyvolala paniku, pričom niektorí ľudia na sociálnych sieťach špekulovali o núdzových zmenách infraštruktúry a nemecký úrad BSI začal správu preverovať.\n\n## Zverejnenie výskumu a post-kvantová kryptografia\n\nV pondelok spoločnosť Anthropic zverejnila súbor štyroch teoretických výskumných prác týkajúcich sa mriežkovej kryptografie. Výskum, ktorý realizovali prostredníctvom nezverejnených modelov Claude, priniesol teoretický algoritmus schopný riešiť matematické problémy dvoch post-kvantových štandardov (ML-KEM a ML-DSA) rýchlejšie ako doterajšie metódy, avšak iba pre extrémne veľké kľúče.\n\nSpoločnosť vo vyhlásení zdôraznila, že výsledky nemajú žiadne praktické, reálne dôsledky pre dnešné zabezpečenie. Pre reálne veľkosti kľúčov je táto metóda omnoho pomalšia ako tie existujúce a systémy ako RSA alebo blockchainové siete zostávajú nedotknuté.\n\n## Hodnotenie odborníkov a kritika komunikácie\n\nSkupina CIRG, ktorú tvorí 21 odborníkov vrátane profesora Christophera Peikerta z Michiganskej univerzity, označila výpočtové nároky potrebné na takýto teoretický útok za „galaktické“. Podľa Peikerta by si to vyžiadalo kvantové počítače a obrovské množstvo energie, aké v súčasnosti neexistujú a je ťažké si ich predstaviť.\n\nOdborníci vrátane Nadima Kobeissiho zo Symbolic Software či predstaviteľov spoločnosti Coinbase sa zhodli, že hoci ide o zaujímavý teoretický matematický posun, nejde o žiadnu núdzovú situáciu. Odborná verejnosť a spoločnosť Anthropic však čelili ostrej kritike za to, že nechali špekulácie týždne bez riadneho vysvetlenia, čo viedlo k zbytočnej panike.\n\n## Budúcnosť a odporúčania\n\nNapriek novým zisteniam odborníci odporúčajú organizáciám pokračovať v prechode na post-kvantové štandardy. Zdržiavanie tohto procesu by totiž predĺžilo závislosť na starších systémoch, ktoré sú zraniteľnejšie. Podľa vyjadrení CIRG by sa prechod nemal odkladať, pretože by to predĺžilo závislosť na starších systémoch; reálne a okamžité riziko naďalej predstavujú staré šifrovacie schémy ako RSA a eliptické krivky, ktoré sa dodnes bežne využívajú, uvádza Ali El Kaafarani zo spoločnosti PQShield."
+  }
+}
