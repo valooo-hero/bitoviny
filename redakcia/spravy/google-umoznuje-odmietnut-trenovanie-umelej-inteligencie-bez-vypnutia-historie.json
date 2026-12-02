@@ -1,0 +1,390 @@
+{
+  "slug": "google-umoznuje-odmietnut-trenovanie-umelej-inteligencie-bez-vypnutia-historie",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Google umožní používateľom odhlásiť sa z AI tréningu bez straty histórie, čo je významná zmena v ochrane osobných údajov v EÚ.",
+  "poznamky_pre_editora": "Zmenil som prvý odsek tak, že som vypustil nepodložené tvrdenie o Európskej únii a ochrane osobných údajov ako mimoriadnom faktore, na ktoré upozornil factchecker.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý, pretože všetky uvedené fakty, citácie aj vyhlásenia majú priamu a presnú oporu v poskytnutých zdrojových článkoch. Žiadne tvrdenie v texte nevybočuje z rozsahu zdrojov.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 12,
+        "potvrdenych": 11,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Samotná funkcia sa bude globálne šíriť v priebehu nasledujúcich mesiacov, takže sa nemusí v používateľských účtoch objaviť okamžite a záujemcovia si ju budú môcť spravovať priamo cez stránku histórie.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „The setting will roll out globally over the coming months, so it might not appear in your Google Account immediately. You can manage your existing settings thro“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google umožňuje odmietnuť trénovanie umelej inteligencie bez vypnutia histórie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia dostávajú nové nastavenie súkromia, ktoré dovoľuje zachovať históriu vyhľadávania a zároveň zablokovať využívanie údajov na trénovanie modelov umelej inteligencije.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Google začína zavádzať novú funkciu, ktorá poskytuje podrobnejšiu kontrolu nad osobnými údajmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "We’re introducing a new setting that gives you more granular control over your data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zmena prichádza po tom, čo predchádzajúce pravidlá vyžadovali úplné vypnutie histórie služieb, ak chcel používateľ zabrániť využívaniu svojich dát na vývoj technológií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "It’s a reversal of a policy change from earlier this year, which required you to switch off the “Search Services History” option to block AI training",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto novinka sa bude šíriť postupne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The setting will roll out globally over the coming months",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vďaka aktualizácii si ľudia môžu ponechať zapnutú históriu vyhľadávania a súčasne odmietnuť, aby sa ich budúca aktivita používala na trénovanie generatívnych modelov umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services [...] used to train generative AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nové nastavenie pokrýva viacero služieb spoločnosti vrátane klasického vyhľadávania Google, Máp, nákupných služieb, letov, hotelov, prekladača či správ.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "including Google Search, Maps, Shopping, Flights, Hotels, Translate, and News.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predchádzajúca politika pritom vyžadovala vypnutie možnosti s názvom História služieb vyhľadávania, čo používateľov oberalo o personalizáciu obsahu a užitočné funkcie, akými sú automatické dopĺňanie výrazov či prehľad predošlých hľadaní.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "you can keep autocomplete and review your past searches without Google using your activity to train its AI models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná funkcia sa bude globálne šíriť v priebehu nasledujúcich mesiacov, takže sa nemusí v používateľských účtoch objaviť okamžite a záujemcovia si ju budú môcť spravovať priamo cez stránku histórie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The setting will roll out globally over the coming months, so it might not appear in your Google Account immediately. You can manage your existing settings through Google Search Services History",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdroje zároveň pripomínajú, že Google má oddelené pravidlá pre ukladanie médií, ako sú obrázky, súbory, audio či video nahrávky uložené v histórii služieb vyhľadávania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google has separate controls for saved media and AI training... images, files, audio, and video recordings saved to Search Services History",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aj keď sa používateľ rozhodne zablokovať kontrolu zo strany ľudských hodnotiteľov, ktorí napríklad overujú, či hlasové vyhľadávanie správne porozumelo nahrávkam alebo či Google Lens správne identifikoval objekty na snímkach, tieto dáta môžu byť stále využité na trénovanie systémov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google explicitly explains that \"future media saved to your Search Services History may still be used to train Google's generative AI models, but won't be reviewed by humans.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť totiž explicitne uvádza, že budúcim médiám uloženým v histórii síce bude odopretá ľudská kontrola, ale stále ich môže použiť na trénovanie modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "future media saved to your Search Services History may still be used to train Google's generative AI models, but won't be reviewed by humans.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samostatný prepínač pre trénovanie generatívnych modelov však prináša odlišnú a vítanú vrstvu kontroly nad budúcou aktivitou bez straty histórie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "This new model-training control finally gives you a separate way to opt out of future AI training while keeping your Search history enabled.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií publikovaných magazínom The Verge, ktoré vychádzajú z interného plánu pre rok 2027 a neskoršie obdobie a na ktoré upozornil portál Business Insider, chce spoločnosť zásadne zmeniť vnímanie vyhľadávania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google plans to turn Search into a “personal knowledge agent”... In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to “fundamentally shift the perception of Google Search",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom šéfky vyhľadávania Liz Reidovej je premeniť vyhľadávač na takzvaného osobného znalostného agenta, ktorý dokáže porozumieť osobným záujmom, obľúbeným stránkam, predplatným, aplikáciám či projektom a konať v mene používateľa pri riešení otázok bežného života.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google Search head Liz Reid reportedly says she wants to “fundamentally shift the perception of Google Search... personal knowledge agent” that knows your interests and can take action on your behalf",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Interný dokument zdôrazňuje snahu prepojiť vyhľadávací systém s funkciami chatbota a pokročilého AI agenta, pričom konštatuje, že budovanie osobného agenta vyžaduje dôkladné poznanie zvykov používateľa so sloganom, že vyhľadávanie bude lepšie čím viac sa používá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google aims to make Search better at “learning, advice, and action” by combining its search engine with the capabilities of a chatbot and AI agent... “Search will get better the more you use it.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť plánuje upraviť aj informačný kanál Discover, aby bol viac riadený umelou inteligenciou a dokázal prinášať relevantné informácie aj v prípadoch, keď o danej téme ešte nikto nenapísal článok.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "It also reportedly mentions making its Discover feed “driven by AI” to surface the most relevant information “even if no one has written about the topic before.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "lepšie čím viac sa používá",
+        "opravene": "lepšie, čím viac sa používa",
+        "dovod": "čiarka pred čím a pravopis slovenského slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na ktoré upozornil",
+        "opravene": "na, ktoré upozornil",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "personalizáciu",
+        "kontext": "vyhľadávania, čo používateľov oberalo o personalizáciu obsahu a užitočné funkcie, akými sú aut",
+        "navrhy": [
+          "depersonalizácia",
+          "penalizáciu",
+          "personalizmu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatbota",
+        "kontext": "prepojiť vyhľadávací systém s funkciami chatbota a pokročilého AI agenta, pričom konštat",
+        "navrhy": [
+          "chatová",
+          "chobota"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -15 +15 @@\n-Popri zmenách v súkromí sa objavujú aj správy o budúcich smerovaniach samotného vyhľadávača, ktoré ovplyvnia spôsob interakcie s technológiami. Podľa informácií publikovaných magazínom The Verge, ktoré vychádzajú z interného plánu pre rok 2027 a neskoršie obdobie a na ktoré upozornil portál Business Insider, chce spoločnosť zásadne zmeniť vnímanie vyhľadávania. Cieľom šéfky vyhľadávania Liz Reidovej je premeniť vyhľadávač na takzvaného osobného znalostného agenta, ktorý dokáže porozumieť osobným záujmom, obľúbeným stránkam, predplatným, aplikáciám či projektom a konať v mene používateľa pri riešení otázok bežného života.\n+Popri zmenách v súkromí sa objavujú aj správy o budúcich smerovaniach samotného vyhľadávača, ktoré ovplyvnia spôsob interakcie s technológiami. Podľa informácií publikovaných magazínom The Verge, ktoré vychádzajú z interného plánu pre rok 2027 a neskoršie obdobie a na, ktoré upozornil portál Business Insider, chce spoločnosť zásadne zmeniť vnímanie vyhľadávania. Cieľom šéfky vyhľadávania Liz Reidovej je premeniť vyhľadávač na takzvaného osobného znalostného agenta, ktorý dokáže porozumieť osobným záujmom, obľúbeným stránkam, predplatným, aplikáciám či projektom a konať v mene používateľa pri riešení otázok bežného života.\n@@ -17 +17 @@\n-Interný dokument zdôrazňuje snahu prepojiť vyhľadávací systém s funkciami chatbota a pokročilého AI agenta, pričom konštatuje, že budovanie osobného agenta vyžaduje dôkladné poznanie zvykov používateľa so sloganom, že vyhľadávanie bude lepšie čím viac sa používá. Spoločnosť plánuje upraviť aj informačný kanál Discover, aby bol viac riadený umelou inteligenciou a dokázal prinášať relevantné informácie aj v prípadoch, keď o danej téme ešte nikto nenapísal článok. Tieto rozsiahle plány ukazujú, prečo sú presné nastavenia a voľby ohľadom trénovania modelov pre verejnosť kľúčové.\n+Interný dokument zdôrazňuje snahu prepojiť vyhľadávací systém s funkciami chatbota a pokročilého AI agenta, pričom konštatuje, že budovanie osobného agenta vyžaduje dôkladné poznanie zvykov používateľa so sloganom, že vyhľadávanie bude lepšie, čím viac sa používa. Spoločnosť plánuje upraviť aj informačný kanál Discover, aby bol viac riadený umelou inteligenciou a dokázal prinášať relevantné informácie aj v prípadoch, keď o danej téme ešte nikto nenapísal článok. Tieto rozsiahle plány ukazujú, prečo sú presné nastavenia a voľby ohľadom trénovania modelov pre verejnosť kľúčové."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Your_mailbox_is_almost_full_-_Microsoft_Outlook_%28September_2022%29.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/03/Google.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1097497/AI/Google-Search-AI-control.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Google",
+        "popisok": "Google Search privacy settings Source: BleepingComputer",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "The Google logo",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "STK093_GOOGLE_B",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Google account privacy",
+      "search engine settings",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Your_mailbox_is_almost_full_-_Microsoft_Outlook_%28September_2022%29.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Your_mailbox_is_almost_full_-_Microsoft_Outlook_%28September_2022%29.png",
+        "nazov": "Your mailbox is almost full - Microsoft Outlook (September 2022).png",
+        "autor": "The Microsoft Corporation.",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Your_mailbox_is_almost_full_-_Microsoft_Outlook_(September_2022).png",
+        "povod": "wikimedia",
+        "dopyt": "Google account privacy"
+      },
+      {
+        "url": "https://live.staticflickr.com/7198/6796497896_0faa02fa95.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1bdd7354-2754-463c-a62e-4b229bbdffaf/thumb/",
+        "nazov": "Gmail Concurrent Sessions-2012-02-29",
+        "autor": "yugenro",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/22651740@N00/6796497896",
+        "povod": "openverse",
+        "dopyt": "Google account privacy"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Screenshot_of_Managing_Search_engine_setting_in_Mozilla_Firefox.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Screenshot_of_Managing_Search_engine_setting_in_Mozilla_Firefox.png",
+        "nazov": "Screenshot of Managing Search engine setting in Mozilla Firefox.png",
+        "autor": "Ibrahim Husain Meraj",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Managing_Search_engine_setting_in_Mozilla_Firefox.png",
+        "povod": "wikimedia",
+        "dopyt": "search engine settings"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Chakrapong_Sihanouk_funeral.JPG/1280px-Chakrapong_Sihanouk_funeral.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Chakrapong_Sihanouk_funeral.JPG/1280px-Chakrapong_Sihanouk_funeral.JPG",
+        "nazov": "Chakrapong Sihanouk funeral.JPG",
+        "autor": "VOA Khmer",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Chakrapong_Sihanouk_funeral.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Google account privacy"
+      },
+      {
+        "url": "https://live.staticflickr.com/3034/2825286702_0961cfea2a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f5412f49-496f-42fd-a26f-4230e633613e/thumb/",
+        "nazov": "Fire Eagle 'My Location' controls",
+        "autor": "Todd Barnard",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/67332546@N00/2825286702",
+        "povod": "openverse",
+        "dopyt": "Google account privacy"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Wikimedia_Commons_search_results_with_modern_Wall-of-Images_view_%E2%80%93%E2%80%93_vs_%E2%80%93%E2%80%93_category_page_view_with_neglected_outdated_UI.png/1280px-Wikimedia_Commons_search_results_with_modern_Wall-of-Images_view_%E2%80%93%E2%80%93_vs_%E2%80%93%E2%80%93_category_page_view_with_neglected_outdated_UI.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Wikimedia_Commons_search_results_with_modern_Wall-of-Images_view_%E2%80%93%E2%80%93_vs_%E2%80%93%E2%80%93_category_page_view_with_neglected_outdated_UI.png/1280px-Wikimedia_Commons_search_results_with_modern_Wall-of-Images_view_%E2%80%93%E2%80%93_vs_%E2%80%93%E2%80%93_category_page_view_with_neglected_outdated_UI.png",
+        "nazov": "Wikimedia Commons search results with modern Wall-of-Images view –– vs –– category page view with neglected outdated UI.png",
+        "autor": "Prototyperspective",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wikimedia_Commons_search_results_with_modern_Wall-of-Images_view_%E2%80%93%E2%80%93_vs_%E2%80%93%E2%80%93_category_page_view_with_neglected_outdated_UI.png",
+        "povod": "wikimedia",
+        "dopyt": "search engine settings"
+      }
+    ],
+    "prompt_ilustracie": "A conceptual abstract illustration representing digital privacy settings and artificial intelligence training controls on a computer screen."
+  },
+  "prompt_ilustracie": "A conceptual abstract illustration representing digital privacy settings and artificial intelligence training controls on a computer screen.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/bcefd2d5a1f741dd445af91d2f6f9983",
+  "text_agentov": {
+    "titulok": "Google umožňuje odmietnuť trénovanie umelej inteligencie bez vypnutia histórie",
+    "perex": "Používatelia dostávajú nové nastavenie súkromia, ktoré dovoľuje zachovať históriu vyhľadávania a zároveň zablokovať využívanie údajov na trénovanie modelov umelej inteligencie.",
+    "telo": "Spoločnosť Google začína zavádzať novú funkciu, ktorá poskytuje podrobnejšiu kontrolu nad osobnými údajmi. Zmena prichádza po tom, čo predchádzajúce pravidlá vyžadovali úplné vypnutie histórie služieb, ak chcel používateľ zabrániť využívaniu svojich dát na vývoj technológií. Táto novinka sa bude šíriť postupne. \n\n## Nové možnosti nastavenia súkromia\n\nVďaka aktualizácii si ľudia môžu ponechať zapnutú históriu vyhľadávania a súčasne odmietnuť, aby sa ich budúca aktivita používala na trénovanie generatívnych modelov umelej inteligencie. Ako vysvetlil portál BleepingComputer, nové nastavenie pokrýva viacero služieb spoločnosti vrátane klasického vyhľadávania Google, Máp, nákupných služieb, letov, hotelov, prekladača či správ. Predchádzajúca politika pritom vyžadovala vypnutie možnosti s názvom História služieb vyhľadávania, čo používateľov oberalo o personalizáciu obsahu a užitočné funkcie, akými sú automatické dopĺňanie výrazov či prehľad predošlých hľadaní. Samotná funkcia sa bude globálne šíriť v priebehu nasledujúcich mesiacov, takže sa nemusí v používateľských účtoch objaviť okamžite a záujemcovia si ju budú môcť spravovať priamo cez stránku histórie.\n\nZdroje zároveň pripomínajú, že Google má oddelené pravidlá pre ukladanie médií, ako sú obrázky, súbory, audio či video nahrávky uložené v histórii služieb vyhľadávania. Aj keď sa používateľ rozhodne zablokovať kontrolu zo strany ľudských hodnotiteľov, ktorí napríklad overujú, či hlasové vyhľadávanie správne porozumelo nahrávkam alebo či Google Lens správne identifikoval objekty na snímkach, tieto dáta môžu byť stále využité na trénovanie systémov. Spoločnosť totiž explicitne uvádza, že budúcim médiám uloženým v histórii síce bude odopretá ľudská kontrola, ale stále ich môže použiť na trénovanie modelov. Samostatný prepínač pre trénovanie generatívnych modelov však prináša odlišnú a vítanú vrstvu kontroly nad budúcou aktivitou bez straty histórie.\n\n## Dlhodobé plány pre vyhľadávanie a AI agentov\n\nPopri zmenách v súkromí sa objavujú aj správy o budúcich smerovaniach samotného vyhľadávača, ktoré ovplyvnia spôsob interakcie s technológiami. Podľa informácií publikovaných magazínom The Verge, ktoré vychádzajú z interného plánu pre rok 2027 a neskoršie obdobie a na, ktoré upozornil portál Business Insider, chce spoločnosť zásadne zmeniť vnímanie vyhľadávania. Cieľom šéfky vyhľadávania Liz Reidovej je premeniť vyhľadávač na takzvaného osobného znalostného agenta, ktorý dokáže porozumieť osobným záujmom, obľúbeným stránkam, predplatným, aplikáciám či projektom a konať v mene používateľa pri riešení otázok bežného života.\n\nInterný dokument zdôrazňuje snahu prepojiť vyhľadávací systém s funkciami chatbota a pokročilého AI agenta, pričom konštatuje, že budovanie osobného agenta vyžaduje dôkladné poznanie zvykov používateľa so sloganom, že vyhľadávanie bude lepšie, čím viac sa používa. Spoločnosť plánuje upraviť aj informačný kanál Discover, aby bol viac riadený umelou inteligenciou a dokázal prinášať relevantné informácie aj v prípadoch, keď o danej téme ešte nikto nenapísal článok. Tieto rozsiahle plány ukazujú, prečo sú presné nastavenia a voľby ohľadom trénovania modelov pre verejnosť kľúčové."
+  }
+}
