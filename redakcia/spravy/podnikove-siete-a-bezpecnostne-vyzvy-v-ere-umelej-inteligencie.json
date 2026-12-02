@@ -1,0 +1,482 @@
+{
+  "slug": "podnikove-siete-a-bezpecnostne-vyzvy-v-ere-umelej-inteligencie",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Nové riešenia na zabezpečenie podnikových sietí pomocou AI detekcie a reakcie zvyšujú dôležitosť AI v kybernetickej obrane.",
+  "poznamky_pre_editora": "Zdroje sú sponzorované materiály (v spolupráci s Tata Communications a CrowdStrike) z MIT Technology Review. Obsahujú relevantné štatistiky z prieskumov (McKinsey z augusta 2026, štúdia o sieťach). Citát Olivera Friedrichsa je presne prevzatý zo zdroja.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú presne podložené poskytnutými zdrojovými článkami. V texte sa nevyskytujú žiadne významové ani číselné rozpory.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nástup umelej inteligencie a autonómnych agentov prináša obrovskú záťaž na firemné siete a mení bezpečnostné riziká.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "úlohy vykonávané takzvanými agentmi generujú približne o 450 percent viac sieťovej premávky než tie isté úlohy urobené ľudskými pracovníkmi.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "sa až polovica podnikov domnieva, že ich súčasné siete nedokážu zvládnuť nároky na šírku pásma a latenciu, ktoré umelá inteligencia vyžaduje.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým trénovanie modelov potrebuje servery prepojené v dátových centrách, inferencia citlivá na latenciu tlačí technológie späť na lokálne pracoviská.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Training AI requires server-to-server data center architectures, while inference calls for low-latency connectivity close to users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nekonzistentná latencia môže viesť k zlyhaniu modelov, predĺženiu čakacích dôb v radoch, preťaženiu grafických procesorov a vzniku prekážok v tokoch dát.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Inconsistent latency can lead to AI model failures, driving up queue wait times, saturating GPUs loads, and causing bottlenecks in data flows.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Globálne spoločnosti navyše narážajú na otázky suverenity dát, pretože regulátori po celom svete vyžadujú, aby spracovanie informácií zostávalo v rámci národných hraníc.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Regulators worldwide are passing laws requiring data and AI processing to remain within national borders.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým v prvej vlne zavádzania umelej inteligencie sa lídri zameriavali najmä na úniky dát, ochranu duševného vlastníctva a spoľahlivosť výstupov, nové nástroje vyžadujú zabezpečenie systémov, ktoré reálne konajú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol Oliver Friedrichs, generálny manažér pre detekciu a reakciu na umelú inteligenciu v spoločnosti CrowdStrike, tieto systémy dokážu pracovať ako koncoví používatelia.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "“These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Títo agenti sú teraz počítačovo využiteľní agenti a môžu pristupovať k mnohým rovnakým veciam a vykonávať mnohé z tých istých akcií ako my ako koncoví používatelia v operačných systémoch Windows, Mac a Linux,“ vysvetlil Friedrichs.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "“They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V augustovom prieskume spoločnosti McKinsey z roku 2026 uviedlo 40 percent respondentov v organizáciách s ročnými príjmami nad jednu miliardu dolárov, že rozširujú využívanie agentov umelej inteligencie aspoň v jednej podnikovej funkcii, čo predstavuje nárast oproti 27 percentám v roku 2025.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "In McKinsey’s August 2026 survey, 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Autonómni agenti vytvárajú odlišný rizikový model, pretože pristupujú k údajom a využívajú nástroje prostredníctvom identít, ktoré už majú prístup k citlivým systémom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "AI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jediná požiadavka používateľa tak spúšťa reťazec udalostí, pričom bežné bezpečnostné kontroly vidia len jeho fragmenty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "turning a single user request into a series of events that impact security and increase risk... most security controls see only fragments of this chain.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Organizácie preto potrebujú nielen vstavané pravidlá a prístupové kontroly, ale aj schopnosť detekovať, vyšetrovať a reagovať na správanie agentov počas behu systému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Riešenia ako detekcia a reakcia na umelú inteligenciu pomáhajú firmám sledovať aktivitu agentov, vynucovať pravidlá a odhaľovať hrozby na koncových zariadeniach, v cloudových platformách a aplikáciách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "AI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats and risky actions during execution",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zlepšenie efektívnosti a zníženie zložitosti v sieťových prevádzkach zároveň prinášajú prístupy založené na sieti ako službe a monitorovaní poháňanom umelou inteligenciou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Network-as-a-service (NaaS) and AI-driven observability can offer companies benefits like faster, more flexible provisioning and lower costs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Do toho prichádzajú autonóbne systémy,",
+        "opravene": "Do toho prichádzajú autonómne systémy,",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Neonzistentná latencia môže viesť",
+        "opravene": "Nekonzistentná latencia môže viesť",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záťaže",
+        "kontext": "lógia sa rýchlo stáva najväčším zdrojom záťaže pre podnikové siete. Do toho prichádzaj",
+        "navrhy": [
+          "zakáže",
+          "zamaže",
+          "zaťaté"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudov",
+        "kontext": "esúvajú z centralizovaných tréningových cloudov bližšie k reálnemu času a používateľom,",
+        "navrhy": [
+          "Chodov",
+          "bludov",
+          "chodov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "regulátori",
+        "kontext": "ážajú na otázky suverenity dát, pretože regulátori po celom svete vyžadujú, aby spracovani",
+        "navrhy": [
+          "regulátor",
+          "regulátora",
+          "regulátore"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záťaži",
+        "kontext": "iká autonómnych agentov\n\nPopri sieťovej záťaži sa mení aj bezpečnostný model. Kým v pr",
+        "navrhy": [
+          "zaťaží",
+          "zapaží",
+          "zarazí"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "owdStrike, tieto systémy dokážu pracovať ako koncoví používatelia. „Títo agenti sú t",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "am a vykonávať mnohé z tých istých akcií ako my ako koncoví používatelia v operačnýc",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "konávať mnohé z tých istých akcií ako my ako koncoví používatelia v operačných systé",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "detekovať",
+        "kontext": "a prístupové kontroly, ale aj schopnosť detekovať, vyšetrovať a reagovať na správanie age",
+        "navrhy": [
+          "detegovať",
+          "detektovať"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ie agentov počas behu systému.\n\nRiešenia ako detekcia a reakcia na umelú inteligenci",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "vať hrozby na koncových zariadeniach, v cloudových platformách a aplikáciách. Zlepšenie ef",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "veň prinášajú prístupy založené na sieti ako službe a monitorovaní poháňanom umelou ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Nasadenie umelej inteligencie vo firmách rastie a technológia sa rýchlo stáva najväčším zdrojom záťaže pre podnikové siete. Do toho prichádzajú autonóbne systémy, pričom úlohy vykonávané takzvanými agentmi generujú približne o 450 percent viac sieťovej premávky než tie isté úlohy urobené ľudskými pracovníkmi. Firmy preto čelia novým výzvam nielen v oblasti kapacity, ale aj zabezpečenia.\n+Nasadenie umelej inteligencie vo firmách rastie a technológia sa rýchlo stáva najväčším zdrojom záťaže pre podnikové siete. Do toho prichádzajú autonómne systémy, pričom úlohy vykonávané takzvanými agentmi generujú približne o 450 percent viac sieťovej premávky než tie isté úlohy urobené ľudskými pracovníkmi. Firmy preto čelia novým výzvam nielen v oblasti kapacity, ale aj zabezpečenia.\n@@ -11 +11 @@\n-Tento posun si vyžaduje zásadné prehodnotenie sieťovej architektúry. Kým trénovanie modelov potrebuje servery prepojené v dátových centrách, inferencia citlivá na latenciu tlačí technológie späť na lokálne pracoviská. Neonzistentná latencia môže viesť k zlyhaniu modelov, predĺženiu čakacích dôb v radoch, preťaženiu grafických procesorov a vzniku prekážok v tokoch dát. Globálne spoločnosti navyše narážajú na otázky suverenity dát, pretože regulátori po celom svete vyžadujú, aby spracovanie informácií zostávalo v rámci národných hraníc.\n+Tento posun si vyžaduje zásadné prehodnotenie sieťovej architektúry. Kým trénovanie modelov potrebuje servery prepojené v dátových centrách, inferencia citlivá na latenciu tlačí technológie späť na lokálne pracoviská. Nekonzistentná latencia môže viesť k zlyhaniu modelov, predĺženiu čakacích dôb v radoch, preťaženiu grafických procesorov a vzniku prekážok v tokoch dát. Globálne spoločnosti navyše narážajú na otázky suverenity dát, pretože regulátori po celom svete vyžadujú, aby spracovanie informácií zostávalo v rámci národných hraníc."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1280px-150_Mathilda_Place.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-1200v3.png?resize=1200,600",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png?w=840",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-cover.png?resize=1200,600",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "CrowdStrike headquarters",
+      "Tata Communications data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1280px-150_Mathilda_Place.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1280px-150_Mathilda_Place.jpg",
+        "nazov": "150 Mathilda Place.jpg",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:150_Mathilda_Place.jpg",
+        "povod": "wikimedia",
+        "dopyt": "CrowdStrike headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/150_Mathilda_Place.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e0ed5642-2f96-4e96-8144-189f8032b4ca/thumb/",
+        "nazov": "150 Mathilda Place",
+        "autor": "Coolcaesar",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=158925221",
+        "povod": "openverse",
+        "dopyt": "CrowdStrike headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Labor-Strike-Ford_Motor_Company-distant_shot_of_large_crowd_-_NARA_-_195607.tif/lossy-page1-1280px-Labor-Strike-Ford_Motor_Company-distant_shot_of_large_crowd_-_NARA_-_195607.tif.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Labor-Strike-Ford_Motor_Company-distant_shot_of_large_crowd_-_NARA_-_195607.tif/lossy-page1-1280px-Labor-Strike-Ford_Motor_Company-distant_shot_of_large_crowd_-_NARA_-_195607.tif.jpg",
+        "nazov": "Labor-Strike-Ford Motor Company-distant shot of large crowd - NARA - 195607.tif",
+        "autor": "Unknown author Unknown author or not provided",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Labor-Strike-Ford_Motor_Company-distant_shot_of_large_crowd_-_NARA_-_195607.tif",
+        "povod": "wikimedia",
+        "dopyt": "CrowdStrike headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Labor-Strike-Ford_Motor_Company-crowd_of_men_and_women_standing_on_far_side_of_wire_fencing_-_NARA_-_195606.tif/lossy-page1-1280px-Labor-Strike-Ford_Motor_Company-crowd_of_men_and_women_standing_on_far_side_of_wire_fencing_-_NARA_-_195606.tif.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Labor-Strike-Ford_Motor_Company-crowd_of_men_and_women_standing_on_far_side_of_wire_fencing_-_NARA_-_195606.tif/lossy-page1-1280px-Labor-Strike-Ford_Motor_Company-crowd_of_men_and_women_standing_on_far_side_of_wire_fencing_-_NARA_-_195606.tif.jpg",
+        "nazov": "Labor-Strike-Ford Motor Company-crowd of men and women standing on far side of wire fencing - NARA - 195606.tif",
+        "autor": "Unknown author Unknown author or not provided",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Labor-Strike-Ford_Motor_Company-crowd_of_men_and_women_standing_on_far_side_of_wire_fencing_-_NARA_-_195606.tif",
+        "povod": "wikimedia",
+        "dopyt": "CrowdStrike headquarters"
+      }
+    ],
+    "prompt_ilustracie": "A conceptual digital illustration of enterprise network cables glowing with abstract artificial intelligence data streams and security shields."
+  },
+  "prompt_ilustracie": "A conceptual digital illustration of enterprise network cables glowing with abstract artificial intelligence data streams and security shields.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/edff46e5ce1857e369f4c50d4651e84f",
+  "text_agentov": {
+    "titulok": "Podnikové siete a bezpečnostné výzvy v ére umelej inteligencie",
+    "perex": "Nástup umelej inteligencie a autonómnych agentov prináša obrovskú záťaž na firemné siete a mení bezpečnostné riziká. Firmy preto musia prehodnotiť infraštruktúru aj stratégiu ochrany.",
+    "telo": "Nasadenie umelej inteligencie vo firmách rastie a technológia sa rýchlo stáva najväčším zdrojom záťaže pre podnikové siete. Do toho prichádzajú autonómne systémy, pričom úlohy vykonávané takzvanými agentmi generujú približne o 450 percent viac sieťovej premávky než tie isté úlohy urobené ľudskými pracovníkmi. Firmy preto čelia novým výzvam nielen v oblasti kapacity, ale aj zabezpečenia.\n\n## Zmeny v sieťovej infraštruktúre\n\nKeďže sa spracovanie dát a takzvaná inferencia presúvajú z centralizovaných tréningových cloudov bližšie k reálnemu času a používateľom, rastie potreba lokálnej infraštruktúry priamo vo firmách. Podľa nedávneho prieskumu sa až polovica podnikov domnieva, že ich súčasné siete nedokážu zvládnuť nároky na šírku pásma a latenciu, ktoré umelá inteligencia vyžaduje. \n\nTento posun si vyžaduje zásadné prehodnotenie sieťovej architektúry. Kým trénovanie modelov potrebuje servery prepojené v dátových centrách, inferencia citlivá na latenciu tlačí technológie späť na lokálne pracoviská. Nekonzistentná latencia môže viesť k zlyhaniu modelov, predĺženiu čakacích dôb v radoch, preťaženiu grafických procesorov a vzniku prekážok v tokoch dát. Globálne spoločnosti navyše narážajú na otázky suverenity dát, pretože regulátori po celom svete vyžadujú, aby spracovanie informácií zostávalo v rámci národných hraníc.\n\n## Bezpečnostné riziká autonómnych agentov\n\nPopri sieťovej záťaži sa mení aj bezpečnostný model. Kým v prvej vlne zavádzania umelej inteligencie sa lídri zameriavali najmä na úniky dát, ochranu duševného vlastníctva a spoľahlivosť výstupov, nové nástroje vyžadujú zabezpečenie systémov, ktoré reálne konajú. Ako uviedol Oliver Friedrichs, generálny manažér pre detekciu a reakciu na umelú inteligenciu v spoločnosti CrowdStrike, tieto systémy dokážu pracovať ako koncoví používatelia. „Títo agenti sú teraz počítačovo využiteľní agenti a môžu pristupovať k mnohým rovnakým veciam a vykonávať mnohé z tých istých akcií ako my ako koncoví používatelia v operačných systémoch Windows, Mac a Linux,“ vysvetlil Friedrichs.\n\nV augustovom prieskume spoločnosti McKinsey z roku 2026 uviedlo 40 percent respondentov v organizáciách s ročnými príjmami nad jednu miliardu dolárov, že rozširujú využívanie agentov umelej inteligencie aspoň v jednej podnikovej funkcii, čo predstavuje nárast oproti 27 percentám v roku 2025.\n\n## Detekcia hrozieb a riešenia pre podniky\n\nAutonómni agenti vytvárajú odlišný rizikový model, pretože pristupujú k údajom a využívajú nástroje prostredníctvom identít, ktoré už majú prístup k citlivým systémom. Jediná požiadavka používateľa tak spúšťa reťazec udalostí, pričom bežné bezpečnostné kontroly vidia len jeho fragmenty. Organizácie preto potrebujú nielen vstavané pravidlá a prístupové kontroly, ale aj schopnosť detekovať, vyšetrovať a reagovať na správanie agentov počas behu systému.\n\nRiešenia ako detekcia a reakcia na umelú inteligenciu pomáhajú firmám sledovať aktivitu agentov, vynucovať pravidlá a odhaľovať hrozby na koncových zariadeniach, v cloudových platformách a aplikáciách. Zlepšenie efektívnosti a zníženie zložitosti v sieťových prevádzkach zároveň prinášajú prístupy založené na sieti ako službe a monitorovaní poháňanom umelou inteligenciou."
+  }
+}
