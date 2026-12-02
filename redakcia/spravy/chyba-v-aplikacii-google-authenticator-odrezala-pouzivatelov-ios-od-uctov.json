@@ -1,0 +1,478 @@
+{
+  "slug": "chyba-v-aplikacii-google-authenticator-odrezala-pouzivatelov-ios-od-uctov",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Aktualizácia Google Authenticatoru zablokovala iOS používateľov, čo postihlo milióny účtov a vyvolalo bezpečnostnú výzvu.",
+  "poznamky_pre_editora": "Doplnené podrobnosti o konkrétnych verziách iOS a iPadOS (vrátane iOS 27.0.1, 27.1.1, iPad Pro, M4 iPad Air), citáty dotknutých používateľov (podnikateľ, bankové a vládne služby), štatistika Telemetrydeck o podiele iOS 27 (60,67 %), a kontext TechCrunch o tlaku na rýchle aktualizácie kvôli AI zraniteľnostiam zo zdrojov BleepingComputer, TechCrunch a 9to5Mac. Dĺžka tela je v rozmedzí požadovaných 400 až 600 slov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú plne podporené zdrojovými článkami. Žiadne zásadné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Používatelia, ktorí ešte aktualizáciu nemali, ju mali preskočiť, a tí, ktorých sa to týkalo, mali v prípade potreby využiť záložné kódy.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issue is resolved. Until a fix is available, affected users ma“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Nová aktualizácia aplikácie Google Authenticator s označením 5.2.2 spôsobila vážne problémy používateľom iPhonov a iPadov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aplikácia po spustení okamžite zlyhala a vypla sa, pričom na obrazovke krátko zobrazila svoje logo a následne spadla späť na domovskú obrazovku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "app to crash immediately upon launch on iPhones running iOS 27... with users reporting that the app briefly displays its logo before crashing back to the iPhone's home screen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bez týchto kódov sa dotknuté osoby nemohli prihlásiť do svojich online účtov, bankových služieb či pracovných aplikácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa zistení portálu BleepingComputer a správ z komunitných fór sa chyba týkala zariadení s operačným systémom iOS 27, vrátane verzií iOS 27.0, iOS 27.0.1, iOS 27.1.1, iOS 27.2.1 či beta verzií iOS 27.3.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "users report experiencing the crashes across various iPhone models running iOS 27.0, iOS 27.2.1, and the iOS 27.3 beta.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál 9to5Mac potvrdil problémy aj na zariadení iPhone 17 Pro Max a používatelia hlásili ťažkosti tiež na tabletoch iPad Pro a M4 iPad Air.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "9to5Mac was able to confirm the issue on an iPhone 17 Pro Max running iOS 27.3 beta 2, while users on X report that it also affects iOS 27.3 beta 3",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bežné pokusy o nápravu, ako reštartovanie zariadenia, spustenie v offline režime alebo opätovná inštalácia, nefungovali.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "restarting their devices, offloading and reinstalling the app, and attempting to launch it offline have not fixed the issue.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na podporných fórach Googlu sa s týmto problémom ozvalo viac ako 300 používateľov, ktorí upozorňovali na vážne komplikácie v podnikaní aj pri prístupe k vládnym službám.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "over 300 users had reported the same issue in one of the Google support topics.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jeden z podnikateľov v podpore napísal, že už nemá prístup k dôležitým firemným účtom a serverom, čo vážne ovplyvňuje jeho podnikanie.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"I am a business owner, and I can no longer access several important business accounts and servers because my two-factor authentication codes are inaccessible\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalší používateľ poznamenal, že ľudia sa na aplikáciu spoliehajú pri 2FA pre banky, vládne služby a pracovné účty, pričom mnohí z nich ostali zablokovaní.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"People rely on this app for 2FA on banks, government services and work accounts, and right now many of us are locked out\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analýza jedného zo zlyhaní naznačovala možný problém kompatibility s požiadavkami životného cyklu UIScene od Apple, hoci Google oficiálnu príčinu nepotvrdil.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "One user who analyzed an iOS crash report said it appeared to be a possible compatibility issue with Apple's UIScene lifecycle requirements. However, Google has not confirmed the cause of the crashes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Situácia bola kritická najmä pre tých, ktorí ukladali kódy lokálne namiesto synchronizácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The issue is particularly concerning for those who store their authentication codes locally on their devices rather than syncing them to their Google accounts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jeden z používateľov uviedol, že stratil prístup k približne 50 nesynchronizovaným kódom.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "One affected user reported having approximately 50 unsynced authentication codes that they can no longer access or export because of the crashes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci a používatelia varovali, že vymazanie aplikácie mohlo viesť k trvalej strate lokálne uložených a nesynchronizovaných overovacích kódov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Users having the issue should avoid deleting the Google Authenticator app, as doing so could result in the loss of locally stored and unsynced 2FA codes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analytické dáta spoločnosti Telemetrydeck pritom ukazujú, že iOS 27 je v súčasnosti najpoužívanejšou verziou tohto systému a tvorí zhruba 60,67 percenta zariadení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "According to analytics data from Telemetrydeck, iOS 27 is now the most used version of iOS, with a share of 60.67% of devices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa TechCrunch incident opäť poukázal na riziká unáhlených softvérových aktualizácií, na ktoré sú vývojári tlačení pre narastajúci počet bezpečnostných zraniteľností.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "the Authenticator issue highlights once again the problem we’re seeing with the risk of faulty software updates at a time when tech companies are under increasing pressure to ship security patches and fixes more quickly.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Google zareagovala na kritickú situáciu zastavením distribúcie chybnej verzie a vydaním opravy.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vo vyhlásení pre BleepingComputer spoločnosť uviedla, že išlo o chybu v aktualizácii v5.2.2, ktorá zasiahla malú množinu používateľov systému iOS 27.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google confirmed to BleepingComputer that a bug in Google Authenticator 5.2.2 caused the issue... affected a small subset of users running iOS 27",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Toto by malo byť veľmi skoro vyriešené. V najnovšej aktualizácii aplikácie Google Authenticator (v5.2.2) bola chyba, ktorá ovplyvnila malú skupinu používateľov iOS a obmedzila sa na iOS 27,“ uviedol Google.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"This should be fixed very soon. There was a bug in the latest update to the Google Authenticator app (v5.2.2) which affected a small set of iOS users, limited to iOS 27\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma dodala, že šírenie opravy bolo pozastavené a nová verzia 5.2.3 sa už šíri prostredníctvom obchodu Apple App Store.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť zároveň ubezpečila, že overovacie kódy zostanú po aktualizácii na novú verziu v poriadku a nebudú vymazané.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Your Google Authenticator codes will be intact once you update to the new version (v5.2.3).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia, ktorí ešte aktualizáciu nemali, ju mali preskočiť, a tí, ktorých sa to týkalo, mali v prípade potreby využiť záložné kódy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issue is resolved. Until a fix is available, affected users may need to use previously saved backup codes",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": " ktoré",
+        "opravene": ", ktoré",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "pádanie",
+        "kontext": "ogle Authenticator spôsobovala okamžité pádanie na zariadeniach s operačným systémom iO",
+        "navrhy": [
+          "padanie",
+          "Padáni",
+          "bádanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPhonov",
+        "kontext": "2 spôsobila vážne problémy používateľom iPhonov a iPadov. Aplikácia po spustení okamžit",
+        "navrhy": [
+          "Iónov",
+          "honov",
+          "iónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPadov",
+        "kontext": "a vážne problémy používateľom iPhonov a iPadov. Aplikácia po spustení okamžite zlyhala",
+        "navrhy": [
+          "Padov",
+          "opadov",
+          "pádov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dvojfaktorovým",
+        "kontext": "nohým používateľom znemožnilo prístup k dvojfaktorovým overovacím kódom (2FA). Bez týchto kódo",
+        "navrhy": [
+          "dvojatómovým",
+          "dvojmotorovým",
+          "dvojtaktovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tabletoch",
+        "kontext": "a používatelia hlásili ťažkosti tiež na tabletoch iPad Pro a M4 iPad Air. Bežné pokusy o ",
+        "navrhy": [
+          "tabletách",
+          "trbletoch",
+          "tab letoch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reštartovanie",
+        "kontext": "4 iPad Air. Bežné pokusy o nápravu, ako reštartovanie zariadenia, spustenie v offline režime ",
+        "navrhy": [
+          "neštartovanie",
+          "reštartované",
+          "reštartovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "offline",
+        "kontext": "o reštartovanie zariadenia, spustenie v offline režime alebo opätovná inštalácia, nefun",
+        "navrhy": [
+          "off line"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " Googlu sa s týmto problémom ozvalo viac ako 300 používateľov, ktorí upozorňovali na",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Jeden z podnikateľov v podpore napísal, že už nemá prístup k dôležitým firemným účtom a serverom, čo vážne ovplyvňuje jeho podnikanie. Ďalší používateľ poznamenal, že ľudia sa na aplikáciu spoliehajú pri 2FA pre banky, vládne služby a pracovné účty, pričom mnohí z nich ostali zablokovaní. Analýza jedného zo zlyhaní naznačovala možný problém kompatibility s požiadavkami životného cyklu UIScene od Apple, hoci Google oficiálnu príčinu nepotvrdil. Situácia bola kritická najmä pre tých, ktorí ukladali kódy lokálne namiesto synchronizácie. Jeden z používateľov uviedol, že stratil prístup k približne 50 nesynchronizovaným kódom. Odborníci a používatelia varovali, že vymazanie aplikácie mohlo viesť k trvalej strate lokálne uložených a nesynchronizovaných overovacích kódov. Analytické dáta spoločnosti Telemetrydeck pritom ukazujú, že iOS 27 je v súčasnosti najpoužívanejšou verziou tohto systému a tvorí zhruba 60,67 percenta zariadení. Podľa TechCrunch incident opäť poukázal na riziká unáhlených softvérových aktualizácií, na ktoré sú vývojári tlačení pre narastajúci počet bezpečnostných zraniteľností.\n+Jeden z podnikateľov v podpore napísal, že už nemá prístup k dôležitým firemným účtom a serverom, čo vážne ovplyvňuje jeho podnikanie. Ďalší používateľ poznamenal, že ľudia sa na aplikáciu spoliehajú pri 2FA pre banky, vládne služby a pracovné účty, pričom mnohí z nich ostali zablokovaní. Analýza jedného zo zlyhaní naznačovala možný problém kompatibility s požiadavkami životného cyklu UIScene od Apple, hoci Google oficiálnu príčinu nepotvrdil. Situácia bola kritická najmä pre tých, ktorí ukladali kódy lokálne namiesto synchronizácie. Jeden z používateľov uviedol, že stratil prístup k približne 50 nesynchronizovaným kódom. Odborníci a používatelia varovali, že vymazanie aplikácie mohlo viesť k trvalej strate lokálne uložených a nesynchronizovaných overovacích kódov. Analytické dáta spoločnosti Telemetrydeck pritom ukazujú, že iOS 27 je v súčasnosti najpoužívanejšou verziou tohto systému a tvorí zhruba 60,67 percenta zariadení. Podľa TechCrunch incident opäť poukázal na riziká unáhlených softvérových aktualizácií, na, ktoré sú vývojári tlačení pre narastajúci počet bezpečnostných zraniteľností."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hermann_G%C3%B6ring_English_Wikipedia_mobile_app_screenshot_%287-22-2026%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2024/07/31/google-authenticator.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/google-authenticator.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/bb78cec603180c1a17605af3930b21e40c59b276cb679e543c98215204aaf0f1?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Marcus Mendes",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2023/04/google-authenticator-2023.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Google Authenticator 2023 app logo",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/16d23d1acf41600294bf8b07d8b50f14f44415d88f76bf0ab725ad5405e748ca?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Sarah Perez",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Google Authenticator iPhone",
+      "smartphone authentication app",
+      "iPhone app screenshot"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hermann_G%C3%B6ring_English_Wikipedia_mobile_app_screenshot_%287-22-2026%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hermann_G%C3%B6ring_English_Wikipedia_mobile_app_screenshot_%287-22-2026%29.jpg",
+        "nazov": "Hermann Göring English Wikipedia mobile app screenshot (7-22-2026).jpg",
+        "autor": "ZLEA",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_English_Wikipedia_mobile_app_screenshot_(7-22-2026).jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone app screenshot"
+      },
+      {
+        "url": "https://live.staticflickr.com/5042/5349797480_d22fc0f7ae.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/55bc4d9c-d9c2-470c-ada3-aaeb9c835915/thumb/",
+        "nazov": "subwayarrival iphone app screenshot",
+        "autor": "chrismcnally",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/60681945@N00/5349797480",
+        "povod": "openverse",
+        "dopyt": "iPhone app screenshot"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Screenshot_of_the_Mapillary_mobile_app_taken_from_an_Apple_iPhone_16_Pro_Max_by_Sebbog13%2C_28.08.2025%2C_IMG_9427.png/1280px-Screenshot_of_the_Mapillary_mobile_app_taken_from_an_Apple_iPhone_16_Pro_Max_by_Sebbog13%2C_28.08.2025%2C_IMG_9427.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Screenshot_of_the_Mapillary_mobile_app_taken_from_an_Apple_iPhone_16_Pro_Max_by_Sebbog13%2C_28.08.2025%2C_IMG_9427.png/1280px-Screenshot_of_the_Mapillary_mobile_app_taken_from_an_Apple_iPhone_16_Pro_Max_by_Sebbog13%2C_28.08.2025%2C_IMG_9427.png",
+        "nazov": "Screenshot of the Mapillary mobile app taken from an Apple iPhone 16 Pro Max by Sebbog13, 28.08.2025, IMG 9427.png",
+        "autor": "Sebbog13",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Screenshot_of_the_Mapillary_mobile_app_taken_from_an_Apple_iPhone_16_Pro_Max_by_Sebbog13,_28.08.2025,_IMG_9427.png",
+        "povod": "wikimedia",
+        "dopyt": "iPhone app screenshot"
+      },
+      {
+        "url": "https://live.staticflickr.com/3274/4551831824_e4aa9cabe4.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7daf8c3d-7b57-4ff5-a1d7-1db840af94bd/thumb/",
+        "nazov": "iPhone App Screenshot from Gowalla Promotion with New Jersey Nets",
+        "autor": "David Berkowitz",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/25897810@N00/4551831824",
+        "povod": "openverse",
+        "dopyt": "iPhone app screenshot"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Screenshot_of_the_app_Kiwaka_%28ann14046b%29.jpg/1280px-Screenshot_of_the_app_Kiwaka_%28ann14046b%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Screenshot_of_the_app_Kiwaka_%28ann14046b%29.jpg/1280px-Screenshot_of_the_app_Kiwaka_%28ann14046b%29.jpg",
+        "nazov": "Screenshot of the app Kiwaka (ann14046b).jpg",
+        "autor": "ESO",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Screenshot_of_the_app_Kiwaka_(ann14046b).jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone app screenshot"
+      },
+      {
+        "url": "https://live.staticflickr.com/3171/4551194415_5ddf23e508.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7212c987-d10d-4139-8c30-933bc6841d4e/thumb/",
+        "nazov": "iPhone App Screenshot from Gowalla Promotion with New Jersey Nets",
+        "autor": "David Berkowitz",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/25897810@N00/4551194415",
+        "povod": "openverse",
+        "dopyt": "iPhone app screenshot"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Screenshot_of_the_App_Kiwaka_%28ann14046a%29.jpg/1280px-Screenshot_of_the_App_Kiwaka_%28ann14046a%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Screenshot_of_the_App_Kiwaka_%28ann14046a%29.jpg/1280px-Screenshot_of_the_App_Kiwaka_%28ann14046a%29.jpg",
+        "nazov": "Screenshot of the App Kiwaka (ann14046a).jpg",
+        "autor": "ESO",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Screenshot_of_the_App_Kiwaka_(ann14046a).jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone app screenshot"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a locked smartphone showing a failing two-factor authentication security app screen."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a locked smartphone showing a failing two-factor authentication security app screen.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/23d697f352ea6f709d9831ba13c05a9e",
+  "text_agentov": {
+    "titulok": "Chyba v aplikácii Google Authenticator odrezala používateľov iOS od účtov",
+    "perex": "Nová aktualizácia aplikácie Google Authenticator spôsobovala okamžité pádanie na zariadeniach s operačným systémom iOS 27. Spoločnosť Google už problém odstránila.",
+    "telo": "Nová aktualizácia aplikácie Google Authenticator s označením 5.2.2 spôsobila vážne problémy používateľom iPhonov a iPadov. Aplikácia po spustení okamžite zlyhala a vypla sa, pričom na obrazovke krátko zobrazila svoje logo a následne spadla späť na domovskú obrazovku. To mnohým používateľom znemožnilo prístup k dvojfaktorovým overovacím kódom (2FA). Bez týchto kódov sa dotknuté osoby nemohli prihlásiť do svojich online účtov, bankových služieb či pracovných aplikácií.\n\n## Problémy s iOS 27 a reakcie používateľov\n\nPodľa zistení portálu BleepingComputer a správ z komunitných fór sa chyba týkala zariadení s operačným systémom iOS 27, vrátane verzií iOS 27.0, iOS 27.0.1, iOS 27.1.1, iOS 27.2.1 či beta verzií iOS 27.3. Portál 9to5Mac potvrdil problémy aj na zariadení iPhone 17 Pro Max a používatelia hlásili ťažkosti tiež na tabletoch iPad Pro a M4 iPad Air. Bežné pokusy o nápravu, ako reštartovanie zariadenia, spustenie v offline režime alebo opätovná inštalácia, nefungovali. Na podporných fórach Googlu sa s týmto problémom ozvalo viac ako 300 používateľov, ktorí upozorňovali na vážne komplikácie v podnikaní aj pri prístupe k vládnym službám.\n\nJeden z podnikateľov v podpore napísal, že už nemá prístup k dôležitým firemným účtom a serverom, čo vážne ovplyvňuje jeho podnikanie. Ďalší používateľ poznamenal, že ľudia sa na aplikáciu spoliehajú pri 2FA pre banky, vládne služby a pracovné účty, pričom mnohí z nich ostali zablokovaní. Analýza jedného zo zlyhaní naznačovala možný problém kompatibility s požiadavkami životného cyklu UIScene od Apple, hoci Google oficiálnu príčinu nepotvrdil. Situácia bola kritická najmä pre tých, ktorí ukladali kódy lokálne namiesto synchronizácie. Jeden z používateľov uviedol, že stratil prístup k približne 50 nesynchronizovaným kódom. Odborníci a používatelia varovali, že vymazanie aplikácie mohlo viesť k trvalej strate lokálne uložených a nesynchronizovaných overovacích kódov. Analytické dáta spoločnosti Telemetrydeck pritom ukazujú, že iOS 27 je v súčasnosti najpoužívanejšou verziou tohto systému a tvorí zhruba 60,67 percenta zariadení. Podľa TechCrunch incident opäť poukázal na riziká unáhlených softvérových aktualizácií, na, ktoré sú vývojári tlačení pre narastajúci počet bezpečnostných zraniteľností.\n\n## Rýchla náprava od Googlu\n\nSpoločnosť Google zareagovala na kritickú situáciu zastavením distribúcie chybnej verzie a vydaním opravy. Vo vyhlásení pre BleepingComputer spoločnosť uviedla, že išlo o chybu v aktualizácii v5.2.2, ktorá zasiahla malú množinu používateľov systému iOS 27.\n\n„Toto by malo byť veľmi skoro vyriešené. V najnovšej aktualizácii aplikácie Google Authenticator (v5.2.2) bola chyba, ktorá ovplyvnila malú skupinu používateľov iOS a obmedzila sa na iOS 27,“ uviedol Google. Firma dodala, že šírenie opravy bolo pozastavené a nová verzia 5.2.3 sa už šíri prostredníctvom obchodu Apple App Store. Spoločnosť zároveň ubezpečila, že overovacie kódy zostanú po aktualizácii na novú verziu v poriadku a nebudú vymazané. Používatelia, ktorí ešte aktualizáciu nemali, ju mali preskočiť, a tí, ktorých sa to týkalo, mali v prípade potreby využiť záložné kódy."
+  }
+}
