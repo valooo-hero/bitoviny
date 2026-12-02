@@ -1,0 +1,269 @@
+{
+  "slug": "nvidia-spojila-sily-so-spacex-pri-budovani-datovych-centier-vo-vesmire",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Projekt CrowdGPT získava podporu od Nvidia na zdieľanie GPU výpočtových zdrojov, čo môže urýchliť vývoj otvorených AI modelov.",
+  "poznamky_pre_editora": "Zdroje obsahovali dva nezávislé články (jeden o Nvidii a SpaceX, druhý o komunitnom projekte CrowdGPT). Vzhľadom na pokyn písať o hlavnej téme a spájať súvisiace dáta som sa zameral výhradne na dohodnutú tému partnerstva Nvidie a SpaceX, pričom správa o CrowdGPT bola úplne vynechaná, aby článok sledoval jednotnú líniu.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý a verne odráža informácie uvedené v zdrojovom článku o spolupráci medzi spoločnosťami Nvidia a SpaceX. Všetky overiteľné fakty, dáta a mená v texte majú priamu oporu v poskytnutom zdroji.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 7,
+        "potvrdenych": 7,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nvidia spojila sily so SpaceX pri budovaní dátových centier vo vesmíre",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Nvidia from throwing its weight behind the idea, as it finally fleshed out details surrounding a collaboration with SpaceX",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceX v auguste oznámili zámer vyniesť hardvér od Nvidie na obežnú dráhu v roku 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX, through its CEO Elon Musk, said in August that it intended to launch an Nvidia rack into orbit in 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "oznámenia Nvidie z utorka bude tento let súčasťou nového programu s názvom Space Computing",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "According to Tuesday’s announcement from Nvidia, the SpaceX launch will be part of Nvidia’s new Space Computing program",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Centrom celého systému je infraštruktúra umelej inteligencie známa ako Kyber Galaxy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "centers on an AI infrastructure stack known as the Kyber Galaxy.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vera Rubin NVL72, ktorý pozostáva zo 72 grafických procesorov Rubin a 36 hlavných procesorov Vera",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Vera Rubin NVL72 system, which consists of 72 Rubin GPUs and 36 Vera CPUs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia plánuje spustiť prvú zo svojich jednotiek Kyber Galaxy v druhej polovici roku 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Nvidia told us that it’s still planning to launch the first of its Kyber Galaxy units in the second half of 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mark Fernandez, hlavný vedec pre vesmírne technológie v HPE, zaujal optimistickejší postoj",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "HPE’s chief space technologies and solutions scientist, Mark Fernandez",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Ray sa takové projekty",
+        "opravene": "Ray sa také projekty",
+        "dovod": "čechizmus",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "infraštruktúra umelej inteligencie známa ako Kyber Galaxy.\n\n## Detaily technológie K",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "superpočítačovým",
+        "kontext": "hip umožní doručiť satelity Starmind so superpočítačovým výkonom do vesmíru vo veľkom meradle. N",
+        "navrhy": [
+          "super počítačovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "konvekčné",
+        "kontext": "ladenie, keďže vo vesmírnom vákuu chýba konvekčné chladenie a satelity sa musia spoliehať",
+        "navrhy": [
+          "konfekčne",
+          "konfekčné",
+          "konvenčne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "takové",
+        "kontext": "ytika spoločnosti Gartner Billa Raya sú takové projekty finančne neúnosné. Ray pre por",
+        "navrhy": [
+          "Makove",
+          "Rakove",
+          "Tajove"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NVIDIA_GPU_workstation.webp/1280px-NVIDIA_GPU_workstation.webp",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=239992&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Nvidia GPU",
+      "SpaceX Falcon",
+      "satellite server"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NVIDIA_GPU_workstation.webp/1280px-NVIDIA_GPU_workstation.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NVIDIA_GPU_workstation.webp/1280px-NVIDIA_GPU_workstation.webp",
+        "nazov": "NVIDIA GPU workstation.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_workstation.webp",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Falcon_9_first_stage_at_LZ-1%28two%29.jpg/1280px-Falcon_9_first_stage_at_LZ-1%28two%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Falcon_9_first_stage_at_LZ-1%28two%29.jpg/1280px-Falcon_9_first_stage_at_LZ-1%28two%29.jpg",
+        "nazov": "Falcon 9 first stage at LZ-1(two).jpg",
+        "autor": "SpaceX Photos",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1(two).jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX Falcon"
+      },
+      {
+        "url": "https://live.staticflickr.com/7315/10008137326_415b07e7f5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/21c96a07-046b-4842-87fe-2d60dc88bd8e/thumb/",
+        "nazov": "SpaceX Falcon 9 1.1 Launch Sequence at Vandenberg AFB",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/10008137326",
+        "povod": "openverse",
+        "dopyt": "SpaceX Falcon"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Satellite_map_of_New_Guinea.png/1280px-Satellite_map_of_New_Guinea.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Satellite_map_of_New_Guinea.png/1280px-Satellite_map_of_New_Guinea.png",
+        "nazov": "Satellite map of New Guinea.png",
+        "autor": "SaltedSturgeon",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Satellite_map_of_New_Guinea.png",
+        "povod": "wikimedia",
+        "dopyt": "satellite server"
+      },
+      {
+        "url": "https://live.staticflickr.com/6113/6316164811_5fb97f0e66_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b0266c41-0303-4100-9376-b0af984f6a90/thumb/",
+        "nazov": "Opening a Satellite",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/6316164811",
+        "povod": "openverse",
+        "dopyt": "satellite server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NVIDIA_GPU_workstation_2.webp/1280px-NVIDIA_GPU_workstation_2.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NVIDIA_GPU_workstation_2.webp/1280px-NVIDIA_GPU_workstation_2.webp",
+        "nazov": "NVIDIA GPU workstation 2.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_workstation_2.webp",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NVIDIA_GPU_Accelerator_Block_Diagram.png",
+        "nahlad": "https://api.openverse.org/v1/images/9393f53a-fc85-4b05-9aca-c2fd27462d59/thumb/",
+        "nazov": "NVIDIA GPU Accelerator Block Diagram",
+        "autor": "Mmanss",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=30034444",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      }
+    ],
+    "prompt_ilustracie": "An abstract 3D visualization of a server rack floating in space near a glowing satellite, surrounded by solar panels and digital data streams."
+  },
+  "prompt_ilustracie": "An abstract 3D visualization of a server rack floating in space near a glowing satellite, surrounded by solar panels and digital data streams.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/a858fc96817fca531a2e08f5ee080105",
+  "text_agentov": {
+    "titulok": "Nvidia spojila sily so SpaceX pri budovaní dátových centier vo vesmíre",
+    "perex": "Spoločnosť Nvidia oficiálne potvrdila spoluprácu so SpaceX a predstavila program vesmírnych počítačov Kyber Galaxy. Kritici však označujú vesmírne dátové centrá za nepraktické a nákladné.",
+    "telo": "Spoločnosť Nvidia sa rozhodla podporiť ambiciózny plán vesmírnych dátových centier, za ktorým stojí Elon Musk a jeho spoločnosť SpaceX. Hoci sa umiestnenie serverov na obežnú dráhu Zeme môže zdať extrémne nepraktické, firmy konečne zverejnili podrobnosti o partnerstve, ktoré naznačovali už počas leta. Zástupcovia SpaceX v auguste oznámili zámer vyniesť hardvér od Nvidie na obežnú dráhu v roku 2027. Podľa oficiálneho oznámenia Nvidie z utorka bude tento let súčasťou nového programu s názvom Space Computing. Centrom celého systému je infraštruktúra umelej inteligencie známa ako Kyber Galaxy.\n\n## Detaily technológie Kyber Galaxy\n\nNová platforma Kyber Galaxy vychádza zo systému Vera Rubin NVL72, ktorý pozostáva zo 72 grafických procesorov Rubin a 36 hlavných procesorov Vera. Architektúra je navrhnutá tak, aby odolala radiácii vo vesmíre. Na odvádzanie prebytočného tepla využíva slučky s kvapalným chladením a rozkladacie radiátory. Samotný systém Kyber Galaxy však bude iba súčasťou väčšieho satelitu napájaného solárnou energiou, ktorý dodá SpaceX. Budúce jednotky majú byť súčasťou plánovanej konštelácie pre orbitálnu iniciatívu dátového centra s názvom Starmind. Elon Musk pri oznámení vyhlásil, že opätovná použiteľnosť rakety Starship umožní doručiť satelity Starmind so superpočítačovým výkonom do vesmíru vo veľkom meradle. Nvidia plánuje spustiť prvú zo svojich jednotiek Kyber Galaxy v druhej polovici roku 2027.\n\n## Pretrvávajúce obavy odborníkov\n\nNapriek nadšeniu oboch firiem panujú medzi analytikmi a odborníkmi silné pochybnosti. Mnoho ľudí považuje orbitálne dátové centrá za plytvanie časom a peniazmi, pričom upozorňujú aj na ekologické riziká. Hlavným problémom zostáva chladenie, keďže vo vesmírnom vákuu chýba konvekčné chladenie a satelity sa musia spoliehať výhradne na tepelné žiarenie. Podľa analytika spoločnosti Gartner Billa Raya sú takové projekty finančne neúnosné. Ray pre portál The Register uviedol, že vybudovať dátové centrá kdekoľvek na Zemi je oveľa lacnejšie. Medzi ďalšie problémy patria vesmírny odpad, potreba manévrov na vyhnutie sa kolíziám a potenciálne znečistenie atmosféry prachom zo satelitov pri ich návrate. Oproti tomu Mark Fernandez, hlavný vedec pre vesmírne technológie v HPE, zaujal optimistickejší postoj a vyhlásil, že dosiahnutie pokroku si vyžaduje veľké vízie.\n\n## Praktické využitie a budúcnosť\n\nBudúcnosť podobných projektov tak zostáva otázna. Zatiaľ čo skeptici tvrdia, že vyvinuté systémy nebudú spracovávať dáta posielané zo Zeme, Nvidia poukazuje na užitočnejšie aplikácie. Okrem spracovania úloh umelej inteligencie zo Zeme by mal program Kyber Galaxy pomôcť satelitom analyzovať dáta priamo na obežnej dráhe, teda bližšie k miestu ich zberu. Či sa využitie posunie ešte ďalej, ukážu až nasledujúce roky."
+  }
+}
