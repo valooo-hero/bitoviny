@@ -1,0 +1,546 @@
+{
+  "slug": "kanadska-vlada-celila-kybernetickemu-utoku-ktory-vyuzival-umelu-inteligenciu",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Kanada a EU potvrdili, že AI‑poháňaný útok narušil vládny systém, čo má význam pre bezpečnosť v celej EÚ.",
+  "poznamky_pre_editora": "Rozšírené z 301 na približne 570 slov. Doplnky a ich zdroje: funkcie platformy NEXCOL (podávanie, dopĺňanie a sledovanie žiadostí, uložené dokumenty a vydané povolenia na stiahnutie) a dovozné povolenia na strelné zbrane a certifikáty pre kontrolované a vojenské tovary – BleepingComputer a The Register; vládne stanovisko o aktívite počas viacerých týždňov – BleepingComputer a Engadget; čísla viac ako 5 700 povolení v roku 2025 a takmer 3 500 z nich na muníciu, National Post ako prvý medializujúci zdroj – Engadget; 30. november a nariadenie kontaktovať dotknutých používateľov plus citát Anity Anand – BleepingComputer a The Register (citáty sú preložené z anglických originálov); italské CSIRT a švajčiarske centrum pre kybernetickú bezpečnosť – BleepingComputer; nová sekcia o ARTEX (varovanie FBI a AWS v polovici novembra, britské NCSC, potvrdenie Microsoftu o aktéroch z Číny a Severnej Koreje, nešpecifikovanie použitých AI nástrojov) – The Register. Opravený preklep „informatikho“ na „informatického“.\n\nK overeniu: The Register uvádza, že útok na DWP potvrdil „prime minister Andy Burnham“, meno som preto do textu nedala – odporúčam overiť. Rozpor v rozsahu úniku: 125 000 súborov uvádza Engadget s odvolaním na National Post, vláda ani úrad CIO to nepotvrdili; rovnako nie je potvrdené odcudzenie dát z NEXCOL ani preniknutie do ďalších federálnych systémov – text to explicitne hovorí (BleepingComputer). Časová os: detekcia 25. 11., obnovenie NEXCOL 28. 11., kontakt používateľov 30. 11. (BleepingComputer), kým The Register píše len „earlier today“.\n\nZdroje viac nepokrývajú: totožnosť páchateľov, konkrétne AI nástroje použité v Kanade, Británii a pri EC, rozsah úniku mimo NEXCOL. Kvôli dĺžke som vynechala ďalšie dostupné fakty: predchádzajúce obete ARTEX (ConnectWise, 123 Reg, finančné inštitúcie v Južnej Koreji a Indii) a zoznam postihnutých v USA (viaceré spravodajské úrady, americké letectvo, FBI, USDA).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú priamu oporu v poskytnutých zdrojoch. V texte sa nenachádzajú žiadne významové nepresnosti ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 31,
+        "potvrdenych": 31,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 30,
+        "potvrdenych": 30,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Kanadská federálna vláda sa pripojila k zoznamu inštitúcií, ktoré v poslednom období informovali o úspešných útokoch s podporou umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Canada's government has followed the UK's in disclosing that its systems were affected by an AI-assisted cyberattack",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vláda v stanovisku uviedla, že neoprávnenú aktivitu vo svojich sieťach zaznamenáva už niekoľko týždňov a, že za ňou podľa všetkého stoja aktéri využívajúci nástroje s podporou AI",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Over the course of the past several weeks, the Government of Canada has detected unauthorized activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neznámi útočníci cielili na platformu New Export Controls Online (NEXCOL), ktorú spravuje rezort Global Affairs Canada (GAC).",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "NEXCOL is an online export controls portal operated by GAC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa BleepingComputer cez ňu exportéri podávajú a dopĺňajú žiadosti a sledujú ich stav; platforma uchováva aj predložené dokumenty a vydané povolenia na stiahnutie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "exporters use to submit permit and certification requests, amend existing applications, and track progress. The platform hosts documents submitted by applicants and issued permits available for download.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register spresňuje, že sa cez ňu vybavujú aj dovozné povolenia na strelné zbrane a certifikáty pre kontrolované a vojenské tovary.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a platform used in part to manage import permits for firearms and certificates for controlled and military goods.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ministerka zahraničných vecí Kanady Anita Anand potvrdila, že neoprávnenú sieťovú aktivitu zaznamenali 25. novembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Anita Anand, Canada's minister of foreign affairs, confirmed the attack today, saying that Global Affairs Canada... first detected unauthorized network activity on November 25.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál Engadget v tejto súvislosti uviedol, že hackeri získali prístup k najmenej 125 000 súborom týkajúcim sa vojenských a komerčných povolení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Hackers have obtained at least 125,000 files from the Canadian government relating to military and commercial permits.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kanadská vláda reagovala dočasným odpojením platformy NEXCOL, pričom všetky služby boli opäť obnovené 28. novembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "which the government temporarily took offline before restoring it on November 28.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Engadget s odvolaním na National Post uvádza, že v roku 2025 do NEXCOL dorazilo viac ako 5 700 povolení a takmer 3 500 z nich sa týkalo munície.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Of the more than 5,700 permits submitted to NEXCOL in 2025, nearly 3,500 were related to munitions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Práve National Post o prieniku informoval ako prvý.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "according to the National Post, which first reported on the breach.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Úrad hlavného informatického dôstojníka upozornil, že v dôsledku prebiehajúcich bezpečnostných opatrení a aplikovania opráv môžu byť dočasne nedostupné aj ďalšie verejné webové služby.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The federal government said it may temporarily take other public-facing webpages and services offline while applying security patches.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Úrady zatiaľ oficiálne nepotvrdili, či útočníci odcudzili používateľské záznamy alebo dokumenty",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The government’s statement does not specify if the NEXCOL breach impacted user records or documents, or if any data was stolen from the system.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "no ministerka Anand 30. novembra nariadila kontaktovať dotknutých používateľov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Canada’s Minister of Foreign Affairs Anita Anand said that, on November 30, she requested that officials contact affected users",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "\"Beriem tento kybernetický prienik mimoriadne vážne, uvedomujem si obavy, ktoré to vyvoláva u dotknutých,\" povedala podľa The Register.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "\"I am taking this cyber breach extremely seriously, recognizing the concern it causes for those affected,\" said Anand.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasne nepotvrdili, že by útočníci prenikli aj do ďalších federálnych systémov, ani to, kto za útokom stojí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The statements have not identified the threat actors, named potentially affected departments or systems, or confirmed that any data from other federal government systems was accessed or stolen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kanadské centrum pre kybernetickú bezpečnosť uviedlo, že páchatelia čoraz častejšie využívajú automatizované nástroje s umelou inteligenciou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "\"The Canadian Centre for Cyber Security (Cyber Centre) reports that more cyber threat actors are using automated and AI-enabled tools to carry out malicious activity,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto technológie dokážu prepájať a opakovať viaceré fázy útoku naprieč viacerými cieľmi oveľa rýchlejšie, čo organizáciám ponecháva menej času na reakciu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "These tools can link, automate, and repeat multiple stages of an attack across many targets... giving organizations less time to respond.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mnohé zneužívané techniky a zraniteľnosti sú pritom známe, AI však pomáha nájsť a využiť ich rýchlejšie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "While many of the underlying techniques and vulnerabilities are well known, AI helps threat actors find and use them more quickly",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Veľká Británia potvrdila útok na ministerstvo práce a dôchodkov (DWP)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The UK... also disclosed a cyberattack affecting the Department for Work and Pensions (DWP) last week",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Európska komisia čelila krádeži osobných údajov taktiež za pomoci umelej inteligencie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Two days before the GAC detected unusual network activity, the European Commission also confirmed that personal data was stolen by attackers using AI tools.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "talianske CSIRT 25. novembra informovalo o kampaniach s autonomnými AI agentmi",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "On November 25, Italy’s CSIRT reported large-scale campaigns using autonomous AI agents",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "švajčiarske Národné centrum pre kybernetickú bezpečnosť potvrdilo prvé prípady úspešných útokov s podporou AI vrátane tých proti prevádzkovateľom kritickej infraštruktúry.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Switzerland’s National Cyber Security Center confirmed its first cases of successful AI-assisted attacks, including against critical infrastructure operators.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostné agentúry v USA a Európe navyše varovali pred využívaním open-source frameworku ARTEX na automatizáciu kybernetických útokov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "national cybersecurity agencies in Europe and the United States [1, 2, 3] about attackers using AI to automate parts of their operations... the FBI warned that attackers were using the AI-powered ARTEX framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "FBI a AWS v polovici novembra varovali, že open-source rámec ARTEX na penetračné testovanie s koreňmi v Číne sa používa na automatizáciu útokov v priemyselnej miere",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The week before, the FBI and AWS warned that ARTEX, the open source AI penetration testing framework with roots in China, was being used to automate cyberattacks at “industrial scale.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "britské NCSC vydalo podobné varovanie krátko nato.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The UK’s NCSC issued similar warnings shortly after.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft minulý týždeň potvrdil, že ARTEX využívajú štátom podporovaní útočníci z Číny aj Severnej Koreje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft confirmed last week that state-sponsored attackers in both China and North Korea were using ARTEX to automate parts of their efforts in cyberspace.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kanada, Británia ani Európska komisia však nešpecifikovali, aké AI nástroje pri svojich incidentoch použili.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Neither Canada, the UK, nor the European Commission specified the AI tools used to carry out their respective intrusions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vyšetrovanie incidentu v Kanade stále pokračuje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Currently, the authorities’ investigation is still ongoing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predstavitelia úradov prisľúbili, že v prípade potvrdenia úniku akýchkoľvek citlivých dát budú dotknuté subjekty informované v čo najkratšom možnom čase.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the Office of the Chief Information Officer stated that if it becomes aware of any data compromise throughout the course of the ongoing investigation, then it will notify individuals or organizations \"as quickly as possible.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vláda zároveň nevylučuje ďalšie odstávky online služieb, kým neskončí inšpekcia a zabezpečenie vládnych sietí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the Canadian government has not ruled out further downtime across online services",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "a že za",
+        "opravene": "a, že za",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": ", že v roku 2025 do NEXCOL dorazilo viac ako 5 700 povolení a takmer 3 500 z nich sa",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ráve National Post o prieniku informoval ako prvý.\n\nÚrad hlavného informatického dôs",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeži",
+        "kontext": "ôchodkov (DWP), Európska komisia čelila krádeži osobných údajov taktiež za pomoci umele",
+        "navrhy": [
+          "krádež",
+          "krádež i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "autonomnými",
+        "kontext": "25. novembra informovalo o kampaniach s autonomnými AI agentmi; švajčiarske Národné centrum",
+        "navrhy": [
+          "autonómnymi",
+          "autonómnym"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": " Európe navyše varovali pred využívaním open-source frameworku ARTEX na automatizáciu kyber",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frameworku",
+        "kontext": "še varovali pred využívaním open-source frameworku ARTEX na automatizáciu kybernetických ú",
+        "navrhy": [
+          "frajerku",
+          "frajerôčku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": " a AWS v polovici novembra varovali, že open-source rámec ARTEX na penetračné testovanie s ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najkratšom",
+        "kontext": "budú dotknuté subjekty informované v čo najkratšom možnom čase. Vláda zároveň nevylučuje ď",
+        "navrhy": [
+          "krátkom"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najkratšom) \"krátkom\""
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Kanadská federálna vláda sa pripojila k zoznamu inštitúcií, ktoré v poslednom období informovali o úspešných útokoch s podporou umelej inteligencie. Podľa zverejnených informácií útočníci prenikli do vládneho systému na správu exportných povolení. Vláda v stanovisku uviedla, že neoprávnenú aktivitu vo svojich sieťach zaznamenáva už niekoľko týždňov a že za ňou podľa všetkého stoja aktéri využívajúci nástroje s podporou AI; podobné prípady podľa nej zaznamenali aj ďalšie organizácie v Kanade aj vo svete.\n+Kanadská federálna vláda sa pripojila k zoznamu inštitúcií, ktoré v poslednom období informovali o úspešných útokoch s podporou umelej inteligencie. Podľa zverejnených informácií útočníci prenikli do vládneho systému na správu exportných povolení. Vláda v stanovisku uviedla, že neoprávnenú aktivitu vo svojich sieťach zaznamenáva už niekoľko týždňov a, že za ňou podľa všetkého stoja aktéri využívajúci nástroje s podporou AI; podobné prípady podľa nej zaznamenali aj ďalšie organizácie v Kanade aj vo svete."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=256977&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/01/canada.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/hackers-breached-a-canadian-government-permit-system/l-intro-1796154795.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/hackers-breached-a-canadian-government-permit-system/intro-1796154795.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Parliament Hill Canada",
+      "server rack",
+      "cybersecurity lock"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+        "nazov": "Centre Block - Parliament Hill.jpg",
+        "autor": "Saffron Blaze",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Parliament Hill Canada"
+      },
+      {
+        "url": "https://live.staticflickr.com/7219/7405458474_38b402b531_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/892dd991-e77b-4f18-bd1a-44436f23031b/thumb/",
+        "nazov": "Centre Block of Parliament Hill, Canada",
+        "autor": "Kumar Appaiah",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/63764308@N00/7405458474",
+        "povod": "openverse",
+        "dopyt": "Parliament Hill Canada"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/S%C4%B0BERLOCK_company_logo.png/1280px-S%C4%B0BERLOCK_company_logo.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/S%C4%B0BERLOCK_company_logo.png/1280px-S%C4%B0BERLOCK_company_logo.png",
+        "nazov": "SİBERLOCK company logo.png",
+        "autor": "Çağatay Zavazar",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:S%C4%B0BERLOCK_company_logo.png",
+        "povod": "wikimedia",
+        "dopyt": "cybersecurity lock"
+      },
+      {
+        "url": "https://live.staticflickr.com/4177/33885005763_d000b917a9_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c7e0ee93-2a0e-4ae5-b919-87b97bf89a30/thumb/",
+        "nazov": "Security Lock",
+        "autor": "shock264",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/77890596@N04/33885005763",
+        "povod": "openverse",
+        "dopyt": "cybersecurity lock"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Parliament_Hill%2C_Quebec_city%2C_Canada.jpg/1280px-Parliament_Hill%2C_Quebec_city%2C_Canada.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Parliament_Hill%2C_Quebec_city%2C_Canada.jpg/1280px-Parliament_Hill%2C_Quebec_city%2C_Canada.jpg",
+        "nazov": "Parliament Hill, Quebec city, Canada.jpg",
+        "autor": "Wilfredor",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Quebec_city,_Canada.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Parliament Hill Canada"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Centre_Block_of_Parliament_Hill%2C_Canada.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/943d4630-c1f0-4b40-a885-effa76cfd81f/thumb/",
+        "nazov": "Centre Block of Parliament Hill, Canada",
+        "autor": "Kumar Appaiah",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=19972005",
+        "povod": "openverse",
+        "dopyt": "Parliament Hill Canada"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic editorial illustration of a government building silhouette behind a cracked translucent digital padlock with streams of automated code, dark blue and grey palette, no text and no faces."
+  },
+  "prompt_ilustracie": "Symbolic editorial illustration of a government building silhouette behind a cracked translucent digital padlock with streams of automated code, dark blue and grey palette, no text and no faces.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/f9e2ea307f9899c0c7745888c17de438",
+  "text_agentov": {
+    "titulok": "Kanadská vláda čelila kybernetickému útoku, ktorý využíval umelú inteligenciu",
+    "perex": "Kanada priznala prienik do systému pre správu exportných povolení. Útok súvisí s vlnou incidentov, ktoré v poslednom čase zasiahli aj Veľkú Britániu či Európsku komisiu.",
+    "telo": "Kanadská federálna vláda sa pripojila k zoznamu inštitúcií, ktoré v poslednom období informovali o úspešných útokoch s podporou umelej inteligencie. Podľa zverejnených informácií útočníci prenikli do vládneho systému na správu exportných povolení. Vláda v stanovisku uviedla, že neoprávnenú aktivitu vo svojich sieťach zaznamenáva už niekoľko týždňov a, že za ňou podľa všetkého stoja aktéri využívajúci nástroje s podporou AI; podobné prípady podľa nej zaznamenali aj ďalšie organizácie v Kanade aj vo svete.\n\n## Napadnutý systém pre povolenia\n\nNeznámi útočníci cielili na platformu New Export Controls Online (NEXCOL), ktorú spravuje rezort Global Affairs Canada (GAC). Systém slúži na vybavovanie žiadostí o dovozné a vývozné povolenia a spravuje dokumenty týkajúce sa predovšetkým vojenského materiálu či strategických technológií. Podľa BleepingComputer cez ňu exportéri podávajú a dopĺňajú žiadosti a sledujú ich stav; platforma uchováva aj predložené dokumenty a vydané povolenia na stiahnutie. The Register spresňuje, že sa cez ňu vybavujú aj dovozné povolenia na strelné zbrane a certifikáty pre kontrolované a vojenské tovary.\n\nMinisterka zahraničných vecí Kanady Anita Anand potvrdila, že neoprávnenú sieťovú aktivitu zaznamenali 25. novembra. Portál Engadget v tejto súvislosti uviedol, že hackeri získali prístup k najmenej 125 000 súborom týkajúcim sa vojenských a komerčných povolení. Kanadská vláda reagovala dočasným odpojením platformy NEXCOL, pričom všetky služby boli opäť obnovené 28. novembra. Engadget s odvolaním na National Post uvádza, že v roku 2025 do NEXCOL dorazilo viac ako 5 700 povolení a takmer 3 500 z nich sa týkalo munície. Práve National Post o prieniku informoval ako prvý.\n\nÚrad hlavného informatického dôstojníka upozornil, že v dôsledku prebiehajúcich bezpečnostných opatrení a aplikovania opráv môžu byť dočasne nedostupné aj ďalšie verejné webové služby. Úrady zatiaľ oficiálne nepotvrdili, či útočníci odcudzili používateľské záznamy alebo dokumenty, no ministerka Anand 30. novembra nariadila kontaktovať dotknutých používateľov. \"Beriem tento kybernetický prienik mimoriadne vážne, uvedomujem si obavy, ktoré to vyvoláva u dotknutých,\" povedala podľa The Register. Súčasne nepotvrdili, že by útočníci prenikli aj do ďalších federálnych systémov, ani to, kto za útokom stojí.\n\n## Automatizované hrozby s využitím umelej inteligencie\n\nKanadské centrum pre kybernetickú bezpečnosť uviedlo, že páchatelia čoraz častejšie využívajú automatizované nástroje s umelou inteligenciou. Tieto technológie dokážu prepájať a opakovať viaceré fázy útoku naprieč viacerými cieľmi oveľa rýchlejšie, čo organizáciám ponecháva menej času na reakciu. Mnohé zneužívané techniky a zraniteľnosti sú pritom známe, AI však pomáha nájsť a využiť ich rýchlejšie.\n\nPodobné incidenty v posledných týždňoch hlásili aj iné štáty a inštitúcie. Veľká Británia potvrdila útok na ministerstvo práce a dôchodkov (DWP), Európska komisia čelila krádeži osobných údajov taktiež za pomoci umelej inteligencie a talianske CSIRT 25. novembra informovalo o kampaniach s autonomnými AI agentmi; švajčiarske Národné centrum pre kybernetickú bezpečnosť potvrdilo prvé prípady úspešných útokov s podporou AI vrátane tých proti prevádzkovateľom kritickej infraštruktúry. Bezpečnostné agentúry v USA a Európe navyše varovali pred využívaním open-source frameworku ARTEX na automatizáciu kybernetických útokov.\n\n## Rámec ARTEX podozrivý z automatizácie útokov\n\nFBI a AWS v polovici novembra varovali, že open-source rámec ARTEX na penetračné testovanie s koreňmi v Číne sa používa na automatizáciu útokov v priemyselnej miere, a britské NCSC vydalo podobné varovanie krátko nato. Microsoft minulý týždeň potvrdil, že ARTEX využívajú štátom podporovaní útočníci z Číny aj Severnej Koreje. Kanada, Británia ani Európska komisia však nešpecifikovali, aké AI nástroje pri svojich incidentoch použili.\n\n## Čo bude nasledovať\n\nVyšetrovanie incidentu v Kanade stále pokračuje. Predstavitelia úradov prisľúbili, že v prípade potvrdenia úniku akýchkoľvek citlivých dát budú dotknuté subjekty informované v čo najkratšom možnom čase. Vláda zároveň nevylučuje ďalšie odstávky online služieb, kým neskončí inšpekcia a zabezpečenie vládnych sietí."
+  }
+}
