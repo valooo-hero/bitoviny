@@ -3,14 +3,14 @@ title: Google umožňuje odmietnuť trénovanie umelej inteligencie bez vypnutia
 perex: Používatelia dostávajú nové nastavenie súkromia, ktoré dovoľuje zachovať históriu vyhľadávania a zároveň zablokovať využívanie údajov na trénovanie modelov umelej inteligencie.
 sekcia: slovensko-eu
 tagy:
-- Google
-- Umelá inteligencia
-- Súkromie
-- Vyhľadávanie
-publikovane: '2026-12-02T08:09:59+00:00'
+  - Google
+  - Umelá inteligencia
+  - Súkromie
+  - Vyhľadávanie
+publikovane: 2026-12-02T08:29:24Z
 obrazok:
   src: /obrazky/google-umoznuje-odmietnut-trenovanie-umelej-inteligencie-bez-vypnutia-historie.webp
-  alt: 'Ilustrácia k článku: Google umožňuje odmietnuť trénovanie umelej inteligencie bez vypnutia histórie'
+  alt: "Ilustrácia k článku: Google umožňuje odmietnuť trénovanie umelej inteligencie bez vypnutia histórie"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,13 +19,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: Google lets users opt out of AI training on Search activity without disabling Search history'
-  url: https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/
-- nazov: 'The Verge: Google reportedly plans to ‘fundamentally shift’ Search with AI'
-  url: https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
-- nazov: 'The Verge: Google will allow you to opt out of AI training without losing your search history'
-  url: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
+  - nazov: "BleepingComputer: Google lets users opt out of AI training on Search activity without disabling Search history"
+    url: https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/
+  - nazov: "The Verge: Google reportedly plans to ‘fundamentally shift’ Search with AI"
+    url: https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
+  - nazov: "The Verge: Google will allow you to opt out of AI training without losing your search history"
+    url: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
 ---
 
 Spoločnosť Google začína zavádzať novú funkciu, ktorá poskytuje podrobnejšiu kontrolu nad osobnými údajmi. Zmena prichádza po tom, čo predchádzajúce pravidlá vyžadovali úplné vypnutie histórie služieb, ak chcel používateľ zabrániť využívaniu svojich dát na vývoj technológií. Táto novinka sa bude šíriť postupne. 
