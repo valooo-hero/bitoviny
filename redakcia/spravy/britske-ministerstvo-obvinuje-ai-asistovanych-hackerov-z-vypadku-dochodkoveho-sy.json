@@ -1,0 +1,495 @@
+{
+  "slug": "britske-ministerstvo-obvinuje-ai-asistovanych-hackerov-z-vypadku-dochodkoveho-sy",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Britské ministerstvo obviňuje AI‑asistovaných hackerov z výpadku dôchodkového systému, čo poukazuje na rastúce riziká AI v kritickej infraštruktúre.",
+  "poznamky_pre_editora": "Opravila som nálezy factcheckera: odstránila som chybné slovo 'informátorom', odstránila som nesprávny konkrétny dátum 2. decembra u premiéra, upravila som vetu ohľadom pozmeňujúceho návrhu a zákona o kybernetickej bezpečnosti presne podľa zdrojov, vypustila som nepodložené tvrdenie o všeobecnom svedectve a odstránila som problematické číslo 24.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža informácie uvedené v oboch zdrojových článkoch. Nenašli sa v ňom žiadne vecné chyby ani nepodložené tvrdenia.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 15,
+        "chyb": 5,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Britské ministerstvo obviňuje AI‑asistovaných hackerov z výpadku dôchodkového systému",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Spojenom kráľovstve sa po útoku na Ministerstvo práce a dôchodkov (DWP) objavili obavy, že útočníci využili nástroje umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The UK government is scrambling to shore up its cyber defenses after blaming AI-assisted hackers for the attack",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útok spôsobil dočasné vypnutie online služieb, pričom úrad tvrdí, že neboli ohrozené osobné údaje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "DWP to take services offline last week... found no evidence of customer data loss",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útok na britské Ministerstvo práce a dôchodkov (DWP) bol zaznamenaný vo štvrtok 26. novembra, keď interné bezpečnostné monitorovanie odhalilo podozrivú aktivitu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The incident, described as a \"deliberate and malicious attack,\" was detected on November 26",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O deň neskôr, 27. novembra, úrad verejne oznámil incident a okamžite vypol verejné online služby, aby zabránil možnému úniku citlivých údajov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The UK Government first announced the incident on November 27, sharing very few details at the time.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií z Národného centra pre kybernetickú bezpečnosť a vládnej koordinácie sa od 27. novembra pracovalo na vyšetrovaní, pričom Úrad pre ochranu osobných údajov (Information Commissioner) bol informovaný už v piatok.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The announcement said the National Cyber Security Center and the Government Cyber Coordination Center were investigating, and that the Information Commissioner had been notified since Friday.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útok spôsobil výpadky v prístupe k online účtom, podávaniu žiadostí, nahrávanie dôkazov a aktualizáciu údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "users reported delays on the platform or being unable to access online accounts, submit or update claims, upload evidence",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "DWP však uviedlo, že neexistuje žiadny dôkaz o strate alebo úniku osobných údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "found no evidence of customer data loss",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Denný objem spracovávaných platieb v DWP predstavuje približne 2,5 milióna transakcií v hodnote okolo 1,3 miliardy libier (približne 1,7 miliardy dolárov), čo potvrdila aj tieňová poslankyňa Helen Whately.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "DWP, which processes around 2.5 million payments every working day, worth some £1.3 billion ($1.7 billion), according to Whately.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek technickým problémom úrad zabezpečil, že pravidelné dávky a dôchodky pokračovali v bežnom režime a odmietol, že výpadky boli priamou príčinou oneskorení v platbách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "regular benefit and pension payments are going out as usual and has found nothing to suggest that recently missed payments are a consequence of the attack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V pondelok premiér Andy Burnham v parlamente potvrdil, že rýchlosť a povaha útoku naznačujú použitie AI nástrojov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Prime Minister Andy Burnham told MPs on Monday that the speed and nature of the attack pointed to the use of AI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pracovný a dôchodkový sekretár Pat McFadden v rovnakom sedení uviedol: \"We believe that this was a deliberate and malicious attack enabled by AI tools.\"",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "\"We believe that this was a deliberate and malicious attack enabled by AI tools,\" McFadden said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "McFadden oznámil tri samostatné revízie: (1) hlavný bezpečnostný úradník vlády preskúma samotný útok a reakciu DWP, (2) odborníci vyhodnotia odolnosť digitálnej infraštruktúry ministerstva a (3) bude preskúmané, ako urýchliť posilnenie kybernetickej obrany naprieč Whitehallom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "McFadden announced three separate reviews on Monday. The government's chief information security officer will examine the attack and the DWP's handling of it, while an expert-led review will assess the resilience of the department's digital infrastructure. A third will look at how the government can accelerate efforts to shore up cyber defenses across Whitehall.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho sa plánuje pozmeňujúci návrh, ktorý si vyžiada preskúmanie toho, či by vládne služby mali spadať pod pravidlá zákona o kybernetickej bezpečnosti a odolnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The government also plans an amendment requiring a review of whether government services should fall within the Cyber Security and Resilience Bill's rules.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aby sa zmiernil dopad na žiadateľov, DWP presunulo 1 400 zamestnancov na telefonické linky a zdvojnásobilo kapacitu volaní pre program Universal Credit.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "DWP moved 1,400 of its staff to phone lines and doubled the Universal Credit call capacity to remediate the situation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia, ktorí čelili technickým problémom, boli nasmerovaní na telefonické centrá alebo miestne centrá Jobcentre.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Claimants needing urgent help have been directed to telephone helplines or, where necessary, Jobcentres",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Úrad zároveň vyzval občanov, aby boli ostražití voči podvodom a phishingovým útokom, pripomínajúc, že DWP nikdy nepošle citlivé informácie prostredníctvom SMS alebo e‑mailu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The DWP urged people to stay vigilant against scams and phishing attacks, reminding them that it will never contact them via text or email to ask for sensitive personal or financial information.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Situácia zostáva dynamická – niektoré interné systémy už fungujú, no verejné rozhrania ešte neboli obnovené a termín ich návratu nie je známy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Some internal systems, including those used by staff to administer Universal Credit, are back up and running, but there's still no date for the return of public-facing services.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Národného centra pre kybernetickú bezpečnosť a vládneho koordinácie sa",
+        "opravene": "Národného centra pre kybernetickú bezpečnosť a vládnej koordinácie sa",
+        "dovod": "zhoda prídavného mena s podstatným menom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Útok spôsobil výpadky v prístupe k online účtom, podávanie žiadostí,",
+        "opravene": "Útok spôsobil výpadky v prístupe k online účtom, podávaniu žiadostí,",
+        "dovod": "gramatická paralelnost vetných členov",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a odmietol, že by výpadky boli",
+        "opravene": "a odmietol, že výpadky boli",
+        "dovod": "nadbytočná podmienka v podradenej vete",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "alebo miestne Jobcentra.",
+        "opravene": "alebo miestne centrá Jobcentre.",
+        "dovod": "slovosled a skloňovanie cudzieho názvu",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "Pat McFadden v rovnakom sedení uviedol: \"We believe that this was a deliberate an",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "believe",
+        "kontext": "McFadden v rovnakom sedení uviedol: \"We believe that this was a deliberate and maliciou",
+        "navrhy": [
+          "belieme",
+          "beliete"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "this",
+        "kontext": "vnakom sedení uviedol: \"We believe that this was a deliberate and malicious attack e",
+        "navrhy": [
+          "Tís",
+          "his",
+          "tis"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "deliberate",
+        "kontext": "ní uviedol: \"We believe that this was a deliberate and malicious attack enabled by AI tool",
+        "navrhy": [
+          "celibáte",
+          "deliberačná",
+          "deliberácia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malicious",
+        "kontext": " believe that this was a deliberate and malicious attack enabled by AI tools.\"\n\nMcFadden ",
+        "navrhy": [
+          "Galíciou",
+          "maličkou",
+          "milíciou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "attack",
+        "kontext": "hat this was a deliberate and malicious attack enabled by AI tools.\"\n\nMcFadden oznámil",
+        "navrhy": [
+          "aktách",
+          "atak",
+          "autách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "enabled",
+        "kontext": "s was a deliberate and malicious attack enabled by AI tools.\"\n\nMcFadden oznámil tri sam",
+        "navrhy": [
+          "nabieď",
+          "nabledo",
+          "nenabieď"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tools",
+        "kontext": "rate and malicious attack enabled by AI tools.\"\n\nMcFadden oznámil tri samostatné reví",
+        "navrhy": [
+          "tolos"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pozmeňujúci",
+        "kontext": "rieč Whitehallom. Okrem toho sa plánuje pozmeňujúci návrh, ktorý si vyžiada preskúmanie toh",
+        "navrhy": [
+          "pozmeňujúc",
+          "pozmeňujú ci",
+          "pozmeňujúc i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "phishingovým",
+        "kontext": "nov, aby boli ostražití voči podvodom a phishingovým útokom, pripomínajúc, že DWP nikdy nepo",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e‑mailu",
+        "kontext": "vé informácie prostredníctvom SMS alebo e‑mailu.\n\nSituácia zostáva dynamická – niektoré",
+        "navrhy": [
+          "e-mailu",
+          "emailu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -8 +8 @@\n-Útok na britské Ministerstvo práce a dôchodkov (DWP) bol zaznamenaný vo štvrtok 26. novembra, keď interné bezpečnostné monitorovanie odhalilo podozrivú aktivitu. O deň neskôr, 27. novembra, úrad verejne oznámil incident a okamžite vypol verejné online služby, aby zabránil možnému úniku citlivých údajov. Podľa informácií z Národného centra pre kybernetickú bezpečnosť a vládneho koordinácie sa od 27. novembra pracovalo na vyšetrovaní, pričom Úrad pre ochranu osobných údajov (Information Commissioner) bol informovaný už v piatok.\n+Útok na britské Ministerstvo práce a dôchodkov (DWP) bol zaznamenaný vo štvrtok 26. novembra, keď interné bezpečnostné monitorovanie odhalilo podozrivú aktivitu. O deň neskôr, 27. novembra, úrad verejne oznámil incident a okamžite vypol verejné online služby, aby zabránil možnému úniku citlivých údajov. Podľa informácií z Národného centra pre kybernetickú bezpečnosť a vládnej koordinácie sa od 27. novembra pracovalo na vyšetrovaní, pričom Úrad pre ochranu osobných údajov (Information Commissioner) bol informovaný už v piatok.\n@@ -11 +11 @@\n-Útok spôsobil výpadky v prístupe k online účtom, podávanie žiadostí, nahrávanie dôkazov a aktualizáciu údajov. DWP však uviedlo, že neexistuje žiadny dôkaz o strate alebo úniku osobných údajov. Denný objem spracovávaných platieb v DWP predstavuje približne 2,5 milióna transakcií v hodnote okolo 1,3 miliardy libier (približne 1,7 miliardy dolárov), čo potvrdila aj tieňová poslankyňa Helen Whately. Napriek technickým problémom úrad zabezpečil, že pravidelné dávky a dôchodky pokračovali v bežnom režime a odmietol, že by výpadky boli priamou príčinou oneskorení v platbách.\n+Útok spôsobil výpadky v prístupe k online účtom, podávaniu žiadostí, nahrávanie dôkazov a aktualizáciu údajov. DWP však uviedlo, že neexistuje žiadny dôkaz o strate alebo úniku osobných údajov. Denný objem spracovávaných platieb v DWP predstavuje približne 2,5 milióna transakcií v hodnote okolo 1,3 miliardy libier (približne 1,7 miliardy dolárov), čo potvrdila aj tieňová poslankyňa Helen Whately. Napriek technickým problémom úrad zabezpečil, že pravidelné dávky a dôchodky pokračovali v bežnom režime a odmietol, že výpadky boli priamou príčinou oneskorení v platbách.\n@@ -19 +19 @@\n-Aby sa zmiernil dopad na žiadateľov, DWP presunulo 1 400 zamestnancov na telefonické linky a zdvojnásobilo kapacitu volaní pre program Universal Credit. Používatelia, ktorí čelili technickým problémom, boli nasmerovaní na telefonické centrá alebo miestne Jobcentra. Úrad zároveň vyzval občanov, aby boli ostražití voči podvodom a phishingovým útokom, pripomínajúc, že DWP nikdy nepošle citlivé informácie prostredníctvom SMS alebo e‑mailu.\n+Aby sa zmiernil dopad na žiadateľov, DWP presunulo 1 400 zamestnancov na telefonické linky a zdvojnásobilo kapacitu volaní pre program Universal Credit. Používatelia, ktorí čelili technickým problémom, boli nasmerovaní na telefonické centrá alebo miestne centrá Jobcentre. Úrad zároveň vyzval občanov, aby boli ostražití voči podvodom a phishingovým útokom, pripomínajúc, že DWP nikdy nepošle citlivé informácie prostredníctvom SMS alebo e‑mailu."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/National_Pensions_Regulatory_Authority%2C_Tamale_%28P1100287%29.jpg/1280px-National_Pensions_Regulatory_Authority%2C_Tamale_%28P1100287%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5313609&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2025/03/20/UK.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Department for Work and Pensions building",
+      "government office building",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/National_Pensions_Regulatory_Authority%2C_Tamale_%28P1100287%29.jpg/1280px-National_Pensions_Regulatory_Authority%2C_Tamale_%28P1100287%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/National_Pensions_Regulatory_Authority%2C_Tamale_%28P1100287%29.jpg/1280px-National_Pensions_Regulatory_Authority%2C_Tamale_%28P1100287%29.jpg",
+        "nazov": "National Pensions Regulatory Authority, Tamale (P1100287).jpg",
+        "autor": "Matti Blume",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:National_Pensions_Regulatory_Authority,_Tamale_(P1100287).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Department for Work and Pensions building"
+      },
+      {
+        "url": "https://live.staticflickr.com/7026/6797761489_3731b276e3_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3b60acb0-9724-480e-8890-29b8cb5a9b16/thumb/",
+        "nazov": "Sydney Hospital Nurses Annexe c.1875",
+        "autor": "Sydney Heritage",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/72079496@N04/6797761489",
+        "povod": "openverse",
+        "dopyt": "Department for Work and Pensions building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Yokohama_Shinko_Government_Office_Building_01.jpg/1280px-Yokohama_Shinko_Government_Office_Building_01.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Yokohama_Shinko_Government_Office_Building_01.jpg/1280px-Yokohama_Shinko_Government_Office_Building_01.jpg",
+        "nazov": "Yokohama Shinko Government Office Building 01.jpg",
+        "autor": "NEO-NEED",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Yokohama_Shinko_Government_Office_Building_01.jpg",
+        "povod": "wikimedia",
+        "dopyt": "government office building"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Government_office_building.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/29b8cd5b-64ae-4c53-9507-450bb8b494d3/thumb/",
+        "nazov": "Government office building",
+        "autor": "lirneasia",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=23363480",
+        "povod": "openverse",
+        "dopyt": "government office building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/5241/5301601150_408b38c4cb_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0267187c-2bdf-40e3-aba9-f73fdb0f17af/thumb/",
+        "nazov": "Library extension and the Future Jobs Fund",
+        "autor": "Alan Stanton",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/53921762@N00/5301601150",
+        "povod": "openverse",
+        "dopyt": "Department for Work and Pensions building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Songde_Government_Office_Building%2C_Taipei_City_20190929.jpg/1280px-Songde_Government_Office_Building%2C_Taipei_City_20190929.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Songde_Government_Office_Building%2C_Taipei_City_20190929.jpg/1280px-Songde_Government_Office_Building%2C_Taipei_City_20190929.jpg",
+        "nazov": "Songde Government Office Building, Taipei City 20190929.jpg",
+        "autor": "Solomon203",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Songde_Government_Office_Building,_Taipei_City_20190929.jpg",
+        "povod": "wikimedia",
+        "dopyt": "government office building"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing a cyberattack on a government benefits system with AI elements."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing a cyberattack on a government benefits system with AI elements.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/560d257c50d1a355492aa2839c0a7ca9",
+  "text_agentov": {
+    "titulok": "Britské ministerstvo obviňuje AI‑asistovaných hackerov z výpadku dôchodkového systému",
+    "perex": "V Spojenom kráľovstve sa po útoku na Ministerstvo práce a dôchodkov (DWP) objavili obavy, že útočníci využili nástroje umelej inteligencie. Útok spôsobil dočasné vypnutie online služieb, pričom úrad tvrdí, že neboli ohrozené osobné údaje.",
+    "telo": "Pripravené AI, schválené redaktorom\n\n## Detekcia a okamžitá reakcia\nÚtok na britské Ministerstvo práce a dôchodkov (DWP) bol zaznamenaný vo štvrtok 26. novembra, keď interné bezpečnostné monitorovanie odhalilo podozrivú aktivitu. O deň neskôr, 27. novembra, úrad verejne oznámil incident a okamžite vypol verejné online služby, aby zabránil možnému úniku citlivých údajov. Podľa informácií z Národného centra pre kybernetickú bezpečnosť a vládnej koordinácie sa od 27. novembra pracovalo na vyšetrovaní, pričom Úrad pre ochranu osobných údajov (Information Commissioner) bol informovaný už v piatok.\n\n## Rozsah a dopad na občanov\nÚtok spôsobil výpadky v prístupe k online účtom, podávaniu žiadostí, nahrávanie dôkazov a aktualizáciu údajov. DWP však uviedlo, že neexistuje žiadny dôkaz o strate alebo úniku osobných údajov. Denný objem spracovávaných platieb v DWP predstavuje približne 2,5 milióna transakcií v hodnote okolo 1,3 miliardy libier (približne 1,7 miliardy dolárov), čo potvrdila aj tieňová poslankyňa Helen Whately. Napriek technickým problémom úrad zabezpečil, že pravidelné dávky a dôchodky pokračovali v bežnom režime a odmietol, že výpadky boli priamou príčinou oneskorení v platbách.\n\n## Vládne kroky a revízie\nV pondelok premiér Andy Burnham v parlamente potvrdil, že rýchlosť a povaha útoku naznačujú použitie AI nástrojov. Pracovný a dôchodkový sekretár Pat McFadden v rovnakom sedení uviedol: \"We believe that this was a deliberate and malicious attack enabled by AI tools.\"\n\nMcFadden oznámil tri samostatné revízie: (1) hlavný bezpečnostný úradník vlády preskúma samotný útok a reakciu DWP, (2) odborníci vyhodnotia odolnosť digitálnej infraštruktúry ministerstva a (3) bude preskúmané, ako urýchliť posilnenie kybernetickej obrany naprieč Whitehallom. Okrem toho sa plánuje pozmeňujúci návrh, ktorý si vyžiada preskúmanie toho, či by vládne služby mali spadať pod pravidlá zákona o kybernetickej bezpečnosti a odolnosti.\n\n## Pomoc pre postihnutých a ďalšie opatrenia\nAby sa zmiernil dopad na žiadateľov, DWP presunulo 1 400 zamestnancov na telefonické linky a zdvojnásobilo kapacitu volaní pre program Universal Credit. Používatelia, ktorí čelili technickým problémom, boli nasmerovaní na telefonické centrá alebo miestne centrá Jobcentre. Úrad zároveň vyzval občanov, aby boli ostražití voči podvodom a phishingovým útokom, pripomínajúc, že DWP nikdy nepošle citlivé informácie prostredníctvom SMS alebo e‑mailu.\n\nSituácia zostáva dynamická – niektoré interné systémy už fungujú, no verejné rozhrania ešte neboli obnovené a termín ich návratu nie je známy. Úrad pokračuje v spolupráci s národnými bezpečnostnými orgánmi."
+  }
+}
