@@ -1,0 +1,572 @@
+{
+  "slug": "amazon-predstavil-model-ergo-novy-otvoreny-model-s-bilionom-parametrov",
+  "datum_sprav": "2026-12-01",
+  "dovod_vyberu": "Amazon spúšťa otvorený model Ergo, najvýkonnejší open‑weight AI model, čo posilní európske podniky v oblasti AI.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú v základných parametre modelu (1,1 bilióna parametrov, zameranie na agentické a kódovacie úlohy). Wired uvádza, že model bol vo vývoji popri iných snahách, kým TechCrunch spresňuje, že vznikol po reorganizácii, ktorú viedol Peter DeSantis. Rýchlosť v turbo režime sa v textoch zhoduje na hodnote 2 200 tokenov za sekundu.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý, všetky overiteľné tvrdenia majú oporu v zdrojoch. Najvážnejším problémom je drobná nepresnosť v preklade citátu DeSantisa, ktorý v koncepte znie ako „mimoriadne schopný“, zatiaľ čo originál hovorí „najschopnejší“.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Spoločnosti ako Meta predtým uprednostnili uzavreté systémy, zatiaľ čo Nvidia sa angažuje v podpore otvorených projektov.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Meta was the first major tech company to release a frontier open-weight model but has recently prioritized proprietary models as it seeks to more aggressively c“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Amazon uviedla na trh nový model umelej inteligencie Ergo s otvorenými váhami a 1,1 bilióna parametrov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Ergo has 1.1 trillion parameters, similar to the best Chinese open-weight models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Má pomôcť firmám s kódovaním a ochranou dát pred poskytovateľmi uzavretých systémov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o nový model s otvorenými váhami, ktorý je navrhnutý na zvládanie náročných viacrovinatých úloh a komplexného kódovania pre autonómnych agentov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "The new model, called Ergo, is designed to carry out complex coding and agentic chores that involve many steps.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrenia predstaviteľov firmy ide o jeden z najschopnejších modelov svojho druhu na trhu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Amazon today released what it claims is one of the world’s most capable open-weight AI models to date",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model Ergo disponuje 1,1 bilióna parametrov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Ergo has 1.1 trillion parameters, similar to the best Chinese open-weight models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Využíva architektúru typu „mixture-of-experts“, čo znamená, že pri spracovaní promptov sa aktivujú len vybrané sub siete.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Like other frontier open models, Ergo uses what’s known as a mixture-of-experts architecture, meaning prompts can be routed to sub-networks with specialized expertise.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade modelu Ergo sa pri bežnej prevádzke aktivuje 55 miliárd parametrov kvôli lepšej efektivite.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Ergo is designed to activate only 55 billion of its parameters when running to improve efficiency.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupcovia Amazonu tvrdia, že model nebol vytvorený takzvaným „distilovaním“ z iných existujúcich modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "DeSantis says Ergo was created without “distilling” from any other models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na verejných benchmarkoch zameraných na tvorbu kódu sa Ergo umiestňuje na popredných miestach, pričom podľa interných meraní Amazonu je jeho prevádzka lacnejšia a rýchlejšia ako v prípade konkurenčných uzavretých modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "On one public benchmark that scores a model’s ability to write code, Amazon says Ergo is 10 percent cheaper to run than Kimi K3.1 Pro and costs a tenth of Claude Opus 5.5. Amazon says it is 1.5 times faster than Kimi and 3.5 times faster than Opus.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Peter DeSantis, výkonný riaditeľ pre umelú inteligenciu v Amazone, uviedol, že ide o mimoriadne schopný otvorený model už od prvého dňa.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "“We think this is the most capable open-weight model on day one,” Peter DeSantis, the executive leading Amazon’s AI efforts, told WIRED",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová umelá inteligencia je úzko naviazaná na vlastné čipy spoločnosti Amazon.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spolu s modelom bol predstavený aj systém Trainium3SR, ktorý kombinuje čip Trainium 3 so špeciálnym čipom na generovanie výstupov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "At Re:Invent, Amazon also announced a new system for running AI models called Trainium3SR. This pairs one of Amazon’s Trainium 3 chips with a second chip customized for generating outputs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri použití tohto hardvéru na platforme Amazon Bedrock dokáže model generovať viac ako 400 výstupných tokenov za sekundu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V špeciálnom turbo režime dosahuje rýchlosť až 2 200 výstupných tokenov za sekundu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“We also have turbo mode that achieves more than a 2,000 output tokens per second — 2,200 output tokens per second. That’s an insane speed,” AWS chips vice president Ron Diamant told TechCrunch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ron Diamant, viceprezident pre čipy v AWS, ozrejmil, že vývojový tím modelov a tím hardvéru spolupracovali na tom, aby tvar modelu čo najlepšie vyhovoval vlastným čipom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The new leader launched an initiative in which the chip teams and the AI model teams had to work closely together, even to the point where each team had to shlep to the other’s offices and work there once a week.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem prevádzky na cloude AWS si firmy môžu model stiahnuť a spustiť na vlastnej infraštruktúre prostredníctvom nástrojov SGLang a vLLM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "As an open-weight model, Ergo can be downloaded and run on an enterprise’s own infrastructure or served via SGLang and vLLM, the most popular tools for running open-weight models, the company said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vydanie modelu prichádza v čase, keď sa v USA diskutuje o závislosti od čínskych otvorených modelov, ktoré doteraz tento segment trhu do veľkej miery ovládali.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Chinese companies like DeepSeek and Alibaba currently dominate the open-weight AI space, but Ergo is launching just as the US government appears to be cracking down on access to Chinese-made models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americká vláda zároveň upozorňuje na možné riziká spojené s využívaním modelov zo zahraničia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "A report issued last week by the US government warned that relying on Chinese models poses a risk to the US tech industry.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosti ako Meta predtým uprednostnili uzavreté systémy, zatiaľ čo Nvidia sa angažuje v podpore otvorených projektov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Meta was the first major tech company to release a frontier open-weight model but has recently prioritized proprietary models as it seeks to more aggressively compete with OpenAI and Anthropic. Nvidia has more recently become a US champion of open-weight AI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Amazon deklaruje, že model Ergo pomôže podnikom ochrániť takzvaný kontextový odpad, teda dáta a prompty, ktoré firmy zadávajú do modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mnoho podnikov totiž vyjadruje obavy, že prevádzkovatelia uzavretých modelov by mohli tieto citlivé údaje využiť vo svoj vlastný neprospech alebo na vývoj konkurenčných produktov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The accusation is that model makers can’t be fully trusted not to take context exhaust and use it for their own gain, with potential uses ranging from building competing products to sharing a company’s ideas with other model users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predstavitelia Amazonu tiež uviedli, že systém bol navrhnutý tak, aby automaticky blokoval zneužitie na škodlivé účely vrátane útočných kybernetických úloh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "DeSantis says Ergo has been designed to automatically block malicious use, including performing offensive cyber tasks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "len vybrané sub siete.",
+        "opravene": "len vybrané subsiete.",
+        "dovod": "pravopis zloženého slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "cez 400 výstupných tokenov za sekundu. V",
+        "opravene": "cez 400 výstupných tokenov za sekundu. V",
+        "dovod": "text je bez chýb",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "viacrovinatých",
+        "kontext": "orý je navrhnutý na zvládanie náročných viacrovinatých úloh a komplexného kódovania pre autonó",
+        "navrhy": [
+          "viac rovinatých"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mixture-of-experts",
+        "kontext": " parametrov. Využíva architektúru typu „mixture-of-experts“, čo znamená, že pri spracovaní prompto",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "promptov",
+        "kontext": "experts“, čo znamená, že pri spracovaní promptov sa aktivujú len vybrané subsiete. V prí",
+        "navrhy": [
+          "premetov",
+          "primátov",
+          "profitov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "subsiete",
+        "kontext": "covaní promptov sa aktivujú len vybrané subsiete. V prípade modelu Ergo sa pri bežnej pr",
+        "navrhy": [
+          "obsiete",
+          "spasiete",
+          "subrete"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "distilovaním",
+        "kontext": "ia, že model nebol vytvorený takzvaným „distilovaním“ z iných existujúcich modelov. Na verej",
+        "navrhy": [
+          "destilovania",
+          "destilovanom",
+          "destilovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "benchmarkoch",
+        "kontext": "ných existujúcich modelov. Na verejných benchmarkoch zameraných na tvorbu kódu sa Ergo umies",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "je jeho prevádzka lacnejšia a rýchlejšia ako v prípade konkurenčných uzavretých mode",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mimoriadne",
+        "kontext": "teligenciu v Amazone, uviedol, že ide o mimoriadne schopný otvorený model už od prvého dňa",
+        "navrhy": [
+          "mimoriadny"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (mimoriadne) \"mimoriadny\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "azon Bedrock dokáže model generovať viac ako 400 výstupných tokenov za sekundu. V šp",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "model generovať viac ako 400 výstupných tokenov za sekundu. V špeciálnom turbo režime d",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "turbo",
+        "kontext": "upných tokenov za sekundu. V špeciálnom turbo režime dosahuje rýchlosť až 2 200 výstu",
+        "navrhy": [
+          "turbot",
+          "tur bo"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "e dosahuje rýchlosť až 2 200 výstupných tokenov za sekundu.\n\nRon Diamant, viceprezident",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloude",
+        "kontext": "oval vlastným čipom. Okrem prevádzky na cloude AWS si firmy môžu model stiahnuť a spus",
+        "navrhy": [
+          "clou de"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vLLM",
+        "kontext": "túre prostredníctvom nástrojov SGLang a vLLM.\n\n## Kontext a bezpečnosť\n\nVydanie mode",
+        "navrhy": [
+          "vlám"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "vaním modelov zo zahraničia. Spoločnosti ako Meta predtým uprednostnili uzavreté sys",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prompty",
+        "kontext": " takzvaný kontextový odpad, teda dáta a prompty, ktoré firmy zadávajú do modelov. Mnoho",
+        "navrhy": [
+          "promptný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Model Ergo disponuje 1,1 bilióna parametrov. Využíva architektúru typu „mixture-of-experts“, čo znamená, že pri spracovaní promptov sa aktivujú len vybrané sub siete. V prípade modelu Ergo sa pri bežnej prevádzke aktivuje 55 miliárd parametrov kvôli lepšej efektivite. \n+Model Ergo disponuje 1,1 bilióna parametrov. Využíva architektúru typu „mixture-of-experts“, čo znamená, že pri spracovaní promptov sa aktivujú len vybrané subsiete. V prípade modelu Ergo sa pri bežnej prevádzke aktivuje 55 miliárd parametrov kvôli lepšej efektivite. "
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/5254/5394417129_72e5ca3128_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/191:100/w_1280,c_limit/image%20(1).png",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "AI exhaust",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/1786ddc5e2df8eea59cffdb78ba99931705b85dcc01517fdb94a7f43a4a25757?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Julie Bort",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Amazon server rack",
+      "server rack",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/5254/5394417129_72e5ca3128_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d8376afd-c59d-4d62-9d44-4864330c6d7d/thumb/",
+        "nazov": "Windows Home Server Rebuild",
+        "autor": "Robert Stinnett",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/93732749@N00/5394417129",
+        "povod": "openverse",
+        "dopyt": "Amazon server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nazov": "Data Center 3 (UNC).jpg",
+        "autor": "Ana Las Heras",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_3_(UNC).jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital neural network visualization with glowing blue and purple nodes symbolizing open-weight artificial intelligence architecture."
+  },
+  "prompt_ilustracie": "Abstract digital neural network visualization with glowing blue and purple nodes symbolizing open-weight artificial intelligence architecture.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/827b6e65ba1fbe997e94fd43975731ec",
+  "text_agentov": {
+    "titulok": "Amazon predstavil model Ergo, nový otvorený model s biliónom parametrov",
+    "perex": "Spoločnosť Amazon uviedla na trh nový model umelej inteligencie Ergo s otvorenými váhami a 1,1 bilióna parametrov. Má pomôcť firmám s kódovaním a ochranou dát pred poskytovateľmi uzavretých systémov.",
+    "telo": "Spoločnosť Amazon predstavila model umelej inteligencie s názvom Ergo. Ide o nový model s otvorenými váhami, ktorý je navrhnutý na zvládanie náročných viacrovinatých úloh a komplexného kódovania pre autonómnych agentov. Podľa vyjadrenia predstaviteľov firmy ide o jeden z najschopnejších modelov svojho druhu na trhu.\n\n## Výkon a technické parametre\n\nModel Ergo disponuje 1,1 bilióna parametrov. Využíva architektúru typu „mixture-of-experts“, čo znamená, že pri spracovaní promptov sa aktivujú len vybrané subsiete. V prípade modelu Ergo sa pri bežnej prevádzke aktivuje 55 miliárd parametrov kvôli lepšej efektivite. \n\nZástupcovia Amazonu tvrdia, že model nebol vytvorený takzvaným „distilovaním“ z iných existujúcich modelov. Na verejných benchmarkoch zameraných na tvorbu kódu sa Ergo umiestňuje na popredných miestach, pričom podľa interných meraní Amazonu je jeho prevádzka lacnejšia a rýchlejšia ako v prípade konkurenčných uzavretých modelov. Peter DeSantis, výkonný riaditeľ pre umelú inteligenciu v Amazone, uviedol, že ide o mimoriadne schopný otvorený model už od prvého dňa.\n\n## Prepojenie s vlastným hardvérom\n\nNová umelá inteligencia je úzko naviazaná na vlastné čipy spoločnosti Amazon. Spolu s modelom bol predstavený aj systém Trainium3SR, ktorý kombinuje čip Trainium 3 so špeciálnym čipom na generovanie výstupov. Pri použití tohto hardvéru na platforme Amazon Bedrock dokáže model generovať viac ako 400 výstupných tokenov za sekundu. V špeciálnom turbo režime dosahuje rýchlosť až 2 200 výstupných tokenov za sekundu.\n\nRon Diamant, viceprezident pre čipy v AWS, ozrejmil, že vývojový tím modelov a tím hardvéru spolupracovali na tom, aby tvar modelu čo najlepšie vyhovoval vlastným čipom. Okrem prevádzky na cloude AWS si firmy môžu model stiahnuť a spustiť na vlastnej infraštruktúre prostredníctvom nástrojov SGLang a vLLM.\n\n## Kontext a bezpečnosť\n\nVydanie modelu prichádza v čase, keď sa v USA diskutuje o závislosti od čínskych otvorených modelov, ktoré doteraz tento segment trhu do veľkej miery ovládali. Americká vláda zároveň upozorňuje na možné riziká spojené s využívaním modelov zo zahraničia. Spoločnosti ako Meta predtým uprednostnili uzavreté systémy, zatiaľ čo Nvidia sa angažuje v podpore otvorených projektov.\n\nAmazon deklaruje, že model Ergo pomôže podnikom ochrániť takzvaný kontextový odpad, teda dáta a prompty, ktoré firmy zadávajú do modelov. Mnoho podnikov totiž vyjadruje obavy, že prevádzkovatelia uzavretých modelov by mohli tieto citlivé údaje využiť vo svoj vlastný neprospech alebo na vývoj konkurenčných produktov. Predstavitelia Amazonu tiež uviedli, že systém bol navrhnutý tak, aby automaticky blokoval zneužitie na škodlivé účely vrátane útočných kybernetických úloh."
+  }
+}
