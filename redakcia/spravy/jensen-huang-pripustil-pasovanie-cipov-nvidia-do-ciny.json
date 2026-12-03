@@ -1,0 +1,493 @@
+{
+  "slug": "jensen-huang-pripustil-pasovanie-cipov-nvidia-do-ciny",
+  "datum_sprav": "2026-12-02",
+  "dovod_vyberu": "Jensen Huang priznal odcudzenie čipov do Číny a odhalil problémy s hlučnosťou, čo má dopad na reguláciu a reputáciu Nvidie.",
+  "poznamky_pre_editora": "Opravil som výbor Bieleho domu na Snemovný výbor pre Čínu podľa zdrojov. Upresnil som formulácie ohľadom rodiny Nemotron 4, kto varuje pred otvorenými modelmi (popredné laboratóriá), podmienky sťahovania z Hugging Face (prenájom výkonu) a nahradil som nesprávne tvrdenie o nekontrolovanom prístupe k hardvéru presným citátom o obmedzovaní amerických dodávateľov pre Huawei.",
+  "upozornenia": [
+    "Autorka uviedla zdroje, ktoré nedostala: ['https://www.tomshardware.com/tech-industry/policy/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant']. Boli odstránené."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je celkovo veľmi spoľahlivý a verne odráža poskytnuté zdrojové materiály. Najvážnejším nedostatkom je menšia nepresnosť pri popise pôvodu modelov z platformy Hugging Face.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 32,
+        "potvrdenych": 26,
+        "chyb": 6,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 18,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované čínske open-weight modely",
+        "komentar": "[nepresne] Zdroj označuje platformu Hugging Face za spoločnosť vlastnícky prepojenú s Nvidiou, nie čínsku.",
+        "navrh_opravy": "Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované popredné open-weight modely."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Jensen Huang po prvý raz pripustil, že pokročilé čipy firmy končia v Číne napriek sankciám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Jensen Huang yesterday acknowledged for the first time that smuggling had occurred.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Generálny riaditeľ spoločnosti Nvidia Jensen Huang vystúpil pred Snemovný výbor pre Čínu a s americkými zákonodarcami",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The House Select Committee on China and the Senate Banking Committee have both called on Nvidia CEO Jensen Huang",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas vypočutia prvýkrát verejne uznal, že čipy Nvidia boli prepašované do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Jensen Huang yesterday acknowledged for the first time that smuggling had occurred.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ešte počas výstavy Computex 2025 tvrdil, že žiadne dôkazy o diverzii čipov neexistujú.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "particularly during Computex 2025, when he said , “There’s no evidence of any AI chip diversion.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predstavitelia Snemovne reprezentantov pre zahraničné veci obvinili Huanga z takzvaného úmyselného prehliadania problémov",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the House Committee on Foreign Affairs announced its key takeaways from the Nvidia Chief’s interview, with interviewers accusing him of willful blindness",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "predsedu výboru pre Čínu Johna Moolenaara vyjadrili nedôveru k jeho slovám, že si nepamätá kľúčové detaily",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Select Committee on China chairperson John Moolenaar (R-Mich.) also said in an interview that Jensen Huang “did not have clarity on Megaspeed and basically said that, at some point, he found out they were on [an] internal do not sell list, which I did not find credible",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrení kongresmana Briana Masta bola najčastejšou odpoveďou šéfa Nvidie fráza „nepamätám si“ alebo „neviem“.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The most frequent phrase that we heard over and over and over again was either ‘I do not recall’ or ‘I don’t know.’",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Demokratický poslanec Gregory Meeks uviedol, že administrácia prezidenta Donalda Trumpa mala žiadať od Nvidie príspevky na bielodomskú tanečnú sálu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Meeks also added in his statement that Jensen Huang “stated that the administration solicited donations from Nvidia for the White House ballroom",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "krátko predtým, ako bolo povolené predávať čipy H200 do Číny",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "which Nvidia made shortly before allowing the sale of H200 chips to China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meeks tiež spomenul, že Biely dom poskytol Huangovi pokyny k jeho svedectvu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "and that “the White House gave Mr. Huang guidance on his testimony",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vo svojom rozsiahlom päťstranovom vyhlásení Huang argumentoval, že Spojené štáty musia vyhrať globálnu súťaž v oblasti umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Huang said in a lengthy five-page statement that \"America must win the global AI competition,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "open-weight modely sú kľúčové pre americké technologické líderstvo a slobodu inovácií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "\"open models are important to America's AI leadership and freedom to innovate,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia pritom v rovnakom čase oznámila niekoľko nových otvorených modelov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "where it also today announced several new open models of its own.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom jej rodina Nemotron 4 zatiaľ nebola porovnaná s otvorenými konkurentmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "While Nvidia's Nemotron 4 family of AI models has yet to be benchmarked against open-weight titans",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Popredné laboratóriá ako Anthropic upozorňujú na nebezpečenstvá otvorených modelov, ktoré dokumentuje nárast kybernetických útokov s podporou umelej inteligencie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "While frontier labs like Anthropic highlight the dangers surrounding open weight models... While the dangers of open models can clearly be seen via the rise in AI-assisted cybersecurity breaches",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované čínske open-weight modely",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "anyone willing to rent the compute power can easily download the uncensored, guardrail-free form of leading Chinese open-weight models such as Kimi K3.1 Pro straight from Hugging Face, another Nvidia-owned property.",
+        "komentar": "Zdroj označuje platformu Hugging Face za spoločnosť vlastnícky prepojenú s Nvidiou, nie čínsku.",
+        "navrh_opravy": "Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované popredné open-weight modely."
+      },
+      {
+        "text": "Nvidia sa spolieha najmä na taiwanskú spoločnosť TSMC, čo vystavuje dodávateľský reťazec geopolitickým rizikám.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "MIT Technology Review",
+        "dokaz": "Nvidia relies almost entirely on Taiwan's TSMC to manufacture its most advanced chips, making the island critical to the global AI supply chain.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Huangovho vyhlásenia obmedzovanie amerických dodávateľov dáva firmám ako Huawei chránený domáci trh",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "\"Restricting U.S. suppliers can give companies such as Huawei a protected home market",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jensen Huang má naplánované ďalšie vypočutie pred Bankovým výborom Senátu, kde sa očakáva ďalšie svedectvo.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "He will also be at the Senate Banking Committee’s investigation tomorrow, December 3, where he is expected to make a public testimony.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "pred Snemovný výbor pre Čínu a americkými zákonodarcami",
+        "opravene": "pred Snemovný výbor pre Čínu a s americkými zákonodarcami",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na biely domský tanečný sál",
+        "opravene": "na bielodomskú tanečnú sálu",
+        "dovod": "gramatika a pravopis",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "s podporou umelej inteligencije.",
+        "opravene": "s podporou umelej inteligencie.",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Kdo si prenajme",
+        "opravene": "Kto si prenajme",
+        "dovod": "slovenské zámeno",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bielodomskú",
+        "kontext": "umpa mala žiadať od Nvidie príspevky na bielodomskú tanečnú sálu krátko predtým, ako bolo p",
+        "navrhy": [
+          "Bielorusku",
+          "bieloruskú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "päťstranovom",
+        "kontext": "a otvorené modely\n\nVo svojom rozsiahlom päťstranovom vyhlásení Huang argumentoval, že Spojen",
+        "navrhy": [
+          "päťstránkovom",
+          "päť stranovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-weight",
+        "kontext": "umelej inteligencie. Podľa jeho slov sú open-weight modely kľúčové pre americké technologic",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "líderstvo",
+        "kontext": "dely kľúčové pre americké technologické líderstvo a slobodu inovácií, pretože umožňujú pr",
+        "navrhy": [
+          "dílerstvo",
+          "zderstvo"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "enými konkurentmi.\n\nPopredné laboratóriá ako Anthropic upozorňujú na nebezpečenstvá ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-weight",
+        "kontext": "ging Face stiahnuť necenzurované čínske open-weight modely, čo podľa komentára môže byť pre",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taiwanskú",
+        "kontext": "v čase, keď sa Nvidia spolieha najmä na taiwanskú spoločnosť TSMC, čo vystavuje dodávateľ",
+        "navrhy": [
+          "Taliansku",
+          "taliansku",
+          "tanzánsku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "vanie amerických dodávateľov dáva firmám ako Huawei chránený domáci trh, kde môžu st",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Generálny riaditeľ spoločnosti Nvidia Jensen Huang vystúpil pred Snemovný výbor pre Čínu a americkými zákonodarcami, kde čelil otázkam týkajúcim sa národnej bezpečnosti a exportných kontrol. Počas vypočutia prvýkrát verejne uznal, že čipy Nvidia boli prepašované do Číny. Znamená to obrat v jeho doterajších vyhláseniach, keďže ešte počas výstavy Computex 2025 tvrdil, že žiadne dôkazy o diverzii čipov neexistujú.\n+Generálny riaditeľ spoločnosti Nvidia Jensen Huang vystúpil pred Snemovný výbor pre Čínu a s americkými zákonodarcami, kde čelil otázkam týkajúcim sa národnej bezpečnosti a exportných kontrol. Počas vypočutia prvýkrát verejne uznal, že čipy Nvidia boli prepašované do Číny. Znamená to obrat v jeho doterajších vyhláseniach, keďže ešte počas výstavy Computex 2025 tvrdil, že žiadne dôkazy o diverzii čipov neexistujú.\n@@ -11 +11 @@\n-Okrem toho zazneli obvinenia týkajúce sa väzieb medzi Nvidiou a Bielym domom. Demokratický poslanec Gregory Meeks uviedol, že administrácia prezidenta Donalda Trumpa mala žiadať od Nvidie príspevky na biely domský tanečný sál krátko predtým, ako bolo povolené predávať čipy H200 do Číny. Meeks tiež spomenul, že Biely dom poskytol Huangovi pokyny k jeho svedectvu.\n+Okrem toho zazneli obvinenia týkajúce sa väzieb medzi Nvidiou a Bielym domom. Demokratický poslanec Gregory Meeks uviedol, že administrácia prezidenta Donalda Trumpa mala žiadať od Nvidie príspevky na bielodomskú tanečnú sálu krátko predtým, ako bolo povolené predávať čipy H200 do Číny. Meeks tiež spomenul, že Biely dom poskytol Huangovi pokyny k jeho svedectvu.\n@@ -17 +17 @@\n-Popredné laboratóriá ako Anthropic upozorňujú na nebezpečenstvá otvorených modelov, ktoré dokumentuje nárast kybernetických útokov s podporou umelej inteligencije. Kdo si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované čínske open-weight modely, čo podľa komentára môže byť predohrou k ďalšej regulácii modelov umelej inteligencie.\n+Popredné laboratóriá ako Anthropic upozorňujú na nebezpečenstvá otvorených modelov, ktoré dokumentuje nárast kybernetických útokov s podporou umelej inteligencie. Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované čínske open-weight modely, čo podľa komentára môže byť predohrou k ďalšej regulácii modelov umelej inteligencie."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg/1280px-NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/AP26289708196110.jpg?resize=1200,600",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840",
+        "zdroj_clanku": "MIT Technology Review",
+        "alt": "aerial image of the Kronprins Haakon approaching ocean a vast sheet of ocean ice",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/aQTXZmhgfWyj9NUk4nGwXi-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images News",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Yug9EHHmKvaYMhBDXbbrAZ-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia GPU chip",
+      "microchip processor",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg/1280px-NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg/1280px-NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
+        "nazov": "NVidia GeForce 6600GT AGP with GPU 2009-01-27.jpg",
+        "autor": "Henry Mühlpfordt",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/32673025327_e74d045101_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0125a1dc-2618-4d64-94a8-0067635bc154/thumb/",
+        "nazov": "Nvidia@40nm@Fermi@GF100@GeForce_GTX_470@UA05B195_1019A3_S_TAIWAN_NN1291.000_GF100-275-A3___DSCx4_polysilicon@5x",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/32673025327",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/MSI_760GM-E51_%28FX%29_-_AMD_FX-4100_%28FD4100WMW4KGU%29_in_socket_AM3b-5364.jpg/1280px-MSI_760GM-E51_%28FX%29_-_AMD_FX-4100_%28FD4100WMW4KGU%29_in_socket_AM3b-5364.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/MSI_760GM-E51_%28FX%29_-_AMD_FX-4100_%28FD4100WMW4KGU%29_in_socket_AM3b-5364.jpg/1280px-MSI_760GM-E51_%28FX%29_-_AMD_FX-4100_%28FD4100WMW4KGU%29_in_socket_AM3b-5364.jpg",
+        "nazov": "MSI 760GM-E51 (FX) - AMD FX-4100 (FD4100WMW4KGU) in socket AM3b-5364.jpg",
+        "autor": "Raimond Spekking",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:MSI_760GM-E51_(FX)_-_AMD_FX-4100_(FD4100WMW4KGU)_in_socket_AM3b-5364.jpg",
+        "povod": "wikimedia",
+        "dopyt": "microchip processor"
+      },
+      {
+        "url": "https://live.staticflickr.com/3055/2497324185_2bfaaa88c6_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c13679af-2705-429d-b711-05ac5d74f03d/thumb/",
+        "nazov": "Microchip e microciop",
+        "autor": "Un ragazzo chiamato Bi",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/57688343@N00/2497324185",
+        "povod": "openverse",
+        "dopyt": "microchip processor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg",
+        "nazov": "NVIDIA Headquarters.jpg",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/47923473207_4819c0ea2c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/69b275dd-8437-4aa8-b57b-42755ce2b888/thumb/",
+        "nazov": "NVIDIA@350nm@Fixed-pipeline@NV3_ZX@Riva_128ZX@A22AL9828_MALTA_J822XFJ-A______DSCx6_polysilicon@5x",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/47923473207",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU chip"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing corporate governance, microchips, and geopolitical compliance in artificial intelligence."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing corporate governance, microchips, and geopolitical compliance in artificial intelligence.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/c0395fc029034fd52a4cd06d6dc9677b",
+  "text_agentov": {
+    "titulok": "Jensen Huang pripustil pašovanie čipov Nvidia do Číny",
+    "perex": "Šéf spoločnosti Nvidia Jensen Huang po prvý raz pripustil, že pokročilé čipy firmy končia v Číne napriek sankciám. Zároveň čelí ostrej kritike zákonodarcov pre údajne úmyselné prehliadanie bezpečnostných rizík.",
+    "telo": "Generálny riaditeľ spoločnosti Nvidia Jensen Huang vystúpil pred Snemovný výbor pre Čínu a s americkými zákonodarcami, kde čelil otázkam týkajúcim sa národnej bezpečnosti a exportných kontrol. Počas vypočutia prvýkrát verejne uznal, že čipy Nvidia boli prepašované do Číny. Znamená to obrat v jeho doterajších vyhláseniach, keďže ešte počas výstavy Computex 2025 tvrdil, že žiadne dôkazy o diverzii čipov neexistujú.\n\n## Otázky okolo bezpečnosti a väzieb\n\nPredstavitelia Snemovne reprezentantov pre zahraničné veci obvinili Huanga z takzvaného úmyselného prehliadania problémov súvisiacich s národnou bezpečnosťou. Zákonodarcovia vrátane predsedu výboru pre Čínu Johna Moolenaara vyjadrili nedôveru k jeho slovám, že si nepamätá kľúčové detaily o podnikaní firmy či vzťahoch so spoločnosťou Megaspeed a osobou menom Alice Huang. Podľa vyjadrení kongresmana Briana Masta bola najčastejšou odpoveďou šéfa Nvidie fráza „nepamätám si“ alebo „neviem“.\n\nOkrem toho zazneli obvinenia týkajúce sa väzieb medzi Nvidiou a Bielym domom. Demokratický poslanec Gregory Meeks uviedol, že administrácia prezidenta Donalda Trumpa mala žiadať od Nvidie príspevky na bielodomskú tanečnú sálu krátko predtým, ako bolo povolené predávať čipy H200 do Číny. Meeks tiež spomenul, že Biely dom poskytol Huangovi pokyny k jeho svedectvu.\n\n## Budúcnosť umelej inteligencie a otvorené modely\n\nVo svojom rozsiahlom päťstranovom vyhlásení Huang argumentoval, že Spojené štáty musia vyhrať globálnu súťaž v oblasti umelej inteligencie. Podľa jeho slov sú open-weight modely kľúčové pre americké technologické líderstvo a slobodu inovácií, pretože umožňujú prácu širšiemu okruhu firiem, nielen niekoľkým gigantom. Nvidia pritom v rovnakom čase oznámila niekoľko nových otvorených modelov, pričom jej rodina Nemotron 4 zatiaľ nebola porovnaná s otvorenými konkurentmi.\n\nPopredné laboratóriá ako Anthropic upozorňujú na nebezpečenstvá otvorených modelov, ktoré dokumentuje nárast kybernetických útokov s podporou umelej inteligencie. Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované čínske open-weight modely, čo podľa komentára môže byť predohrou k ďalšej regulácii modelov umelej inteligencie.\n\n## Kontext a ďalšie kroky\n\nCelá situácia okolo obchádzania sankcií a kontroly čipov prichádza v čase, keď sa Nvidia spolieha najmä na taiwanskú spoločnosť TSMC, čo vystavuje dodávateľský reťazec geopolitickým rizikám. Podľa Huangovho vyhlásenia obmedzovanie amerických dodávateľov dáva firmám ako Huawei chránený domáci trh, kde môžu stavať rozsah aj vlastné štandardy.\n\nJensen Huang má naplánované ďalšie vypočutie pred Bankovým výborom Senátu, kde sa očakáva ďalšie svedectvo. Tlak na Nvidiu a jej vedenie tak naďalej pokračuje v čase, keď sa menia pravidlá globálneho technologického boja."
+  }
+}
