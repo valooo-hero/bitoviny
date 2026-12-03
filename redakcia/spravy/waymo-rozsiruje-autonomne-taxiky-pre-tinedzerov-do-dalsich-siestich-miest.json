@@ -1,0 +1,541 @@
+{
+  "slug": "waymo-rozsiruje-autonomne-taxiky-pre-tinedzerov-do-dalsich-siestich-miest",
+  "datum_sprav": "2026-12-02",
+  "dovod_vyberu": "Rozšírenie robotaxi služieb Uberu v Las Vegas a Wayma do ďalších šiestich miest prináša autonómnu dopravu širšiemu publiku.",
+  "poznamky_pre_editora": "Faktčekeri namietali čísla 50 a 500, avšak v zdroji TechCrunch sú výslovne uvedené hodnoty 50,000 (50-tisíc) a 500,000 (500-tisíc) platených jázd týždenne. Koncept tieto čísla obsahuje v tvare '50-tisíc' a '500-tisíc', preto boli tvrdenia ponechané v nezmenenej podobe, keďže presne zodpovedajú zdrojovým údajom.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú presne podložené priloženými zdrojmi bez akýchkoľvek rozporov. Text správne a verne interpretuje dáta z TechCrunchu aj Ars Technici.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 21,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 50",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      },
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 500",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Waymo rozširuje autonómne taxíky pre tínedžerov do ďalších šiestich miest",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Waymo said Wednesday it is expanding a program that allows teenagers as young as 13 to hail its robotaxis in six new U.S. cities",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v šiestich nových amerických mestách pre mladých vo veku od 13 do 17 rokov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "teens, ages 13 to 17, who are linked to a parent or guardian account can now hail driverless Waymo rides in Dallas, Houston, Miami, Orlando, San Antonio, and Tampa",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dallas, Houston, Miami, Orlando, San Antonio a Tampa",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Dallas, Houston, Miami, Orlando, San Antonio, and Tampa",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "účty prepojené s rodičom alebo zákonným zástupcom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "the teen account must be connected to a parent or guardian",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "objednať jazdu bez vodiča v celej oblasti, kde Waymo pôsobí",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "teens can hail autonomous rides anywhere in Waymo’s service area",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prizvať až troch hostí vo veku od 13 do 17 rokov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "teen account holders can bring up to three guests ages 13 to 17",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nezverejnila, akým spôsobom bude prebiehať overovanie veku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The company didn’t share how these ages would be verified.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "leto 2025 v Phoenixe",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Waymo first launched teen accounts in summer 2025 in Phoenix",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "september v Nashvillu",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "expanded to Nashville in September",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Uber ponúka účty pre tínedžerov a testuje prepravu detí už od 10 rokov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The ride-hailing company not only offers teen accounts, but it also opened its ride-hailing service to children as young as 10 in three U.S. cities",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Alphabet",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Alphabet-owned company",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v máji 2024 zhruba 50-tisíc platených jázd týždenne",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "providing about 50,000 paid robotaxi rides a week in May 2024",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "začiatkom tohto roka viac ako 500-tisíc platených jázd za týždeň, desaťnásobný nárast",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Earlier this year, Waymo reported it was giving more than 500,000 paid robotaxi rides each week — a tenfold growth in ridership.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počet trhov stúpol z niekoľkých na pätnásť",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Waymo went from a couple of markets to 15",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "konkurenčné firmy ako Motional, Tesla či Zoox",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Competitors such as Motional, Tesla, and Zoox are also expanding in cities.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál Ars Technica upozornil, že v Las Vegas pribúdajú ďalšie robotaxy na platforme Uber",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "You can now hail a robotaxi through Uber in Las Vegas",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K vozidlám Waymo a Zoox sa pripájajú vozidlá Hyundai Ioniq 5 so systémom od Motional",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The Hyundai Ioniq 5s, which feature a self-driving stack developed by Motional, will join the Waymo minivans and Zoox’s pod-like robotaxis",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Motional väčšinovo vlastní Hyundai, vytvorená v roku 2020",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Motional is majority-owned by Hyundai and was originally created by the Korean automaker together with Aptiv in 2020.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "reštrukturalizácia v roku 2024 a pozastavenie jázd",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "In 2024 Motional restructured and suspended rides with both Uber and Lyft.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "jazdy so safety vodičmi opätovne rozbehli začiatkom roka 2026 s Uberom",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "rides with safety drivers began again in early 2026, now just with Uber.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zákazníci Uberu v Las Vegas môžu byť spárovaní s autonómnym vozidlom a prepnúť na ľudského vodiča",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "may be matched with a robotaxi rather than a human driver, with the option to accept or switch to a human driver.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "v lete 2025 v Phoenixe",
+        "opravene": "v lete 2025 v Phoenixe",
+        "dovod": "vokalizácia predložky",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "tínedžerov",
+        "kontext": "Waymo rozširuje autonómne taxíky pre tínedžerov do ďalších šiestich miest",
+        "navrhy": [
+          "tínedžrov",
+          "tínedžer ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "robotaxy",
+        "kontext": "Spoločnosť Waymo sprístupňuje svoje robotaxy mladým ľuďom vo veku od 13 do 17 rokov ",
+        "navrhy": [
+          "Robota",
+          "Robotami",
+          "Roboty"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tínedžeri",
+        "kontext": "onómne vozidlá tejto firmy si budú môcť tínedžeri vo veku od 13 do 17 rokov privolať v ši",
+        "navrhy": [
+          "tínedžer",
+          "tínedžri",
+          "tínedžer i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tínedžerov",
+        "kontext": " TechCrunch si môžu držitelia účtov pre tínedžerov prizvať až troch hostí vo veku od 13 do",
+        "navrhy": [
+          "tínedžrov",
+          "tínedžer ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tínedžerov",
+        "kontext": "inkou. Firma prvýkrát spustila účty pre tínedžerov v lete 2025 v Phoenixe a v septembri na",
+        "navrhy": [
+          "tínedžrov",
+          "tínedžer ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tínedžerov",
+        "kontext": "osť Uber, ktorá taktiež ponúka účty pre tínedžerov, v niektorých mestách testuje prepravu ",
+        "navrhy": [
+          "tínedžrov",
+          "tínedžer ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "om tohto roka už spoločnosť hlásila viac ako 500-tisíc platených jázd za týždeň, čo ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "rastu. Na trhu pôsobia konkurenčné firmy ako Motional, Tesla či Zoox, ktoré taktiež ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "robotaxov",
+        "kontext": "ných zákazníkov je pre prevádzkovateľov robotaxov kľúčové pre dosiahnutie pravidelného vy",
+        "navrhy": [
+          "Robotov",
+          "robotov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "robotaxy",
+        "kontext": "zornil, že v Las Vegas pribúdajú ďalšie robotaxy na platforme Uber. K vozidlám Waymo a Z",
+        "navrhy": [
+          "Robota",
+          "Robotami",
+          "Roboty"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vlastní",
+        "kontext": ".\n\nSpoločnosť Motional, ktorú väčšinovo vlastní kórejská automobilka Hyundai, prešla v ",
+        "navrhy": [
+          "vlastná"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (vlastní) \"vlastná\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "safety",
+        "kontext": "h zo strany Hyundai a Uberu sa jazdy so safety vodičmi opätovne rozbehli začiatkom rok",
+        "navrhy": [
+          "lafety",
+          "tafety",
+          "štafety"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg/1280px-Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/33559a60fd1d7a1bafca5ac95584c3073bbff7670008c1490ccc9e6c29f6ef89?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Kirsten Korosec",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "A Hyundai Ioniq 5 robotaxi",
+        "popisok": "",
+        "kredit": "Motional",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Motional."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Motional",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Motional."
+      }
+    ],
+    "dopyty": [
+      "Waymo robotaxi",
+      "autonomous vehicle",
+      "self-driving car"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg/1280px-Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg/1280px-Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg",
+        "nazov": "Waymo Zeekr Vehicle at Bayshore Depot front view dllu.jpg",
+        "autor": "Dllu",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Waymo_Zeekr_Vehicle_at_Bayshore_Depot_front_view_dllu.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Waymo robotaxi"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Waymo_robotaxi_in_San_Mateo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/49c5050a-06a4-482a-ae75-e96a02059378/thumb/",
+        "nazov": "Waymo robotaxi in San Mateo",
+        "autor": "Mliu92",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=199090254",
+        "povod": "openverse",
+        "dopyt": "Waymo robotaxi"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg",
+        "nazov": "Waymo self-driving car front view.gk.jpg",
+        "autor": "Grendelkhan",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg",
+        "povod": "wikimedia",
+        "dopyt": "autonomous vehicle"
+      },
+      {
+        "url": "https://live.staticflickr.com/4025/4536388950_7006b3db03_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/db785054-568b-4a6f-96d3-0046a6329a78/thumb/",
+        "nazov": "Autonomous Vehicle Competition 2010",
+        "autor": "SparkFunElectronics",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41898857@N04/4536388950",
+        "povod": "openverse",
+        "dopyt": "autonomous vehicle"
+      },
+      {
+        "url": "https://live.staticflickr.com/2854/9572198632_29eb9cf4fc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f482c216-0428-48f4-97c4-ccf1d22b7659/thumb/",
+        "nazov": "Google Self-Driving Car",
+        "autor": "*rboed*",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/92082510@N04/9572198632",
+        "povod": "openverse",
+        "dopyt": "self-driving car"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Waymo_Zeekr_Vehicle_at_Bayshore_Depot_oblique_view_dllu.jpg/1280px-Waymo_Zeekr_Vehicle_at_Bayshore_Depot_oblique_view_dllu.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Waymo_Zeekr_Vehicle_at_Bayshore_Depot_oblique_view_dllu.jpg/1280px-Waymo_Zeekr_Vehicle_at_Bayshore_Depot_oblique_view_dllu.jpg",
+        "nazov": "Waymo Zeekr Vehicle at Bayshore Depot oblique view dllu.jpg",
+        "autor": "Dllu",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Waymo_Zeekr_Vehicle_at_Bayshore_Depot_oblique_view_dllu.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Waymo robotaxi"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Waymo_robotaxis%2C_San_Francisco_2.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5202551c-daac-4d68-8da7-76c99b3e0e44/thumb/",
+        "nazov": "Waymo robotaxis, San Francisco 2",
+        "autor": "Mliu92",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=141299877",
+        "povod": "openverse",
+        "dopyt": "Waymo robotaxi"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Waymo_self-driving_car_side_view.gk.jpg/1280px-Waymo_self-driving_car_side_view.gk.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Waymo_self-driving_car_side_view.gk.jpg/1280px-Waymo_self-driving_car_side_view.gk.jpg",
+        "nazov": "Waymo self-driving car side view.gk.jpg",
+        "autor": "Grendelkhan",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_side_view.gk.jpg",
+        "povod": "wikimedia",
+        "dopyt": "autonomous vehicle"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic autonomous robotaxi driving through a vibrant American city street at dusk, with modern digital overlays indicating connectivity."
+  },
+  "prompt_ilustracie": "A futuristic autonomous robotaxi driving through a vibrant American city street at dusk, with modern digital overlays indicating connectivity.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/658371c6500e04e82b8271b56298c570",
+  "text_agentov": {
+    "titulok": "Waymo rozširuje autonómne taxíky pre tínedžerov do ďalších šiestich miest",
+    "perex": "Spoločnosť Waymo sprístupňuje svoje robotaxy mladým ľuďom vo veku od 13 do 17 rokov v šiestich nových amerických mestách.",
+    "telo": "Spoločnosť Waymo rozširuje svoju službu prepravy pre mladistvých. Ako informoval portál TechCrunch, autonómne vozidlá tejto firmy si budú môcť tínedžeri vo veku od 13 do 17 rokov privolať v šiestich nových mestách v Spojených štátoch. Novinka sa týka miest Dallas, Houston, Miami, Orlando, San Antonio a Tampa.\n\n## Podmienky pre mladých pasažierov\n\nTínedžeri musia mať svoj účet prepojený s rodičom alebo zákonným zástupcom. Po aktivácii si môžu mladí ľudia objednať jazdu bez vodiča v celej oblasti, kde Waymo pôsobí. Služba im zároveň umožňuje vziať so sebou aj priateľov. Podľa starších vyjadrení spoločnosti pre TechCrunch si môžu držitelia účtov pre tínedžerov prizvať až troch hostí vo veku od 13 do 17 rokov. Spoločnosť však nezverejnila, akým spôsobom bude prebiehať overovanie veku.\n\nSlužba pre mladistvých nie je pre Waymo úplnou novinkou. Firma prvýkrát spustila účty pre tínedžerov v lete 2025 v Phoenixe a v septembri nasledovalo rozšírenie do Nashvillu. Podobné kroky robí aj konkurencia. Spoločnosť Uber, ktorá taktiež ponúka účty pre tínedžerov, v niektorých mestách testuje prepravu detí už od 10 rokov bez prítomnosti dospelých.\n\n## Prudký rast a konkurenčný boj\n\nPrepravná kapacita spoločnosti Waymo, ktorá patrí pod materskú firmu Alphabet, za posledné dva roky výrazne vzrástla. V máji 2024 zabezpečovala zhruba 50-tisíc platených jázd týždenne. Začiatkom tohto roka už spoločnosť hlásila viac ako 500-tisíc platených jázd za týždeň, čo predstavuje desaťnásobný nárast. Počet trhov, v ktorých firma pôsobí, stúpol z niekoľkých na pätnásť.\n\nSamotná expanzia na nové trhy však nestačí na udržanie dlhodobého rastu. Na trhu pôsobia konkurenčné firmy ako Motional, Tesla či Zoox, ktoré taktiež rozširujú svoje pôsobenie v mestách. Získať rodiny a verných zákazníkov je pre prevádzkovateľov robotaxov kľúčové pre dosiahnutie pravidelného využívania aplikácie.\n\n## Rozvoj autonómnych vozidiel v Las Vegas\n\nAutonómna doprava napreduje aj v iných oblastiach. Portál Ars Technica upozornil, že v Las Vegas pribúdajú ďalšie robotaxy na platforme Uber. K vozidlám Waymo a Zoox sa pripájajú vozidlá Hyundai Ioniq 5 so systémom autonómneho riadenia od firmy Motional.\n\nSpoločnosť Motional, ktorú väčšinovo vlastní kórejská automobilka Hyundai, prešla v minulosti reštrukturalizáciou a v roku 2024 pozastavila jazdy. Po nových investíciách zo strany Hyundai a Uberu sa jazdy so safety vodičmi opätovne rozbehli začiatkom roka 2026. Zákazníci Uberu v Las Vegas tak môžu byť v rámci vybraných služieb spárovaní s autonómnym vozidlom, pričom majú možnosť jazdu prijať alebo prepnúť na ľudského vodiča."
+  }
+}
