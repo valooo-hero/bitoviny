@@ -1,0 +1,453 @@
+{
+  "slug": "webove-stranky-spajaju-pouzivatelov-so-spotify-audio-twin",
+  "datum_sprav": "2026-12-02",
+  "dovod_vyberu": "Spotify Wrapped 2026 prináša nové funkcie ako Audio Twin a Listening Receipts, čo zvyšuje interaktivitu hudobných služieb.",
+  "poznamky_pre_editora": "Opravila som tvrdenie o odborníkoch tak, aby presne zodpovedalo poznatkom zo zdroja TechCrunch, kde autor textu sám upozorňuje na absenciu overenia veku a dôkazu o zhode (fakt, že nejde o oficiálne prepojenie).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v plnej miere podložené poskytnutými zdrojmi. V texte sa nenachádzajú žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nová funkcia Spotify Wrapped priniesla párovanie s hudobným dvojčaťom, no neumožňuje s ním nadviazať kontakt.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Audio Twin, someone else in the world who shares your taste in music. But much to users’ disappointment, while Spotify offers a handful of details about your twin, it stops short of allowing you to connect with them.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "funkcia Audio Twin, ktorá používateľov anonymne spáruje s iným poslucháčom s rovnakým hudobným vkusom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Audio Twin anonymously pairs you with another Spotify listener around the world who shares your taste in music.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "služba prezradí o dvojčati niekoľko podrobností a ponúkne skladbu z jeho obľúbených, neumožňuje obom používateľom, aby sa navzájom spojili.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Spotify offers a handful of details about your twin, it stops short of allowing you to connect with them.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojár Saba Momtselidze so sídlom v Španielsku spustil webovú aplikáciu s názvom Audio Twin, ktorá beží na platforme Vercel.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "developer Saba Momtselidze, who’s based in Spain, launched Audio Twin, a web app hosted on Vercel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu na stránke vyplniť svoje údaje a nahrať kartu zo Spotify Wrapped, pričom systém sa pokúsi nájsť zhodu v databáze.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "where Spotify users can fill in their own information and upload their twin’s Wrapped card. That information is then added to a database, and the app attempts to find their twin",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa údajov na webe sa do projektu zapojilo už vyše 95 000 používateľov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "As of the time of writing, over 95,000 Spotify users had uploaded their information to the site, the website claims.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skóre zhody sa vypočítava na základe toho, ako blízko sa zhodujú informácie odoslané oboma dvojčatami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The match score provided by the site, as described on the project’s GitHub page, is calculated based on how closely the information submitted by both twins matches up.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobný nápad mali aj ďalší tvorcovia, vďaka čomu vznikli weby ako WrappedAudioTwin.com, Lost Twin, Your Audio Twin, MeetMyAudioTwin.com či FindMyAudioTwin.com.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "including WrappedAudioTwin.com, Lost Twin, Your Audio Twin, MeetMyAudioTwin.com, FindMyAudioTwin.com, and more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrenia spoločnosti Spotify bola pôvodná funkcia navrhnutá bez možnosti priameho prepojenia s cieľom zaistiť súkromie používateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The company told us that it designed the feature this way to “ensure user privacy.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma zatiaľ neuviedla, či v budúcnosti umožní prepojenie hudobných dvojčiat.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "It did not say whether it would consider allowing Audio Twins to connect in the future.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Služba od Saba Momtselidze nevyžaduje prihlásenie pomocou prihlasovacích údajov do Spotify ani autorizáciu prístupu k účtu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "the site doesn’t require users to hand over their username and password, log in with their Spotify account, or otherwise authorize access to their Spotify account.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Komunikácia vyžaduje súhlas oboch strán, snímky obrazovky sa neukladajú, údaje vypršia po 60 dňoch a používatelia ich môžu kedykoľvek vymazať.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Both users have to agree before their contact information is shared, Wrapped screenshots aren’t stored, users can delete their information at any time, and data expires after 60 days.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdroje tiež uvádzajú, že tokeny relácie sa pred uložením do databázy hashujú a nové odoslania podliehajú obmedzeniu frekvencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "session tokens are hashed before being stored in the database, and new submissions are rate-limited.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdrojový kód je navyše verejne dostupný na kontrolu na platforme GitHub.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The code is also publicly available on GitHub for inspection.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Článok však upozorňuje, že keďže nejde o oficiálne prepojenie, neexistuje žiadny stopercentný dôkaz, že zhoda je skutočná, ani nezávislé overenie veku používateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "there’s no definitive proof that someone who matches with you is actually your Audio Twin. And while the service restricts contact exchanges to adults, there’s no independent age verification in place.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi novinky patrí funkcia Listening Receipts, ktorá sprístupňuje podrobnejší prehľad a mesačný rozpis pre najpočúvanejšie skladby, umelcov, albumy, zoznamy skladieb či podcasty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Listening Receipts, which Spotify says lets you view “more detail behind your top lists.” ... top songs, artists, albums, playlists, and podcasts stories",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K dispozícii je po vypočutí aspoň troch položiek.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Listening Receipts are available when you’ve listened to at least three qualifying items",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi ďalšie novinky patria funkcie Sound Status, Listening Place, Time Machine či aktualizovaná hudobná veková kategória Listening Age 2.0.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Sound Status, Listening Place, Audio Twin, Time Machine, and more. ... Listening Age 2.0",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Spotify sprístupnila tohtoročný prehľad priamo v domovskej karte svojej mobilnej aplikácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Spotify Wrapped 2026 is available starting today in the Home tab in the Spotify app.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ďalší tvorcovia, vďaka čomu vznikli weby ako WrappedAudioTwin.com, Lost Twin, Your A",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokeny",
+        "kontext": "ľvek vymazať.\n\nZdroje tiež uvádzajú, že tokeny relácie sa pred uložením do databázy ha",
+        "navrhy": [
+          "topený",
+          "točený"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hashujú",
+        "kontext": "ny relácie sa pred uložením do databázy hashujú a nové odoslania podliehajú obmedzeniu ",
+        "navrhy": [
+          "bašujú",
+          "fasujú",
+          "hamujú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najpočúvanejšie",
+        "kontext": "odrobnejší prehľad a mesačný rozpis pre najpočúvanejšie skladby, umelcov, albumy, zoznamy sklad",
+        "navrhy": [
+          "najpočúvnejšie",
+          "naj počúvanejšie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "podcasty",
+        "kontext": "y, umelcov, albumy, zoznamy skladieb či podcasty. K dispozícii je po vypočutí aspoň troc",
+        "navrhy": [
+          "podrasty"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "položiek",
+        "kontext": "K dispozícii je po vypočutí aspoň troch položiek.\n\nMedzi ďalšie novinky patria funkcie S",
+        "navrhy": [
+          "položien",
+          "poľoviek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Spotify_logo_3.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Spotify_26W_EntryPoints_01_Color-1440x810-1.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "spotify wrapped 2026",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/57682250b4cca117adc866947cd168039296d63a504baa8880c2572e95a78ca7?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Chance Miller",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/16d23d1acf41600294bf8b07d8b50f14f44415d88f76bf0ab725ad5405e748ca?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Sarah Perez",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/audio-twin.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Image Credits: Spotify",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Spotify."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-3.05.13-PM.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Image Credits: Audio Twin website (opens in a new window)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Audio Twin website (opens in a new window."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-3.05.46-PM.jpg?w=394",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Image Credits: Audio Twin web app (opens in a new window)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Audio Twin web app (opens in a new window."
+      }
+    ],
+    "dopyty": [
+      "Spotify app",
+      "web browser",
+      "headphones"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Spotify_logo_3.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/7/70/Spotify_logo_3.png",
+        "nazov": "Spotify logo 3.png",
+        "autor": "Gerçois",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Spotify_logo_3.png",
+        "povod": "wikimedia",
+        "dopyt": "Spotify app"
+      },
+      {
+        "url": "https://live.staticflickr.com/1498/23745887894_bbc995dd99_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/43b838b7-68ef-4d2c-bee2-6c61bc511378/thumb/",
+        "nazov": "Spotify App",
+        "autor": "freestocks.org",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/135396164@N05/23745887894",
+        "povod": "openverse",
+        "dopyt": "Spotify app"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Web_Browser%2C_Search_Engine_Page%2C_Gear_Cogwheel.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/d/db/Web_Browser%2C_Search_Engine_Page%2C_Gear_Cogwheel.png",
+        "nazov": "Web Browser, Search Engine Page, Gear Cogwheel.png",
+        "autor": "Muhammad Rafizeldi",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Web_Browser,_Search_Engine_Page,_Gear_Cogwheel.png",
+        "povod": "wikimedia",
+        "dopyt": "web browser"
+      },
+      {
+        "url": "https://live.staticflickr.com/4025/4620148826_72989dfb6b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f3c6bfea-f350-4c2e-a6e4-64e78f247fba/thumb/",
+        "nazov": "web browsers",
+        "autor": "Sean MacEntee",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/18090920@N07/4620148826",
+        "povod": "openverse",
+        "dopyt": "web browser"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg/1280px-Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg/1280px-Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+        "nazov": "Bose QuietComfort 25 Acoustic Noise Cancelling Headphones with Carry Case.jpg",
+        "autor": "Florian Fuchs",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+        "povod": "wikimedia",
+        "dopyt": "headphones"
+      },
+      {
+        "url": "https://live.staticflickr.com/8505/8503452992_5bd2c82b11_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0c517306-e3bb-4c4d-b54f-0045f7699fb5/thumb/",
+        "nazov": "Headphones",
+        "autor": "matsuyuki",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/12173213@N00/8503452992",
+        "povod": "openverse",
+        "dopyt": "headphones"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Spotify_Wrapped_2020_example.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/6/65/Spotify_Wrapped_2020_example.jpg",
+        "nazov": "Spotify Wrapped 2020 example.jpg",
+        "autor": "Spotify",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Spotify_Wrapped_2020_example.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Spotify app"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Spotify_App_%2823745887894%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/bbfde0e5-eb77-406b-8835-72b2b91d5a99/thumb/",
+        "nazov": "Spotify App (23745887894)",
+        "autor": "freestocks.org from Olsztyn, Poland",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=131378565",
+        "povod": "openverse",
+        "dopyt": "Spotify app"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration representing two digital music twins connecting online with Spotify branding elements."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration representing two digital music twins connecting online with Spotify branding elements.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/d19c00cafd3043372110ab8ec9e9f8cb",
+  "text_agentov": {
+    "titulok": "Webové stránky spájajú používateľov so Spotify Audio Twin",
+    "perex": "Nová funkcia Spotify Wrapped priniesla párovanie s hudobným dvojčaťom, no neumožňuje s ním nadviazať kontakt. Vývojári preto vytvorili nezávislé weby.",
+    "telo": "Populárny koncoročný prehľad Spotify Wrapped priniesol niekoľko noviniek vrátane funkcie Audio Twin, ktorá používateľov anonymne spáruje s iným poslucháčom s rovnakým hudobným vkusom. Hoci služba prezradí o dvojčati niekoľko podrobností a ponúkne skladbu z jeho obľúbených, neumožňuje obom používateľom, aby sa navzájom spojili. To vyvolalo sklamanie medzi fanúšikmi na sociálnych sieťach, ktorí by radi získali nového priateľa alebo objavili novú hudbu.\n\n## Riešenie od vývojárov\n\nNa túto túžbu používateľov zareagovali externí vývojári. Vývojár Saba Momtselidze so sídlom v Španielsku spustil webovú aplikáciu s názvom Audio Twin, ktorá beží na platforme Vercel. Používatelia môžu na stránke vyplniť svoje údaje a nahrať kartu zo Spotify Wrapped, pričom systém sa pokúsi nájsť zhodu v databáze. Podľa údajov na webe sa do projektu zapojilo už vyše 95 000 používateľov.\n\nSkóre zhody sa vypočítava na základe toho, ako blízko sa zhodujú informácie odoslané oboma dvojčatami. Podobný nápad mali aj ďalší tvorcovia, vďaka čomu vznikli weby ako WrappedAudioTwin.com, Lost Twin, Your Audio Twin, MeetMyAudioTwin.com či FindMyAudioTwin.com. Podľa vyjadrenia spoločnosti Spotify bola pôvodná funkcia navrhnutá bez možnosti priameho prepojenia s cieľom zaistiť súkromie používateľov. Firma zatiaľ neuviedla, či v budúcnosti umožní prepojenie hudobných dvojčiat.\n\n## Bezpečnostné opatrenia a súkromie\n\nNezávislé platformy sa snažia chrániť súkromie používateľov pomocou viacerých opatrení. Služba od Saba Momtselidze nevyžaduje prihlásenie pomocou prihlasovacích údajov do Spotify ani autorizáciu prístupu k účtu. Komunikácia vyžaduje súhlas oboch strán, snímky obrazovky sa neukladajú, údaje vypršia po 60 dňoch a používatelia ich môžu kedykoľvek vymazať.\n\nZdroje tiež uvádzajú, že tokeny relácie sa pred uložením do databázy hashujú a nové odoslania podliehajú obmedzeniu frekvencie. Zdrojový kód je navyše verejne dostupný na kontrolu na platforme GitHub. Článok však upozorňuje, že keďže nejde o oficiálne prepojenie, neexistuje žiadny stopercentný dôkaz, že zhoda je skutočná, ani nezávislé overenie veku používateľov.\n\n## Novinky v tohtoročnom prehľade\n\nTohtoročné vydanie Spotify Wrapped prinieslo aj ďalšie funkcie, ktoré rozširujú možnosti analýzy počúvania. Medzi novinky patrí funkcia Listening Receipts, ktorá sprístupňuje podrobnejší prehľad a mesačný rozpis pre najpočúvanejšie skladby, umelcov, albumy, zoznamy skladieb či podcasty. K dispozícii je po vypočutí aspoň troch položiek.\n\nMedzi ďalšie novinky patria funkcie Sound Status, Listening Place, Time Machine či aktualizovaná hudobná veková kategória Listening Age 2.0. Spoločnosť Spotify sprístupnila tohtoročný prehľad priamo v domovskej karte svojej mobilnej aplikácie."
+  }
+}
