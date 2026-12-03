@@ -5,9 +5,8 @@ name: Redakcia
 
 on:
   schedule:
-    # 23:30 UTC je 00:30 slovenského zimného času (v lete 01:30). Krátko po polnoci
-    # sú včerajšie správy ešte v krátkych RSS kanáloch.
-    - cron: "30 23 * * *"
+    # 04:00 UTC je 05:00 CET, v lete 06:00 CEST.
+    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       datum:
