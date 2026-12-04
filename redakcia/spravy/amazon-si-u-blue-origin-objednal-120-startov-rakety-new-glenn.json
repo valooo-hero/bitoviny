@@ -1,0 +1,651 @@
+{
+  "slug": "amazon-si-u-blue-origin-objednal-120-startov-rakety-new-glenn",
+  "datum_sprav": "2026-12-03",
+  "dovod_vyberu": "Amazon uzavrel rekordnú zmluvu s Blue Origin na 120 štartov New Glenn, čo posúva komerčný vesmírny trh a môže ovplyvniť európske partnerstvá.",
+  "poznamky_pre_editora": "Zdroje si mierne odporúčajú v číslach: Ars Technica hovorí o viac než 5 000 satelitoch novej generácie, The Register (citát Amazonu) o rozšírení celej konštelácie na viac než 7 000 satelitov – v článku sú preto obe verzie oddelené. Veľkosť úvodnej konštelácie je uvedená len podľa Ars Technica (viac než 3 200 satelitov), The Register ju číselne neuvádza. Chýba akákoľvek cena či hodnota zmluvy, preto som žiadne finančné údaje ani prepočet na eurá nepoužila. Príčina novembrového zlyhania Vulcanu je v zdroji označená ako predbežná (nedostatočné zásobovanie palivom) – v článku je to takto formulované. Tvrdenie, že Falcon 9 už dlho nebude k dispozícii, je odhad redakcie The Register, nie potvrdený plán SpaceX; je to v texte pripsané. Neviem overiť, či novembrová strata naozaj posunie celý letový plán – zdroje to neuvádzajú. V zdrojoch sa nenašli žiadne pokyny adresované agentovi.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je takmer celý krytý zdrojmi: čísla, dátum, mená, funkcie aj citáty sedia na The Register a Ars Technica a aj špekulatívny bod o Starship je správne označený ako odhad redakcie. Najvážnejší problém je posun dátumu pri letoch Ariane 6 a Vulcan Centaur, ktoré zdroj do roku 2027 neumiestňuje, a nepodložený rámec o európskom letovom sektore.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 27,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 35,
+        "potvrdenych": 33,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Na rok 2027 má Amazon ešte deväť štartov Falcon 9 a desiatky letov Ariane 6 a Vulcan Centaur",
+        "komentar": "[nepresne] Rok 2027 sa vo zdroji viaže len na deväť Falcon 9, desiatky letov Ariane 6 a Vulcan zostávajú bez uvedeného roka.",
+        "navrh_opravy": "Na rok 2027 má Amazon ešte deväť štartov Falcon 9, zostávajú mu aj desiatky letov Ariane 6 a Vulcan Centaur."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Téma sa cez Arianespace dotýka aj európskeho letového sektora",
+        "komentar": "[nepodlozene] Zdroje spomínajú Arianespace a Ariane 6 ako poskytovateľov či rakety, ale ich európsky charakter ani dopad na európsky sektor neuvádzajú.",
+        "navrh_opravy": "vypustiť"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Titulok: Amazon si u Blue Origin objednal 120 štartov rakety New Glenn",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "announced a deal Thursday to launch more than 5,000 next-generation broadband satellites on 120 flights of the New Glenn rocket",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Perex: objednávka má vyniesť viac než 5 000 satelitov novej generácie siete Leo",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "more than 5,000 next-generation broadband satellites",
+        "komentar": "Ars Technica hovorí o broadband satelitoch, Register o satelitoch novej generácie Leo.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Perex: štarty sa začnú v roku 2029",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The launches are set to begin in 2029, with 50 flights on Blue Origin’s existing New Glenn 7×2 rocket",
+        "komentar": "Rok 2029 uvádza aj The Register: The launches are scheduled to begin in 2029.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Perex: New Glenn sa vráti do služby najskôr v januári 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the New Glenn's return to flight has slipped to no earlier than January 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Ars Technica ide o najväčšiu objednávku štartov v histórii Amazonu, ktorou firma prekonala vlastný rekord",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Amazon just broke its own record for the largest launch contract in history",
+        "komentar": "Ide o titulok Ars Technica, ktorý koncept správne cituje ako zdroj tvrdenia.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Objednávka sa delí na 50 letov existujúcej verzie 7x2 a 70 letov verzie 9x4, ktorá zatiaľ neletela",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "with 50 flights on Blue Origin’s existing New Glenn 7×2 rocket and 70 missions on the supercharged, yet-to-fly New Glenn 9×4",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "9x4 má deväť motorov na prvom stupni, štyri motory na druhom stupni a väčší nákladový kryt",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "nine booster engines, four upper stage engines, and a larger payload fairing volume",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Amazon tvrdí, že 9x4 dokáže vyniesť 70 satelitov prvej generácie Leo",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "According to Amazon, the 9x4 (which has yet to fly) variant can loft 70 first-generation Leo satellites",
+        "komentar": "Koncept správne pripisuje tento údaj Amazonu, nie zdrojovej redakcii.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dohoda zahŕňa vyhradenú letovú infraštruktúru vrátane novej štartovacej rampy na Cape Canaveral na Floride",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the deal includes dedicated launch infrastructure (including a new launch pad at Cape Canaveral, Florida)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová generácia má zahŕňať aj satelity pre službu direct-to-device (D2D)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "the second generation of Amazon Leo Internet and direct-to-device satellites for mobility services",
+        "komentar": "Širokopásmové satelity novej generácie spomína Ars Technica v úvode článku.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "D2D znamená priame spojenie s mobilnými zariadeniami, ako sú smartfóny",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "D2D is intended to connect devices, such as smartphones, to the satellite internet service.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred touto zmluvou mal Amazon rezervovaných o niečo viac než 100 štartov u štyroch poskytovateľov: ULA, Arianespace, Blue Origin a SpaceX",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Amazon’s launch bookings totaled a little more than 100 rocket flights with a mix of launch providers: United Launch Alliance, Arianespace, Blue Origin, and SpaceX.",
+        "komentar": "Štyria poskytovatelia sedia; Register hovorí o manifeste viac než 100 štartov.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tie lety rozvážajú úvodnú konšteláciu, ktorú Ars Technica opisuje ako viac než 3 200 satelitov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Those launches are deploying Amazon’s initial constellation of more than 3,200 satellites.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ sa uskutočnilo 15 misií",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The company has only managed 15 missions so far",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na obehu je 432 satelitov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The most recent launch with Arianespace brought the fleet to 432 satellites",
+        "komentar": "Register uvádza just over 400 satellites into orbit, čo nie je v rozpore.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o tretiu najväčšiu funkčnú konšteláciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "making it the third-largest satellite constellation in operation",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Úvodná služba má podľa Amazonu začať v najbližších týždňoch",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Amazon Leo initial service is due to start in the coming weeks",
+        "komentar": "Ars Technica tiež píše o initial service in the coming weeks.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Citát: táto dohoda zaistí kľúčovú štartovaciu kapacitu, aby sa nová generácia Amazonu Leo dostala k stám miliónov zákazníkov po celom svete",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "“This agreement locks in critical launch capacity to bring the next generation of Amazon Leo to hundreds of millions of customers around the world,”",
+        "komentar": "Register cituje len krátku časť výroku, celý citát je v Ars Technica.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrok povedal viceprezident Amazon Leo Rajeev Badyal",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "said Rajeev Badyal, vice president of Amazon Leo, in a statement",
+        "komentar": "Funkcia aj meno sedia, Register uvádza Amazon Leo Vice President.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosiahnutie plánovaného pokryatia si podľa The Register vyžiada ešte niekoľko tisíc satelitov navyše",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "many thousands more satellites will be required to achieve the coverage and service the company is promising",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Amazon uvádza, že Leo Gen 2 rozšíri konšteláciu na viac než 7 000 satelitov s väčšími a výkonnejšími plavidlami",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Leo Gen 2 will expand Amazon’s constellation to more than 7,000 satellites, and include larger, more powerful spacecraft",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Časť záťaže doteraz niesol konkurenčný SpaceX so svojím Falcon 9",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX's workhorse Falcon 9 has proven invaluable when it comes to getting the Amazon Leo constellation into orbit",
+        "komentar": "Register SpaceX označuje za arch-rival, teda konkurenta.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register pripomína, že SpaceX sa sústreďuje na Starship, a preto s Falconom 9 dlhodobo počítať nemožno, pričom ide o odhad redakcie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "With SpaceX's Falcon 9 unlikely to be around much longer as the company focuses on its Starship behemoth",
+        "komentar": "Koncept správne označuje tento bod ako odhad redakcie, nie ako oznámený plán SpaceX.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na rok 2027 má Amazon ešte deväť štartov Falcon 9 a desiatky letov Ariane 6 a Vulcan Centaur",
+        "typ": "datum",
+        "verdikt": "nepresne",
+        "zdroj": "The Register",
+        "dokaz": "Dozens of Ariane 6 and Vulcan Centaur launches remain, along with nine Falcon 9s in 2027",
+        "komentar": "Rok 2027 sa vo zdroji viaže len na deväť Falcon 9, desiatky letov Ariane 6 a Vulcan zostávajú bez uvedeného roka.",
+        "navrh_opravy": "Na rok 2027 má Amazon ešte deväť štartov Falcon 9, zostávajú mu aj desiatky letov Ariane 6 a Vulcan Centaur."
+      },
+      {
+        "text": "Téma sa cez Arianespace dotýka aj európskeho letového sektora",
+        "typ": "ine",
+        "verdikt": "nepodlozene",
+        "zdroj": "",
+        "dokaz": "",
+        "komentar": "Zdroje spomínajú Arianespace a Ariane 6 ako poskytovateľov či rakety, ale ich európsky charakter ani dopad na európsky sektor neuvádzajú.",
+        "navrh_opravy": "vypustiť"
+      },
+      {
+        "text": "Pri pozemnom teste v máji explodovala raketa New Glenn a zničila aj veľkú časť pozemnej infraštruktúry",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "caused an explosion that destroyed the rocket and much of the ground infrastructure during a ground test in May",
+        "komentar": "Máj potvrdzuje aj Ars Technica: after a rocket explosion in May.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol The Register, problém spočíval v hlavnom kyslíkovom ventile na motore BE-4",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a main oxygen valve issue on a BE-4 engine caused an explosion",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Blue Origin rampu na Cape Canaveral nanovo stavia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Blue Origin is rebuilding its launch pad at Cape Canaveral after a rocket explosion in May",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V novembri zlyhal aj návrat do služby rakety Vulcan Centaur, ktorá niesla ďalšiu dávku satelitov Leo",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In November, the return-to-flight of ULA's Vulcan Centaur rocket, carrying a batch of Amazon Leo satellites, failed",
+        "komentar": "Ars Technica hovorí o prvom z týchto letov, ktorý sa uskutočnil earlier this month.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvý stupeň nemal dostatočný ťah motorov BE-4, pričom predbežné náznaky ukazujú skôr na nedostatočné zásobovanie palivom než na závadu motorov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the first stage's BE-4 engines lacked thrust. Preliminary indications point to an inadequate fuel supply rather than a problem with the engines themselves.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Raketa aj 40 satelitov Leo sa zničili",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "An in-flight rocket failure destroyed Vulcan and 40 Amazon Leo satellites",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ars Technica odhaduje, že to ULA vyradí z prevádzky na väčšiu časť budúceho roka",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "likely grounding ULA well into next year",
+        "komentar": "Zdroj to podáva ako odhad, čo koncept správne označuje.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rovnaké motory BE-4 poháňajú aj New Glenn",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the same engines power the New Glenn",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Blue Origin má popri Amazon aj ďalšie záväzky, napríklad podporu misie NASA Artemis III s demonštračnou verziou pristávača Blue Moon",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "including supporting NASA's Artemis III mission with a demonstration version of its Blue Moon lander",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Čo bude novembrová strata znamenať pre zvyšný letový plán Amazonu, zdroje neuvádzajú",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "though it's unclear what the November loss of the ULA rocket will mean for the schedule",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "problém spočíval v hlavnej kyslíkovom ventile na motore BE-4",
+        "opravene": "problém spočíval v hlavnom kyslíkovom ventile na motore BE-4",
+        "dovod": "zhoda prívlastku s mužským rodom (ventil): hlavnom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "baidu/ernie-5.5-flash-preview:free (openrouter)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "7x2",
+        "kontext": "a 50 letov existujúcej rakety New Glenn 7x2 a 70 letov verzie 9x4, ktorá zatiaľ nel",
+        "navrhy": [
+          "7×2"
+        ],
+        "dovod": "Zameňte písmeno 'x' za znak násobenia: \"7×2\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "9x4",
+        "kontext": " rakety New Glenn 7x2 a 70 letov verzie 9x4, ktorá zatiaľ neletela. Tá má podľa Ars",
+        "navrhy": [
+          "9×4"
+        ],
+        "dovod": "Zameňte písmeno 'x' za znak násobenia: \"9×4\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "väčší",
+        "kontext": "stupni, štyri motory na druhom stupni a väčší nákladový kryt. Amazon tvrdí, že 9x4 do",
+        "navrhy": [
+          "veľký"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (väčší) \"veľký\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "9x4",
+        "kontext": " väčší nákladový kryt. Amazon tvrdí, že 9x4 dokáže vyniesť 70 satelitov prvej gener",
+        "navrhy": [
+          "9×4"
+        ],
+        "dovod": "Zameňte písmeno 'x' za znak násobenia: \"9×4\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "direct-to-device",
+        "kontext": " širokopásmové pripojenie aj pre službu direct-to-device (D2D), teda priame spojenie s mobilnými",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfóny",
+        "kontext": "ojenie s mobilnými zariadeniami, ako sú smartfóny.\n\n## Kapacita, ktorú Amazon potrebuje\n\n",
+        "navrhy": [
+          "Martiny",
+          "kartóny",
+          "maratóny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " konšteláciu, ktorú Ars Technica opisuje ako viac než 3 200 satelitov. Zatiaľ sa usk",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najväčšiu",
+        "kontext": " je 432 satelitov, čo z nej robí tretiu najväčšiu funkčnú konšteláciu. Úvodná služba má p",
+        "navrhy": [
+          "veľkú"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najväčšiu) \"veľkú\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pokryatia",
+        "kontext": " Rajeev Badyal. Dosiahnutie plánovaného pokryatia si podľa The Register vyžiada ešte niek",
+        "navrhy": [
+          "pokrytia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "výkonnejšími",
+        "kontext": "na viac než 7 000 satelitov s väčšími a výkonnejšími kozmickými plavidlami.\n\nČasť záťaže dot",
+        "navrhy": [
+          "výkonnými"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (výkonnejšími) \"výkonnými\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záťaže",
+        "kontext": "konnejšími kozmickými plavidlami.\n\nČasť záťaže doteraz niesol konkurenčný SpaceX so sv",
+        "navrhy": [
+          "zakáže",
+          "zamaže",
+          "zaťaté"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pristávača",
+        "kontext": "ASA Artemis III s demonštračnou verziou pristávača Blue Moon. Čo bude novembrová strata zn",
+        "navrhy": [
+          "pristavala",
+          "pristávacia",
+          "pristávaco"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -23 +23 @@\n-Obom firmám sa v posledných mesiacoch nedarilo. Pri pozemnom teste v máji explodovala raketa New Glenn a zničila aj veľkú časť pozemnej infraštruktúry. Ako uviedol The Register, problém spočíval v hlavnej kyslíkovom ventile na motore BE-4. Návrat New Glenn do služby sa preto posunul najskôr na január 2027 a Blue Origin rampu na Cape Canaveral nanovo stavia.\n+Obom firmám sa v posledných mesiacoch nedarilo. Pri pozemnom teste v máji explodovala raketa New Glenn a zničila aj veľkú časť pozemnej infraštruktúry. Ako uviedol The Register, problém spočíval v hlavnom kyslíkovom ventile na motore BE-4. Návrat New Glenn do služby sa preto posunul najskôr na január 2027 a Blue Origin rampu na Cape Canaveral nanovo stavia."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Blue Origin",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Blue Origin): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Blue Origin",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Blue Origin): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=252004&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ng_doublepads.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "Artist’s illustration of two New Glenn rockets on adjacent launch pads.",
+        "kredit": "Credit:\n\n          \n          Amazon",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Amazon."
+      }
+    ],
+    "dopyty": [
+      "New Glenn rocket",
+      "Blue Origin launch pad",
+      "satellite constellation"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Blue_Origin%E2%80%99s_New_Glenn_Rocket_Launch_From_Florida_%28CIRA_2025-01-16%29.png/1280px-Blue_Origin%E2%80%99s_New_Glenn_Rocket_Launch_From_Florida_%28CIRA_2025-01-16%29.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Blue_Origin%E2%80%99s_New_Glenn_Rocket_Launch_From_Florida_%28CIRA_2025-01-16%29.png/1280px-Blue_Origin%E2%80%99s_New_Glenn_Rocket_Launch_From_Florida_%28CIRA_2025-01-16%29.png",
+        "nazov": "Blue Origin’s New Glenn Rocket Launch From Florida (CIRA 2025-01-16).png",
+        "autor": "GOES imagery: CSU/CIRA & NOAA",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Blue_Origin%E2%80%99s_New_Glenn_Rocket_Launch_From_Florida_(CIRA_2025-01-16).png",
+        "povod": "wikimedia",
+        "dopyt": "New Glenn rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/688/31144902890_68cc78eebc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/fab143e7-ce47-46d5-8587-b0b7450d0c70/thumb/",
+        "nazov": "KSC-JohnGlenn-0020",
+        "autor": "NASAKennedy",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/108488366@N07/31144902890",
+        "povod": "openverse",
+        "dopyt": "New Glenn rocket"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Blue_Origin%27s_Orbital_Launch_Pad_Plan_Overlay_-_July_2019_Revision.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/b/be/Blue_Origin%27s_Orbital_Launch_Pad_Plan_Overlay_-_July_2019_Revision.jpg",
+        "nazov": "Blue Origin's Orbital Launch Pad Plan Overlay - July 2019 Revision.jpg",
+        "autor": "Aerial Imagery: NOAA Site Plans: Blue Origin/RS&H (Plans released by St. Johns Water Management District permit)",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Blue_Origin%27s_Orbital_Launch_Pad_Plan_Overlay_-_July_2019_Revision.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Blue Origin launch pad"
+      },
+      {
+        "url": "https://live.staticflickr.com/1003/1368086801_ed8ae4058e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/090606de-9067-40f2-b44d-1ef67eb6d3be/thumb/",
+        "nazov": "Apollo 10 Mission, Insignia, Trivia",
+        "autor": "dbking",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/65193799@N00/1368086801",
+        "povod": "openverse",
+        "dopyt": "Blue Origin launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pl%C3%A9iades_%28satellite%29.jpg/1280px-Pl%C3%A9iades_%28satellite%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pl%C3%A9iades_%28satellite%29.jpg/1280px-Pl%C3%A9iades_%28satellite%29.jpg",
+        "nazov": "Pléiades (satellite).jpg",
+        "autor": "Tiraden",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Pl%C3%A9iades_(satellite).jpg",
+        "povod": "wikimedia",
+        "dopyt": "satellite constellation"
+      },
+      {
+        "url": "https://live.staticflickr.com/5064/5881315780_203bc81fdf_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0163d4ed-5206-4228-922f-ea89639f0295/thumb/",
+        "nazov": "Cooperation Agreement for a Remote Sensing Satellite Constellation between Surrey Satellite Technology Ltd and The Twenty First Century Aerospace Technology and Beijing Landview Mapping Information Technology",
+        "autor": "Foreign, Commonwealth & Development Office",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/10246637@N04/5881315780",
+        "povod": "openverse",
+        "dopyt": "satellite constellation"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg/1280px-Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg/1280px-Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg",
+        "nazov": "Blue Origin New Glenn Rocket Successful Launch (9387524).jpg",
+        "autor": "U.S. Space Force photo by Senior Airman Samuel Becker",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_Rocket_Successful_Launch_(9387524).jpg",
+        "povod": "wikimedia",
+        "dopyt": "New Glenn rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/478/31478130846_f0ab49fb6d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/13da6d9c-19ea-4fef-a219-d500ea16154f/thumb/",
+        "nazov": "KSC-JohnGlenn-0021",
+        "autor": "NASAKennedy",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/108488366@N07/31478130846",
+        "povod": "openverse",
+        "dopyt": "New Glenn rocket"
+      }
+    ],
+    "prompt_ilustracie": "An abstract minimal illustration of a heavy reusable rocket lifting off beneath a rising arc of small glowing satellites against a deep blue starry gradient, geometric shapes, no text, no logos, no real people."
+  },
+  "prompt_ilustracie": "An abstract minimal illustration of a heavy reusable rocket lifting off beneath a rising arc of small glowing satellites against a deep blue starry gradient, geometric shapes, no text, no logos, no real people.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/b9ca2138e7ad8f8f770b1d21c3c965bd",
+  "text_agentov": {
+    "titulok": "Amazon si u Blue Origin objednal 120 štartov rakety New Glenn",
+    "perex": "Objednávka má do obehu vyniesť viac než 5 000 satelitov novej generácie siete Leo a štarty sa začnú v roku 2029. Raketa New Glenn sa však vráti do služby najskôr v januári 2027.",
+    "telo": "Amazon uzavrel s Blue Origin dohodu na 120 štartov rakety New Glenn, ktoré majú do obehu vyniesť viac než 5 000 satelitov ďalšej generácie jeho internetovej siete Leo. Podľa portálu Ars Technica ide o najväčšiu objednávku štartov v histórii Amazonu, ktorou firma prekonala vlastný rekord. Prvé lety sú naplánované na rok 2029.\n\n## Dve verzie rakety, 120 letov\n\nObjednávka sa delí na 50 letov existujúcej rakety New Glenn 7x2 a 70 letov verzie 9x4, ktorá zatiaľ neletela. Tá má podľa Ars Technica deväť motorov na prvom stupni, štyri motory na druhom stupni a väčší nákladový kryt. Amazon tvrdí, že 9x4 dokáže vyniesť 70 satelitov prvej generácie Leo.\n\nDohoda zahŕňa aj vyhradenú letovú infraštruktúru vrátane novej štartovacej rampy na Cape Canaveral na Floride. Nová generácia má zahŕňať satelity pre širokopásmové pripojenie aj pre službu direct-to-device (D2D), teda priame spojenie s mobilnými zariadeniami, ako sú smartfóny.\n\n## Kapacita, ktorú Amazon potrebuje\n\nPred touto zmluvou mal Amazon rezervovaných o niečo viac než 100 štartov u štyroch poskytovateľov: United Launch Alliance, Arianespace, Blue Origin a SpaceX. Tie rozvážajú úvodnú konšteláciu, ktorú Ars Technica opisuje ako viac než 3 200 satelitov. Zatiaľ sa uskutočnilo 15 misií a na obehu je 432 satelitov, čo z nej robí tretiu najväčšiu funkčnú konšteláciu. Úvodná služba má podľa Amazonu začať v najbližších týždňoch.\n\n„Táto dohoda zaistí kľúčovú štartovaciu kapacitu, aby sa nová generácia Amazonu Leo dostala k stám miliónov zákazníkov po celom svete,“ povedal viceprezident Amazon Leo Rajeev Badyal. Dosiahnutie plánovaného pokryatia si podľa The Register vyžiada ešte niekoľko tisíc satelitov navyše a Amazon uvádza, že Leo Gen 2 rozšíri konšteláciu na viac než 7 000 satelitov s väčšími a výkonnejšími kozmickými plavidlami.\n\nČasť záťaže doteraz niesol konkurenčný SpaceX so svojím Falcon 9. The Register pripomína, že SpaceX sa sústreďuje na Starship, a preto s Falconom 9 dlhodobo počítať nemožno – je to však odhad redakcie, nie oznámený plán firmy. Na rok 2027 má Amazon ešte deväť štartov Falcon 9 a desiatky letov Ariane 6 a Vulcan Centaur. Práve cez Arianespace sa tak téma dotýka aj európskeho letového sektora.\n\n## Odložené návraty do služby\n\nObom firmám sa v posledných mesiacoch nedarilo. Pri pozemnom teste v máji explodovala raketa New Glenn a zničila aj veľkú časť pozemnej infraštruktúry. Ako uviedol The Register, problém spočíval v hlavnom kyslíkovom ventile na motore BE-4. Návrat New Glenn do služby sa preto posunul najskôr na január 2027 a Blue Origin rampu na Cape Canaveral nanovo stavia.\n\nV novembri zlyhal aj návrat do služby rakety Vulcan Centaur, ktorá niesla ďalšiu dávku satelitov Leo. Podľa The Register jej prvý stupeň nemal dostatočný ťah motorov BE-4, pričom predbežné náznaky ukazujú skôr na nedostatočné zásobovanie palivom než na závadu samotných motorov. Raketa aj 40 satelitov Leo sa zničili a Ars Technica odhaduje, že to ULA vyradí z prevádzky na väčšiu časť budúceho roka. Rovnaké motory BE-4 poháňajú aj New Glenn.\n\nBlue Origin má popri Amazon aj ďalšie záväzky, napríklad podporu misie NASA Artemis III s demonštračnou verziou pristávača Blue Moon. Čo bude novembrová strata znamenať pre zvyšný letový plán Amazonu, zdroje neuvádzajú."
+  }
+}
