@@ -3,15 +3,15 @@ title: Jensen Huang pripustil pašovanie čipov Nvidia do Číny
 perex: Šéf spoločnosti Nvidia Jensen Huang po prvý raz pripustil, že pokročilé čipy firmy končia v Číne napriek sankciám. Zároveň čelí ostrej kritike zákonodarcov pre údajne úmyselné prehliadanie bezpečnostných rizík.
 sekcia: biznis
 tagy:
-- Nvidia
-- Jensen Huang
-- Čína
-- umelá inteligencia
-- exportné kontroly
-publikovane: '2026-12-03T18:30:20+00:00'
+  - Nvidia
+  - Jensen Huang
+  - Čína
+  - umelá inteligencia
+  - exportné kontroly
+publikovane: 2026-12-04T17:47:20Z
 obrazok:
   src: /obrazky/jensen-huang-pripustil-pasovanie-cipov-nvidia-do-ciny.webp
-  alt: 'Ilustrácia k článku: Jensen Huang pripustil pašovanie čipov Nvidia do Číny'
+  alt: "Ilustrácia k článku: Jensen Huang pripustil pašovanie čipov Nvidia do Číny"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'MIT Technology Review: The Download: Nvidia’s chip smuggling admission and the noise hurting animals'
-  url: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
-- nazov: 'Tom''s Hardware: Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant
+  - nazov: "MIT Technology Review: The Download: Nvidia’s chip smuggling admission and the noise hurting animals"
+    url: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
+  - nazov: "Tom's Hardware: Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant
 ---
 
 Generálny riaditeľ spoločnosti Nvidia Jensen Huang vystúpil pred Snemovný výbor pre Čínu a s americkými zákonodarcami, kde čelil otázkam týkajúcim sa národnej bezpečnosti a exportných kontrol. Počas vypočutia prvýkrát verejne uznal, že čipy Nvidia boli prepašované do Číny. Znamená to obrat v jeho doterajších vyhláseniach, keďže ešte počas výstavy Computex 2025 tvrdil, že žiadne dôkazy o diverzii čipov neexistujú.
