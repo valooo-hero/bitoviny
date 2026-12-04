@@ -3,15 +3,15 @@ title: Čína údajne testovala kinetickú vesmírnu zbraň schopnú útočiť n
 perex: Pentagón potvrdil, že o teste čínskej orbitálnej zbrane vie. Udalosť opäť oživuje obavy z rastúcej militarizácie vesmíru medzi svetovými mocnosťami.
 sekcia: bezpecnost
 tagy:
-- vesmír
-- zbrane
-- Čína
-- Pentagón
-- USA
-publikovane: '2026-12-04T14:10:29+00:00'
+  - vesmír
+  - zbrane
+  - Čína
+  - Pentagón
+  - USA
+publikovane: 2026-12-04T17:49:24Z
 obrazok:
   src: /obrazky/cina-udajne-testovala-kineticku-vesmirnu-zbran-schopnu-utocit-na-satelity.webp
-  alt: 'Ilustrácia k článku: Čína údajne testovala kinetickú vesmírnu zbraň schopnú útočiť na satelity'
+  alt: "Ilustrácia k článku: Čína údajne testovala kinetickú vesmírnu zbraň schopnú útočiť na satelity"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims'
-  url: https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month
-- nazov: 'Ars Technica: Here''s what we know about China''s recent test of a space weapon'
-  url: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/
+  - nazov: "Tom's Hardware: China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims"
+    url: https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month
+  - nazov: "Ars Technica: Here's what we know about China's recent test of a space weapon"
+    url: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/
 ---
 
 Čína koncom októbra uskutočnila test kinetického zbraňového systému vo vesmíre. Uviedli to štyri anonymné informované zdroje pre agentúru Reuters. Podľa týchto informácií sa test udial na nízkej obežnej dráhe Zeme niekoľko mesiacov po tom, čo bol samotný systém vynesený do vesmíru. Zariadenie má byť schopné fyzicky zaútočiť na iný satelit prostredníctvom rakety alebo projektilu. Dva zo zdrojov zároveň uviedli, že počas testu nevznikli žiadne vesmírne trosky, čo je prekvapujúce vzhľadom na povahu kinetických zbraní.
