@@ -3,14 +3,14 @@ title: NSA a technologickí giganti varujú pred hrozbami pre šifrovanie
 perex: Národná bezpečnostná agentúra a popredné technologické spoločnosti vyzývajú na okamžitý prechod na nové šifrovanie pre pokroky v umelej inteligencii.
 sekcia: bezpecnost
 tagy:
-- AI
-- bezpecnost
-- sifrovanie
-- NSA
-publikovane: '2026-12-04T14:03:54+00:00'
+  - AI
+  - bezpecnost
+  - sifrovanie
+  - NSA
+publikovane: 2026-12-04T17:52:31Z
 obrazok:
   src: /obrazky/nsa-a-technologicki-giganti-varuju-pred-hrozbami-pre-sifrovanie.webp
-  alt: 'Ilustrácia k článku: NSA a technologickí giganti varujú pred hrozbami pre šifrovanie'
+  alt: "Ilustrácia k článku: NSA a technologickí giganti varujú pred hrozbami pre šifrovanie"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,17 +19,18 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Wired: How to Understand the NSA’s and Big Tech’s AI Encryption Warnings'
-  url: https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/
-- nazov: '9to5Mac: Apple and other tech giants back US government’s new encryption guidance'
-  url: https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/
-- nazov: 'Wired: ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption'
-  url: https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/
-- nazov: 'Engadget: Tech giants advise shift to new encryption methods over impending AI threat'
-  url: https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/
-- nazov: 'Ars Technica: NSA advises immediate transition to quantum-safe crypto. What you should know.'
-  url: https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/
+  - nazov: "Wired: How to Understand the NSA’s and Big Tech’s AI Encryption Warnings"
+    url: https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/
+  - nazov: "9to5Mac: Apple and other tech giants back US government’s new encryption guidance"
+    url: https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/
+  - nazov: "Wired: ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption"
+    url: https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/
+  - nazov: "Engadget: Tech giants advise shift to new encryption methods over impending AI threat"
+    url: https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/
+  - nazov: "Ars Technica: NSA advises immediate transition to quantum-safe crypto. What you should know."
+    url: https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/
 ---
 
 Americká Národná bezpečnostná agentúra zverejnila varovanie, v ktorom odporúča okamžitý prechod na takzvanú postkvantovú kryptografiu. Reaguje tak na zistenia popredných firiem v oblasti umelej inteligencie, ktoré americkej vláde zodpovedne oznámili objavy ovplyvňujúce bezpečnosť súčasných šifrovacích systémov. K výzve sa vzápätí pripojila koalícia technologických gigantov, medzi ktorými figurujú Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle. Neskôr sa pridal aj SpaceX, pričom Elon Musk uviedol, že výzvu prehliadol medzi schôdzami. Varovanie prichádza v čase obáv, že technológie poháňané umelou inteligenciou by mohli prelomiť klasické šifrovanie omnoho skôr, než sa pôvodne predpokladalo pri budúcich kvantových počítačoch. Predstavitelia priemyslu a bezpečnostné zložky preto radia zrýchliť migráciu na nové kryptografické štandardy.
