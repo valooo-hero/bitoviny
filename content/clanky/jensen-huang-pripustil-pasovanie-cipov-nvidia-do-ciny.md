@@ -1,6 +1,6 @@
 ---
-title: Jensen Huang pripustil pašovanie čipov Nvidia do Číny
-perex: Šéf spoločnosti Nvidia Jensen Huang po prvý raz pripustil, že pokročilé čipy firmy končia v Číne napriek sankciám. Zároveň čelí ostrej kritike zákonodarcov pre údajne úmyselné prehliadanie bezpečnostných rizík.
+title: "Huang v Senáte: Podľa mňa sa pašujú počítače s čipmi Nvidie"
+perex: "Šéf Nvidie 1. decembra v Snemovni hovoril o správach o pašovaní čipov. O dva dni neskôr v Senáte povedal, že podľa neho sa pašujú celé počítače s čipmi Nvidie."
 sekcia: biznis
 tagy:
   - Nvidia
@@ -22,28 +22,33 @@ redaktori:
   korektura: ciarka
   schvalil: sefredaktor
 zdroje:
-  - nazov: "MIT Technology Review: The Download: Nvidia’s chip smuggling admission and the noise hurting animals"
-    url: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
-  - nazov: "Tom's Hardware: Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race"
-    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant
+  - nazov: "Snemovňa reprezentantov USA: oznámenie o neverejnom rozhovore"
+    url: https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp
+  - nazov: "Výbor Snemovne pre zahraničné veci: zhrnutie väčšiny"
+    url: https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee
+  - nazov: "Gregory Meeks: stanovisko po rozhovore s Huangom"
+    url: https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/
+  - nazov: "Bankový výbor Senátu USA: vypočutie o kontrole vývozu"
+    url: https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls
+  - nazov: "PBS NewsHour: záznam Huangovho vyjadrenia v Senáte"
+    url: https://video.kpbs.org/video/december-3-2026-pbs-news-hour-full-episode-1796274001/
+  - nazov: "Amanpour & Company: záznam Huangových vyjadrení"
+    url: https://www.pbs.org/wnet/amanpour-and-company/video/december-3-2026-eothza/
+opravy:
+  - datum: 2026-12-04
+    text: "Spresnili sme, čo Jensen Huang povedal v neverejnom rozhovore v Snemovni, a doplnili sme jeho výpoveď z verejného vypočutia v Senáte 3. decembra."
 ---
 
-Generálny riaditeľ spoločnosti Nvidia Jensen Huang vystúpil pred Snemovný výbor pre Čínu a s americkými zákonodarcami, kde čelil otázkam týkajúcim sa národnej bezpečnosti a exportných kontrol. Počas vypočutia prvýkrát verejne uznal, že čipy Nvidia boli prepašované do Číny. Znamená to obrat v jeho doterajších vyhláseniach, keďže ešte počas výstavy Computex 2025 tvrdil, že žiadne dôkazy o diverzii čipov neexistujú.
+Jensen Huang začiatkom decembra dvakrát odpovedal americkým zákonodarcom na otázky o vývoze čipov do Číny. V Snemovni reprezentantov išlo o neverejný rozhovor. O dva dni neskôr vystúpil na verejnom vypočutí bankového výboru Senátu.
 
-## Otázky okolo bezpečnosti a väzieb
+## Snemovňa: Dve zhrnutia neverejného rozhovoru
 
-Predstavitelia Snemovne reprezentantov pre zahraničné veci obvinili Huanga z takzvaného úmyselného prehliadania problémov súvisiacich s národnou bezpečnosťou. Zákonodarcovia vrátane predsedu výboru pre Čínu Johna Moolenaara vyjadrili nedôveru k jeho slovám, že si nepamätá kľúčové detaily o podnikaní firmy či vzťahoch so spoločnosťou Megaspeed a osobou menom Alice Huang. Podľa vyjadrení kongresmana Briana Masta bola najčastejšou odpoveďou šéfa Nvidie fráza „nepamätám si“ alebo „neviem“.
+Huang sa 1. decembra zúčastnil na [neverejnom rozhovore s výbormi Snemovne](https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp). Podľa [zhrnutia väčšiny zahraničného výboru](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee) povedal, že videl správy o pašovaní čipov, a nepoprel ich. Demokratický člen vedenia výboru [Gregory Meeks](https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/) jeho vyjadrenie opísal dôraznejšie: podľa neho Huang uznal, že niektoré čipy Nvidie sa v rozpore s vývoznými pravidlami dostali do Číny.
 
-Okrem toho zazneli obvinenia týkajúce sa väzieb medzi Nvidiou a Bielym domom. Demokratický poslanec Gregory Meeks uviedol, že administrácia prezidenta Donalda Trumpa mala žiadať od Nvidie príspevky na bielodomskú tanečnú sálu krátko predtým, ako bolo povolené predávať čipy H200 do Číny. Meeks tiež spomenul, že Biely dom poskytol Huangovi pokyny k jeho svedectvu.
+Zákonodarcovia sa pýtali aj na odberateľa Megaspeed. Podľa zhrnutia výboru Huang nevedel alebo si nepamätal, koľko čipov mu Nvidia predala ani aké preverovanie odberateľa firma vykonala. Pri otázkach na dodržiavanie vývozných pravidiel sa odvolal na právneho riaditeľa Nvidie Tima Tetera.
 
-## Budúcnosť umelej inteligencie a otvorené modely
+## Senát: Huang hovoril o celých počítačoch
 
-Vo svojom rozsiahlom päťstranovom vyhlásení Huang argumentoval, že Spojené štáty musia vyhrať globálnu súťaž v oblasti umelej inteligencie. Podľa jeho slov sú open-weight modely kľúčové pre americké technologické líderstvo a slobodu inovácií, pretože umožňujú prácu širšiemu okruhu firiem, nielen niekoľkým gigantom. Nvidia pritom v rovnakom čase oznámila niekoľko nových otvorených modelov, pričom jej rodina Nemotron 4 zatiaľ nebola porovnaná s otvorenými konkurentmi.
+Na [verejnom vypočutí v Senáte](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) 3. decembra Huang [povedal](https://video.kpbs.org/video/december-3-2026-pbs-news-hour-full-episode-1796274001/), že podľa neho sa pašujú celé počítače s čipmi Nvidie. Podľa vlastných slov si však [nemyslí, že Nvidia predávala čipy podliehajúce obmedzeniam](https://www.pbs.org/wnet/amanpour-and-company/video/december-3-2026-eothza/) zákazníkom, o ktorých sa domnievala, že ich presmerujú do Číny.
 
-Popredné laboratóriá ako Anthropic upozorňujú na nebezpečenstvá otvorených modelov, ktoré dokumentuje nárast kybernetických útokov s podporou umelej inteligencie. Kto si prenajme výpočtový výkon, môže si z Hugging Face stiahnuť necenzurované čínske open-weight modely, čo podľa komentára môže byť predohrou k ďalšej regulácii modelov umelej inteligencie.
-
-## Kontext a ďalšie kroky
-
-Celá situácia okolo obchádzania sankcií a kontroly čipov prichádza v čase, keď sa Nvidia spolieha najmä na taiwanskú spoločnosť TSMC, čo vystavuje dodávateľský reťazec geopolitickým rizikám. Podľa Huangovho vyhlásenia obmedzovanie amerických dodávateľov dáva firmám ako Huawei chránený domáci trh, kde môžu stavať rozsah aj vlastné štandardy.
-
-Jensen Huang má naplánované ďalšie vypočutie pred Bankovým výborom Senátu, kde sa očakáva ďalšie svedectvo. Tlak na Nvidiu a jej vedenie tak naďalej pokračuje v čase, keď sa menia pravidlá globálneho technologického boja.
+Huang teda v Senáte pripustil pašovanie hotových systémov, ale toto vyjadrenie samo osebe neurčuje, kto zaň zodpovedal ani čo Nvidia o konkrétnych dodávkach vedela.
