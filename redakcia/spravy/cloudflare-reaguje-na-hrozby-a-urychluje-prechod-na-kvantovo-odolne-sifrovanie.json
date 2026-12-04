@@ -1,0 +1,634 @@
+{
+  "slug": "cloudflare-reaguje-na-hrozby-a-urychluje-prechod-na-kvantovo-odolne-sifrovanie",
+  "datum_sprav": "2026-12-03",
+  "dovod_vyberu": "Cloudflare urýchľuje prechod na postkvantovú kryptografiu, čo má zásadný dopad na bezpečnosť internetu v EÚ.",
+  "poznamky_pre_editora": "Opravila som slovo 'naliehavú' pri potrebe prechodu na PQC podľa prvého nálezu tak, aby presne zodpovedalo zdroju, a v časti o odporúčaniach NSA som doplnila podmienku 'kde je to možné' pre TLS 1.3 podľa druhého nálezu.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý a takmer doslovne sleduje oba zdroje; všetky čísla, dátumy, mená firiem, názvy dokumentov aj príčinné súvislosti majú priamu oporu v zdrojoch. Nenašiel som žiadny vážny problém, iba jedinú drobnosť — dôvod urýchlenia (zdroj: 'AI-accelerated cybersecurity developments') koncept podáva ako 'obavy z vývoja umelej inteligencie', čo však zodpovedá titulkobj rámcu článku o obavách z AI.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 36,
+        "potvrdenych": 34,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 32,
+        "potvrdenych": 32,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Cloudflare posúva termín plného prechodu na kvantovo odolné certifikáty na rok 2027.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it's moving up its plan to 2027 in the face of AI-accelerated cybersecurity developments and the NSA's recommendation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare reaguje na obavy spojené s vývojom umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "in the face of AI-accelerated cybersecurity developments",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare sa rozhodla výrazne urýchliť prechod na PQC.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cloudflare, which handles a large portion of the world's internet traffic, already had PQC on by default for transmitting data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodné plány počítali s dokončením druhej fázy prechodu okolo roku 2029.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it was planning to switch to PQC certificate exchange around 2029",
+        "komentar": "Zdroj hovorí o plá~/.~. prechode na výmenu certifikátov okolo 2029, čo je druhá polovica (fáza) tranzície.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový termín prechodu je stanovený na rok 2027.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it's moving up its plan to 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôvodom sú obavy z vývoja AI a odporúčania NSA.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "in the face of AI-accelerated cybersecurity developments and the NSA's recommendation",
+        "komentar": "Zdroj uvádza 'AI-accelerated cybersecurity developments', koncept to podáva ako obavy z vývoja AI, čo je v súlade s rámcom článku o obavách z AI.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumy Anthropic o prelomení RSA sa ukázali ako falošný poplach, no ilustrovali potrebu PQC.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic's research that was rumored to prove that commonly used RSA encryption was breakable turned out to be much ado about nothing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Overenie totožnosti servera prebieha cez digitálne certifikáty (ikona visiaceho zámku).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "verifies its identity with its digital certificate (the info you can see if you click the padlock icon in your browser)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Overenie totožnosti je rovnako dôležité ako šifrovanie a chráni pred podvodnými webmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The identity check is just as important as the encryption itself",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare už štandardne používa PQC pre dáta, ale výmena certifikátov prebiehala starým spôsobom kvôli kompatibilite.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cloudflare was already using PQC for the actual data transmitted across its services by default",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové certifikáty Merkle Tree (MTC) sú nová metóda certifikátov a výmeny.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Merkle Tree Certificates (MTCs) are a new method of certificate and exchange.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasné PQC pri TLS výmene vyžaduje ~15 KB dát, čo pridáva latenciu a zaťažuje pripojenia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "using PQC for data transmission with TLS exchange means swapping around ~15 KB of data, adding noticeable latency and bandwidth connections.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "MTC spravia výmenu bezpečnejšou a menšou, aby bolo PQC pripojenie rovnako rýchle alebo rýchlejšie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "MTCs make that exchange both safer and smaller, making a full PQC-based connection just as fast as, or faster than, existing protocols.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA vydala memorandum Immediate Actions to Push Toward Post-Quantum.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The NSA released the advisory memo \"Immediate Actions to Push Toward Post-Quantum\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA vyzýva prevádzkovateľov národných bezpečnostných systémov k okamžitej akcii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Memorandum obsahuje šesť usmernení na prípravu na postkvantovú éru.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The memo lists six ordered steps to prepare organizations for post-quantum cryptography (PQC)",
+        "komentar": "Zdroj hovorí o 'six ordered steps', koncept o 'usmerneniach'; význam aj počet šesť sedia.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pokyny sú v súlade s exekutívnym príkazom 14412.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "aligns with planned transitions as outlined in Executive Order 14412",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvým krokom NSA je inventarizácia systémov so zraniteľnými kryptografickými algoritmami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The guidance starts by identifying systems that currently use cryptographic algorithms that need updating.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Organizácie majú zabezpečiť systémy využívajúce TLS, IPsec, SSH, PKI, Wi-Fi, poverenia a podpis kódu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The guidance covers TLS (Transport Layer Security), IPsec, SSH, PKI (public key infrastructure), Wi-Fi, credentials, and code signing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Druhým krokom sú aktualizácie TLS serverov a load balancerov s rýchlymi a málo rušivými riešeniami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Updates to TLS servers and load balancers are described by the memo as offering the most immediate fixes with minimal disruption or redesign.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zariadenia majú prejsť na TLS 1.3 s PQC nastaveniami, kde je to možné.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Servers should move to TLS 1.3 with PQC settings enabled where possible",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "~73 % ľudských pripojení cez prehliadače už bolo chránených PQC pre prenášané dáta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "73% of human-initiated browser connections were already using PQC for data transmission",
+        "komentar": "Dodatok 'pred týmto oznámením' zodpovedá slovu 'already' v zdroji.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zostávajúcich 27 % môže predstavovať milióny zariadení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the remaining 27% may easily represent millions of devices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spotrebiteľský softvér prijíma štandardy skôr než konzervatívne odvetvia ako letectvo, zdravotníctvo či priemyselné riadenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "consumer software tends to adopt new standards far earlier than corporate environments, particularly in change-averse industries like aviation, healthcare, and industrial control.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Banky už predtým zvažovali PQC a teraz sa snažia konať rýchlejšie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "banks were already considering PQC, and they're now looking to move faster",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Iba 18 % origin serverov podporuje PQC.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "only 18% of origin servers support PQC",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "vývojom umelej inteligencije.",
+        "opravene": "vývojom umelej inteligencie.",
+        "dovod": "gramatika, tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vývoja umelej inteligencije a odporúčania",
+        "opravene": "vývoja umelej inteligencie a odporúčania",
+        "dovod": "gramatika, tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "RSA encyptácie, sa",
+        "opravene": "RSA encyptácie sa",
+        "dovod": "čiarka pred sa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vyžaduje výmena približne",
+        "opravene": "vyžaduje výmenu približne",
+        "dovod": "pád podstatného mena",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "približne 73 percent",
+        "opravene": "približne 73 %",
+        "dovod": "typografia, znak percenta",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Zostávajúcich 27 percent",
+        "opravene": "Zostávajúcich 27 %",
+        "dovod": "typografia, znak percenta",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "iba 18 percent",
+        "opravene": "iba 18 %",
+        "dovod": "typografia, znak percenta",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "sa rozhodla výrazne urýchliť prechod na postkvantovú kryptografiu (PQC). Ako uviedol portál ",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "encyptácie",
+        "kontext": "okazujú prelomenie bežne používanej RSA encyptácie sa síce ukázali ako falošný poplach, no",
+        "navrhy": [
+          "akceptácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "oužívanej RSA encyptácie sa síce ukázali ako falošný poplach, no jasne ilustrovali p",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "o jasne ilustrovali potrebu prechodu na postkvantovú kryptografiu odolnú voči budúcim kvanto",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ie totožnosti je pritom rovnako dôležité ako samotné šifrovanie, keďže zabraňuje pod",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantové",
+        "kontext": ". Cloudflare už síce štandardne využíva postkvantové šifrovanie pre prenášané dáta, avšak sa",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantových",
+        "kontext": "áty Merkle Tree (MTC). Súčasné využitie postkvantových algoritmov pri klasických TLS výmenách ",
+        "navrhy": [
+          "post kvantových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantové",
+        "kontext": "enšou, vďaka čomu by malo byť kompletné postkvantové pripojenie rovnako rýchle alebo dokonca",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " rovnako rýchle alebo dokonca rýchlejšie ako doterajšie protokoly.\n\n## Súvislosti a ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "predkladá šesť usmernení na prípravu na postkvantovú éru v súlade s exekutívnym príkazom 144",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záťaže",
+        "kontext": "LS serverov a nástrojov na vyrovnávanie záťaže, ktoré ponúkajú rýchle a málo rušivé ri",
+        "navrhy": [
+          "zakáže",
+          "zamaže",
+          "zaťaté"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovým",
+        "kontext": "dače už pred týmto oznámením chránených postkvantovým šifrovaním prenášaných dát. Zostávajúci",
+        "navrhy": [
+          "post kvantovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mimoriadne",
+        "kontext": "a oveľa skôr, no podnikové prostredie v mimoriadne konzervatívnych odvetviach ako letectvo",
+        "navrhy": [
+          "mimoriadnych"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (mimoriadne) \"mimoriadnych\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " v mimoriadne konzervatívnych odvetviach ako letectvo, zdravotníctvo či priemyselné ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Spoločnosť Cloudflare posúva termín plného prechodu na nové certifikáty odolné voči kvantovým počítačom na rok 2027. Reaguje tak na obavy spojené s vývojom umelej inteligencije.\n+Spoločnosť Cloudflare posúva termín plného prechodu na nové certifikáty odolné voči kvantovým počítačom na rok 2027. Reaguje tak na obavy spojené s vývojom umelej inteligencie.\n@@ -5 +5 @@\n-Spoločnosť Cloudflare sa rozhodla výrazne urýchliť prechod na postkvantovú kryptografiu (PQC). Ako uviedol portál Tom's Hardware, pôvodné plány počítali s dokončením druhej fázy prechodu okolo roku 2029, no nový termín je stanovený už na rok 2027. Dôvodom sú obavy z rýchleho vývoja umelej inteligencije a odporúčania americkej Národnej bezpečnostnej agentúry (NSA). Nedávne výskumy spoločnosti Anthropic, o ktorých sa šírili fámy, že dokazujú prelomenie bežne používanej RSA encyptácie, sa síce ukázali ako falošný poplach, no jasne ilustrovali potrebu prechodu na postkvantovú kryptografiu odolnú voči budúcim kvantovým počítačom.\n+Spoločnosť Cloudflare sa rozhodla výrazne urýchliť prechod na postkvantovú kryptografiu (PQC). Ako uviedol portál Tom's Hardware, pôvodné plány počítali s dokončením druhej fázy prechodu okolo roku 2029, no nový termín je stanovený už na rok 2027. Dôvodom sú obavy z rýchleho vývoja umelej inteligencie a odporúčania americkej Národnej bezpečnostnej agentúry (NSA). Nedávne výskumy spoločnosti Anthropic, o ktorých sa šírili fámy, že dokazujú prelomenie bežne používanej RSA encyptácie sa síce ukázali ako falošný poplach, no jasne ilustrovali potrebu prechodu na postkvantovú kryptografiu odolnú voči budúcim kvantovým počítačom.\n@@ -11 +11 @@\n-Nové riešenie prinesie takzvané certifikáty Merkle Tree (MTC). Súčasné využitie postkvantových algoritmov pri klasických TLS výmenách vyžaduje výmena približne 15 kilobajtov dát, čo prináša dodatočnú latenciu a zaťažuje sieťové pripojenia. Nové certifikáty MTC majú túto výmenu spraviť nielen bezpečnejšou, ale aj menšou, vďaka čomu by malo byť kompletné postkvantové pripojenie rovnako rýchle alebo dokonca rýchlejšie ako doterajšie protokoly.\n+Nové riešenie prinesie takzvané certifikáty Merkle Tree (MTC). Súčasné využitie postkvantových algoritmov pri klasických TLS výmenách vyžaduje výmenu približne 15 kilobajtov dát, čo prináša dodatočnú latenciu a zaťažuje sieťové pripojenia. Nové certifikáty MTC majú túto výmenu spraviť nielen bezpečnejšou, ale aj menšou, vďaka čomu by malo byť kompletné postkvantové pripojenie rovnako rýchle alebo dokonca rýchlejšie ako doterajšie protokoly.\n@@ -21 +21 @@\n-Podľa údajov Cloudflare bolo približne 73 percent ľudských pripojení cez prehliadače už pred týmto oznámením chránených postkvantovým šifrovaním prenášaných dát. Zostávajúcich 27 percent však stále môže predstavovať milióny zariadení. Spotrebiteľský softvér síce nové štandardy prijíma oveľa skôr, no podnikové prostredie v mimoriadne konzervatívnych odvetviach ako letectvo, zdravotníctvo či priemyselné riadenie reaguje oveľa pomalšie. Na druhej strane spektra bankový sektor prechod na nové štandardy zvažoval už predtým a teraz sa snaží svoje kroky ešte viac urýchliť. Súčasné štatistiky pritom ukazujú, že iba 18 percent pôvodných serverov aktuálne podporuje PQC.\n+Podľa údajov Cloudflare bolo približne 73 % ľudských pripojení cez prehliadače už pred týmto oznámením chránených postkvantovým šifrovaním prenášaných dát. Zostávajúcich 27 % však stále môže predstavovať milióny zariadení. Spotrebiteľský softvér síce nové štandardy prijíma oveľa skôr, no podnikové prostredie v mimoriadne konzervatívnych odvetviach ako letectvo, zdravotníctvo či priemyselné riadenie reaguje oveľa pomalšie. Na druhej strane spektra bankový sektor prechod na nové štandardy zvažoval už predtým a teraz sa snaží svoje kroky ešte viac urýchliť. Súčasné štatistiky pritom ukazujú, že iba 18 % pôvodných serverov aktuálne podporuje PQC."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/UJBj6bVy5nYCQfsb753fTR-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "An aerial picture of the NSA Ops1 building",
+        "popisok": "",
+        "kredit": "National Security Agency",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: National Security Agency."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/CSNA_General_Purpose_Algorithims.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "A table summarizes the CNSA 2.0 algorithms.",
+        "popisok": "The NSA’s table of approved CNSA 2.0 algorithms.",
+        "kredit": "Credit: National Security Agency",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: National Security Agency."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "National Security Agency",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: National Security Agency."
+      }
+    ],
+    "dopyty": [
+      "Cloudflare data center",
+      "server rack",
+      "quantum computer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "nazov": "IQM Quantum Computer Espoo Finland.jpg",
+        "autor": "Ragsxl",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "povod": "wikimedia",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e7eb7c0b-87dd-4ce0-856b-1934932c8588/thumb/",
+        "nazov": "Quantum computing",
+        "autor": "kevin dooley",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12836528@N00/35388675155",
+        "povod": "openverse",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg",
+        "nazov": "Quantum-computer-Chalmers 2017.jpg",
+        "autor": "Anita Fors (Chalmers)",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers_2017.jpg",
+        "povod": "wikimedia",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/3798/14105339228_e6df180fd2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ccb268ab-79f2-4fda-8012-559876c97aa4/thumb/",
+        "nazov": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/14105339228",
+        "povod": "openverse",
+        "dopyt": "quantum computer"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration of digital encryption shielding data against quantum computing threats, glowing digital trees and network nodes, modern cybersecurity theme."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration of digital encryption shielding data against quantum computing threats, glowing digital trees and network nodes, modern cybersecurity theme.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/30ee29cc70eb8da702daad2e404eb447",
+  "text_agentov": {
+    "titulok": "Cloudflare reaguje na hrozby a urýchľuje prechod na kvantovo odolné šifrovanie",
+    "perex": "Spoločnosť Cloudflare posúva termín plného prechodu na nové certifikáty odolné voči kvantovým počítačom na rok 2027. Reaguje tak na obavy spojené s vývojom umelej inteligencie.",
+    "telo": "Spoločnosť Cloudflare sa rozhodla výrazne urýchliť prechod na postkvantovú kryptografiu (PQC). Ako uviedol portál Tom's Hardware, pôvodné plány počítali s dokončením druhej fázy prechodu okolo roku 2029, no nový termín je stanovený už na rok 2027. Dôvodom sú obavy z rýchleho vývoja umelej inteligencie a odporúčania americkej Národnej bezpečnostnej agentúry (NSA). Nedávne výskumy spoločnosti Anthropic, o ktorých sa šírili fámy, že dokazujú prelomenie bežne používanej RSA encyptácie sa síce ukázali ako falošný poplach, no jasne ilustrovali potrebu prechodu na postkvantovú kryptografiu odolnú voči budúcim kvantovým počítačom.\n\n## Prechod na certifikáty typu Merkle Tree\n\nSúčasťou bezpečného pripojenia cez protokol TLS je nielen samotné šifrovanie dát, ale aj výmena kľúčov a overenie totožnosti servera pomocou digitálnych certifikátov, ktoré používatelia poznajú pod ikonou visiaceho zámku v prehliadači. Ak tento proces prebehne úspešne, zariadenia začnú so samotnou komunikáciou. Overenie totožnosti je pritom rovnako dôležité ako samotné šifrovanie, keďže zabraňuje podvodným webom presvedčiť prehliadač, že používateľ komunikuje napríklad so svojou bankou. Cloudflare už síce štandardne využíva postkvantové šifrovanie pre prenášané dáta, avšak samotná výmena certifikátov a overovanie totožnosti servera prebiehali starým spôsobom kvôli spätnej kompatibilite.\n\nNové riešenie prinesie takzvané certifikáty Merkle Tree (MTC). Súčasné využitie postkvantových algoritmov pri klasických TLS výmenách vyžaduje výmenu približne 15 kilobajtov dát, čo prináša dodatočnú latenciu a zaťažuje sieťové pripojenia. Nové certifikáty MTC majú túto výmenu spraviť nielen bezpečnejšou, ale aj menšou, vďaka čomu by malo byť kompletné postkvantové pripojenie rovnako rýchle alebo dokonca rýchlejšie ako doterajšie protokoly.\n\n## Súvislosti a odporúčania NSA\n\nTento krok prichádza v čase, keď NSA vydala memorandum s názvom Immediate Actions to Push Toward Post-Quantum. Úrad v ňom naliehavo vyzýva prevádzkovateľov národných bezpečnostných systémov k okamžitej akcii a predkladá šesť usmernení na prípravu na postkvantovú éru v súlade s exekutívnym príkazom 14412.\n\nPrvým krokom podľa pokynov NSA je vytvorenie podrobného inventára systémov, ktoré používajú zraniteľné kryptografické algoritmy vyžadujúce aktualizáciu. Organizácie by mali následne identifikovať a zabezpečiť systémy závislé od protokolov TLS, IPsec, SSH, infraštruktúry verejných kľúčov PKI, sietí Wi-Fi, poverení či podpisu kódu. Druhým dôležitým krokom sú aktualizácie TLS serverov a nástrojov na vyrovnávanie záťaže, ktoré ponúkajú rýchle a málo rušivé riešenia. Zariadenia by mali prejsť na protokol TLS 1.3 s povolenými PQC nastaveniami, kde je to možné.\n\n## Pripravenosť firiem a ďalší vývoj\n\nPodľa údajov Cloudflare bolo približne 73 % ľudských pripojení cez prehliadače už pred týmto oznámením chránených postkvantovým šifrovaním prenášaných dát. Zostávajúcich 27 % však stále môže predstavovať milióny zariadení. Spotrebiteľský softvér síce nové štandardy prijíma oveľa skôr, no podnikové prostredie v mimoriadne konzervatívnych odvetviach ako letectvo, zdravotníctvo či priemyselné riadenie reaguje oveľa pomalšie. Na druhej strane spektra bankový sektor prechod na nové štandardy zvažoval už predtým a teraz sa snaží svoje kroky ešte viac urýchliť. Súčasné štatistiky pritom ukazujú, že iba 18 % pôvodných serverov aktuálne podporuje PQC."
+  }
+}
