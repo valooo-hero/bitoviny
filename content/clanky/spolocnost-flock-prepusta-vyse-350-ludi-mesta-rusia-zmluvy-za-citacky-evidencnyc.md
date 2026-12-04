@@ -1,17 +1,17 @@
 ---
 title: Spoločnosť Flock prepúšťa vyše 350 ľudí, mestá rušia zmluvy za čítačky evidenčných tabuliek
-perex: Flock Safety znižuje stav o 28 percent po tom, ako desiatky miestnych a štátnych samospráv vypovedali alebo neobnovili kontrakty. Firma hovorí o pomalšom raste.
+perex: Flock Safety znižuje stav o 28 percent po tom, ako takmer 300 miestnych a štátnych samospráv vypovedalo alebo neobnovilo kontrakty. Firma hovorí o pomalšom raste.
 sekcia: bezpecnost
 tagy:
-- Flock Safety
-- automatické čítačky evidenčných tabuliek
-- drony
-- súkromie
-- Aerodrome
-publikovane: '2026-12-03T18:37:28+00:00'
+  - Flock Safety
+  - automatické čítačky evidenčných tabuliek
+  - drony
+  - súkromie
+  - Aerodrome
+publikovane: 2026-12-03T18:37:28+00:00
 obrazok:
   src: /obrazky/spolocnost-flock-prepusta-vyse-350-ludi-mesta-rusia-zmluvy-za-citacky-evidencnyc.webp
-  alt: 'Ilustrácia k článku: Spoločnosť Flock prepúšťa vyše 350 ľudí, mestá rušia zmluvy za čítačky evidenčných tabuliek'
+  alt: "Ilustrácia k článku: Spoločnosť Flock prepúšťa vyše 350 ľudí, mestá rušia zmluvy za čítačky evidenčných tabuliek"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -21,10 +21,10 @@ redaktori:
   factcheck: tomas
   korektura: ciarka
 zdroje:
-- nazov: 'Wired: Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers'
-  url: https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/
-- nazov: 'Engadget: Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras'
-  url: https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/
+  - nazov: "Wired: Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers"
+    url: https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/
+  - nazov: "Engadget: Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras"
+    url: https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/
 ---
 
 Spoločnosť Flock Safety oznámila prepustenie približne 28 percent zamestnancov, čo predstavuje viac ako 350 ľudí. Vedenie firmy v memorande spomína pomalší rast v roku 2026 a potrebu znížiť náklady. Prepúšťanie je rozsiahlejšie, než sa očakávalo: v októbri agentúra Reuters informovala o pláne znížiť stav o 18 percent, približne 270 pracovníkov. Predchádzali mu aj dobrovoľné odstupné, po ktorých firmu v posledných týždňoch opustili desiatky ľudí. Anonymný bývalý zamestnanec uviedol, že Flock prepúšťal už v roku 2019, keď mal okolo 100 ľudí; tvrdenie sa nedá overiť.
