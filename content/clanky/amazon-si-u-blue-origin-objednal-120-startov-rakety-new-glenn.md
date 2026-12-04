@@ -3,15 +3,15 @@ title: Amazon si u Blue Origin objednal 120 štartov rakety New Glenn
 perex: Objednávka má do obehu vyniesť viac než 5 000 satelitov novej generácie siete Leo a štarty sa začnú v roku 2029. Raketa New Glenn sa však vráti do služby najskôr v januári 2027.
 sekcia: biznis
 tagy:
-- Amazon Leo
-- Blue Origin
-- New Glenn
-- SpaceX
-- satelitný internet
-publikovane: '2026-12-04T14:19:33+00:00'
+  - Amazon Leo
+  - Blue Origin
+  - New Glenn
+  - SpaceX
+  - satelitný internet
+publikovane: 2026-12-04T17:48:35Z
 obrazok:
   src: /obrazky/amazon-si-u-blue-origin-objednal-120-startov-rakety-new-glenn.webp
-  alt: 'Ilustrácia k článku: Amazon si u Blue Origin objednal 120 štartov rakety New Glenn'
+  alt: "Ilustrácia k článku: Amazon si u Blue Origin objednal 120 štartov rakety New Glenn"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Amazon''s mega-order from Blue Origin: 120 New Glenn launches'
-  url: https://www.theregister.com/offbeat/2026/12/03/amazons-mega-order-from-blue-origin-120-new-glenn-launches/5314320
-- nazov: 'Ars Technica: Amazon just broke its own record for the largest launch contract in history'
-  url: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/
+  - nazov: "The Register: Amazon's mega-order from Blue Origin: 120 New Glenn launches"
+    url: https://www.theregister.com/offbeat/2026/12/03/amazons-mega-order-from-blue-origin-120-new-glenn-launches/5314320
+  - nazov: "Ars Technica: Amazon just broke its own record for the largest launch contract in history"
+    url: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/
 ---
 
 Amazon uzavrel s Blue Origin dohodu na 120 štartov rakety New Glenn, ktoré majú do obehu vyniesť viac než 5 000 satelitov ďalšej generácie jeho internetovej siete Leo. Podľa portálu Ars Technica ide o najväčšiu objednávku štartov v histórii Amazonu, ktorou firma prekonala vlastný rekord. Prvé lety sú naplánované na rok 2029.
