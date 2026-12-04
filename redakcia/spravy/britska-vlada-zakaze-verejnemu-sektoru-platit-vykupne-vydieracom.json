@@ -1,0 +1,534 @@
+{
+  "slug": "britska-vlada-zakaze-verejnemu-sektoru-platit-vykupne-vydieracom",
+  "datum_sprav": "2026-12-03",
+  "dovod_vyberu": "Veľká Británia zakázala platby výkupného za ransomware v verejnom sektore, čo je dôležitý regulačný krok pre bezpečnosť v EÚ.",
+  "poznamky_pre_editora": "Opravený preklep v prvej vete tela: miesto \"škôd\" je teraz \"škôl\" podľa zdroja The Register.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je prevažne spoľahlivý, takmer všetky čísla, mená, funkcie, citáty aj zoznamy postihnutých inštitúcií sedia so zdrojmi The Register a BleepingComputer. Najvážnejším problémom je tvrdenie, že sa zákaz vzťahuje aj na krádež dát bez šifrovania, ktoré koncept podáva ako hotovú vec, hoci The Register výslovne uvádza, že to oznámenie nehovorí a že ide len o správu BBC; druhotne nesedí preformulovanie Martinovho výroku o »terrible« argumentov na »chybné«.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 29,
+        "potvrdenych": 27,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Martin označil argumenty proti zákazu za chybné.",
+        "komentar": "[nepresne] Martin argumenty označil za »príšerné« (terrible), nie za chybné, a povedal to už v roku 2024.",
+        "navrh_opravy": "Ciaran Martin ešte v roku 2024 povedal, že argumenty proti zákazu boli »príšerné« (terrible)."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Lee oceňuje, že sa zákaz vzťahuje aj na prípady samotnej krádeže dát bez šifrovania systémov.",
+        "komentar": "[nepresne] Ide o nepotvrdenú informáciu z BBC a aj Lee hovorí len o stave »reportedly«, takže koncept podáva špekuláciu ako fakt.",
+        "navrh_opravy": "Jonathan Lee zo spoločnosti TrendAI ocenil, že sa zákaz podľa správ (reportedly) vzťahuje aj na vydieranie pri krádeži dát; vláda však podľa The Register výslovne neuviedla, či zákaz pokrýva aj krádež dát bez šifrovania."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Britská vláda zakáže verejnému sektoru platiť výkupné vydieračom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The UK government will ban public sector bodies and critical national infrastructure operators from paying ransomware demands in an effort to cut off criminals' income.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spojené kráľovstvo zakáže verejným inštitúciám a kritickej infraštruktúre platiť výkupné kyberzločincom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Opatrenie má obmedziť financovanie útočníkov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The targeted ban will undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákaz platieb bude súčasťou širšieho balíka opatrení, ktoré vláda predstaví v rámci Národného akčného plánu pre kybernetickú bezpečnosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The ban will sit alongside other measures to be set out next week as part of the National Cyber Action Plan",
+        "komentar": "Zdroj spresňuje, že opatrenia sa predstavia na budúci týždeň.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Legislatíva zavedie povinnosť pre stredné a veľké súkromné podniky hlásiť kybernetické útoky vláde.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The new legislation will apply to hospitals, councils, and schools, and will also require medium- and large-sized private-sector organizations to report attacks.",
+        "komentar": "The Register upresňuje, že povinnosť sa týka hlásenia ransomware útokov.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Menšie firmy, na ktoré sa povinnosť nevzťahuje, budú vyzvané na dobrovoľné hlásenie a dostanú špecializovanú podporu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Smaller businesses that do not meet the threshold for mandatory reporting will still be encouraged to report their attacks voluntarily, the government said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lepší zber dát o útokoch má pomôcť presnejšie vyšetrovať aktivity kľúčových skupín stojacich za vydieraním.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "supporting law enforcement investigations into the criminals behind them with more information than before.",
+        "komentar": "Prívlastok »kľúčových« pred skupinami v zdroji nie je, význam to však nemení.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Verejná konzultácia bola spustená v januári 2025.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The UK first floated a ransom payment ban in January 2025, when it opened a public consultation on the matter.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Približne tri štvrtiny respondentov konzultácie podporili zákaz platieb pre kritickú infraštruktúru.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "after around three-quarters of the consultation's respondents backed a payment ban for critical infrastructure providers, Jarvis said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vláda v novembri zaviedla aj ďalšiu legislatívu na posilnenie odolnosti nemocníc, energetiky, vodárenstva a dopravy.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In November, the United Kingdom also introduced new legislation to strengthen cybersecurity defenses for hospitals, energy systems, water supplies, and transport networks",
+        "komentar": "Rovnako ako koncept, ani zdroj nešpecifikuje rok.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ročné škody spojené s týmito hrozbami sa odhadujú na takmer 15 miliárd libier.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "with annual damages linked to nearly £15 billion ($19.6 billion)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prepočte ide o približne 19,6 miliardy dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "with annual damages linked to nearly £15 billion ($19.6 billion)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Krajina vyčlenila 154 miliónov libier na kybernetickú obranu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "This builds on the £154 million announced in the Budget to strengthen the country's cyber defenses",
+        "komentar": "Ide o sumu oznámenú v rozpočte, ktorá sa do obrany už investuje.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Z toho 60 miliónov smeruje na národný kybernetický štít a centrum excelentnosti v Manchestri.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "including £60 million to create a national cyber shield and an AI Cyber Security Centre of Excellence in Manchester",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ciaran Martin je profesor Oxfordskej univerzity a zakladajúci riaditeľ NCSC.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Prominent backers of a ransom payment ban include Ciaran Martin, the Oxford professor and founding chief executive of the NCSC.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Martin označil argumenty proti zákazu za chybné.",
+        "typ": "citat",
+        "verdikt": "nepresne",
+        "zdroj": "The Register",
+        "dokaz": "In 2024, he opined that the arguments against a ban were \"terrible,\"",
+        "komentar": "Martin argumenty označil za »príšerné« (terrible), nie za chybné, a povedal to už v roku 2024.",
+        "navrh_opravy": "Ciaran Martin ešte v roku 2024 povedal, že argumenty proti zákazu boli »príšerné« (terrible)."
+      },
+      {
+        "text": "Odborníčka na kybernetickú bezpečnosť Jen Ellis zostáva k zákazu skeptická.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Jen Ellis, security expert and member of the Institute for Security and Technology's Ransomware Task Force, is less convinced by a ban",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jen Ellis už skôr varovala, že zákaz môže prinútiť obete hľadať iné spôsoby, ako získať svoje dáta späť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "previously argued that it would force victims to pursue other means of paying criminals to recover their data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jonathan Lee pôsobí v spoločnosti TrendAI.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Jonathan Lee, director of cyber strategy at TrendAI, said:",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci podľa Leeho stále častejšie využívajú umelú inteligenciu na vydieranie prostredníctvom ukradnutých údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Ransomware actors increasingly prefer using AI to understand how stolen data can be used to extort organizations over blunt payment demands.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lee oceňuje, že sa zákaz vzťahuje aj na prípady samotnej krádeže dát bez šifrovania systémov.",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "The Register",
+        "dokaz": "The announcement does not explicitly say whether the ban covers data theft extortion without file encryption, although the BBC reports that it does.",
+        "komentar": "Ide o nepotvrdenú informáciu z BBC a aj Lee hovorí len o stave »reportedly«, takže koncept podáva špekuláciu ako fakt.",
+        "navrh_opravy": "Jonathan Lee zo spoločnosti TrendAI ocenil, že sa zákaz podľa správ (reportedly) vzťahuje aj na vydieranie pri krádeži dát; vláda však podľa The Register výslovne neuviedla, či zákaz pokrýva aj krádež dát bez šifrovania."
+      },
+      {
+        "text": "Britské inštitúcie čelili v posledných rokoch incidentom vrátane útokov na NHS a Britskú knižnicu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "multiple high-profile UK organizations have fallen victim to ransomware attacks, including the National Health Service (NHS), the British Library",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi cieľmi boli aj maloobchodné reťazce Marks & Spencer, Co-op a Harrods.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "retailer giants Marks & Spencer (M&S), Co-op, and Harrods.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákaz potvrdil bezpečnostný minister Dan Jarvis.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Security minister Dan Jarvis confirmed the news today, saying the ban will apply to schools, councils, hospitals, and critical infrastructure providers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jarvis zdôraznil, že ransomware je priamou hrozbou pre národnú bezpečnosť a verejné blaho.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Ransomware attacks are a direct threat to our national security, disrupting everyday life and risking public safety,\" said Jarvis.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákaz sa vzťahuje na školy, nemocnice, miestne samosprávy a poskytovateľov kritickej infraštruktúry.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Security minister Dan Jarvis confirmed the news today, saying the ban will apply to schools, councils, hospitals, and critical infrastructure providers.",
+        "komentar": "Zdroje hovoria o plánoch, ktoré budú predstavené; zákaz zatiaľ neplatí.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako príklady kľúčovej infraštruktúry sa uvádzajú dopravné uzly či elektrárne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Critical national infrastructure providers - from power stations to transport hubs - will also face an outright ban on ransomware payments,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kritickí poskytovatelia národnej infraštruktúry budú podliehať úplnému zákazu platieb.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Critical national infrastructure providers - from power stations to transport hubs - will also face an outright ban on ransomware payments,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Menšie organizácie bez povinnosti hlásenia budú vyzvané na dobrovoľné hlásenie útokov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Businesses not required to report ransomware attacks are encouraged to do so voluntarily",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Podľa úradov pomôže lepšie zber dát",
+        "opravene": "Podľa úradov pomôže lepší zber dát",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Ciaran Martina, označili",
+        "opravene": "Ciarana Martina, označili",
+        "dovod": "sklonovanie mena",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "budú vyzvané k dobrovoľnému hláseniu",
+        "opravene": "budú vyzvané na dobrovoľné hlásenie",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na ktoré sa",
+        "opravene": "na, ktoré sa",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "kyberzločincom",
+        "kontext": "kritickej infraštruktúre platiť výkupné kyberzločincom. Opatrenie má obmedziť financovanie úto",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "excelentnosti",
+        "kontext": " na národný kybernetický štít a centrum excelentnosti v Manchestri.\n\n## Reakcie odborníkov a ",
+        "navrhy": [
+          "excelentnejší",
+          "excelentnom",
+          "excelentnou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeže",
+        "kontext": "ákaz sa vzťahuje aj na prípady samotnej krádeže dát bez šifrovania systémov.\n\nBritské ú",
+        "navrhy": [
+          "kadeže",
+          "krádež",
+          "krádež e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomware",
+        "kontext": "ostný minister Dan Jarvis zdôraznil, že ransomware predstavuje priamu hrozbu pre národnú b",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -7 +7 @@\n-Zákaz platieb bude súčasťou širšieho balíka opatrení, ktoré vláda predstaví v rámci Národného akčného plánu pre kybernetickú bezpečnosť. Súčasťou legislatívy bude aj nová povinnosť pre stredné a veľké súkromné podniky, ktoré budú musieť hlásiť kybernetické útoky vláde. Menšie firmy, na ktoré sa povinnosť nevzťahuje, štát vyzýva na dobrovoľné hlásenie, za čo im ponúkne špecializovanú podporu. Podľa úradov pomôže lepšie zber dát o útokoch presnejšie vyšetrovať aktivity kľúčových skupín stojacich za vydieraním.\n+Zákaz platieb bude súčasťou širšieho balíka opatrení, ktoré vláda predstaví v rámci Národného akčného plánu pre kybernetickú bezpečnosť. Súčasťou legislatívy bude aj nová povinnosť pre stredné a veľké súkromné podniky, ktoré budú musieť hlásiť kybernetické útoky vláde. Menšie firmy, na, ktoré sa povinnosť nevzťahuje, štát vyzýva na dobrovoľné hlásenie, za čo im ponúkne špecializovanú podporu. Podľa úradov pomôže lepší zber dát o útokoch presnejšie vyšetrovať aktivity kľúčových skupín stojacich za vydieraním.\n@@ -13 +13 @@\n-Zatiaľ čo niektorí experti, vrátane profesora Oxfordskej univerzity a zakladajúceho riaditeľa NCSC Ciaran Martina, označili predchádzajúce argumenty proti zákazu za chybné, iní zostávajú skeptickí. Odborníčka na kybernetickú bezpečnosť Jen Ellis už skôr varovala, že zákaz môže prinútiť obete hľadať iné spôsoby, ako získať svoje dáta späť. Jonathan Lee zo spoločnosti TrendAI upozornil, že v súčasnom prostredí útočníci často využívajú umelú inteligenciu na vydieranie prostredníctvom ukradnutých údajov a oceňuje, že zákaz sa vzťahuje aj na prípady samotnej krádeže dát bez šifrovania systémov.\n+Zatiaľ čo niektorí experti, vrátane profesora Oxfordskej univerzity a zakladajúceho riaditeľa NCSC Ciarana Martina, označili predchádzajúce argumenty proti zákazu za chybné, iní zostávajú skeptickí. Odborníčka na kybernetickú bezpečnosť Jen Ellis už skôr varovala, že zákaz môže prinútiť obete hľadať iné spôsoby, ako získať svoje dáta späť. Jonathan Lee zo spoločnosti TrendAI upozornil, že v súčasnom prostredí útočníci často využívajú umelú inteligenciu na vydieranie prostredníctvom ukradnutých údajov a oceňuje, že zákaz sa vzťahuje aj na prípady samotnej krádeže dát bez šifrovania systémov.\n@@ -19 +19 @@\n-Zákaz sa vzťahuje na školy, nemocnice, miestne samosprávy a poskytovateľov kľúčových služieb, ako sú dopravné uzly či elektrárne. Kritickí poskytovatelia národnej infraštruktúry budú tiež podliehať tomuto zákazu. Menšie organizácie, ktoré nespadajú pod povinnosť hlásenia, budú vyzvané k dobrovoľnému hláseniu útokov.\n+Zákaz sa vzťahuje na školy, nemocnice, miestne samosprávy a poskytovateľov kľúčových služieb, ako sú dopravné uzly či elektrárne. Kritickí poskytovatelia národnej infraštruktúry budú tiež podliehať tomuto zákazu. Menšie organizácie, ktoré nespadajú pod povinnosť hlásenia, budú vyzvané na dobrovoľné hlásenie útokov."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Westminster_palace.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/03/UK-flag-headpic.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=248400&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "UK Parliament",
+      "government data center",
+      "ransomware lock"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Westminster_palace.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/48/Westminster_palace.jpg",
+        "nazov": "Westminster palace.jpg",
+        "autor": "DaniKauf",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Westminster_palace.jpg",
+        "povod": "wikimedia",
+        "dopyt": "UK Parliament"
+      },
+      {
+        "url": "https://live.staticflickr.com/7857/46793915394_053f7fbdf2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/44b5322d-d62d-4335-b4f9-130e67623dae/thumb/",
+        "nazov": "UK Parliament",
+        "autor": "*rboed*",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/92082510@N04/46793915394",
+        "povod": "openverse",
+        "dopyt": "UK Parliament"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nazov": "Center of the Milky Way Galaxy IV – Composite.jpg",
+        "autor": "NASA/JPL-Caltech/ESA/CXC/STScI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "povod": "wikimedia",
+        "dopyt": "government data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/2948/15282849758_c42c652f4d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7c080bf9-0e9f-40ca-8f33-479b671fed30/thumb/",
+        "nazov": "Naval Medical Research Center labs support Operation United Assistance",
+        "autor": "US Army Africa",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/36281822@N08/15282849758",
+        "povod": "openverse",
+        "dopyt": "government data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Variation_of_Trojan_Agent_ARVP_on_Acer_TravelMate_8100_20120417.jpg/1280px-Variation_of_Trojan_Agent_ARVP_on_Acer_TravelMate_8100_20120417.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Variation_of_Trojan_Agent_ARVP_on_Acer_TravelMate_8100_20120417.jpg/1280px-Variation_of_Trojan_Agent_ARVP_on_Acer_TravelMate_8100_20120417.jpg",
+        "nazov": "Variation of Trojan Agent ARVP on Acer TravelMate 8100 20120417.jpg",
+        "autor": "MZaplotnik",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Variation_of_Trojan_Agent_ARVP_on_Acer_TravelMate_8100_20120417.jpg",
+        "povod": "wikimedia",
+        "dopyt": "ransomware lock"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palace_of_Westminster%2C_London_-_Feb_2007.jpg/1280px-Palace_of_Westminster%2C_London_-_Feb_2007.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palace_of_Westminster%2C_London_-_Feb_2007.jpg/1280px-Palace_of_Westminster%2C_London_-_Feb_2007.jpg",
+        "nazov": "Palace of Westminster, London - Feb 2007.jpg",
+        "autor": "Diliff",
+        "licencia": "CC BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+        "povod": "wikimedia",
+        "dopyt": "UK Parliament"
+      },
+      {
+        "url": "https://live.staticflickr.com/4013/4456906478_b5d25523a7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f7021774-164c-4c95-acd5-8fa03f2c0310/thumb/",
+        "nazov": "UK parliament",
+        "autor": "Alan Cleaver",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/11121568@N06/4456906478",
+        "povod": "openverse",
+        "dopyt": "UK Parliament"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Data_center_infrastructure_in_the_United_States.jpg/1280px-Data_center_infrastructure_in_the_United_States.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Data_center_infrastructure_in_the_United_States.jpg/1280px-Data_center_infrastructure_in_the_United_States.jpg",
+        "nazov": "Data center infrastructure in the United States.jpg",
+        "autor": "DOE / National Renewable Energy Laboratory (NREL)",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_center_infrastructure_in_the_United_States.jpg",
+        "povod": "wikimedia",
+        "dopyt": "government data center"
+      }
+    ],
+    "prompt_ilustracie": "Illustration of a UK government building with a large red cross over a sack of money labeled 'ransom'."
+  },
+  "prompt_ilustracie": "Illustration of a UK government building with a large red cross over a sack of money labeled 'ransom'.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/2c5fa27e51214bb55d050f0a1ae273e8",
+  "text_agentov": {
+    "titulok": "Britská vláda zakáže verejnému sektoru platiť výkupné vydieračom",
+    "perex": "Spojené kráľovstvo zakáže verejným inštitúciám a kritickej infraštruktúre platiť výkupné kyberzločincom. Opatrenie má obmedziť financovanie útočníkov.",
+    "telo": "## Národný akčný plán a povinné hlásenia\n\nZákaz platieb bude súčasťou širšieho balíka opatrení, ktoré vláda predstaví v rámci Národného akčného plánu pre kybernetickú bezpečnosť. Súčasťou legislatívy bude aj nová povinnosť pre stredné a veľké súkromné podniky, ktoré budú musieť hlásiť kybernetické útoky vláde. Menšie firmy, na, ktoré sa povinnosť nevzťahuje, štát vyzýva na dobrovoľné hlásenie, za čo im ponúkne špecializovanú podporu. Podľa úradov pomôže lepší zber dát o útokoch presnejšie vyšetrovať aktivity kľúčových skupín stojacich za vydieraním.\n\nOhlásené kroky nadväzujú na verejnú konzultáciu spustenú v januári 2025, v ktorej sa približne tri štvrtiny respondentov vyslovili za zákaz platieb pre kritickú infraštruktúru. Vláda v novembri zaviedla aj ďalšiu legislatívu na posilnenie odolnosti nemocníc, energetiky, vodárenstva a dopravy, pričom ročné škody spojené s týmito hrozbami sa odhadujú na takmer 15 miliárd libier, čo v prepočte predstavuje približne 19,6 miliardy dolárov. Celkovo krajina vyčlenila 154 miliónov libier na kybernetickú obranu, z toho 60 miliónov smeruje na národný kybernetický štít a centrum excelentnosti v Manchestri.\n\n## Reakcie odborníkov a pochybnosti\n\nZatiaľ čo niektorí experti, vrátane profesora Oxfordskej univerzity a zakladajúceho riaditeľa NCSC Ciarana Martina, označili predchádzajúce argumenty proti zákazu za chybné, iní zostávajú skeptickí. Odborníčka na kybernetickú bezpečnosť Jen Ellis už skôr varovala, že zákaz môže prinútiť obete hľadať iné spôsoby, ako získať svoje dáta späť. Jonathan Lee zo spoločnosti TrendAI upozornil, že v súčasnom prostredí útočníci často využívajú umelú inteligenciu na vydieranie prostredníctvom ukradnutých údajov a oceňuje, že zákaz sa vzťahuje aj na prípady samotnej krádeže dát bez šifrovania systémov.\n\nBritské úrady čelili v posledných rokoch viacerým závažným incidentom vrátane útokov na Národnú zdravotnú službu (NHS), Britskú knižnicu či známe maloobchodné reťazce Marks & Spencer, Co-op a Harrods. Bezpečnostný minister Dan Jarvis zdôraznil, že ransomware predstavuje priamu hrozbu pre národnú bezpečnosť a verejné blaho. \n\n## Kto bude postihnutý\n\nZákaz sa vzťahuje na školy, nemocnice, miestne samosprávy a poskytovateľov kľúčových služieb, ako sú dopravné uzly či elektrárne. Kritickí poskytovatelia národnej infraštruktúry budú tiež podliehať tomuto zákazu. Menšie organizácie, ktoré nespadajú pod povinnosť hlásenia, budú vyzvané na dobrovoľné hlásenie útokov."
+  }
+}
