@@ -8,7 +8,7 @@ tagy:
   - drony
   - súkromie
   - Aerodrome
-publikovane: 2026-12-03T18:37:28+00:00
+publikovane: 2026-12-04T17:51:49Z
 obrazok:
   src: /obrazky/spolocnost-flock-prepusta-vyse-350-ludi-mesta-rusia-zmluvy-za-citacky-evidencnyc.webp
   alt: "Ilustrácia k článku: Spoločnosť Flock prepúšťa vyše 350 ľudí, mestá rušia zmluvy za čítačky evidenčných tabuliek"
@@ -20,6 +20,7 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
   - nazov: "Wired: Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers"
     url: https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/
