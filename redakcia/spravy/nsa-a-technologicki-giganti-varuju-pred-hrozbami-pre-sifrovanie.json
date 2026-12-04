@@ -1,0 +1,658 @@
+{
+  "slug": "nsa-a-technologicki-giganti-varuju-pred-hrozbami-pre-sifrovanie",
+  "datum_sprav": "2026-12-03",
+  "dovod_vyberu": "Apple a ďalší technologickí giganti podporujú novú šifrovaciu smernicu USA, čo môže ovplyvniť globálne šifrovacie štandardy vrátane EU.",
+  "poznamky_pre_editora": "Podľa pokynov factcheckera som vypustila vetu o Biely dom podpísanom nariadení s termínom do roku 2035, pretože sa to v danom kontexte mýlilo s inými údajmi v zdrojoch.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je faktograficky spoľahlivý, všetky overiteľné tvrdenia vrátane mien, dátumov, citátov a zoznamu firiem majú priamu oporu v zdrojoch a nič sa v ňom nepripisuje nesprávnemu zdroju. Najvážnejší problém nie je vecného rázu, ale formulácia vety o urýchlení dešifrovania „dovtedy, kým sa naplno presadí takzvaný deň Q“, ktorá je nejasná a mohla by čitateľa zmiasť, hoci sa opiera o Wired.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 26,
+        "potvrdenych": 22,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Titulok: NSA a technologickí giganti varujú pred hrozbami pre šifrovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "",
+        "komentar": "Titulok zodpovedá obsahu zdrojov, kde NSA aj spoločnosti vydali varovanie pred rizikami pre šifrovanie.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA a popredné technologické spoločnosti vyzývajú na okamžitý prechod na nové šifrovanie pre pokroky v AI",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – Do Not Ignore This",
+        "dokaz": "A coalition of tech titans have urged organizations around the world to update their cryptography to more secure standards “as soon as possible”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA zverejnila varovanie odporúčajúce okamžitý prechod na postkvantovú kryptografiu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "the NSA posted an advisory on its website recommending an “immediate transition” to post-quantum cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Reaguje na zistenia popredných AI firiem, ktoré americkej vláde zodpovedne oznámili objavy ovplyvňujúce bezpečnosť súčasných šifrovacích systémov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use",
+        "komentar": "NSA v advisori uvádza formuláciu „frontier SI companies“, ktorá sa v koncepte prekladá ako popredné firmy v oblasti AI.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pripojila sa koalícia gigantov: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "By Wednesday night, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle had issued their own joint statement",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neskôr sa pridal SpaceX, pričom Elon Musk uviedol, že výzvu prehliadol medzi schôdzami",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – Do Not Ignore This",
+        "dokaz": "SpaceX later added its name to the statement, with Musk saying he’d missed it between meetings.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obavy, že AI technológie by mohli prelomiť klasické šifrovanie omnoho skôr než budúce kvantové počítače",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "the risk that AI-accelerated techniques will do so significantly earlier",
+        "komentar": "Wired hovorí o tom, že strach z kvantových počítačov nahradilo riziko AI-urýchlených techník, ktoré to dokážu výrazne skôr.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predstavitelia priemyslu a bezpečnostné zložky radia zrýchliť migráciu na nové kryptografické štandardy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – Do Not Ignore This",
+        "dokaz": "A coalition of tech titans have urged organizations around the world to update their cryptography to more secure standards “as soon as possible”",
+        "komentar": "Výzva na urýchlenie migrácie zaznieva v spoločnom vyhlásení firiem aj v advisori NSA.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Najnovšie vyhlásenia neznamenajú, že už existuje funkčný kvantový počítač schopný prelomiť šifrovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "None of this suggests that anyone has invented a working quantum computer capable of code-breaking",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neznamená to ani, že súčasné systémy sú okamžite prelomené",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "This doesn’t mean that everything that we rely on today that’s pre-quantum is suddenly broken.",
+        "komentar": "Súhlasí s tvrzením aj agentúr, že nejde o okamžitú a plošnú hrozbu.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obavy súvisia s tým, že AI môže urýchliť techniky dešifrovania dovtedy, kým sa naplno presadí deň Q",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be threatened by quantum computing",
+        "komentar": "Zdroj hovorí o prelomení bez kvantového počítača, teda pred príchodom Q-day; veta v koncepte je len gramaticky neobratná.",
+        "navrh_opravy": "Obavy skôr súvisia s tým, že vývoj v oblasti umelej inteligencie môže nástup takzvaného dňa Q predbehnúť, keďže AI-urýchlené techniky by mohli kód lomiť aj bez kvantového počítača."
+      },
+      {
+        "text": "Anthropic zverejnil výskumné práce vrátane teoretického útoku na niektoré matematické základy postkvantových štandardov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "the company published four research papers on Monday, including one detailing a theoretical quantum attack on some of the mathematical foundations of post-quantum cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic zdôraznil, že výsledky nemajú praktické dôsledky pre dnešné bezpečnostné systémy",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The results do not have practical, real-world consequences for today’s security systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké kybernetické agentúry v spoločnom vyhlásení uviedli, že nejde o okamžitú a plošnú hrozbu",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – Do Not Ignore This",
+        "dokaz": "AI companies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”",
+        "komentar": "Vyhlásenie vydali NSA, CISA a Office of the National Cyber Director, teda tri americké kybernetické agentúry.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf Cloudflare Matthew Prince na sieti X napísal, že postkvantové by sa vhodnejšie volalo „post-AI“",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "what we once called post-quantum now might be “more appropriately called post-AI.”",
+        "komentar": "Prince je označovaný ako Cloudflare CEO/chief executive.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare urýchli prechod z cieľa 2029 na koniec budúceho roka",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "Cloudflare itself has declared that it will accelerate its transition to post-quantum encryption from a goal of 2029 to the end of next year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bývalý šéf britského NCSC Ciaran Martin pre BBC označil Princeov príspevok za „divoko neprospešný“",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – Do Not Ignore This",
+        "dokaz": "Prince’s post was “wildly unhelpful,” and had “ruined” what had otherwise been a rare “very measured piece of guidance” issued by the companies",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spravodajské agentúry a nezávislí výskumníci roky upozorňujú, že prechod nie je len aktualizáciou architektúry",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "researchers have emphasized for years that the transition to more robust, quantum-resistant encryption is not just a matter of updating system architecture",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prechod zahŕňa aj ochranu množstva už zašifrovaných dát zraniteľných voči útokom „harvest now, decrypt later“",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "involves addressing the massive existing body of data that has been encrypted in the old ways and is therefore vulnerable to",
+        "komentar": "Koncept správne vysvetľuje aj samotný termín HNDL.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Snahy o prechod na kvantovo odolnú kryptografiu sa datujú do minulej dekády",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "The move to post-quantum encryption technologies dates back to the 2010s",
+        "komentar": "Článok vyšiel v decembri 2026, takže 2010s zodpovedá minulej dekáde.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V roku 2018 schválil americký Kongres zákon o národnej kvantovej iniciatíve",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "In 2018, Congress passed the National Quantum Initiative Act to facilitate expanded federal quantum research",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V neskorých 2010. rokoch inštitúcie ako NIST vytvárali roadmapy pre vývoj postkvantových štandardov",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "throughout the late 2010s, US agencies, including the National Institute of Standards and Technology, created road maps for developing post-quantum cryptography standards",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA požaduje, aby vlastníci a prevádzkovatelia citlivých národných bezpečnostných systémov okamžite uprednostnili prechod",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "the advisory is directed at owners, operators, and vendors of national security systems",
+        "komentar": "Engadget dopĺňa, že NSA im radí „immediately accelerate“ presun na PQC.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA žiada odstrániť neschválené šifrovacie metódy používané na zabezpečenie webov a softvéru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "They also told those companies to find and remove unapproved encryption methods widely used to secure websites and software.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kryptograf Filippo Valsorda hovorí o kľúčovom momente pre celé odvetvie",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "For cryptography people, this is an all-hands-on-deck moment,",
+        "komentar": "Wired zároveň hovorí o celom technologickom svete, ktorý sa musí s novou realitou vysporiadať.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odbitie má výhodu, že na nových algoritmoch sa pracovalo už kvôli hrozbe kvantových počítačov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired – All Hands on Deck",
+        "dokaz": "We were just ungodly lucky that we were already transitioning to new algorithms because of the threat of quantum computers",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "poháňané umeleckou inteligenciou by",
+        "opravene": "poháňané umelou inteligenciou by",
+        "dovod": "nevhodný preklad, správne je umelou inteligenciou",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Spoločność Anthropic zverejnila",
+        "opravene": "Spoločnosť Anthropic zverejnila",
+        "dovod": "odstránenie nesprávneho mäkčeňa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ktorý zkazil inak",
+        "opravene": "ktorý pokazil inak",
+        "dovod": "čechizmus, správne je pokazil",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "m odporúča okamžitý prechod na takzvanú postkvantovú kryptografiu. Reaguje tak na zistenia p",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantových",
+        "kontext": "m útoku na niektoré matematické základy postkvantových štandardov. Samotná firma však zdôrazni",
+        "navrhy": [
+          "post kvantových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantové",
+        "kontext": "om príspevku na sieti X, predchádzajúce postkvantové štandardy by sa mali vhodnejšie nazývať",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "post-AI",
+        "kontext": "tandardy by sa mali vhodnejšie nazývať „post-AI“ štandardy. Cloudflare oznámil, že urýc",
+        "navrhy": [
+          "postal",
+          "postali",
+          "postami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantové",
+        "kontext": "are oznámil, že urýchli svoj prechod na postkvantové šifrovanie z pôvodného cieľa v roku 202",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "harvest",
+        "kontext": "ných dát zraniteľných voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, de",
+        "navrhy": [
+          "hravosť",
+          "návesť",
+          "zavrešť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "now",
+        "kontext": " zraniteľných voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, dešifr",
+        "navrhy": [
+          "NOK",
+          "NTW",
+          "NW"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "decrypt",
+        "kontext": "iteľných voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, dešifruj neskôr",
+        "navrhy": [
+          "Egypt",
+          "decht",
+          "dekrét"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "later",
+        "kontext": " voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, dešifruj neskôr).\n\n##",
+        "navrhy": [
+          "gáter",
+          "kater",
+          "laser"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ve a v neskorých 2010. rokoch inštitúcie ako NIST vytvárali roadmapy pre vývoj postk",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "roadmapy",
+        "kontext": "0. rokoch inštitúcie ako NIST vytvárali roadmapy pre vývoj postkvantových kryptografický",
+        "navrhy": [
+          "Radmily",
+          "Rodopy",
+          "Romany"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantových",
+        "kontext": "e ako NIST vytvárali roadmapy pre vývoj postkvantových kryptografických štandardov. NSA teraz ",
+        "navrhy": [
+          "post kvantových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptograf",
+        "kontext": "ok a softvéru. Podľa odborníkov, ako je kryptograf Filippo Valsorda, ide o kľúčový moment ",
+        "navrhy": [
+          "kryptogram"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Americká Národná bezpečnostná agentúra zverejnila varovanie, v ktorom odporúča okamžitý prechod na takzvanú postkvantovú kryptografiu. Reaguje tak na zistenia popredných firiem v oblasti umelej inteligencie, ktoré americkej vláde zodpovedne oznámili objavy ovplyvňujúce bezpečnosť súčasných šifrovacích systémov. K výzve sa vzápätí pripojila koalícia technologických gigantov, medzi ktorými figurujú Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle. Neskôr sa pridal aj SpaceX, pričom Elon Musk uviedol, že výzvu prehliadol medzi schôdzami. Varovanie prichádza v čase obáv, že technológie poháňané umeleckou inteligenciou by mohli prelomiť klasické šifrovanie omnoho skôr, než sa pôvodne predpokladalo pri budúcich kvantových počítačoch. Predstavitelia priemyslu a bezpečnostné zložky preto radia zrýchliť migráciu na nové kryptografické štandardy.\n+Americká Národná bezpečnostná agentúra zverejnila varovanie, v ktorom odporúča okamžitý prechod na takzvanú postkvantovú kryptografiu. Reaguje tak na zistenia popredných firiem v oblasti umelej inteligencie, ktoré americkej vláde zodpovedne oznámili objavy ovplyvňujúce bezpečnosť súčasných šifrovacích systémov. K výzve sa vzápätí pripojila koalícia technologických gigantov, medzi ktorými figurujú Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle. Neskôr sa pridal aj SpaceX, pričom Elon Musk uviedol, že výzvu prehliadol medzi schôdzami. Varovanie prichádza v čase obáv, že technológie poháňané umelou inteligenciou by mohli prelomiť klasické šifrovanie omnoho skôr, než sa pôvodne predpokladalo pri budúcich kvantových počítačoch. Predstavitelia priemyslu a bezpečnostné zložky preto radia zrýchliť migráciu na nové kryptografické štandardy.\n@@ -9 +9 @@\n-Žiadne z najnovších vyhlásení neznamená, že by už existoval funkčný kvantový počítač schopný prelomiť šifrovanie, ani to, že súčasné systémy sú okamžite prelomené. Obavy skôr súvisia s tým, že vývoj v oblasti umelej inteligencie môže urýchliť techniky dešifrovania dovtedy, kým sa naplno presadí takzvaný deň Q. Spoločność Anthropic zverejnila výskumné práce vrátane detailov o teoretickom útoku na niektoré matematické základy postkvantových štandardov. Samotná firma však zdôraznila, že výsledky nemajú praktické dôsledky pre dnešné bezpečnostné systémy. Americké kybernetické agentúry v spoločnom vyhlásení uviedli, že hoci AI spoločnosti odhalili nové skutočnosti, nepredstavujú okamžitú a plošnú hrozbu pre bežne používané šifrovanie.\n+Žiadne z najnovších vyhlásení neznamená, že by už existoval funkčný kvantový počítač schopný prelomiť šifrovanie, ani to, že súčasné systémy sú okamžite prelomené. Obavy skôr súvisia s tým, že vývoj v oblasti umelej inteligencie môže urýchliť techniky dešifrovania dovtedy, kým sa naplno presadí takzvaný deň Q. Spoločnosť Anthropic zverejnila výskumné práce vrátane detailov o teoretickom útoku na niektoré matematické základy postkvantových štandardov. Samotná firma však zdôraznila, že výsledky nemajú praktické dôsledky pre dnešné bezpečnostné systémy. Americké kybernetické agentúry v spoločnom vyhlásení uviedli, že hoci AI spoločnosti odhalili nové skutočnosti, nepredstavujú okamžitú a plošnú hrozbu pre bežne používané šifrovanie.\n@@ -13 +13 @@\n-Technologické spoločnosti berú varovania vážne a upravujú svoje plány. Ako uviedol šéf spoločnosti Cloudflare Matthew Prince vo svojom príspevku na sieti X, predchádzajúce postkvantové štandardy by sa mali vhodnejšie nazývať „post-AI“ štandardy. Cloudflare oznámil, že urýchli svoj prechod na postkvantové šifrovanie z pôvodného cieľa v roku 2029 na koniec budúceho roka. Bývalý šéf britského Národného centra pre kybernetickú bezpečnosť Ciaran Martin pre BBC označil Princeov príspevok za „divoko neprospešný“, ktorý zkazil inak nezvyčajne umiernené odporúčanie vydané spoločnosťami. Spravodajské agentúry a nezávislí výskumníci už roky upozorňujú, že prechod sa netýka len aktualizácie architektúry, ale aj ochrany obrovského množstva už zašifrovaných dát zraniteľných voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, dešifruj neskôr).\n+Technologické spoločnosti berú varovania vážne a upravujú svoje plány. Ako uviedol šéf spoločnosti Cloudflare Matthew Prince vo svojom príspevku na sieti X, predchádzajúce postkvantové štandardy by sa mali vhodnejšie nazývať „post-AI“ štandardy. Cloudflare oznámil, že urýchli svoj prechod na postkvantové šifrovanie z pôvodného cieľa v roku 2029 na koniec budúceho roka. Bývalý šéf britského Národného centra pre kybernetickú bezpečnosť Ciaran Martin pre BBC označil Princeov príspevok za „divoko neprospešný“, ktorý pokazil inak nezvyčajne umiernené odporúčanie vydané spoločnosťami. Spravodajské agentúry a nezávislí výskumníci už roky upozorňujú, že prechod sa netýka len aktualizácie architektúry, ale aj ochrany obrovského množstva už zašifrovaných dát zraniteľných voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, dešifruj neskôr)."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/02/how-to-get-imessage-quantum-security-1.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "ios 18.5 security fixes",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/bb78cec603180c1a17605af3930b21e40c59b276cb679e543c98215204aaf0f1?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Marcus Mendes",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/intro-1796287576.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/191:100/w_1280,c_limit/Untitled-1.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/191:100/w_1280,c_limit/120326-AIENcryption.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "Illustration of ones and zeros being encrypted.",
+        "popisok": "",
+        "kredit": "JuSun/Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-500x500-1753386908.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "JuSun/Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "NSA headquarters",
+      "data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+        "nazov": "National Security Agency headquarters, Fort Meade, Maryland.jpg",
+        "autor": "National Security Agency",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+        "povod": "wikimedia",
+        "dopyt": "NSA headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/NSA_Headquarters%2C_Malvern_-_geograph.org.uk_-_5872.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8c0916e3-977f-442a-8a47-f325c26172de/thumb/",
+        "nazov": "NSA Headquarters, Malvern - geograph.org.uk - 5872",
+        "autor": "Bob Embleton",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=9122543",
+        "povod": "openverse",
+        "dopyt": "NSA headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/National_Security_Agency%2C_2013.jpg/1280px-National_Security_Agency%2C_2013.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/National_Security_Agency%2C_2013.jpg/1280px-National_Security_Agency%2C_2013.jpg",
+        "nazov": "National Security Agency, 2013.jpg",
+        "autor": "Trevor Paglen",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg",
+        "povod": "wikimedia",
+        "dopyt": "NSA headquarters"
+      },
+      {
+        "url": "https://s0.geograph.org.uk/photos/00/58/005872_1bd406ae.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ccb41f4d-8222-40d5-a240-c55825fcfe16/thumb/",
+        "nazov": "NSA Headquarters, Malvern",
+        "autor": "Bob Embleton",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.geograph.org.uk/photo/5872",
+        "povod": "openverse",
+        "dopyt": "NSA headquarters"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing data security and AI threats to modern encryption algorithms."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing data security and AI threats to modern encryption algorithms.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ea2d6ee209531fafc030eee2a18853c8",
+  "text_agentov": {
+    "titulok": "NSA a technologickí giganti varujú pred hrozbami pre šifrovanie",
+    "perex": "Národná bezpečnostná agentúra a popredné technologické spoločnosti vyzývajú na okamžitý prechod na nové šifrovanie pre pokroky v umelej inteligencii.",
+    "telo": "Americká Národná bezpečnostná agentúra zverejnila varovanie, v ktorom odporúča okamžitý prechod na takzvanú postkvantovú kryptografiu. Reaguje tak na zistenia popredných firiem v oblasti umelej inteligencie, ktoré americkej vláde zodpovedne oznámili objavy ovplyvňujúce bezpečnosť súčasných šifrovacích systémov. K výzve sa vzápätí pripojila koalícia technologických gigantov, medzi ktorými figurujú Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle. Neskôr sa pridal aj SpaceX, pričom Elon Musk uviedol, že výzvu prehliadol medzi schôdzami. Varovanie prichádza v čase obáv, že technológie poháňané umelou inteligenciou by mohli prelomiť klasické šifrovanie omnoho skôr, než sa pôvodne predpokladalo pri budúcich kvantových počítačoch. Predstavitelia priemyslu a bezpečnostné zložky preto radia zrýchliť migráciu na nové kryptografické štandardy.\n\n## Podrobnosti a postoj odborníkov\n\nŽiadne z najnovších vyhlásení neznamená, že by už existoval funkčný kvantový počítač schopný prelomiť šifrovanie, ani to, že súčasné systémy sú okamžite prelomené. Obavy skôr súvisia s tým, že vývoj v oblasti umelej inteligencie môže urýchliť techniky dešifrovania dovtedy, kým sa naplno presadí takzvaný deň Q. Spoločnosť Anthropic zverejnila výskumné práce vrátane detailov o teoretickom útoku na niektoré matematické základy postkvantových štandardov. Samotná firma však zdôraznila, že výsledky nemajú praktické dôsledky pre dnešné bezpečnostné systémy. Americké kybernetické agentúry v spoločnom vyhlásení uviedli, že hoci AI spoločnosti odhalili nové skutočnosti, nepredstavujú okamžitú a plošnú hrozbu pre bežne používané šifrovanie.\n\n## Reakcie firiem a zmena harmonogramu\n\nTechnologické spoločnosti berú varovania vážne a upravujú svoje plány. Ako uviedol šéf spoločnosti Cloudflare Matthew Prince vo svojom príspevku na sieti X, predchádzajúce postkvantové štandardy by sa mali vhodnejšie nazývať „post-AI“ štandardy. Cloudflare oznámil, že urýchli svoj prechod na postkvantové šifrovanie z pôvodného cieľa v roku 2029 na koniec budúceho roka. Bývalý šéf britského Národného centra pre kybernetickú bezpečnosť Ciaran Martin pre BBC označil Princeov príspevok za „divoko neprospešný“, ktorý pokazil inak nezvyčajne umiernené odporúčanie vydané spoločnosťami. Spravodajské agentúry a nezávislí výskumníci už roky upozorňujú, že prechod sa netýka len aktualizácie architektúry, ale aj ochrany obrovského množstva už zašifrovaných dát zraniteľných voči útokom typu „harvest now, decrypt later“ (zabezpeč teraz, dešifruj neskôr).\n\n## Kontext a budúci vývoj\n\nSnahy o prechod na kvantovo odolnú kryptografiu sa datujú už do minulej dekády. V roku 2018 schválil americký Kongres zákon o národnej kvantovej iniciatíve a v neskorých 2010. rokoch inštitúcie ako NIST vytvárali roadmapy pre vývoj postkvantových kryptografických štandardov. NSA teraz požaduje, aby vlastníci a prevádzkovatelia citlivých národných bezpečnostných systémov okamžite uprednostnili prechod a odstránili neschválené šifrovacie metódy široko používané na zabezpečenie webových stránok a softvéru. Podľa odborníkov, ako je kryptograf Filippo Valsorda, ide o kľúčový moment pre celé odvetvie, ktoré má našťastie výhodu v tom, že na nových algoritmoch pracovalo už kvôli hrozbe kvantových počítačov."
+  }
+}
