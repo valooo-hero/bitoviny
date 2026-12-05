@@ -1,6 +1,6 @@
 ---
-title: TSMC stavia piatu fabriku v Arizone, investície dosiahnu 365 miliárd dolárov
-perex: Taiwanský výrobca čipov rozširuje svoj komplex v americkom Phoenixe. Kľúčoví zákazníci na čele s Applom odoberú vyše sto miliónov procesorov.
+title: "TSMC začala stavať piatu fabriku v Arizone, investičný plán zostáva na 265 miliardách dolárov"
+perex: "Taiwanský výrobca čipov rozširuje svoj komplex v Phoenixe. Kým Biely dom uvádza 365 miliárd dolárov, TSMC potvrdila, že jej oficiálny plán zostáva na 265 miliardách."
 sekcia: hardver
 tagy:
 - TSMC
@@ -11,7 +11,7 @@ tagy:
 publikovane: '2026-12-05T12:57:47+00:00'
 obrazok:
   src: /obrazky/tsmc-stavia-piatu-fabriku-v-arizone-investicie-dosiahnu-365-miliard-dolarov.webp
-  alt: 'Ilustrácia k článku: TSMC stavia piatu fabriku v Arizone, investície dosiahnu 365 miliárd dolárov'
+  alt: "Ilustrácia k výstavbe piatej fabriky TSMC v Arizone"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -26,13 +26,22 @@ zdroje:
   url: https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/
 - nazov: 'The Verge: TSMC breaks ground on fifth Arizona chipmaking plant'
   url: https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
-- nazov: 'TechCrunch: TSMC adds $100B to Arizona factory because everyone is thirsty for chips'
-  url: https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+- nazov: "TSMC: Začiatok výstavby piateho závodu v Arizone"
+  url: https://pr.tsmc.com/english/news/3358
+- nazov: "TSMC: Prepis júlového hovoru k výsledkom"
+  url: https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-07/547d1696765e05ce3adb81c108ce1c8c1682b80c/TSMC%202Q26%20Transcript.pdf#page=5
+- nazov: "Reuters: TSMC nezvýšila investície v Arizone"
+  url: https://www.fidelity.com/news/article/company-news/202612042046RTRSNEWSCOMBINED_KBN3XA03B-OUSBS_1
+- nazov: "CNA / Focus Taiwan: TSMC spresnila výšku investície"
+  url: https://focustaiwan.tw/business/202612050002
+opravy:
+  - datum: 2026-12-05
+    text: "V pôvodnej verzii sme uviedli 365 miliárd dolárov ako potvrdenú investíciu TSMC. Doplnili sme stanovisko firmy, podľa ktorého jej plán zostáva na 265 miliardách dolárov."
 ---
 
 Taiwanský polovodičový gigant TSMC oficiálne začal výstavbu piatej fabriky vo svojom rozsiahlom výrobnom areáli v americkom Phoenixe v štáte Arizona. Na slávnostnom poklepaní základného kameňa sa zúčastnili poprední lídri technologického sektora vrátane zástupcov spoločností Apple, AMD, Broadcom či Qualcomm, ako aj americký prezident Donald Trump.
 
-Generálny riaditeľ TSMC C.C. Wei pri tejto príležitosti priamo na pódiu oznámil ďalšiu investíciu vo výške 100 miliárd dolárov. Reagoval tým na priaznivú odozvu publika: „Vždy, keď sa stretnem s podporovateľmi, musím pridať 100 miliárd dolárov. To je celkom slušný obchod. V každom prípade som odhodlaný vybudovať v USA ten najmodernejší ekosystém.“ Celkový investičný záväzok TSMC na pôde Spojených štátov sa tak podľa agentúry Reuters vyšplhal na 365 miliárd dolárov. Projekt pritom v roku 2020 začínal s pôvodným rozpočtom 12 miliárd dolárov, pričom len v júli firma ohlásila zvýšenie na 265 miliárd. Po dokončení má areál zahŕňať 12 výrobných a puzdriacich závodov a výskumné stredisko.
+Na slávnosti predseda a generálny riaditeľ TSMC C. C. Wei spomenul ďalších 100 miliárd dolárov a Donald Trump uviedol celkovú sumu 365 miliárd dolárov. Predstaviteľ Bieleho domu túto sumu následne zopakoval [agentúre Reuters](https://www.fidelity.com/news/article/company-news/202612042046RTRSNEWSCOMBINED_KBN3XA03B-OUSBS_1). TSMC však pre Reuters aj [taiwanskú agentúru CNA](https://focustaiwan.tw/business/202612050002) spresnila, že jej oficiálny investičný plán ostáva na 265 miliardách dolárov. Zahŕňa aj 100 miliárd, ktoré firma oznámila už [v júli](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-07/547d1696765e05ce3adb81c108ce1c8c1682b80c/TSMC%202Q26%20Transcript.pdf#page=5), nejde teda o nový záväzok nad rámec plánu.
 
 ## Apple odoberie vyše sto miliónov čipov
 
