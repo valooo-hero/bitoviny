@@ -1,5 +1,5 @@
 ---
-title: "Huang v Senáte: Podľa mňa sa pašujú počítače s čipmi Nvidie"
+title: "Huang v Senáte hovoril o pašovaní počítačov s čipmi Nvidie"
 perex: "Šéf Nvidie 1. decembra v Snemovni hovoril o správach o pašovaní čipov. O dva dni neskôr v Senáte povedal, že podľa neho sa pašujú celé počítače s čipmi Nvidie."
 sekcia: biznis
 tagy:
@@ -11,7 +11,7 @@ tagy:
 publikovane: 2026-12-04T17:47:20Z
 obrazok:
   src: /obrazky/jensen-huang-pripustil-pasovanie-cipov-nvidia-do-ciny.webp
-  alt: "Ilustrácia k článku: Jensen Huang pripustil pašovanie čipov Nvidia do Číny"
+  alt: "Čip a symbol vládnej budovy pred mapou sveta"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -51,4 +51,4 @@ Zákonodarcovia sa pýtali aj na odberateľa Megaspeed. Podľa zhrnutia výboru 
 
 Na [verejnom vypočutí v Senáte](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) 3. decembra Huang [povedal](https://video.kpbs.org/video/december-3-2026-pbs-news-hour-full-episode-1796274001/), že podľa neho sa pašujú celé počítače s čipmi Nvidie. Podľa vlastných slov si však [nemyslí, že Nvidia predávala čipy podliehajúce obmedzeniam](https://www.pbs.org/wnet/amanpour-and-company/video/december-3-2026-eothza/) zákazníkom, o ktorých sa domnievala, že ich presmerujú do Číny.
 
-Huang teda v Senáte pripustil pašovanie hotových systémov, ale toto vyjadrenie samo osebe neurčuje, kto zaň zodpovedal ani čo Nvidia o konkrétnych dodávkach vedela.
+Toto vyjadrenie samo osebe nehovorí, kto počítače do Číny dopravil ani čo Nvidia o konkrétnych dodávkach vedela.
