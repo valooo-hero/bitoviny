@@ -1,0 +1,459 @@
+{
+  "slug": "utocnici-napadli-zdravotnicky-system-openemr-len-den-po-zverejneni-zranitelnosti",
+  "datum_sprav": "2026-12-04",
+  "dovod_vyberu": "Zraniteľnosti v open‑source systéme OpenEMR boli zneužité na krádež prihlasovacích údajov, čo ohrozuje zdravotnícke zariadenia.",
+  "poznamky_pre_editora": "Oprava po factcheckingu: Vypustená záverečná veta zmieňujúca GDPR a slovenské/európske zdravotnícke zariadenia, keďže v pôvodných zdrojoch nebola priamo podložená. V texte ponechané rozpory v číslach medzi zdrojmi (120 vs. 200 miliónov pacientov, 12 vs. 14 IP adries), na ktoré článok priamo explicitne poukazuje.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú plne podporené poskytnutými zdrojmi. V texte sa nenachádzajú žiadne významové nepresnosti ani vymyslené údaje.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 16,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Útočníci napadli zdravotnícky systém OpenEMR len deň po zverejnení zraniteľností",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "OpenEMR ... contained multiple bugs that attackers are exploiting ... The attacks began just a day after the first vulnerabilities were disclosed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V novembri prišla vlna odhalení bezpečnostných chýb v populárnom open source softvéri OpenEMR",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Last month, more than 100 CVEs identifying OpenEMR vulnerabilities came to light",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Už do 24 hodín od zverejnenia prvých podrobností začali zraniteľné inštalácie masívne napádať",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenEMR celosvetovo využíva približne 100-tisíc poskytovateľov zdravotnej starostlivosti",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "over 100,000 medical providers worldwide use it",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register uvádza vyše 120 miliónov ľudí",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "serving more than 120 million patients globally",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "BleepingComputer hovorí až o 200 miliónoch",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "serving an estimated 200 million patients",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Platforma uchováva mimoriadne citlivé osobné a zdravotné údaje, rozvrhy vyšetrení, predpisy aj finančné a poistné záznamy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The open-source software handles patient charts, appointment scheduling, billing, and prescriptions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvé útoky zaznamenali už 9. novembra, teda jediný deň po vydaní prvej série bezpečnostných identifikátorov CVE",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "On November 9, the first attacks landed",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "BleepingComputer uvádza presne 1 053 incidentov zo 14 IP adries v siedmich krajinách",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "our canary network captured 1,053 OpenEMR-specific attacks ... originating from 14 IP addresses across seven countries.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register píše o viac ako tisícke útokov z 12 adries",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "our canaries recorded more than 1,000 attacks from 12 IPs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom bolo celkovo osem zraniteľností, pričom najčastejšie bola zneužívaná chyba typu SQL injection s označením CVE-2026-124469, na ktorú pripadla viac než polovica pokusov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "CVE-2026-124469 (fee sheet SQL injection, 594 attacks)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technologický riaditeľ VulnChecku Jacob Baines uviedol, že malá skupina útočníkov pravdepodobne využila nástroje vytvorené pomocou umelej inteligencije",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "A “small number” of attackers using possibly AI-built tools ... according to Baines.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníkom netrvalo ani štyri minúty, kým od krádeže prístupových údajov k databáze prešli k nasadeniu webového rozhrania pre vzdialenú správu (webshell) a overeniu prístupu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In the webshell attacks, intruders moved from database credential theft to webshell deployment to verification ... in under four minutes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vďaka tomu dokázali na serveri čítať aj zapisovať ľubovoľné súbory",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "allowing the miscreants to read and write arbitrary files from the server",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V jednom prípade sa útočník pokúsil vytvoriť aj trvalé zadné vrátka prostredníctvom protokolu SSH",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "dropped an SSH backdoor if permissions allowed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosť CVE-2026-126443 napríklad umožňovala prihláseným používateľom bez osobitných oprávnení prehľadávať databázu a získať mená, dátumy narodenia, kontaktné údaje aj rodné čísla pacientov",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "CVE-2026-126443 , a 6.5-rated missing authorization vuln that allows authenticated users without patients/demo permission to query patient demographics including names, dates of birth, contact details, and Social Security numbers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalší nedostatok, CVE-2026-124488, dovoľoval obísť kontrolu oprávnení a meniť klinické záznamy",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "CVE-2026-124488 , an 8.6-rated authorization bypass flaw that allows authenticated users without high-sensitivity permissions to tamper with clinical records.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosti zatiaľ neboli zaradené do katalógu známych zneužívaných chýb KEV, ktorý spravuje americká vládna agentúra CISA",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "none of these - or any other - OpenEMR vulnerabilities is listed in the US Cybersecurity and Infrastructure Security Agency’s Known Exploited Vulnerabilities catalog.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojári projektu OpenEMR pripravili opravnú verziu 8.5.0, ktorá rieši všetkých osem aktívne napádaných nedostatkov a zároveň stovky ďalších hlásených problémov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "update to version 8.5.0 , which fixes these eight CVEs plus hundreds of other security issues.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Časť chýb bola odstránená už vo verzii 8.3.0",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "five were fixed in 8.3.0",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správcom zdravotníckych systémov experti odporúčajú bezodkladne prejsť na najnovšie vydanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "OpenEMR users are recommended to upgrade to version 8.5.0",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pokiaľ okamžitá aktualizácia nie je možná, administrátori by mali podľa Bainesa v prvom rade prehodnotiť priame sprístupnenie inštalácie do verejného internetu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "As Baines recommends: “If you expose it to the internet, reconsider that decision.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade systémov, ktoré boli v zraniteľnom stave vystavené útokom zvonku, je potrebné dôkladne skontrolovať prítomnosť podozrivých webshellov a neznámych kľúčov SSH",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "administrators should check for indicators of compromise shared in VulnCheck’s report, particularly webshells and SSH keys.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "honeypotov",
+        "kontext": "prostredníctvom siete pascí, takzvaných honeypotov.\n\nOpenEMR celosvetovo využíva približne",
+        "navrhy": [
+          "homeopatov",
+          "hotentotov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "amy.\n\n## Zadné vrátka v systéme za menej ako štyri minúty\n\nAnalytici z VulnChecku na",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "nách, zatiaľ čo The Register píše o viac ako tisícke útokov z 12 adries. Cieľom bolo",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "injection",
+        "kontext": "astejšie bola zneužívaná chyba typu SQL injection s označením CVE-2026-124469, na ktorú p",
+        "navrhy": [
+          "injekciou",
+          "injektor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeže",
+        "kontext": "níkom netrvalo ani štyri minúty, kým od krádeže prístupových údajov k databáze prešli k",
+        "navrhy": [
+          "kadeže",
+          "krádež",
+          "krádež e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "webshell",
+        "kontext": "ebového rozhrania pre vzdialenú správu (webshell) a overeniu prístupu. Vďaka tomu dokáza",
+        "navrhy": [
+          "PowerShell",
+          "Shell"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zneužívanými",
+        "kontext": "menám v záznamoch\n\nMedzi ôsmimi aktívne zneužívanými chybami figuruje viacero kritických zra",
+        "navrhy": [
+          "zneužívaným",
+          "zneužíva nými",
+          "zneužívaný mi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "webshellov",
+        "kontext": "dne skontrolovať prítomnosť podozrivých webshellov a neznámych kľúčov SSH.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/188/487039703_62d8d72e02_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/04/hospital.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5314814&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "OpenEMR login screen",
+      "hospital server rack",
+      "medical data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/188/487039703_62d8d72e02_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/76494fb1-8789-4f1b-ae27-b63fb7529eef/thumb/",
+        "nazov": "sealand-datacenter",
+        "autor": "octal",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/70594506@N00/487039703",
+        "povod": "openverse",
+        "dopyt": "hospital server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wolfson_Medical_Center_at_night.jpg/1280px-Wolfson_Medical_Center_at_night.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wolfson_Medical_Center_at_night.jpg/1280px-Wolfson_Medical_Center_at_night.jpg",
+        "nazov": "Wolfson Medical Center at night.jpg",
+        "autor": "Moataz Agbaria",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wolfson_Medical_Center_at_night.jpg",
+        "povod": "wikimedia",
+        "dopyt": "medical data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/2948/15282849758_c42c652f4d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7c080bf9-0e9f-40ca-8f33-479b671fed30/thumb/",
+        "nazov": "Naval Medical Research Center labs support Operation United Assistance",
+        "autor": "US Army Africa",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/36281822@N08/15282849758",
+        "povod": "openverse",
+        "dopyt": "medical data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/5251/5570159830_2377999c1f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ba202fb3-bec4-4c2a-a1ac-b9576b7d07f8/thumb/",
+        "nazov": "Records",
+        "autor": "stuart mcalpine.",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/54789991@N06/5570159830",
+        "povod": "openverse",
+        "dopyt": "hospital server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Wolfson_Medical_Center_at_night2.jpg/1280px-Wolfson_Medical_Center_at_night2.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Wolfson_Medical_Center_at_night2.jpg/1280px-Wolfson_Medical_Center_at_night2.jpg",
+        "nazov": "Wolfson Medical Center at night2.jpg",
+        "autor": "Moataz Agbaria",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wolfson_Medical_Center_at_night2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "medical data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/1956/30232261977_6467f80c79_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d8c0d2d1-7a45-40bb-979d-418d9ace4ee4/thumb/",
+        "nazov": "20180927-RD-LSC-0147",
+        "autor": "USDAgov",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/41284017@N08/30232261977",
+        "povod": "openverse",
+        "dopyt": "medical data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/7580/15983496555_08d0789d4c.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/6ac87038-e441-46c2-b619-f9dfe206230d/thumb/",
+        "nazov": "Thermo - Finnigan LCQ Mass Spectrometer 4",
+        "autor": "Kitmondo.com",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/129143611@N03/15983496555",
+        "povod": "openverse",
+        "dopyt": "hospital server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/VA_Medical_Center_station.jpg/1280px-VA_Medical_Center_station.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/VA_Medical_Center_station.jpg/1280px-VA_Medical_Center_station.jpg",
+        "nazov": "VA Medical Center station.jpg",
+        "autor": "Mds08011",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:VA_Medical_Center_station.jpg",
+        "povod": "wikimedia",
+        "dopyt": "medical data center"
+      }
+    ],
+    "prompt_ilustracie": "Digital medical record folder glowing with binary code under a dark cyber security breach concept, symbolic 3D render."
+  },
+  "prompt_ilustracie": "Digital medical record folder glowing with binary code under a dark cyber security breach concept, symbolic 3D render.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/581e69d90ec278be86c13fa4c377825f",
+  "text_agentov": {
+    "titulok": "Útočníci napadli zdravotnícky systém OpenEMR len deň po zverejnení zraniteľností",
+    "perex": "Bezpečnostní experti zaznamenali masívne pokusy o krádež prihlasovacích údajov a nasadenie zadných vrátok do populárneho open source systému OpenEMR. Útoky prišli okamžite po odhalení chýb.",
+    "telo": "V novembri prišla vlna odhalení bezpečnostných chýb v populárnom open source softvéri OpenEMR, ktorý slúži na správu elektronických zdravotných záznamov. Kybernetickí útočníci však na nič nečakali. Už do 24 hodín od zverejnenia prvých podrobností začali zraniteľné inštalácie masívne napádať. Upozornila na to bezpečnostná spoločnosť VulnCheck, ktorá škodlivú aktivitu sledovala prostredníctvom siete pascí, takzvaných honeypotov.\n\nOpenEMR celosvetovo využíva približne 100-tisíc poskytovateľov zdravotnej starostlivosti. V údajoch o počte pacientov sa zdroje mierne rozchádzajú: kým britský portál The Register uvádza vyše 120 miliónov ľudí, web BleepingComputer hovorí až o 200 miliónoch. Platforma uchováva mimoriadne citlivé osobné a zdravotné údaje, rozvrhy vyšetrení, predpisy aj finančné a poistné záznamy.\n\n## Zadné vrátka v systéme za menej ako štyri minúty\n\nAnalytici z VulnChecku nasadili do svojich záchytných systémov zraniteľné kontajnery, aby zistili, ako rýchlo a akým spôsobom začnú útočníci chyby zneužívať. Prvé útoky zaznamenali už 9. novembra, teda jediný deň po vydaní prvej série bezpečnostných identifikátorov CVE.\n\nV nasledujúcich týždňoch experti zaznamenali vyše tisíc útokov. BleepingComputer uvádza presne 1 053 incidentov zo 14 IP adries v siedmich krajinách, zatiaľ čo The Register píše o viac ako tisícke útokov z 12 adries. Cieľom bolo celkovo osem zraniteľností, pričom najčastejšie bola zneužívaná chyba typu SQL injection s označením CVE-2026-124469, na ktorú pripadla viac než polovica pokusov.\n\nTechnologický riaditeľ VulnChecku Jacob Baines uviedol, že malá skupina útočníkov pravdepodobne využila nástroje vytvorené pomocou umelej inteligencie. Útočníkom netrvalo ani štyri minúty, kým od krádeže prístupových údajov k databáze prešli k nasadeniu webového rozhrania pre vzdialenú správu (webshell) a overeniu prístupu. Vďaka tomu dokázali na serveri čítať aj zapisovať ľubovoľné súbory. V jednom prípade sa útočník pokúsil vytvoriť aj trvalé zadné vrátka prostredníctvom protokolu SSH.\n\n## Neoprávnený prístup k menám aj zmenám v záznamoch\n\nMedzi ôsmimi aktívne zneužívanými chybami figuruje viacero kritických zraniteľností vrátane vstrekovania systémových príkazov či neoprávneného prechádzania adresármi. Zraniteľnosť CVE-2026-126443 napríklad umožňovala prihláseným používateľom bez osobitných oprávnení prehľadávať databázu a získať mená, dátumy narodenia, kontaktné údaje aj rodné čísla pacientov.\n\nĎalší nedostatok, CVE-2026-124488, dovoľoval obísť kontrolu oprávnení a meniť klinické záznamy. Zraniteľnosti zatiaľ neboli zaradené do katalógu známych zneužívaných chýb KEV, ktorý spravuje americká vládna agentúra CISA.\n\n## Dôležitá aktualizácia aj odporúčania pre prax\n\nVývojári projektu OpenEMR pripravili opravnú verziu 8.5.0, ktorá rieši všetkých osem aktívne napádaných nedostatkov a zároveň stovky ďalších hlásených problémov. Časť chýb bola odstránená už vo verzii 8.3.0.\n\nSprávcom zdravotníckych systémov experti odporúčajú bezodkladne prejsť na najnovšie vydanie. Pokiaľ okamžitá aktualizácia nie je možná, administrátori by mali podľa Bainesa v prvom rade prehodnotiť priame sprístupnenie inštalácie do verejného internetu. V prípade systémov, ktoré boli v zraniteľnom stave vystavené útokom zvonku, je potrebné dôkladne skontrolovať prítomnosť podozrivých webshellov a neznámych kľúčov SSH."
+  }
+}
