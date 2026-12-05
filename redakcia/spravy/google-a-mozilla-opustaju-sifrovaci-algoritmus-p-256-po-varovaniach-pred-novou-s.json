@@ -1,0 +1,568 @@
+{
+  "slug": "google-a-mozilla-opustaju-sifrovaci-algoritmus-p-256-po-varovaniach-pred-novou-s",
+  "datum_sprav": "2026-12-04",
+  "dovod_vyberu": "Google a Mozilla odstraňujú podporu pre P‑256 kvôli zisteným slabinám, čo ovplyvní bezpečnosť HTTPS certifikátov po celom svete.",
+  "poznamky_pre_editora": "Opravil som nepodložené geografické obmedzenie na Slovensko a EÚ na základe nálezu factchestera. Veta bola upravená tak, aby sa týkala správcov webov a IT infraštruktúry vo všeobecnosti, čo zodpovedá zdrojom.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia verne odrážajú poskytnuté zdrojové materiály bez vecných chýb či vymyslených údajov. Žiadne zásadné nedostatky sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 23,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Mozilla síce nestanovila pevný dátum odstrihnutia webových certifikátov ako Google, no urýchľuje nasadzovanie postkvantových mechanizmov vo Firefoxe",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Instead of taking a hard-line stance on the matter with TLS certs, as Google is doing by setting a three-month deadline to oust P-256, the Firefox team is still“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google a Mozilla opúšťajú šifrovací algoritmus P-256",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Both Google and Mozilla are turning their backs on P-256",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prehliadač Chrome prestane v marci 2027 uznávať certifikáty podpísané kľúčmi P-256",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ECDSA P-256 (alebo secp256r1)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "ECDSA P-256, also known as secp256r1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google plánuje od 15. marca 2027 v prehliadači Chrome úplne prestať dôverovať certifikačným reťazcom, ktoré obsahujú koreňové alebo sprostredkovateľské kľúče certifikačných autorít využívajúce P-256",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "by March 15, 2027, Chrome will stop trusting certificate chains that contain root or intermediate certificate authority (CA) keys using P-256",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak používateľ po tomto dátume navštívi stránku s takýmto certifikátom, prehliadač mu zobrazí celoobrazovkové bezpečnostné varovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Chrome users will be served a full-page warning that their intended destination’s TLS cert is unsafe",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v novembri 2026 približne 27,5 percenta novo vydaných TLS certifikátov priamo podpísaných kľúčmi P-256",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi subjekty, ktorých certifikačné reťazce tento algoritmus využívajú, patria napríklad servery spoločností Google, Cloudflare, OpenAI, Anthropic či americkej FBI",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "numerous prominent websites currently use certificate chains containing P-256 CA keys, including Google, Cloudflare, OpenAI, ChatGPT, xAI, Grok, Anthropic's API, and the FBI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prevádzkovateľom webov prejsť na štandardy vyhovujúce špecifikácii CNSA 1.0, čo zahŕňa prechod na silnejšie varianty ako P-384 alebo RSA-3072",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "CNSA 1.0-compliant, which means opting for P-384, RSA-3072, or stronger",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prevádzkovateľom zároveň radí nasadiť hybridné mechanizmy výmeny kľúčov kombinujúce klasickú a postkvantovú kryptografiu, konkrétne schému X25519MLKEM768",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Google recommends enabling a hybrid scheme - those that combine classical and post-quantum cryptography (PQC) - such as X25519MLKEM768 for TLS key exchange",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do budúcna chce Google podporovať takzvané Merkle Tree Certifikáty",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google is also working with certificate authorities to introduce support for Merkle Tree Certificates (MTCs) early next year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "výzva americkej Národnej bezpečnostnej agentúry (NSA) a ďalších vládnych zložiek na zrýchlenie prechodu k postkvantovej kryptografii",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "warning issued Wednesday by the U.S. National Security Agency (NSA), urging operators of national security systems to accelerate their migration to post-quantum cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "firmy vyvíjajúce umelú inteligenciu nahlásili nový pokrok v kryptoanalýze, no odmietli konkretizovať, o aké algoritmy presne ide",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "AI companies had disclosed recent discoveries affecting the security of cryptographic systems currently in use, but did not identify the affected algorithms",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Britské Národné centrum kybernetickej bezpečnosti (NCSC) prostredníctvom svojho technického riaditeľa Ollieho Whitehousa potvrdilo, že informácie dostalo utajovanou cestou z USA",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "UK's National Cyber Security Centre (NCSC) also confirmed... NCSC Chief Technology Officer Ollie Whitehouse said the agency learned of the discovery from its U.S. counterpart through classified channels",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podľa jeho slov zatiaľ nehrozí bezprostredné riziko zneužitia bežnými kyberzločincami",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Whitehouse declined to identify the affected algorithms and said there was no immediate threat, and that exploitation of the discovery is expected to remain within the domain of national security rather than cybercriminals",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Známy kryptograf Bruce Schneier neskôr uviedol, že podľa jeho dôveryhodného zdroja bol prelomený práve algoritmus ECC P-256, hoci upozornil, že v kryptografickej komunite sa pojem prelomenie môže interpretovať rôzne",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "cryptographer Bruce Schneier said a reliable source had informed him that ECC P-256 had been broken. However, Schneier cautioned that cryptographers have a different definition of what constitutes a broken cryptographic algorithm",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mozilla síce nestanovila pevný dátum odstrihnutia webových certifikátov ako Google, no urýchľuje nasadzovanie postkvantových mechanizmov vo Firefoxe",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Instead of taking a hard-line stance on the matter with TLS certs, as Google is doing by setting a three-month deadline to oust P-256, the Firefox team is still looking to move away from the algorithm... cited recent discoveries... as a reason for accelerating its PQC deployment timeline.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Inžinieri Mozilly Dennis Jackson a John Schanck uviedli, že ich tím predpokladá, že „najmenej jeden široko nasadený asymetrický kryptosystém by mohol byť v dosahu dobre vybavených štátnych aktérov“",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "said Dennis Jackson and John Schanck, two of Mozilla's cryptography engineers... assumes at least one widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mozilla sa snaží nahradiť P-256 najmä pri výmene kľúčov v protokole TLS",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the Firefox team is still looking to move away from the algorithm in TLS key shares and its Web PKI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zvažuje, či zdroje investuje do dočasných silnejších klasických algoritmov, alebo rovno prejde na plnú postkvantovú ochranu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "still deciding whether to dedicate resources to transitioning to stronger classical algos in the interim, or go all in on PQC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správcom odporúča podporu automatizovaného protokolu ACME",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Mozilla suggests server operators support protocols such as ACME",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre správcov webov a IT infraštruktúry z týchto oznámení vyplýva nutnosť okamžite skontrolovať používané TLS certifikáty a zabezpečiť ich obnovu u autorít ešte pred marcom 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "treat March 2027 as a hard deadline... audit which certificates and cryptographic implementations in your environment use P-256, understand your certificate authority's migration plans, and treat March 2027 as a hard deadline",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "na ktorý bezpečnostné",
+        "opravene": "na, ktorý bezpečnostné",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktorý\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "kryptoanalýze",
+        "kontext": "dáva aj Mozilla po správach o pokroku v kryptoanalýze.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "fických algoritmov na internete, známeho ako ECDSA P-256 (alebo secp256r1). Algoritm",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "celoobrazovkové",
+        "kontext": "mto certifikátom, prehliadač mu zobrazí celoobrazovkové bezpečnostné varovanie.\n\nPodľa odhadov,",
+        "navrhy": [
+          "celo obrazovkové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " čo zahŕňa prechod na silnejšie varianty ako P-384 alebo RSA-3072. Prevádzkovateľom ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kombinujúce",
+        "kontext": "sadiť hybridné mechanizmy výmeny kľúčov kombinujúce klasickú a postkvantovú kryptografiu, k",
+        "navrhy": [
+          "kombinujúc",
+          "kombinujúc e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "my výmeny kľúčov kombinujúce klasickú a postkvantovú kryptografiu, konkrétne schému X25519ML",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zložiek",
+        "kontext": "stnej agentúry (NSA) a ďalších vládnych zložiek, ktoré vyzvali prevádzkovateľov systémo",
+        "navrhy": [
+          "úložiek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovej",
+        "kontext": "ej bezpečnosti na zrýchlenie prechodu k postkvantovej kryptografii. Agentúry uviedli, že firm",
+        "navrhy": [
+          "post kvantovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyvíjajúce",
+        "kontext": "ryptografii. Agentúry uviedli, že firmy vyvíjajúce umelú inteligenciu nahlásili nový pokro",
+        "navrhy": [
+          "vyvíjajúc",
+          "vyvíjajúc e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptoanalýze",
+        "kontext": "lú inteligenciu nahlásili nový pokrok v kryptoanalýze, no odmietli konkretizovať, o aké algor",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kyberzločincami",
+        "kontext": " bezprostredné riziko zneužitia bežnými kyberzločincami. Známy kryptograf Bruce Schneier však n",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptograf",
+        "kontext": "neužitia bežnými kyberzločincami. Známy kryptograf Bruce Schneier však neskôr uviedol, že ",
+        "navrhy": [
+          "kryptogram"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "dátum odstrihnutia webových certifikátov ako Google, no urýchľuje nasadzovanie postk",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantových",
+        "kontext": "v ako Google, no urýchľuje nasadzovanie postkvantových mechanizmov vo Firefoxe. Inžinieri Mozi",
+        "navrhy": [
+          "post kvantových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptosystém",
+        "kontext": "menej jeden široko nasadený asymetrický kryptosystém by mohol byť v dosahu dobre vybavených ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "silnejších",
+        "kontext": "ažuje, či zdroje investuje do dočasných silnejších klasických algoritmov, alebo rovno prej",
+        "navrhy": [
+          "silných"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (silnejších) \"silných\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": " algoritmov, alebo rovno prejde na plnú postkvantovú ochranu. Správcom odporúča podporu auto",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosti Google a Mozilla oznámili zásadný odklon od jedného z najrozšírenejších kryptografických algoritmov na internete, známeho ako ECDSA P-256 (alebo secp256r1). Algoritmus založený na kryptografii eliptických kriviek sa dlhé roky stará o zabezpečenie digitálnych podpisov a overovanie totožnosti webových stránok. Výrazná zmena prichádza v čase špekulácií o doteraz nezverejnenom matematickom objave, na ktorý bezpečnostné zložky upozornili laboratóriá umelej inteligencie.\n+Spoločnosti Google a Mozilla oznámili zásadný odklon od jedného z najrozšírenejších kryptografických algoritmov na internete, známeho ako ECDSA P-256 (alebo secp256r1). Algoritmus založený na kryptografii eliptických kriviek sa dlhé roky stará o zabezpečenie digitálnych podpisov a overovanie totožnosti webových stránok. Výrazná zmena prichádza v čase špekulácií o doteraz nezverejnenom matematickom objave, na, ktorý bezpečnostné zložky upozornili laboratóriá umelej inteligencie."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Retzer%2C_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg/1280px-Retzer%2C_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=258201&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/security/c/cryptography/google-block-p-256/fbi-cert-chain.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "The FBI's website uses a P-256 intermediate CA certificate",
+        "popisok": "The FBI's website uses a P-256 intermediate CA certificate Source: BleepingComputer",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "Extreme close-up photograph of finger above Chrome icon on smartphone.",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Google Chrome security lock",
+      "TLS certificate",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Retzer%2C_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg/1280px-Retzer%2C_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Retzer%2C_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg/1280px-Retzer%2C_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg",
+        "nazov": "Retzer, Juliana - Jugoslavia - DPLA - 0b64395df658a1327aad9efdd1efef2e.jpg",
+        "autor": "U.S. District Court for the Eastern (Cleveland) Division of the Northern District of Ohio. 6/8/1878",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Retzer,_Juliana_-_Jugoslavia_-_DPLA_-_0b64395df658a1327aad9efdd1efef2e.jpg",
+        "povod": "wikimedia",
+        "dopyt": "TLS certificate"
+      },
+      {
+        "url": "https://live.staticflickr.com/2928/14269349067_41ffa59684.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8a6b93a2-be7e-48c0-9b65-66e10b517cda/thumb/",
+        "nazov": "SSL Certificate on FileZilla",
+        "autor": "xmodulo",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91795203@N02/14269349067",
+        "povod": "openverse",
+        "dopyt": "TLS certificate"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3863/14454678224_da2eaf3961.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/53d998c0-a31c-4eee-8519-3047f7551f14/thumb/",
+        "nazov": "SSL/TLS FTP on FileZilla",
+        "autor": "xmodulo",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91795203@N02/14454678224",
+        "povod": "openverse",
+        "dopyt": "TLS certificate"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Domain_Fronting_letter_illustration.svg",
+        "nahlad": "https://api.openverse.org/v1/images/1cec5169-9c17-4f6c-a01d-bf6bf3f83e10/thumb/",
+        "nazov": "Domain Fronting letter illustration",
+        "autor": "Reseletti",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=83859885",
+        "povod": "openverse",
+        "dopyt": "TLS certificate"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital locks and cryptographic keys breaking apart under the light of artificial intelligence."
+  },
+  "prompt_ilustracie": "Abstract digital locks and cryptographic keys breaking apart under the light of artificial intelligence.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/9c81c2cafe2af2a35949a6acdb9b7a7c",
+  "text_agentov": {
+    "titulok": "Google a Mozilla opúšťajú šifrovací algoritmus P-256 po varovaniach pred novou slabinou",
+    "perex": "Prehliadač Chrome prestane v marci 2027 uznávať certifikáty podpísané kľúčmi P-256. K vyradeniu široko používaného algoritmu sa pridáva aj Mozilla po správach o pokroku v kryptoanalýze.",
+    "telo": "Spoločnosti Google a Mozilla oznámili zásadný odklon od jedného z najrozšírenejších kryptografických algoritmov na internete, známeho ako ECDSA P-256 (alebo secp256r1). Algoritmus založený na kryptografii eliptických kriviek sa dlhé roky stará o zabezpečenie digitálnych podpisov a overovanie totožnosti webových stránok. Výrazná zmena prichádza v čase špekulácií o doteraz nezverejnenom matematickom objave, na, ktorý bezpečnostné zložky upozornili laboratóriá umelej inteligencie.\n\n## Google stanovil nekompromisný marcový termín\n\nAko uviedol portál BleepingComputer, Google plánuje od 15. marca 2027 v prehliadači Chrome úplne prestať dôverovať certifikačným reťazcom, ktoré obsahujú koreňové alebo sprostredkovateľské kľúče certifikačných autorít využívajúce P-256. Ak používateľ po tomto dátume navštívi stránku s takýmto certifikátom, prehliadač mu zobrazí celoobrazovkové bezpečnostné varovanie.\n\nPodľa odhadov, ktoré citoval portál Ars Technica, bolo ešte v novembri 2026 približne 27,5 percenta novo vydaných TLS certifikátov priamo podpísaných kľúčmi P-256. Medzi subjekty, ktorých certifikačné reťazce tento algoritmus využívajú, patria napríklad servery spoločností Google, Cloudflare, OpenAI, Anthropic či americkej FBI.\n\nGoogle preto odporúča certifikačným autoritám a prevádzkovateľom webov prejsť na štandardy vyhovujúce špecifikácii CNSA 1.0, čo zahŕňa prechod na silnejšie varianty ako P-384 alebo RSA-3072. Prevádzkovateľom zároveň radí nasadiť hybridné mechanizmy výmeny kľúčov kombinujúce klasickú a postkvantovú kryptografiu, konkrétne schému X25519MLKEM768. Do budúcna chce Google podporovať takzvané Merkle Tree Certifikáty.\n\n## Tajomný objav spojený s umelou inteligenciou\n\nKrokom technologických gigantov predchádzalo vyhlásenie americkej Národnej bezpečnostnej agentúry (NSA) a ďalších vládnych zložiek, ktoré vyzvali prevádzkovateľov systémov národnej bezpečnosti na zrýchlenie prechodu k postkvantovej kryptografii. Agentúry uviedli, že firmy vyvíjajúce umelú inteligenciu nahlásili nový pokrok v kryptoanalýze, no odmietli konkretizovať, o aké algoritmy presne ide.\n\nBritské Národné centrum kybernetickej bezpečnosti (NCSC) prostredníctvom svojho technického riaditeľa Ollieho Whitehousa potvrdilo, že informácie dostalo utajovanou cestou z USA a podľa jeho slov zatiaľ nehrozí bezprostredné riziko zneužitia bežnými kyberzločincami. Známy kryptograf Bruce Schneier však neskôr uviedol, že podľa jeho dôveryhodného zdroja bol prelomený práve algoritmus ECC P-256, hoci upozornil, že v kryptografickej komunite sa pojem prelomenie môže interpretovať rôzne.\n\n## Mozilla volí opatrnejší prístup\n\nMozilla síce nestanovila pevný dátum odstrihnutia webových certifikátov ako Google, no urýchľuje nasadzovanie postkvantových mechanizmov vo Firefoxe. Inžinieri Mozilly Dennis Jackson a John Schanck uviedli, že ich tím predpokladá, že „najmenej jeden široko nasadený asymetrický kryptosystém by mohol byť v dosahu dobre vybavených štátnych aktérov“.\n\nMozilla sa snaží nahradiť P-256 najmä pri výmene kľúčov v protokole TLS a zvažuje, či zdroje investuje do dočasných silnejších klasických algoritmov, alebo rovno prejde na plnú postkvantovú ochranu. Správcom odporúča podporu automatizovaného protokolu ACME. Pre správcov webov a IT infraštruktúry z týchto oznámení vyplýva nutnosť okamžite skontrolovať používané TLS certifikáty a zabezpečiť ich obnovu u autorít ešte pred marcom 2027."
+  }
+}
