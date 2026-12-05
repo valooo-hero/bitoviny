@@ -3,14 +3,14 @@ title: Google a Mozilla opúšťajú šifrovací algoritmus P-256 po varovaniach
 perex: Prehliadač Chrome prestane v marci 2027 uznávať certifikáty podpísané kľúčmi P-256. K vyradeniu široko používaného algoritmu sa pridáva aj Mozilla po správach o pokroku v kryptoanalýze.
 sekcia: bezpecnost
 tagy:
-- Google
-- Mozilla
-- kryptografia
-- bezpecnost
-publikovane: '2026-12-05T12:50:12+00:00'
+  - Google
+  - Mozilla
+  - kryptografia
+  - bezpecnost
+publikovane: 2026-12-05T21:29:12Z
 obrazok:
   src: /obrazky/google-a-mozilla-opustaju-sifrovaci-algoritmus-p-256-po-varovaniach-pred-novou-s.webp
-  alt: 'Ilustrácia k článku: Google a Mozilla opúšťajú šifrovací algoritmus P-256 po varovaniach pred novou slabinou'
+  alt: "Ilustrácia k článku: Google a Mozilla opúšťajú šifrovací algoritmus P-256 po varovaniach pred novou slabinou"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,13 +19,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness'
-  url: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
-- nazov: 'BleepingComputer: Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings'
-  url: https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
-- nazov: 'Ars Technica: Chrome will stop trusting popular HTTPS certificates in March'
-  url: https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/
+  - nazov: "The Register: Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness"
+    url: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
+  - nazov: "BleepingComputer: Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
+    url: https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
+  - nazov: "Ars Technica: Chrome will stop trusting popular HTTPS certificates in March"
+    url: https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/
 ---
 
 Spoločnosti Google a Mozilla oznámili zásadný odklon od jedného z najrozšírenejších kryptografických algoritmov na internete, známeho ako ECDSA P-256 (alebo secp256r1). Algoritmus založený na kryptografii eliptických kriviek sa dlhé roky stará o zabezpečenie digitálnych podpisov a overovanie totožnosti webových stránok. Výrazná zmena prichádza v čase špekulácií o doteraz nezverejnenom matematickom objave, na, ktorý bezpečnostné zložky upozornili laboratóriá umelej inteligencie.
