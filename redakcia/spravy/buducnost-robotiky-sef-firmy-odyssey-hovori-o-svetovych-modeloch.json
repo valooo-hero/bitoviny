@@ -1,0 +1,464 @@
+{
+  "slug": "buducnost-robotiky-sef-firmy-odyssey-hovori-o-svetovych-modeloch",
+  "datum_sprav": "2026-12-05",
+  "dovod_vyberu": "CEO Odyssey predstavuje nový prístup k trénovaniu robotov, čo môže urýchliť adopciu robotiky v priemysle a výskume na Slovensku.",
+  "poznamky_pre_editora": "Opravila som tvrdenie o vlastnostiach svetových modelov na základe nálezu: svetové modely sú podľa zdroja robustnejšie (robust), kým flexibilitu (flexible) prisudzuje zdroj veľkým jazykovým modelom trénovaným na texte.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné body zo zdrojového rozhovoru. Všetky overiteľné tvrdenia majú priamu a presnú oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 19,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Oliver Cameron, šéf spoločnosti Odyssey, priblížil v podcaste Decoder, ako môžu svetové modely a tréning na videu zmeniť prístup k fyzickej umelej inteligencii a robotike.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Odyssey sa zameriava na vývoj takzvaných svetových modelov, ktoré dokážu riadiť roboty a iné mechanické zariadenia v reálnom svete.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oliver Cameron, generálny riaditeľ firmy, v rozhovore na konferencii AWS re:Invent pre portál The Verge uviedol, že pôvodné autonómne systémy v autách boli postavené nesprávne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "live taping we did at the AWS re:Invent conference with Oliver Cameron... With hindsight, we have been building driverless cars all wrong.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa jeho slov ide o príliš úzke technológie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "the systems used for self-driving are pretty narrow",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V minulosti pôsobil Cameron ako viceprezident produktu vo firme Cruise.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "VP of product at Cruise.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S odstupom času konštatoval, že celé odvetvie autonómnych áut postupovalo zle, rovnako ako väčšina robotiky v minulosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "With hindsight, we have been building driverless cars all wrong. Yeah? Arguably [we’ve been building] all robots all wrong for a long period of time.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tradičné autonómne systémy totiž potrebujú stovky tisícov hodín jazdy len na to, aby zvládli jedinú úlohu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Svetové modely trénované na rozsiahlom množstve videa by však boli omnoho robustnejšie, podobne ako veľké jazykové modely trénované na texte priniesli flexibilitu do tradičného softvéru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento prístup prirovnáva k tomu, ako sa učia ľudia. Človek prechádza dlhoročnými skúsenosťami, robí chyby, pozoruje okolie a osvojuje si pravidlá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "How do we humans drive cars? We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobnú všeobecnú fyzickú inteligenciu by chceli dosiahnuť aj v strojoch. Takto pripravená inteligencia by sa dala umiestniť do ľubovoľného fyzického tela, či už ide o auto, robota, humanoidné zariadenie alebo dron, pričom by okamžite vedela, ako má konať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "build a general physical intelligence... You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma Odyssey pôvodne štartovala s myšlienkou tvorby zábavných produktov a video modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "our company got started with this idea that in driverless cars, we trained these relatively narrow models... At the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Misiou spoločnosti je spoznávať svet prostredníctvom strojov a prinášať tak vedecké či kultúrne prelomy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Our mission is to learn about the world to better it... produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V počiatočnom období sa zamerali na oblasti ako hranie hier, vzdelávanie či zábava, kde by svetové modely mohli pomôcť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "At the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S tým, ako sa schopnosti týchto modelov rozvíjali, si v Odyssey všimli, že v nich existuje obrovské množstvo hlbších znalostí a nových aplikácií. Pozornosť podniku sa tak presunula smerom k fyzickej umelej inteligencii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "As we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those... increasingly on physical artificial intelligence.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dopyt po video dátach na tréning takýchto modelov neustále rastie a trh s týmito informáciami je obrovský.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "the market for the video data to train these world models is enormous and growing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po rozhovore sa dokonca predajca dát vplížil do zákulisia, aby Cameronovi ponúkol video dáta v hodnote 100 dolárov za hodinu videa, čo je podľa všetkého pomerne vysoká sadzba.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výzvy a budúcnosť technológie zahŕňajú nielen obavy z terminátorských scenárov, ale aj prozaickejšie otázky bezpečnosti a zosúladenia, najmä pokiaľ ide o roboty v domácnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas rozhovoru v podcaste Decoder sa téma dotkla aj toho, kde bude sídliť potrebný výpočtový výkon pre tieto systémy, a či je to v súčasnej politickej klíme možné, keďže väčšina svetových robotov sa vyrába v Číne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "where the compute for these robots would live... whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Presný časový harmonogram toho, kedy roboty prevezmú prácu, však Cameron neuvedol.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "When are the robots going to take all of our jobs? Hard to put a timeline.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "podcaste",
+        "kontext": "n, šéf spoločnosti Odyssey, priblížil v podcaste Decoder, ako môžu svetové modely a trén",
+        "navrhy": [
+          "podkašte",
+          "podpášte",
+          "podraste"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "mne systémy\n\nV minulosti pôsobil Cameron ako viceprezident produktu vo firme Cruise.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "autonómnych áut postupovalo zle, rovnako ako väčšina robotiky v minulosti. Tradičné ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "y však boli omnoho robustnejšie, podobne ako veľké jazykové modely trénované na text",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "humanoidné",
+        "kontext": "zického tela, či už ide o auto, robota, humanoidné zariadenie alebo dron, pričom by okamži",
+        "navrhy": [
+          "humanitne",
+          "humanitné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dron",
+        "kontext": "to, robota, humanoidné zariadenie alebo dron, pričom by okamžite vedela, ako má kona",
+        "navrhy": [
+          "Hron",
+          "Ron",
+          "broň"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "očiatočnom období sa zamerali na oblasti ako hranie hier, vzdelávanie či zábava, kde",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vplížil",
+        "kontext": "ý. Po rozhovore sa dokonca predajca dát vplížil do zákulisia, aby Cameronovi ponúkol vi",
+        "navrhy": [
+          "vplazil"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "terminátorských",
+        "kontext": "osť technológie zahŕňajú nielen obavy z terminátorských scenárov, ale aj prozaickejšie otázky b",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "podcaste",
+        "kontext": " roboty v domácnosti. Počas rozhovoru v podcaste Decoder sa téma dotkla aj toho, kde bud",
+        "navrhy": [
+          "podkašte",
+          "podpášte",
+          "podraste"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neuvedol",
+        "kontext": "edy roboty prevezmú prácu, však Cameron neuvedol.",
+        "navrhy": [
+          "neuvedom",
+          "neuviedol",
+          "neuvädol"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Einstein-Hubo.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+        "zdroj_clanku": "The Verge",
+        "alt": "A photo illustration of Odyssey CEO Oliver Cameron.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "zdroj_clanku": "The Verge",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "humanoid robot lab",
+      "robotics hardware",
+      "AI server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Einstein-Hubo.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/6/66/Einstein-Hubo.jpg",
+        "nazov": "Einstein-Hubo.jpg",
+        "autor": "Dayofid at English Wikipedia",
+        "licencia": "CC BY 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.5",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Einstein-Hubo.jpg",
+        "povod": "wikimedia",
+        "dopyt": "humanoid robot lab"
+      },
+      {
+        "url": "https://live.staticflickr.com/4105/4981810673_a7fafd92a0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8f2b3039-0727-44a0-86dc-9939706261eb/thumb/",
+        "nazov": "Miniature Wall-E figure at the Humanoid Robotics Lab, Georgia Tech",
+        "autor": "jiuguangw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/32366606@N00/4981810673",
+        "povod": "openverse",
+        "dopyt": "humanoid robot lab"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robotics_Summer_School_2023_%282%29.jpg/1280px-Robotics_Summer_School_2023_%282%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robotics_Summer_School_2023_%282%29.jpg/1280px-Robotics_Summer_School_2023_%282%29.jpg",
+        "nazov": "Robotics Summer School 2023 (2).jpg",
+        "autor": "Giacomo Alessandroni",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Robotics_Summer_School_2023_(2).jpg",
+        "povod": "wikimedia",
+        "dopyt": "robotics hardware"
+      },
+      {
+        "url": "https://live.staticflickr.com/5454/9322599546_d7374ddf1e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d5fc342a-3473-4c62-b96a-02d81dd60aad/thumb/",
+        "nazov": "Hard Love",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/9322599546",
+        "povod": "openverse",
+        "dopyt": "robotics hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI.png",
+        "autor": "Beckett LeClair",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/3a411dfb-cd88-47b1-bce4-e617a873b946/thumb/",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI",
+        "autor": "Beckett LeClair",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=182489025",
+        "povod": "openverse",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hubo_logo.jpg/1280px-Hubo_logo.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hubo_logo.jpg/1280px-Hubo_logo.jpg",
+        "nazov": "Hubo logo.jpg",
+        "autor": "DCBIN",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Hubo_logo.jpg",
+        "povod": "wikimedia",
+        "dopyt": "humanoid robot lab"
+      },
+      {
+        "url": "https://live.staticflickr.com/4152/4982413010_74545f87e9_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9c0b547b-21cd-4025-9363-05f944f5a4dc/thumb/",
+        "nazov": "Golem Krang at the Humanoid Robotics Lab, Georgia Tech",
+        "autor": "jiuguangw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/32366606@N00/4982413010",
+        "povod": "openverse",
+        "dopyt": "humanoid robot lab"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic humanoid robot analyzing holographic world models in a modern digital laboratory, cinematic lighting, 8k."
+  },
+  "prompt_ilustracie": "A futuristic humanoid robot analyzing holographic world models in a modern digital laboratory, cinematic lighting, 8k.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ff2ef67bda746c6502d5ed7c1c95fc65",
+  "text_agentov": {
+    "titulok": "Budúcnosť robotiky: Šéf firmy Odyssey hovorí o svetových modeloch",
+    "perex": "Oliver Cameron, šéf spoločnosti Odyssey, priblížil v podcaste Decoder, ako môžu svetové modely a tréning na videu zmeniť prístup k fyzickej umelej inteligencii a robotike.",
+    "telo": "Spoločnosť Odyssey sa zameriava na vývoj takzvaných svetových modelov, ktoré dokážu riadiť roboty a iné mechanické zariadenia v reálnom svete. Oliver Cameron, generálny riaditeľ firmy, v rozhovore na konferencii AWS re:Invent pre portál The Verge uviedol, že pôvodné autonómne systémy v autách boli postavené nesprávne. Podľa jeho slov ide o príliš úzke technológie.\n\n## Nový pohľad na autonómne systémy\n\nV minulosti pôsobil Cameron ako viceprezident produktu vo firme Cruise. S odstupom času konštatoval, že celé odvetvie autonómnych áut postupovalo zle, rovnako ako väčšina robotiky v minulosti. Tradičné autonómne systémy totiž potrebujú stovky tisícov hodín jazdy len na to, aby zvládli jedinú úlohu. Svetové modely trénované na rozsiahlom množstve videa by však boli omnoho robustnejšie, podobne ako veľké jazykové modely trénované na texte priniesli flexibilitu do tradičného softvéru.\n\nTento prístup prirovnáva k tomu, ako sa učia ľudia. Človek prechádza dlhoročnými skúsenosťami, robí chyby, pozoruje okolie a osvojuje si pravidlá. Podobnú všeobecnú fyzickú inteligenciu by chceli dosiahnuť aj v strojoch. Takto pripravená inteligencia by sa dala umiestniť do ľubovoľného fyzického tela, či už ide o auto, robota, humanoidné zariadenie alebo dron, pričom by okamžite vedela, ako má konať.\n\n## Od zábavy k fyzickej AI\n\nFirma Odyssey pôvodne štartovala s myšlienkou tvorby zábavných produktov a video modelov. Misiou spoločnosti je spoznávať svet prostredníctvom strojov a prinášať tak vedecké či kultúrne prelomy. V počiatočnom období sa zamerali na oblasti ako hranie hier, vzdelávanie či zábava, kde by svetové modely mohli pomôcť.\n\nS tým, ako sa schopnosti týchto modelov rozvíjali, si v Odyssey všimli, že v nich existuje obrovské množstvo hlbších znalostí a nových aplikácií. Pozornosť podniku sa tak presunula smerom k fyzickej umelej inteligencii. Dopyt po video dátach na tréning takýchto modelov neustále rastie a trh s týmito informáciami je obrovský. Po rozhovore sa dokonca predajca dát vplížil do zákulisia, aby Cameronovi ponúkol video dáta v hodnote 100 dolárov za hodinu videa, čo je podľa všetkého pomerne vysoká sadzba.\n\nVýzvy a budúcnosť technológie zahŕňajú nielen obavy z terminátorských scenárov, ale aj prozaickejšie otázky bezpečnosti a zosúladenia, najmä pokiaľ ide o roboty v domácnosti. Počas rozhovoru v podcaste Decoder sa téma dotkla aj toho, kde bude sídliť potrebný výpočtový výkon pre tieto systémy, a či je to v súčasnej politickej klíme možné, keďže väčšina svetových robotov sa vyrába v Číne. Presný časový harmonogram toho, kedy roboty prevezmú prácu, však Cameron neuvedol."
+  }
+}
