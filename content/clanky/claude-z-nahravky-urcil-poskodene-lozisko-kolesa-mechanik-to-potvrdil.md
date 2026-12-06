@@ -3,14 +3,14 @@ title: Claude z nahrávky určil poškodené ložisko kolesa, mechanik to potvrd
 perex: Nezvyčajný prípad z Redditu ukazuje, že AI dokáže zo zvuku auta určiť zdroj poruchy. Nahrávku analyzoval Claude a mechanik následne diagnostiku overil.
 sekcia: ai
 tagy:
-- Claude
-- AI
-- automobily
-- NVH analýza
-publikovane: '2026-12-06T12:46:25+00:00'
+  - Claude
+  - AI
+  - automobily
+  - NVH analýza
+publikovane: 2026-12-06T19:23:39Z
 obrazok:
   src: /obrazky/claude-z-nahravky-urcil-poskodene-lozisko-kolesa-mechanik-to-potvrdil.webp
-  alt: 'Ilustrácia k článku: Claude z nahrávky určil poškodené ložisko kolesa, mechanik to potvrdil'
+  alt: "Ilustrácia k článku: Claude z nahrávky určil poškodené ložisko kolesa, mechanik to potvrdil"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis
+  - nazov: "Tom's Hardware: Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis
 ---
 
 Nezvyčajný prípad z fóra r/ClaudeAI si získal pozornosť tým, že spojil každodennú starosť majiteľa auta s pokusom o diagnostiku pomocou AI. Používateľ pod menom u/poetry_in_shm uviedol, že si všimol čudný zvuk svojho vozidla. Namiesto hľadania podobných príspevkov na sociálnych sieťach alebo vo videách nahral dvojminútový záznam počas jazdy a ten nahral do nástroja Claude. Prípad zaznamenal portál Tom's Hardware.
