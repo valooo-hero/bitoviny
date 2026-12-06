@@ -3,14 +3,14 @@ title: Nové ovládače umožňujú spustiť starý systém DOS na modernom hard
 perex: Vývojár vydal balík ovládačov WINDRV, ktorý prináša podporu pre moderné USB, NVMe disky a HD audio do historických systémov MS-DOS, Windows 3.1 a Windows 9x.
 sekcia: softver
 tagy:
-- DOS
-- Windows 3.1
-- ovládače
-- retro gaming
-publikovane: '2026-12-06T12:50:25+00:00'
+  - DOS
+  - Windows 3.1
+  - ovládače
+  - retro gaming
+publikovane: 2026-12-06T19:23:06Z
 obrazok:
   src: /obrazky/nove-ovladace-umoznuju-spustit-stary-system-dos-na-modernom-hardveri.webp
-  alt: 'Ilustrácia k článku: Nové ovládače umožňujú spustiť starý systém DOS na modernom hardvéri'
+  alt: "Ilustrácia k článku: Nové ovládače umožňujú spustiť starý systém DOS na modernom hardvéri"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB'
-  url: https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
+  - nazov: "Tom's Hardware: Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB"
+    url: https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
 ---
 
 Súčasné procesory x86 si zachovávajú spätnú kompatibilitu siahajúcu až po procesor Intel 8086 z roku 1978. Spúšťanie starého softvéru na moderných počítačoch však naráža na zásadné prekážky, najmä pre absenciu vhodných ovládačov pre novšie komponenty. Tento problém sa rozhodol vyriešiť vývojár vystupujúci pod prezývkou ages2001. Uverejnil balík s názvom WINDRV, ktorý obsahuje štvoricu samostatných ovládačov a sprístupňuje plnohodnotné audio, prácu s diskami a USB pripojenie v prostredí DOS, Windows 3.1 a Windows 9x.
