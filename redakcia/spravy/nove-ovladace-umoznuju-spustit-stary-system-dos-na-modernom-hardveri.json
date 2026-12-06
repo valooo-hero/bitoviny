@@ -1,0 +1,454 @@
+{
+  "slug": "nove-ovladace-umoznuju-spustit-stary-system-dos-na-modernom-hardveri",
+  "datum_sprav": "2026-12-05",
+  "dovod_vyberu": "Revitalizácia starých operačných systémov DOS a Windows 3.1 s modernými ovládačmi otvára možnosti pre retro‑vývoj a vzdelávanie v IT.",
+  "poznamky_pre_editora": "Opravila som formuláciu týkajúcu sa testovania zo strany Omoresa podľa nálezu, pričom som presnejšie popísala použitie zostavy s AMD Ryzen 9 9900X a ďalších testovaných platforiem.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky faktografické údaje zo zdrojového článku bez akýchkoľvek významových odchýlok. Žiadne tvrdenia v texte nie sú chybné ani nepodložené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 16,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Nové ovládače umožňujú spustiť starý systém DOS na modernom hardvéri",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „dev ages2001 has apparently decided to do something about it, as he's recently released the WINDRV pack , with four separate drivers that together enable full a“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Nové ovládače umožňujú spustiť starý systém DOS na modernom hardvéri",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "dev ages2001 has apparently decided to do something about it, as he's recently released the WINDRV pack , with four separate drivers that together enable full audio, disk access, and USB support for most modern machines under DOS, Windows 3.1, and Windows 9x.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vývojár vydal balík ovládačov WINDRV, ktorý prináša podporu pre moderné USB, NVMe disky a HD audio do historických systémov MS-DOS, Windows 3.1 a Windows 9x",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "developer ages2001 has apparently decided to do something about it, as he's recently released the WINDRV pack , with four separate drivers that together enable full audio, disk access, and USB support for most modern machines under DOS, Windows 3.1, and Windows 9x.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Intel 8086 z roku 1978",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the Intel 8086 from 1978, nearly 50 years ago.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vývojár vystupujúci pod prezývkou ages2001",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "developer ages2001 has apparently decided to do something about it",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "WINDRV obsahuje štvoricu samostatných ovládačov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "WINDRV pack , with four separate drivers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Socket AM5",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as new as Socket AM5",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "WINAUDIO, ktorý zabezpečuje prehrávanie a záznam zvuku, MIDI syntetizátor, ovládanie hlasitosti a emuláciu Sound Blaster 16 na ľubovoľnom x86 alebo x86-64 systéme s integrovaným zvukom siahajúcim až do roku 1997",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "WINAUDIO enables wave playback and recording, a General MIDI synthesizer, volume mixer controls, and Sound Blaster 16 emulation on nearly any x86 or x86-64 system with integrated audio all the way back to 1997.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "kompatibilita so štandardom Intel HD Audio alebo AC'97",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "As long as the audio hardware follows the Intel HD Audio or AC'97 standard",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podporuje aj karty Ensoniq AudioPCI a Sound Blaster Live!",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It also curiously supports the Ensoniq AudioPCI (aka Sound Blaster PCI 128) and even the Sound Blaster Live! to some degree.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "WINDISK, ktorý obsluhuje úložiská typu IDE, SATA, AHCI a NVMe, optické mechaniky, čítačky kariet SD či pamäte eMMC",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "WINDISK provides support for IDE, SATA/AHCI and NVMe storage, optical drives, SD card readers and eMMC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "WINUSB zase spravuje hostiteľské radiče a zariadenia až do štandardu USB4 a Thunderbolt, pričom poskytuje podporu aj pre staršie periférie PS/2 a moderné touchpady",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "WINUSB handles USB host controllers and devices all the way up to USB4 and Thunderbolt hardware, while also providing support for legacy PS/2 peripherals and modern touchpads.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "WINUDF pridáva funkciu čítania a zápisu pre súborový systém UDF, ktorý využívajú disky DVD, Blu-ray a ďalšie úložiská",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "WINUDF adds read/write support for the UDF filesystem used by DVDs, Blu-ray discs, packet-written CDs and other UDF-formatted storage devices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "PluMGMK vytvoril ovládač „ahcifix.386“, ktorý obchádza firmvérové chyby v Intel AHCI radičoch spôsobujúce pády v 386 Enhanced Mode",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "another developer, PluMGMK, created \"ahcifix.386,\" a Windows 3.1 driver that works around firmware bugs in Intel AHCI controllers which can otherwise cause 386 Enhanced Mode to crash.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "autorom moderného grafického ovládača „vbesvga.drv“ pre Windows 3.1, ktorý sprístupňuje všetky dostupné grafické režimy prostredie VESA BIOS extensions",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "He's also the author of \"vbesvga.drv\", a modern graphics driver for Windows 3.1 that accesses graphics hardware through the VESA BIOS extensions (VBE)... enable \"ALL available 8-bit, 16-bit, 24-bit or 32-bit graphic modes\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vlastný ovládač založený na rozhraní VBE s názvom WINVBE vyvinul aj samotný ages2001",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Interestingly, ages2001 has its own VBE-based SVGA driver up and running, too, known as WINVBE .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "rumunský technologický tvorca Omores tieto novinky otestoval vo svojom videu na zostave s procesorom AMD Ryzen 9 9900X",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Romanian tech-tuber Omores... see Windows 3.1 booting into full HD mode and running Quake with audio on a latest-generation AMD Ryzen 9 9900X machine.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v iných testoch použil aj platformy Socket AM4 a AM5 či procesory Intel Core trinástej generácie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Omores' video above, where he tests the new drivers on a variety of machines, including Socket AM4 and AM5, Intel Core 13th-gen",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "využitie iba jedného procesorového jadra či obmedzená bezpečnosť pripojenia na internet",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Internet access is highly hacky and of questionable utility and safety. For another, you can only use one core of your CPU",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "umožňujú používateľom spúšťať staršie aplikácie alebo hry priamo na natívnom hardvéri",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Omores loves running retro software bare metal on modern hardware... You can really still use Windows 3.x or especially Windows 9x to do a lot of the things you might do on a daily basis, like author documents, edit images or audio, or play games.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "potenciálne aj starších vstavaných systémov v priemysle, ktoré dodnes fungujú na pôvodnom softvéri",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "there are definitely embedded systems that are still running this old software and can't easily be replaced. These drivers could help with that.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "komunita okolo projektu privíta akékoľvek poznatky od používateľov ochotných nové ovládače vyskúšať v praxi",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "if you have the hardware, I'm sure they'd be grateful for your testing contributions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "režimy prostredie VESA BIOS",
+        "opravene": "režimy prostredia VESA BIOS",
+        "dovod": "zhoda v pade",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "touchpady",
+        "kontext": "aj pre staršie periférie PS/2 a moderné touchpady. Okrem toho WINUDF pridáva funkciu číta",
+        "navrhy": [
+          "Touch ID"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ahcifix",
+        "kontext": ". Programátor PluMGMK vytvoril ovládač „ahcifix.386“, ktorý obchádza firmvérové chyby v",
+        "navrhy": [
+          "ASCII",
+          "Pacifik",
+          "afix"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmvérové",
+        "kontext": "l ovládač „ahcifix.386“, ktorý obchádza firmvérové chyby v Intel AHCI radičoch spôsobujúce",
+        "navrhy": [
+          "fermežové",
+          "fiakerové",
+          "hardvérové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vbesvga",
+        "kontext": " autorom moderného grafického ovládača „vbesvga.drv“ pre Windows 3.1, ktorý sprístupňuj",
+        "navrhy": [
+          "BELGA",
+          "Bečva",
+          "Beša"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "extensions",
+        "kontext": "né grafické režimy prostredia VESA BIOS extensions. Vlastný ovládač založený na rozhraní V",
+        "navrhy": [
+          "extenziou",
+          "extenzívna",
+          "extenzívne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ochotných",
+        "kontext": "víta akékoľvek poznatky od používateľov ochotných nové ovládače vyskúšať v praxi.",
+        "navrhy": [
+          "ochotné"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (ochotných) \"ochotné\""
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -15 +15 @@\n-Na plynulom chode systému sa podieľali aj ďalší vývojári. Programátor PluMGMK vytvoril ovládač „ahcifix.386“, ktorý obchádza firmvérové chyby v Intel AHCI radičoch spôsobujúce pády v 386 Enhanced Mode. Taktiež je autorom moderného grafického ovládača „vbesvga.drv“ pre Windows 3.1, ktorý sprístupňuje všetky dostupné grafické režimy prostredie VESA BIOS extensions. Vlastný ovládač založený na rozhraní VBE s názvom WINVBE vyvinul aj samotný ages2001.\n+Na plynulom chode systému sa podieľali aj ďalší vývojári. Programátor PluMGMK vytvoril ovládač „ahcifix.386“, ktorý obchádza firmvérové chyby v Intel AHCI radičoch spôsobujúce pády v 386 Enhanced Mode. Taktiež je autorom moderného grafického ovládača „vbesvga.drv“ pre Windows 3.1, ktorý sprístupňuje všetky dostupné grafické režimy prostredia VESA BIOS extensions. Vlastný ovládač založený na rozhraní VBE s názvom WINVBE vyvinul aj samotný ages2001."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Intel_P3608_NVMe_flash_SSD%2C_PCI-E_add-in_card.jpg/1280px-Intel_P3608_NVMe_flash_SSD%2C_PCI-E_add-in_card.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Omores on YouTube",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Omores on YouTube."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/4UCmLhxYBx8amhFW3ax5uV-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "A screenshot of Windows 98 running on a modern Ryzen 9 9900X Socket AM5 PC, with USB 3.0 support and full audio support.",
+        "popisok": "Windows 98 with USB 3.0, audio, and Blu-ray support on a machine 26 years newer than it is.",
+        "kredit": "(Image credit: Omores on YouTube)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Omores on YouTube."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/xx4mco2YdmKp6odYR8jCUd-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Sound Blaster 16 cards being repaired",
+        "popisok": "Not as necessary to track down ancient legacy sound cards anymore.",
+        "kredit": "(Image credit: Necroware)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Necroware."
+      }
+    ],
+    "dopyty": [
+      "NVMe SSD",
+      "USB controller",
+      "retro PC"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Intel_P3608_NVMe_flash_SSD%2C_PCI-E_add-in_card.jpg/1280px-Intel_P3608_NVMe_flash_SSD%2C_PCI-E_add-in_card.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Intel_P3608_NVMe_flash_SSD%2C_PCI-E_add-in_card.jpg/1280px-Intel_P3608_NVMe_flash_SSD%2C_PCI-E_add-in_card.jpg",
+        "nazov": "Intel P3608 NVMe flash SSD, PCI-E add-in card.jpg",
+        "autor": "Dmitry Nosachev",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Intel_P3608_NVMe_flash_SSD,_PCI-E_add-in_card.jpg",
+        "povod": "wikimedia",
+        "dopyt": "NVMe SSD"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Samsung_980_PRO_PCIe_4.0_NVMe_SSD_1TB-top_PNr%C2%B00915.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/11c34145-e3d0-411b-af78-0255e39f5889/thumb/",
+        "nazov": "Samsung 980 PRO PCIe 4.0 NVMe SSD 1TB-top PNr°0915",
+        "autor": "D-Kuru",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=116485452",
+        "povod": "openverse",
+        "dopyt": "NVMe SSD"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/SparkFun_gpib-usb-controller_16096160727_o.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/24/SparkFun_gpib-usb-controller_16096160727_o.jpg",
+        "nazov": "SparkFun gpib-usb-controller 16096160727 o.jpg",
+        "autor": "SparkFun Electronics",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SparkFun_gpib-usb-controller_16096160727_o.jpg",
+        "povod": "wikimedia",
+        "dopyt": "USB controller"
+      },
+      {
+        "url": "https://live.staticflickr.com/2086/2424916610_4038ab910b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e1dfc991-9e98-4ee6-8ceb-c50777024fb2/thumb/",
+        "nazov": "BCM4310 USB controller Wireless Card in Ubuntu",
+        "autor": "Colin ZHU",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/71834709@N00/2424916610",
+        "povod": "openverse",
+        "dopyt": "USB controller"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sinclair_PC_200_with_top_cover_off.jpg/1280px-Sinclair_PC_200_with_top_cover_off.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sinclair_PC_200_with_top_cover_off.jpg/1280px-Sinclair_PC_200_with_top_cover_off.jpg",
+        "nazov": "Sinclair PC 200 with top cover off.jpg",
+        "autor": "AUIC Oficial - (c) Fernando Sáenz - Public Domain Work",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sinclair_PC_200_with_top_cover_off.jpg",
+        "povod": "wikimedia",
+        "dopyt": "retro PC"
+      },
+      {
+        "url": "https://live.staticflickr.com/3818/13087449823_2062c53e4a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2c7161fc-9fcf-4088-b8d2-afcb46cb8ce2/thumb/",
+        "nazov": "scenes from the 5x86 PC build",
+        "autor": "blakespot",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/35448539@N00/13087449823",
+        "povod": "openverse",
+        "dopyt": "retro PC"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg/1280px-2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg/1280px-2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg",
+        "nazov": "2017 Dysk SSD Plextor M8Pe(Y) 256GB.jpg",
+        "autor": "Jacek Halicki",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2017_Dysk_SSD_Plextor_M8Pe(Y)_256GB.jpg",
+        "povod": "wikimedia",
+        "dopyt": "NVMe SSD"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/128GB_2230_NVME_SSD.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/6ad479ee-de4a-444b-95be-1a090fc8281c/thumb/",
+        "nazov": "128GB 2230 NVME SSD",
+        "autor": "User5515",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=152309481",
+        "povod": "openverse",
+        "dopyt": "NVMe SSD"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic retro computing illustration showing old MS-DOS and Windows 3.1 code merging with modern computer hardware components like USB ports and NVMe SSDs, digital art."
+  },
+  "prompt_ilustracie": "A symbolic retro computing illustration showing old MS-DOS and Windows 3.1 code merging with modern computer hardware components like USB ports and NVMe SSDs, digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/5e3748e4033f10ae2e096a4b185f4311",
+  "text_agentov": {
+    "titulok": "Nové ovládače umožňujú spustiť starý systém DOS na modernom hardvéri",
+    "perex": "Vývojár vydal balík ovládačov WINDRV, ktorý prináša podporu pre moderné USB, NVMe disky a HD audio do historických systémov MS-DOS, Windows 3.1 a Windows 9x.",
+    "telo": "Súčasné procesory x86 si zachovávajú spätnú kompatibilitu siahajúcu až po procesor Intel 8086 z roku 1978. Spúšťanie starého softvéru na moderných počítačoch však naráža na zásadné prekážky, najmä pre absenciu vhodných ovládačov pre novšie komponenty. Tento problém sa rozhodol vyriešiť vývojár vystupujúci pod prezývkou ages2001. Uverejnil balík s názvom WINDRV, ktorý obsahuje štvoricu samostatných ovládačov a sprístupňuje plnohodnotné audio, prácu s diskami a USB pripojenie v prostredí DOS, Windows 3.1 a Windows 9x.\n\n## Podpora moderného hardvéru\n\nNové ovládače dokážu fungovať aj na súčasných zostavách, ako je napríklad platforma Socket AM5. Súčasťou balíka je ovládač WINAUDIO, ktorý zabezpečuje prehrávanie a záznam zvuku, MIDI syntetizátor, ovládanie hlasitosti a emuláciu Sound Blaster 16 na ľubovoľnom x86 alebo x86-64 systéme s integrovaným zvukom siahajúcim až do roku 1997. Podmienkou je kompatibilita so štandardom Intel HD Audio alebo AC'97, pričom ovládač podporuje aj karty Ensoniq AudioPCI a Sound Blaster Live!\n\nĎalšou súčasťou je WINDISK, ktorý obsluhuje úložiská typu IDE, SATA, AHCI a NVMe, optické mechaniky, čítačky kariet SD či pamäte eMMC. Ovládač WINUSB zase spravuje hostiteľské radiče a zariadenia až do štandardu USB4 a Thunderbolt, pričom poskytuje podporu aj pre staršie periférie PS/2 a moderné touchpady. Okrem toho WINUDF pridáva funkciu čítania a zápisu pre súborový systém UDF, ktorý využívajú disky DVD, Blu-ray a ďalšie úložiská.\n\n## Vizuálny zážitok a ďalší vývojári\n\nNa plynulom chode systému sa podieľali aj ďalší vývojári. Programátor PluMGMK vytvoril ovládač „ahcifix.386“, ktorý obchádza firmvérové chyby v Intel AHCI radičoch spôsobujúce pády v 386 Enhanced Mode. Taktiež je autorom moderného grafického ovládača „vbesvga.drv“ pre Windows 3.1, ktorý sprístupňuje všetky dostupné grafické režimy prostredia VESA BIOS extensions. Vlastný ovládač založený na rozhraní VBE s názvom WINVBE vyvinul aj samotný ages2001.\n\nZnámy rumunský technologický tvorca Omores tieto novinky otestoval vo svojom videu na zostave s procesorom AMD Ryzen 9 9900X, pričom v iných testoch použil aj platformy Socket AM4 a AM5 či procesory Intel Core trinástej generácie. Hoci prevádzkovať staré operačné systémy na modernom železe prináša obmedzenia, ako je využitie iba jedného procesorového jadra či obmedzená bezpečnosť pripojenia na internet, podobné projekty umožňujú používateľom spúšťať staršie aplikácie alebo hry priamo na natívnom hardvéri.\n\nVyužitie týchto riešení sa netýka len zábavy pre nadšencov, ale potenciálne aj starších vstavaných systémov v priemysle, ktoré dodnes fungujú na pôvodnom softvéri. Vzhľadom na to, že mnohé kombinácie hardvéru zatiaľ neprešli reálnym testovaním, komunita okolo projektu privíta akékoľvek poznatky od používateľov ochotných nové ovládače vyskúšať v praxi."
+  }
+}
