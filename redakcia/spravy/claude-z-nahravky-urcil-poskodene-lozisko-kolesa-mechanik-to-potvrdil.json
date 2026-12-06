@@ -1,0 +1,406 @@
+{
+  "slug": "claude-z-nahravky-urcil-poskodene-lozisko-kolesa-mechanik-to-potvrdil",
+  "datum_sprav": "2026-12-05",
+  "dovod_vyberu": "Použitie Claude AI na diagnostiku automobilových porúch z krátkeho audiozáznamu ukazuje praktické využitie generatívnej AI v európskom automobilovom sektore.",
+  "poznamky_pre_editora": "Materiál stojí iba na jednom zdroji, takže chýba nezávislé overenie. V texte som vynechal rýchlosť 20 mph, aby som nemusel používať nejednotku bez potvrdeného prepočtu. Zdroj spomína model Opus 5.5 Max; redakcia by mala overiť, či ide o správny názov verzie a či bola dostupná verejne. V diskusii sa objavuje aj formulácia wheel hub bearing, zatiaľ čo článok hovorí o zadnom ložisku kolesa; nejde o priamy rozpor, ale o jemný posun. Súvisiaci prípad s Jeepom Cherokee som použil len ako kontext. Slovenská dostupnosť, cena ani podpora neboli uvedené.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne preberá informácie zo zdrojového článku bez závažných chýb. Všetky tvrdenia majú priamu a presnú oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "mechanik to potvrdil",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „mechanic to confirm what Claude said“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Claude z nahrávky určil poškodené ložisko kolesa",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "after which it said that the problem was with a rear wheel bearing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "mechanik to potvrdil",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "mechanic to confirm what Claude said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľ pod menom u/poetry_in_shm uviedol, že si všimol čudný zvuk svojho vozidla.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute audio",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nahral dvojminútový záznam počas jazdy a ten nahral do nástroja Claude",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "recorded a two-minute audio while driving at 20 mph. They then uploaded the recording to Claude",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa príspevku mal záznam zachytiť nízky zvuk s pulzujúcim charakterom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "identify the source of the “low throbbing sound,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vykonal úplnú analýzu spektrogramu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the AI tool completed a full spectrogram analysis of the audio",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spracovanie podľa Tom's Hardware zabezpečoval model Opus 5.5 Max.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It took Claude about 18 minutes to analyze it using Opus 5.5 Max",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analýza dvoch minút zvuku mala trvať približne 18 minút.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It took Claude about 18 minutes to analyze it",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Deň po analýze odniesol auto mechanikovi. Ten vykonal samostatnú diagnostiku a potvrdil, že problém je skutočne v zadnom ložisku kolesa.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Reddit user then brought their car to a mechanic the next day, who confirmed through an independent diagnosis that the issue was indeed a rear wheel bearing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Tom's Hardware ide pri diagnostike cez zvuk o proces označovaný ako NVH analýza.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "diagnosing issues using sound is an engineering process called NVH analysis",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Claude býva podľa článku často používaný pri programovaní, technických úlohách alebo vedeckom výskume.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as it is most often used for programming, engineering, or scientific research",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "majetok použitím Claude a dosky Arduino Nano na zásah do riadiacej jednotky starého Jeepu Cherokee z roku 1994.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "one driver used Claude and an Arduino Nano board to comb through and hack an ancient 1994 Jeep Cherokee’s ECU",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "po niekoľkých neúspešných testoch emisií v Kalifornii opravil problém s hardvérom za približne 15 dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "after several failed California smog tests, costing them only $15 in total hardware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po oprave majiteľ pridal ďalšie AI nástroje a agenty; podľa textu sa z 32-ročného auta stal moderný AI SUV.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "adding multiple AI tools and agents and essentially turning their 32-year-old car into a “modern” AI-powered SUV.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "z ktorého sa dá hľadať nápadné",
+        "opravene": "z ktorého sa dajú hľadať nápadné",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "poetry_in_shm",
+        "kontext": "tiku pomocou AI. Používateľ pod menom u/poetry_in_shm uviedol, že si všimol čudný zvuk svojho",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "enal portál Tom's Hardware.\n\n## Nahrávka ako podklad pre AI\n\nPodľa príspevku mal záz",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "spektrogramu",
+        "kontext": "zdrojového článku vykonal úplnú analýzu spektrogramu. To znamená, že zvukový signál rozložil",
+        "navrhy": [
+          "spektrograf"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "komentujúcich",
+        "kontext": "kúseného človeka vždy prekvapivá. Podľa komentujúcich je totiž tento zvuk často rozpoznateľný",
+        "navrhy": [
+          "komentujúc ich"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "diagnostike cez zvuk o proces označovaný ako NVH analýza. V ňom sa zvukové signály s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agenty",
+        "kontext": "ave majiteľ pridal ďalšie AI nástroje a agenty; podľa textu sa z 32-ročného auta stal ",
+        "navrhy": [
+          "Genty",
+          "agendy",
+          "agensy"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Podľa príspevku mal záznam zachytiť nízky zvuk s pulzujúcim charakterom. Claude dostal úlohu identifikovať jeho zdroj. Nástroj neodpovedal iba na základe všeobecného popisu, ale podľa zdrojového článku vykonal úplnú analýzu spektrogramu. To znamená, že zvukový signál rozložil do frekvenčného obrazu, z ktorého sa dá hľadať nápadné vzorce a anomálie.\n+Podľa príspevku mal záznam zachytiť nízky zvuk s pulzujúcim charakterom. Claude dostal úlohu identifikovať jeho zdroj. Nástroj neodpovedal iba na základe všeobecného popisu, ale podľa zdrojového článku vykonal úplnú analýzu spektrogramu. To znamená, že zvukový signál rozložil do frekvenčného obrazu, z ktorého sa dajú hľadať nápadné vzorce a anomálie."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Train_wheel_bearing.jpg/1280px-Train_wheel_bearing.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/A82PGoHMrF6q929mZe4eg6.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "a mechanic diagnosing a car using a laptop",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/A82PGoHMrF6q929mZe4eg6.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "a mechanic diagnosing a car using a laptop",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/gM7E2WSDg2wgCFoaDPz9yK.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Jowi Morales",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "a mechanic diagnosing a car using a laptop",
+        "popisok": "a mechanic diagnosing a car using a laptop",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "a mechanic diagnosing a car using a laptop",
+        "popisok": "a mechanic diagnosing a car using a laptop",
+        "kredit": "(Image credit: Getty Images)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "wheel bearing",
+      "car wheel",
+      "mechanic workshop"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Train_wheel_bearing.jpg/1280px-Train_wheel_bearing.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Train_wheel_bearing.jpg/1280px-Train_wheel_bearing.jpg",
+        "nazov": "Train wheel bearing.jpg",
+        "autor": "Wolfy13399",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Train_wheel_bearing.jpg",
+        "povod": "wikimedia",
+        "dopyt": "wheel bearing"
+      },
+      {
+        "url": "https://live.staticflickr.com/65/204534833_ce3dd3042f.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a3532d02-2873-45cc-82bd-703ae6d578a0/thumb/",
+        "nazov": "Wheel Bearing Maintenance 2",
+        "autor": "xddorox",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/26745132@N00/204534833",
+        "povod": "openverse",
+        "dopyt": "wheel bearing"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9580.jpg/1280px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9580.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9580.jpg/1280px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9580.jpg",
+        "nazov": "Dülmen, Wiesmann Sports Cars, Wiesmann Spyder Concept -- 2018 -- 9580.jpg",
+        "autor": "Dietmar Rabich",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wiesmann_Sports_Cars,_Wiesmann_Spyder_Concept_--_2018_--_9580.jpg",
+        "povod": "wikimedia",
+        "dopyt": "car wheel"
+      },
+      {
+        "url": "https://live.staticflickr.com/3257/3184963395_22664615fb_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4f0ad754-7fc0-4a90-989a-3085c49f8e86/thumb/",
+        "nazov": "Dog pissing on cars wheel",
+        "autor": "Ivan Mlinaric",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/22399204@N08/3184963395",
+        "povod": "openverse",
+        "dopyt": "car wheel"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Local_Mechanic_workshop%2C_WEMA_Ibadan.jpg/1280px-Local_Mechanic_workshop%2C_WEMA_Ibadan.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Local_Mechanic_workshop%2C_WEMA_Ibadan.jpg/1280px-Local_Mechanic_workshop%2C_WEMA_Ibadan.jpg",
+        "nazov": "Local Mechanic workshop, WEMA Ibadan.jpg",
+        "autor": "Ourlib",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Local_Mechanic_workshop,_WEMA_Ibadan.jpg",
+        "povod": "wikimedia",
+        "dopyt": "mechanic workshop"
+      },
+      {
+        "url": "https://live.staticflickr.com/5601/15266644059_43918dd5bf_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8972c777-1a94-4376-b29d-67668c7a45f7/thumb/",
+        "nazov": "A.F.E. Mechanic workshop P1",
+        "autor": "Marcelo Campi Amateur photographer",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/41575721@N03/15266644059",
+        "povod": "openverse",
+        "dopyt": "mechanic workshop"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Wheel_Bearing_Grease.jpg/1280px-Wheel_Bearing_Grease.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Wheel_Bearing_Grease.jpg/1280px-Wheel_Bearing_Grease.jpg",
+        "nazov": "Wheel Bearing Grease.jpg",
+        "autor": "Surv1v4l1st",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wheel_Bearing_Grease.jpg",
+        "povod": "wikimedia",
+        "dopyt": "wheel bearing"
+      },
+      {
+        "url": "https://live.staticflickr.com/74/204534832_a8b56f6187.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3f8da419-91cb-4b68-a27d-01d3d6f69504/thumb/",
+        "nazov": "Wheel Bearing Maintenance 1",
+        "autor": "xddorox",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/26745132@N00/204534832",
+        "povod": "openverse",
+        "dopyt": "wheel bearing"
+      }
+    ],
+    "prompt_ilustracie": "Abstract illustration of a car wheel surrounded by sound waves transforming into a digital spectrogram pattern, no text, no logos."
+  },
+  "prompt_ilustracie": "Abstract illustration of a car wheel surrounded by sound waves transforming into a digital spectrogram pattern, no text, no logos.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/d4f5b0c0b82fde1aca9813577276d4ec",
+  "text_agentov": {
+    "titulok": "Claude z nahrávky určil poškodené ložisko kolesa, mechanik to potvrdil",
+    "perex": "Nezvyčajný prípad z Redditu ukazuje, že AI dokáže zo zvuku auta určiť zdroj poruchy. Nahrávku analyzoval Claude a mechanik následne diagnostiku overil.",
+    "telo": "Nezvyčajný prípad z fóra r/ClaudeAI si získal pozornosť tým, že spojil každodennú starosť majiteľa auta s pokusom o diagnostiku pomocou AI. Používateľ pod menom u/poetry_in_shm uviedol, že si všimol čudný zvuk svojho vozidla. Namiesto hľadania podobných príspevkov na sociálnych sieťach alebo vo videách nahral dvojminútový záznam počas jazdy a ten nahral do nástroja Claude. Prípad zaznamenal portál Tom's Hardware.\n\n## Nahrávka ako podklad pre AI\n\nPodľa príspevku mal záznam zachytiť nízky zvuk s pulzujúcim charakterom. Claude dostal úlohu identifikovať jeho zdroj. Nástroj neodpovedal iba na základe všeobecného popisu, ale podľa zdrojového článku vykonal úplnú analýzu spektrogramu. To znamená, že zvukový signál rozložil do frekvenčného obrazu, z ktorého sa dajú hľadať nápadné vzorce a anomálie.\n\nSpracovanie podľa Tom's Hardware zabezpečoval model Opus 5.5 Max. Analýza dvoch minút zvuku mala trvať približne 18 minút. Výsledkom bolo tvrdenie, že problém súvisí so zadným ložiskom kolesa. Podľa titulku zdroja túto diagnózu neskôr potvrdil kvalifikovaný mechanik.\n\n## Potvrdenie od mechanika\n\nDôležitou súčasťou príbehu je, že sa majiteľ nespoliehal iba na odpoveď AI. Deň po analýze odniesol auto mechanikovi. Ten vykonal samostatnú diagnostiku a potvrdil, že problém je skutočne v zadnom ložisku kolesa. V diskusii pod článkom zazneli aj názory, že samotná identifikácia ložiska nie je pre skúseného človeka vždy prekvapivá. Podľa komentujúcich je totiž tento zvuk často rozpoznateľný aj bez špecializovaných prístrojov.\n\nZaujímavý mal byť hlavne fakt, že AI dokázala určiť aj konkrétne koleso. Podľa niektorých diskutujúcich býva práve lokalizácia zdroja zvuku ťažšia než samotné rozpoznanie typu poruchy. Zároveň viacerí upozornili, že AI môže byť sebaistá, no nesprávna. Práve preto je podľa nich potrebné, aby výsledok ešte overil odborník. V tomto prípade mechanik túto kontrolu zabezpečil. Podľa článku tak môže AI pomôcť aj ľuďom, ktorí sa o autá nezaujímajú.\n\n## Od zvuku po riadiacu jednotku\n\nPrípad zapadá do dlhšej praxe, keď mechanici používajú sluch na odhaľovanie porúch. Podľa Tom's Hardware ide pri diagnostike cez zvuk o proces označovaný ako NVH analýza. V ňom sa zvukové signály spracúvajú rôznymi nástrojmi, aby technici vystopovali zdroj problému. Použitie AI je teda novším variantom staršieho postupu, kde sa namiesto skúseného ucha snaží nájsť vzorec počítač.\n\nClaude býva podľa článku často používaný pri programovaní, technických úlohách alebo vedeckom výskume. Diagnostika auta je preto pre neho neobvyklou úlohou. Zdroj spomína aj ďalší prípad, keď majiteľ použil Claude a dosku Arduino Nano na zásah do riadiacej jednotky starého Jeepu Cherokee z roku 1994. Podľa článku po niekoľkých neúspešných testoch emisií v Kalifornii opravil problém s hardvérom za približne 15 dolárov. Po oprave majiteľ pridal ďalšie AI nástroje a agenty; podľa textu sa z 32-ročného auta stal moderný AI SUV."
+  }
+}
