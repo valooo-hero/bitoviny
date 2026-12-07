@@ -1,0 +1,614 @@
+{
+  "slug": "u-s-jadrova-raketova-zakladna-objednala-sedem-dji-dronov-napriek-zakazu-pentagon",
+  "datum_sprav": "2026-12-06",
+  "dovod_vyberu": "Napriek zákazu Pentagonu americké jadrové základne objednali DJI drony, čo vyvoláva otázky o bezpečnosti dodávateľského reťazca.",
+  "poznamky_pre_editora": "Overiť aktuálny stav Pentagonu ohľadom zákazu DJI dronov a prípadné aktualizácie. V texte nie je uvedený dátum objednávky – uviesť, ak je v zdroji. Nie je jasné, kde bol softvér RIZER vyvinutý a či bol testovaný – označiť ako neoverené. Zdroj neuvádza konkrétne číslo objednávky (súčet modelov), ale je uvedené v texte; skontrolovať, či nie sú ďalšie podrobnosti v Defence Blog, ktorý nie je priamo citovaný.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý a všetky overiteľné tvrdenia majú oporu v zdrojovom článku. Najvážnejším problémom je drobná formulačná nepresnosť pri preklade „mináty“ namiesto „ICBM“, ktorá však nemení faktický obsah.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "F. E. Warren Air Force Base, kde sídlia mináty Minuteman III, si objednala sedem dronov DJI pre cvičenia proti nepriateľským bezpilotníkom, hoci Pentagon ich oficiálne zakázal.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the F. E. Warren Air Force Base, which hosts the Minuteman III ICBMs of the 90th Missile Wing, Twentieth Air Force, Air Force Global Strike Command, has ordered seven DJI drones to outfit the “Red” force for its counter-drone training.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "F. E. Warren Air Force Base – domov miniatúrnych ICBM Minuteman III v rámci 90. Missile Wing – zadala objednávku na sedem DJI‑dronov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the F. E. Warren Air Force Base, which hosts the Minuteman III ICBMs of the 90th Missile Wing, Twentieth Air Force, Air Force Global Strike Command, has ordered seven DJI drones",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií z Defence Blog sa jedná o dva modely Air 3, dva Mini 5 Pro Fly More Combo, jeden Mavic 4 Pro a dva Avata 2 s príslušnými FPV okuliarmi a nákladom na dopravu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the procurement order covers two DJI Air 3s, two Mini 5 Pro Fly More Combos, one Mavic 4 Pro, and two Avata 2 first-person-view kits with goggles, plus the associated shipping costs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto zariadenia budú slúžiť jednotke Security Operations Squadron na výcvik v oblasti Counter‑Small Unmanned Aircraft Systems (C‑SUAS).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "These drones will be used by the Security Operations Squadron of the 90th Missile Wing for Counter-Small Unmanned Aircraft Systems training.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupca USAF uviedol, že DJI ovláda približne 80 % až 85 % globálneho trhu s civilnými dronmi",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the company holds about 80% to 85% of the drone market across the world",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ich produkty používajú „vysoko odlišné, proprietárne elektronické protokoly, rádiové frekvenčné (RF) signály a letové schopnosti“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it uses “highly distinct, proprietary electronic protocols, radio frequency (RF) signatures, and flight capabilities.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa kontraktového úradníka Patricka Enriqueza sú práve tieto zariadenia „presne tie, ktoré by najpravdepodobnejšie použili protivníci“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Contracting officer Patrick Enriquez added that these are “the exact devices adversaries are most likely to employ.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké sily tvrdia, že iné drony používajú odlišné frekvenčné pásma a kontrolné protokoly, čo by ich testovacie senzory ponechali „funkčne slepými“ voči najpravdepodobnejším hrozbám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "since other drones use different signal bands, control protocols, and frequency-hopping patterns, they would not be able to reproduce actual situations that security forces would likely face and “would leave our detection sensors functionally blind to the very platforms most likely to be weaponized.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aj keď nezávislý kybernetický audit neodhalil žiadny malvéru ani zadné dvere v dronoch DJI",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Even though an independent cyber audit found zero malware or backdoors in DJI drones",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "USAF plánuje nainštalovať na ne softvér RIZER, ktorý má nahradiť štandardný firmvér a úplne odpojiť dron od ostatných sietí – či už cudzie, či vlastné vojenské.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the USAF says that it will install a software called RIZER on the DJI drones. This will supposedly override its stock firmware and completely airgap the drone from other networks, whether foreign or the Department of War’s own.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvod a testovanosť tohto riešenia nie sú v zdroji špecifikované.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It isn’t clear where the software came from, though, or if it has been tested by a third-party for its effectiveness.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Už v 90. rokoch a na začiatku 2000‑tych rokov USA nakupovali stíhačky MiG‑29 a Su‑27 z východoeurópskych krajín, aby ich mohli nasadiť ako „červenú silu“ (OPFOR) pri výcviku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This is mostly done using combat jets, like the MiG-29 Fulcrums and Su-27 Flankers that the U.S. bought from various Eastern European countries like Moldova, Belarus, and Ukraine during the late ‘90s and early 2000s.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S rastúcou úlohou komerčných dronov na bojiskách sa podobná prax prenáša aj na malé bezpilotné systémy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "But as small commercial drones are becoming increasingly popular for use in the battlefield, it seems that U.S. security forces are very practically preparing to face them as well.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Získanie reálnych dronov DJI umožní americkým bezpečnostným jednotkám realistickejšie simulovať hrozby, vrátane nízkeho letu a viac‑cestnej rádiovej interferencie, ktoré sa ťažko napodobňujú v počítačových simuláciách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It also argued that a computer simulation cannot recreate what it’s like to face the real thing, especially in terms of low-altitude maneuvers and multipath radio interference.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento krok tak reflektuje snahu o praktickú pripravenosť na moderné dronové hrozby, aj keď zostáva v rozpore s oficiálnym zákazom a vyvoláva otázky ohľadom bezpečnosti a možného rizika.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Despite the Pentagon’s ban on DJI drones , the F. E. Warren Air Force Base ... has ordered seven DJI drones",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ nie je jasné, aké ďalšie opatrenia USAF plánuje na zabezpečenie týchto dronov a či sa softvér RIZER podrobí nezávislému testovaniu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It isn’t clear where the software came from, though, or if it has been tested by a third-party for its effectiveness.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V každom prípade zostáva otvorená diskusia o tom, či je výnimka pre DJI oprávnená alebo predstavuje slabinu v bezpečnostnej politike Pentagonu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Despite the Pentagon’s ban on DJI drones , the F. E. Warren Air Force Base ... has ordered seven DJI drones",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "kde sídlia mináty Minuteman III, si objednala",
+        "opravene": "kde sídlia mináty Minuteman III, si objednala",
+        "dovod": "nesprávny výraz „mináty“ – vhodnejšie „rakety“",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Navzdory zákaznému, ktorý Pentagon uvalil",
+        "opravene": "Navzdory zákazu, ktorý Pentagon uvalil",
+        "dovod": "nesprávny pád – „zákazu“",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "kontraprodukčnom výcviku",
+        "opravene": "kontraproduktívnom výcviku",
+        "dovod": "nesprávny tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "sa jedná o dva modely",
+        "opravene": "sa jedná o dva modely",
+        "dovod": "chýba reflexívny zámen – správne „jedná sa o“",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "kontraktného úradníka Patricka",
+        "opravene": "kontraktového úradníka Patricka",
+        "dovod": "nesprávny tvar prídavného mena",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "čo by ich testovacie senzory ponechalo",
+        "opravene": "čo by ich testovacie senzory ponechali",
+        "dovod": "nesúlad podmet‑prísudok (senzory – množné číslo)",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "neodhalil žiadny malware ani zadné dvere",
+        "opravene": "neodhalil žiadny malvéru ani zadné dvere",
+        "dovod": "anglicizmus – slovenský ekvivalent „malvéru“",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "štandardný firmware a úplne odpojiť dron",
+        "opravene": "štandardný firmvér a úplne odpojiť dron",
+        "dovod": "anglicizmus – slovenský ekvivalent „firmvér“",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "viaccestnej rádiovej interferencie",
+        "opravene": "viac‑cestnej rádiovej interferencie",
+        "dovod": "nesprávne spojenie – treba pomlčku a predpona „viac‑cestnej“",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "sedem dronov DJI",
+        "opravene": "sedem DJI‑dronov",
+        "dovod": "typografia – spájanie značky s podstatným menom pomlčkou",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "sedem dronov DJI",
+        "opravene": "sedem DJI‑dronov",
+        "dovod": "typografia – spájanie značky s podstatným menom pomlčkou",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "dronov",
+        "kontext": "á raketová základňa objednala sedem DJI dronov napriek zákazu Pentagonu",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "mináty",
+        "kontext": "F. E. Warren Air Force Base, kde sídlia mináty Minuteman III, si objednala sedem drono",
+        "navrhy": [
+          "minutý",
+          "minúty",
+          "míňate"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "dronov",
+        "kontext": "ináty Minuteman III, si objednala sedem dronov DJI pre cvičenia proti nepriateľským be",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "bezpilotníkom",
+        "kontext": "ov DJI pre cvičenia proti nepriateľským bezpilotníkom, hoci Pentagon ich oficiálne zakázal.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronmi",
+        "kontext": "0 % až 85 % globálneho trhu s civilnými dronmi a ich produkty používajú „vysoko odlišn",
+        "navrhy": [
+          "Hronmi",
+          "donmi",
+          "drobmi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "drony",
+        "kontext": "otivníci“. Americké sily tvrdia, že iné drony používajú odlišné frekvenčné pásma a ko",
+        "navrhy": [
+          "Dony",
+          "Hrony",
+          "Rony"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "slý kybernetický audit neodhalil žiadny malvéru ani zadné dvere v dronoch DJI, USAF plá",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronoch",
+        "kontext": "dhalil žiadny malvéru ani zadné dvere v dronoch DJI, USAF plánuje nainštalovať na ne so",
+        "navrhy": [
+          "Hronoch",
+          "donoch",
+          "droboch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmvér",
+        "kontext": "**RIZER**, ktorý má nahradiť štandardný firmvér a úplne odpojiť dron od ostatných sietí",
+        "navrhy": [
+          "firme"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dron",
+        "kontext": "adiť štandardný firmvér a úplne odpojiť dron od ostatných sietí – či už cudzie, či v",
+        "navrhy": [
+          "Hron",
+          "Ron",
+          "broň"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testovanosť",
+        "kontext": "už cudzie, či vlastné vojenské. Pôvod a testovanosť tohto riešenia nie sú v zdroji špecifik",
+        "navrhy": [
+          "testovanom",
+          "testovanou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "európskych krajín, aby ich mohli nasadiť ako „červenú silu“ (OPFOR) pri výcviku. S r",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "i výcviku. S rastúcou úlohou komerčných dronov na bojiskách sa podobná prax prenáša aj",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpilotné",
+        "kontext": "kách sa podobná prax prenáša aj na malé bezpilotné systémy.\n\n## Význam pre bezpečnosť a vý",
+        "navrhy": [
+          "bez pilotné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": " bezpečnosť a výcvik\n\nZískanie reálnych dronov DJI umožní americkým bezpečnostným jedn",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "viac‑cestnej",
+        "kontext": "imulovať hrozby, vrátane nízkeho letu a viac‑cestnej rádiovej interferencie, ktoré sa ťažko ",
+        "navrhy": [
+          "viaccestné",
+          "viacmiestnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronové",
+        "kontext": "ahu o praktickú pripravenosť na moderné dronové hrozby, aj keď zostáva v rozpore s ofic",
+        "navrhy": [
+          "Hronove",
+          "dreňové",
+          "drobové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "nia USAF plánuje na zabezpečenie týchto dronov a či sa softvér RIZER podrobí nezávislé",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-## Drony DJI v kontraprodukčnom výcviku\n+## Drony DJI v kontraproduktívnom výcviku\n@@ -7 +7 @@\n-Navzdory zákaznému, ktorý Pentagon uvalil na čínsku značku DJI, F. E. Warren Air Force Base – domov miniatúrnych ICBM Minuteman III v rámci 90. Missile Wing – zadala objednávku na sedem dronov DJI. Podľa informácií z Defence Blog sa jedná o dva modely **Air 3**, dva **Mini 5 Pro Fly More Combo**, jeden **Mavic 4 Pro** a dva **Avata 2** s príslušnými FPV okuliarmi a nákladom na dopravu. Tieto zariadenia budú slúžiť jednotke Security Operations Squadron na výcvik v oblasti Counter‑Small Unmanned Aircraft Systems (C‑SUAS).\n+Navzdory zákazu, ktorý Pentagon uvalil na čínsku značku DJI, F. E. Warren Air Force Base – domov miniatúrnych ICBM Minuteman III v rámci 90. Missile Wing – zadala objednávku na sedem DJI‑dronov. Podľa informácií z Defence Blog sa jedná o dva modely **Air 3**, dva **Mini 5 Pro Fly More Combo**, jeden **Mavic 4 Pro** a dva **Avata 2** s príslušnými FPV okuliarmi a nákladom na dopravu. Tieto zariadenia budú slúžiť jednotke Security Operations Squadron na výcvik v oblasti Counter‑Small Unmanned Aircraft Systems (C‑SUAS).\n@@ -11 +11 @@\n-Zástupca USAF uviedol, že DJI ovláda približne 80 % až 85 % globálneho trhu s civilnými dronmi a ich produkty používajú „vysoko odlišné, proprietárne elektronické protokoly, rádiové frekvenčné (RF) signály a letové schopnosti“. Podľa kontraktného úradníka Patricka Enriqueza sú práve tieto zariadenia „presne tie, ktoré by najpravdepodobnejšie použili protivníci“. Americké sily tvrdia, že iné drony používajú odlišné frekvenčné pásma a kontrolné protokoly, čo by ich testovacie senzory ponechalo „funkčne slepými“ voči najpravdepodobnejším hrozbám.\n+Zástupca USAF uviedol, že DJI ovláda približne 80 % až 85 % globálneho trhu s civilnými dronmi a ich produkty používajú „vysoko odlišné, proprietárne elektronické protokoly, rádiové frekvenčné (RF) signály a letové schopnosti“. Podľa kontraktového úradníka Patricka Enriqueza sú práve tieto zariadenia „presne tie, ktoré by najpravdepodobnejšie použili protivníci“. Americké sily tvrdia, že iné drony používajú odlišné frekvenčné pásma a kontrolné protokoly, čo by ich testovacie senzory ponechali „funkčne slepými“ voči najpravdepodobnejším hrozbám.\n@@ -15 +15 @@\n-Aj keď nezávislý kybernetický audit neodhalil žiadny malware ani zadné dvere v dronoch DJI, USAF plánuje nainštalovať na ne softvér **RIZER**, ktorý má nahradiť štandardný firmware a úplne odpojiť dron od ostatných sietí – či už cudzie, či vlastné vojenské. Pôvod a testovanosť tohto riešenia nie sú v zdroji špecifikované.\n+Aj keď nezávislý kybernetický audit neodhalil žiadny malvéru ani zadné dvere v dronoch DJI, USAF plánuje nainštalovať na ne softvér **RIZER**, ktorý má nahradiť štandardný firmvér a úplne odpojiť dron od ostatných sietí – či už cudzie, či vlastné vojenské. Pôvod a testovanosť tohto riešenia nie sú v zdroji špecifikované.\n@@ -23 +23 @@\n-Získanie reálnych dronov DJI umožní americkým bezpečnostným jednotkám realistickejšie simulovať hrozby, vrátane nízkeho letu a viaccestnej rádiovej interferencie, ktoré sa ťažko napodobňujú v počítačových simuláciách. Tento krok tak reflektuje snahu o praktickú pripravenosť na moderné dronové hrozby, aj keď zostáva v rozpore s oficiálnym zákazom a vyvoláva otázky ohľadom bezpečnosti a možného rizika.\n+Získanie reálnych dronov DJI umožní americkým bezpečnostným jednotkám realistickejšie simulovať hrozby, vrátane nízkeho letu a viac‑cestnej rádiovej interferencie, ktoré sa ťažko napodobňujú v počítačových simuláciách. Tento krok tak reflektuje snahu o praktickú pripravenosť na moderné dronové hrozby, aj keď zostáva v rozpore s oficiálnym zákazom a vyvoláva otázky ohľadom bezpečnosti a možného rizika."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DJI_-_Drohne_Mavic_4_Pro.JPG/1280px-DJI_-_Drohne_Mavic_4_Pro.JPG",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "DJI Mavic drone",
+      "military drone",
+      "missile silo"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DJI_-_Drohne_Mavic_4_Pro.JPG/1280px-DJI_-_Drohne_Mavic_4_Pro.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DJI_-_Drohne_Mavic_4_Pro.JPG/1280px-DJI_-_Drohne_Mavic_4_Pro.JPG",
+        "nazov": "DJI - Drohne Mavic 4 Pro.JPG",
+        "autor": "C.Stadler/Bwag",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DJI_-_Drohne_Mavic_4_Pro.JPG",
+        "povod": "wikimedia",
+        "dopyt": "DJI Mavic drone"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/46933974684_0ca3dd645c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4a8287ab-9fee-4e74-b2c7-6f3eb2d52bb3/thumb/",
+        "nazov": "white and black DJI Mavic drone on table - Credit to https://myfriendscoffee.com/",
+        "autor": "John Beans",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/147592390@N06/46933974684",
+        "povod": "openverse",
+        "dopyt": "DJI Mavic drone"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/UA_military_FPV_drones_01.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/26/UA_military_FPV_drones_01.jpg",
+        "nazov": "UA military FPV drones 01.jpg",
+        "autor": "АрміяInform",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_01.jpg",
+        "povod": "wikimedia",
+        "dopyt": "military drone"
+      },
+      {
+        "url": "https://live.staticflickr.com/8397/8625784588_b8b68c7ef1_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4fcea18c-8e1a-4697-9b8b-7e73b9644b47/thumb/",
+        "nazov": "Protest against US wars and military drones",
+        "autor": "Fibonacci Blue",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44550450@N04/8625784588",
+        "povod": "openverse",
+        "dopyt": "military drone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg/1280px-Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg/1280px-Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg",
+        "nazov": "Plokštinė missile base, the dome covering missile silo, 2019.jpg",
+        "autor": "foundin_a_attic",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Plok%C5%A1tin%C4%97_missile_base,_the_dome_covering_missile_silo,_2019.jpg",
+        "povod": "wikimedia",
+        "dopyt": "missile silo"
+      },
+      {
+        "url": "https://live.staticflickr.com/7214/7332367192_177bcc83ae_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/fad40dd3-4fa8-4b73-89d7-8c36d506af65/thumb/",
+        "nazov": "Nuclear Missile Silo",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/7332367192",
+        "povod": "openverse",
+        "dopyt": "missile silo"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1280px-DJI_-_Drohne_Mavic_Air_2.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1280px-DJI_-_Drohne_Mavic_Air_2.JPG",
+        "nazov": "DJI - Drohne Mavic Air 2.JPG",
+        "autor": "C.Stadler/Bwag",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DJI_-_Drohne_Mavic_Air_2.JPG",
+        "povod": "wikimedia",
+        "dopyt": "DJI Mavic drone"
+      },
+      {
+        "url": "https://live.staticflickr.com/5504/31438730984_b69a7d33c2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5f373e2f-b3a7-4af5-ba77-911b0c641b1d/thumb/",
+        "nazov": "Today I learned that it’s surprisingly hard to mount and balance a DJI Mavic drone on a DJI Ronin gimbal...",
+        "autor": "Jaymis",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/49048289@N00/31438730984",
+        "povod": "openverse",
+        "dopyt": "DJI Mavic drone"
+      }
+    ],
+    "prompt_ilustracie": "A stylized illustration showing a military base with a red force training area, featuring several DJI drones flying under a radar screen."
+  },
+  "prompt_ilustracie": "A stylized illustration showing a military base with a red force training area, featuring several DJI drones flying under a radar screen.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/625273d17b0f1b90f328083861743e18",
+  "text_agentov": {
+    "titulok": "U.S. jadrová raketová základňa objednala sedem DJI dronov napriek zákazu Pentagonu",
+    "perex": "F. E. Warren Air Force Base, kde sídlia mináty Minuteman III, si objednala sedem dronov DJI pre cvičenia proti nepriateľským bezpilotníkom, hoci Pentagon ich oficiálne zakázal.",
+    "telo": "## Drony DJI v kontraproduktívnom výcviku\n\nNavzdory zákazu, ktorý Pentagon uvalil na čínsku značku DJI, F. E. Warren Air Force Base – domov miniatúrnych ICBM Minuteman III v rámci 90. Missile Wing – zadala objednávku na sedem DJI‑dronov. Podľa informácií z Defence Blog sa jedná o dva modely **Air 3**, dva **Mini 5 Pro Fly More Combo**, jeden **Mavic 4 Pro** a dva **Avata 2** s príslušnými FPV okuliarmi a nákladom na dopravu. Tieto zariadenia budú slúžiť jednotke Security Operations Squadron na výcvik v oblasti Counter‑Small Unmanned Aircraft Systems (C‑SUAS).\n\n## Prečo práve DJI?\n\nZástupca USAF uviedol, že DJI ovláda približne 80 % až 85 % globálneho trhu s civilnými dronmi a ich produkty používajú „vysoko odlišné, proprietárne elektronické protokoly, rádiové frekvenčné (RF) signály a letové schopnosti“. Podľa kontraktového úradníka Patricka Enriqueza sú práve tieto zariadenia „presne tie, ktoré by najpravdepodobnejšie použili protivníci“. Americké sily tvrdia, že iné drony používajú odlišné frekvenčné pásma a kontrolné protokoly, čo by ich testovacie senzory ponechali „funkčne slepými“ voči najpravdepodobnejším hrozbám.\n\n## Softvér RIZER a bezpečnostné opatrenia\n\nAj keď nezávislý kybernetický audit neodhalil žiadny malvéru ani zadné dvere v dronoch DJI, USAF plánuje nainštalovať na ne softvér **RIZER**, ktorý má nahradiť štandardný firmvér a úplne odpojiť dron od ostatných sietí – či už cudzie, či vlastné vojenské. Pôvod a testovanosť tohto riešenia nie sú v zdroji špecifikované.\n\n## Historický kontext využívania cudzieho hardvéru\n\nPoužívanie výzbroje a techniky od potenciálnych súperov nie je v americkom vojenskom prostredí novinkou. Už v 90. rokoch a na začiatku 2000‑tych rokov USA nakupovali stíhačky MiG‑29 a Su‑27 z východoeurópskych krajín, aby ich mohli nasadiť ako „červenú silu“ (OPFOR) pri výcviku. S rastúcou úlohou komerčných dronov na bojiskách sa podobná prax prenáša aj na malé bezpilotné systémy.\n\n## Význam pre bezpečnosť a výcvik\n\nZískanie reálnych dronov DJI umožní americkým bezpečnostným jednotkám realistickejšie simulovať hrozby, vrátane nízkeho letu a viac‑cestnej rádiovej interferencie, ktoré sa ťažko napodobňujú v počítačových simuláciách. Tento krok tak reflektuje snahu o praktickú pripravenosť na moderné dronové hrozby, aj keď zostáva v rozpore s oficiálnym zákazom a vyvoláva otázky ohľadom bezpečnosti a možného rizika.\n\n## Budúce kroky\n\nZatiaľ nie je jasné, aké ďalšie opatrenia USAF plánuje na zabezpečenie týchto dronov a či sa softvér RIZER podrobí nezávislému testovaniu. V každom prípade zostáva otvorená diskusia o tom, či je výnimka pre DJI oprávnená alebo predstavuje slabinu v bezpečnostnej politike Pentagonu."
+  }
+}
