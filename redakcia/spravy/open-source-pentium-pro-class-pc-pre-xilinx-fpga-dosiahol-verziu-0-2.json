@@ -1,0 +1,584 @@
+{
+  "slug": "open-source-pentium-pro-class-pc-pre-xilinx-fpga-dosiahol-verziu-0-2",
+  "datum_sprav": "2026-12-06",
+  "dovod_vyberu": "Domáca verzia PC triedy Pentium Pro pre používateľov Xilinx FPGA prináša nový prístup k vývoju špecializovaného hardvéru.",
+  "poznamky_pre_editora": "Opravila som tvrdenie o prvom open-source superskalárnom out-of-order jadre presnejšie podľa zdroja, upravila som detail o hardvérovom debuggeri a odstránila nepodloženú zmienku o používateľoch na Slovensku.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža informácie zo zdrojového článku bez závažných chýb. Jediným drobným nedostatkom je pridanie jednotky MHz k procesoru.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 0,
+        "potvrdenych": 0,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 17,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 14,
+        "potvrdenych": 13,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Intel Pentium Pro 150 MHz",
+        "komentar": "[nepresne] Zdroj uvádza Pentium Pro 150 bez explicitnej jednotky MHz.",
+        "navrh_opravy": "Intel Pentium Pro 150"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Open-source Pentium Pro-class PC pre Xilinx FPGA dosiahol verziu 0.2",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Since the z86_pc 0.1 release earlier this week, nand2mario has already updated to version 0.2.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vývojár nand2mario spustil z86_pc – úplne otvorenú platformu, ktorá na Xilinx UltraScale+ doskách emuluje 32-bitový Pentium Pro vrátane Windows 95, NT 4 a Quake",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "An entire late-90s Pentium Pro-class PC platform has been built for users of Xilinx UltraScale+ FPGA boards... thanks to developer nand2mario.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Z86 je prezentovaný ako prvé open-source superskalárne out-of-order x86 CPU jadro pre FPGA",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "z86 and z86_pc is claimed to be the first “open-source superscalar out-of-order x86 CPU core.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "projekt z86_pc je postavený okolo tohto superskalárneho 32-bitového x86 jadra a je distribuovaný pod licenciou Apache",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "z86_pc is free and open source released under the Apache license, and is built around the same developer’s z86 - superscalar out-of-order 32-bit x86 CPU project.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "majetelia dosiek ako Kria KV260 (cena okolo 250 USD) alebo drahšia ZCU104 realizovať plnohodnotný Pentium Pro-class PC",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "If you have a board like the $250 Kria KV260, or the (much more expensive) ZCU104",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Intel Pentium Pro 150 MHz",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Intel Pentium Pro 150",
+        "komentar": "Zdroj uvádza Pentium Pro 150 bez explicitnej jednotky MHz.",
+        "navrh_opravy": "Intel Pentium Pro 150"
+      },
+      {
+        "text": "grafickú kartu Tseng Labs ET4000 VESA, 16 MB RAM, zvukový čip Sound Blaster 16 / OPL3, IDE pevný disk, PS/2 klávesnicu a myš",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Tseng Labs ET4000 VESA graphics, and 16MB of RAM... Sound Blaster 16 / OPL3 audio, IDE HDD, PS/2 keyboard & mouse",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na ZCU104 bola demonštrovaná hra Quake, ktorá dosahuje 37,8 FPS (verzia 0.2) – viac oproti predchádzajúcej verzii 0.1, kde to bolo 35,2 FPS",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "For example Quake demo 1 now runs at 37.8 FPS, up from 35.2 FPS, says the dev.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Demo Doom už beží s viac ako 90 FPS",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Users can also expect Doom Demo3 to run at 90 FPS or more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Platforma taktiež podporuje Windows 95, Windows NT 4.0, Linux 6.18 a staré DOS aplikácie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Gallery images also show the board running the classic Windows 95, Windows NT 4.0, and Linux 6.18. DOS system info tool SpeedSys",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Z86_pc 0.2 prináša vylepšenia v IPC (instructions per cycle) a v reakcii vstupných periférií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This comes with both IPC and input peripheral responsiveness improvements.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt poskytuje kompletný balík – od zdrojového kódu na GitHub, cez návod na syntézu v Xilinx Vivado, až po programovanie FPGA",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "You’ll basically need to get the code from GitHub, synthesize the design using Xilinx Vivado, and program the FPGA with it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasťou platformy je aj integrovaný hardvérový debugger, ktorý uľahčuje ladenie a vývoj",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "nand2mario’s project also furnishes the FPGA board retro computing enthusiast with... an integrated hardware debugger.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po vydaní verzie 0.1 na začiatku týždňa už nasledovala verzia 0.2 s lepším výkonom a odozvou periférií, pričom projekt zostáva voľne dostupný a podporovaný komunitou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Since the z86_pc 0.1 release earlier this week, nand2mario has already updated to version 0.2. This comes with both IPC and input peripheral responsiveness improvements.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "plnohodnotný Pentium Pro-class PC",
+        "opravene": "plnohodnotné Pentium Pro-class PC",
+        "dovod": "zhoda prídavného mena s podstatným menom v strednom rode",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ekvivalentný Intel Pentium Pro",
+        "opravene": "ekvivalent Intelu Pentium Pro",
+        "dovod": "gramatická väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "kód z GitHubu, kde je k dispozícii pod Apache licenciou",
+        "opravene": "kód z GitHubu, kde je k dispozícii pod licenciou Apache",
+        "dovod": "slovosled a názov licencie",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "emuluje",
+        "kontext": "mu, ktorá na Xilinx UltraScale+ doskách emuluje 32-bitový Pentium Pro vrátane Windows 9",
+        "navrhy": [
+          "anuluje",
+          "demoluje",
+          "emailuje"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro-počítačová",
+        "kontext": "## Kompletná retro-počítačová platforma na FPGA\n\nZ86 je prezentovaný ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "á platforma na FPGA\n\nZ86 je prezentovaný ako prvé open-source superskalárne out-of-o",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "a na FPGA\n\nZ86 je prezentovaný ako prvé open-source superskalárne out-of-order x86 CPU jadr",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "superskalárne",
+        "kontext": "86 je prezentovaný ako prvé open-source superskalárne out-of-order x86 CPU jadro pre FPGA. Pr",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "out-of-order",
+        "kontext": "vaný ako prvé open-source superskalárne out-of-order x86 CPU jadro pre FPGA. Projekt z86_pc ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "superskalárneho",
+        "kontext": "Projekt z86_pc je postavený okolo tohto superskalárneho 32-bitového x86 jadra a je distribuovan",
+        "navrhy": [
+          "super skalárneho"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "Apache. Vďaka tomu môžu majitelia dosiek ako Kria KV260 (cena okolo 250 USD) alebo d",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " bolo 35,2 FPS. Demo Doom už beží s viac ako 90 FPS. Platforma taktiež podporuje Win",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "instructions",
+        "kontext": "a\n\nZ86_pc 0.2 prináša vylepšenia v IPC (instructions per cycle) a v reakcii vstupných perifé",
+        "navrhy": [
+          "inštruktívna",
+          "inštruktívne",
+          "inštruktívni"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cycle",
+        "kontext": "náša vylepšenia v IPC (instructions per cycle) a v reakcii vstupných periférií. Proje",
+        "navrhy": [
+          "cykle"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "debugger",
+        "kontext": " platformy je aj integrovaný hardvérový debugger, ktorý uľahčuje ladenie a vývoj.\n\n## In",
+        "navrhy": [
+          "bürger",
+          "debardér",
+          "debatér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "debugger",
+        "kontext": "dispozícii je aj integrovaný hardvérový debugger.\n\n## Licencia a komunitná podpora\n\nProj",
+        "navrhy": [
+          "bürger",
+          "debardér",
+          "debatér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blogu",
+        "kontext": " komunikuje s komunitou prostredníctvom blogu a GitHubu, kde zverejňuje aktualizácie ",
+        "navrhy": [
+          "bloku",
+          "logu",
+          "b logu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": "odporovaný komunitou.\n\n## Pre nadšencov retro hardvéru\n\nPre používateľov, ktorých zau",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": "véru\n\nPre používateľov, ktorých zaujíma retro hardvér a majú prístup k Xilinx doskám,",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro-PC",
+        "kontext": " zaujímavou možnosťou, ako si vybudovať retro-PC bez nutnosti drahých originálnych kompo",
+        "navrhy": [
+          "Petrovec",
+          "metrovíc",
+          "EuroHPC"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "ch originálnych komponentov. Projekt je open-source, takže si ho môžete stiahnuť, upraviť a",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -7 +7 @@\n-Z86 je prezentovaný ako prvé open-source superskalárne out-of-order x86 CPU jadro pre FPGA. Projekt z86_pc je postavený okolo tohto superskalárneho 32-bitového x86 jadra a je distribuovaný pod licenciou Apache. Vďaka tomu môžu majitelia dosiek ako Kria KV260 (cena okolo 250 USD) alebo drahšia ZCU104 realizovať plnohodnotný Pentium Pro-class PC.\n+Z86 je prezentovaný ako prvé open-source superskalárne out-of-order x86 CPU jadro pre FPGA. Projekt z86_pc je postavený okolo tohto superskalárneho 32-bitového x86 jadra a je distribuovaný pod licenciou Apache. Vďaka tomu môžu majitelia dosiek ako Kria KV260 (cena okolo 250 USD) alebo drahšia ZCU104 realizovať plnohodnotné Pentium Pro-class PC.\n@@ -11 +11 @@\n-Podľa nástroja SpeedSys, ktorý z86_pc používa na zisťovanie hardvéru, FPGA vidí procesor ekvivalentný Intel Pentium Pro 150 MHz, grafickú kartu Tseng Labs ET4000 VESA, 16 MB RAM, zvukový čip Sound Blaster 16 / OPL3, IDE pevný disk, PS/2 klávesnicu a myš. Na ZCU104 bola demonštrovaná hra Quake, ktorá dosahuje 37,8 FPS (verzia 0.2) – viac oproti predchádzajúcej verzii 0.1, kde to bolo 35,2 FPS. Demo Doom už beží s viac ako 90 FPS. Platforma taktiež podporuje Windows 95, Windows NT 4.0, Linux 6.18 a staré DOS aplikácie.\n+Podľa nástroja SpeedSys, ktorý z86_pc používa na zisťovanie hardvéru, FPGA vidí procesor ekvivalent Intelu Pentium Pro 150 MHz, grafickú kartu Tseng Labs ET4000 VESA, 16 MB RAM, zvukový čip Sound Blaster 16 / OPL3, IDE pevný disk, PS/2 klávesnicu a myš. Na ZCU104 bola demonštrovaná hra Quake, ktorá dosahuje 37,8 FPS (verzia 0.2) – viac oproti predchádzajúcej verzii 0.1, kde to bolo 35,2 FPS. Demo Doom už beží s viac ako 90 FPS. Platforma taktiež podporuje Windows 95, Windows NT 4.0, Linux 6.18 a staré DOS aplikácie.\n@@ -19 +19 @@\n-Používatelia najprv stiahnu kód z GitHubu, kde je k dispozícii pod Apache licenciou. Následne pomocou Xilinx Vivado syntetizujú dizajn pre svoju konkrétnu dosku a naprogramujú FPGA. Po nahratí obrazu je možné spustiť operačné systémy a aplikácie priamo na FPGA, pričom k dispozícii je aj integrovaný hardvérový debugger.\n+Používatelia najprv stiahnu kód z GitHubu, kde je k dispozícii pod licenciou Apache. Následne pomocou Xilinx Vivado syntetizujú dizajn pre svoju konkrétnu dosku a naprogramujú FPGA. Po nahratí obrazu je možné spustiť operačné systémy a aplikácie priamo na FPGA, pričom k dispozícii je aj integrovaný hardvérový debugger."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sipeed_Tang_Nano_9K_FPGA.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/Eqxw6ZBg7BiNwJe2nryS4U.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "z86_pc project",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/Eqxw6ZBg7BiNwJe2nryS4U.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "z86_pc project",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/56vqMYLDaKRHPhHZgbADFR.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Mark Tyson",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/5YKno8KdyXqgdJvgrXAgxT.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "z86_pc project",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/KMrpgpE2xYx4QysNPjxLrT.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "z86_pc project",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Eqxw6ZBg7BiNwJe2nryS4U-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "z86_pc project",
+        "popisok": "z86_pc project",
+        "kredit": "nand2mario",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: nand2mario."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Eqxw6ZBg7BiNwJe2nryS4U.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "z86_pc project",
+        "popisok": "z86_pc project",
+        "kredit": "(Image credit: nand2mario )",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: nand2mario."
+      }
+    ],
+    "dopyty": [
+      "Xilinx UltraScale+ board",
+      "FPGA development board",
+      "retro PC"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sipeed_Tang_Nano_9K_FPGA.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sipeed_Tang_Nano_9K_FPGA.jpg",
+        "nazov": "Sipeed Tang Nano 9K FPGA.jpg",
+        "autor": "Popolon",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sipeed_Tang_Nano_9K_FPGA.jpg",
+        "povod": "wikimedia",
+        "dopyt": "FPGA development board"
+      },
+      {
+        "url": "https://live.staticflickr.com/7310/9303578174_1173c8d3ca.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/74ccf849-c6ee-4fd5-9f49-68b94f980f66/thumb/",
+        "nazov": "Mojo v3 FPGA Development Board",
+        "autor": "SparkFunElectronics",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41898857@N04/9303578174",
+        "povod": "openverse",
+        "dopyt": "FPGA development board"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sinclair_PC_200_with_top_cover_off.jpg/1280px-Sinclair_PC_200_with_top_cover_off.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sinclair_PC_200_with_top_cover_off.jpg/1280px-Sinclair_PC_200_with_top_cover_off.jpg",
+        "nazov": "Sinclair PC 200 with top cover off.jpg",
+        "autor": "AUIC Oficial - (c) Fernando Sáenz - Public Domain Work",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sinclair_PC_200_with_top_cover_off.jpg",
+        "povod": "wikimedia",
+        "dopyt": "retro PC"
+      },
+      {
+        "url": "https://live.staticflickr.com/3818/13087449823_2062c53e4a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2c7161fc-9fcf-4088-b8d2-afcb46cb8ce2/thumb/",
+        "nazov": "scenes from the 5x86 PC build",
+        "autor": "blakespot",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/35448539@N00/13087449823",
+        "povod": "openverse",
+        "dopyt": "retro PC"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sipeed.Tang_nano_4K.FPGA.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sipeed.Tang_nano_4K.FPGA.jpg",
+        "nazov": "Sipeed.Tang nano 4K.FPGA.jpg",
+        "autor": "Popolon",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sipeed.Tang_nano_4K.FPGA.jpg",
+        "povod": "wikimedia",
+        "dopyt": "FPGA development board"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/49518253252_3fc64f71cb.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/db92e44d-83a2-4086-8312-6cf1213316f8/thumb/",
+        "nazov": "Alchitry Au FPGA Development Board (Xilinx Artix 7)",
+        "autor": "SparkFunElectronics",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41898857@N04/49518253252",
+        "povod": "openverse",
+        "dopyt": "FPGA development board"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/RETRO%3B_Pierwszy_komputer_PC_%282160p_30fps_VP9_LQ-128kbit_AAC%29-00.00.56.000.png/1280px-RETRO%3B_Pierwszy_komputer_PC_%282160p_30fps_VP9_LQ-128kbit_AAC%29-00.00.56.000.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/RETRO%3B_Pierwszy_komputer_PC_%282160p_30fps_VP9_LQ-128kbit_AAC%29-00.00.56.000.png/1280px-RETRO%3B_Pierwszy_komputer_PC_%282160p_30fps_VP9_LQ-128kbit_AAC%29-00.00.56.000.png",
+        "nazov": "RETRO; Pierwszy komputer PC (2160p 30fps VP9 LQ-128kbit AAC)-00.00.56.000.png",
+        "autor": "ZMASLO",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:RETRO;_Pierwszy_komputer_PC_(2160p_30fps_VP9_LQ-128kbit_AAC)-00.00.56.000.png",
+        "povod": "wikimedia",
+        "dopyt": "retro PC"
+      },
+      {
+        "url": "https://live.staticflickr.com/3762/11471318675_0fbb24a37e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/93e7609b-b453-4182-b1a3-0e4c058c32cf/thumb/",
+        "nazov": "my contribution to Portable Week at r/RetroBattlestations",
+        "autor": "blakespot",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/35448539@N00/11471318675",
+        "povod": "openverse",
+        "dopyt": "retro PC"
+      }
+    ],
+    "prompt_ilustracie": "An electronic circuit board representing an open-source retro PC FPGA project with glowing code overlay."
+  },
+  "prompt_ilustracie": "An electronic circuit board representing an open-source retro PC FPGA project with glowing code overlay.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/b00a33237bdf78d4b40d48657fb95d35",
+  "text_agentov": {
+    "titulok": "Open-source Pentium Pro-class PC pre Xilinx FPGA dosiahol verziu 0.2",
+    "perex": "Vývojár nand2mario spustil z86_pc – úplne otvorenú platformu, ktorá na Xilinx UltraScale+ doskách emuluje 32-bitový Pentium Pro vrátane Windows 95, NT 4 a Quake.",
+    "telo": "## Kompletná retro-počítačová platforma na FPGA\n\nZ86 je prezentovaný ako prvé open-source superskalárne out-of-order x86 CPU jadro pre FPGA. Projekt z86_pc je postavený okolo tohto superskalárneho 32-bitového x86 jadra a je distribuovaný pod licenciou Apache. Vďaka tomu môžu majitelia dosiek ako Kria KV260 (cena okolo 250 USD) alebo drahšia ZCU104 realizovať plnohodnotné Pentium Pro-class PC.\n\n## Hardvérové komponenty a výkon\n\nPodľa nástroja SpeedSys, ktorý z86_pc používa na zisťovanie hardvéru, FPGA vidí procesor ekvivalent Intelu Pentium Pro 150 MHz, grafickú kartu Tseng Labs ET4000 VESA, 16 MB RAM, zvukový čip Sound Blaster 16 / OPL3, IDE pevný disk, PS/2 klávesnicu a myš. Na ZCU104 bola demonštrovaná hra Quake, ktorá dosahuje 37,8 FPS (verzia 0.2) – viac oproti predchádzajúcej verzii 0.1, kde to bolo 35,2 FPS. Demo Doom už beží s viac ako 90 FPS. Platforma taktiež podporuje Windows 95, Windows NT 4.0, Linux 6.18 a staré DOS aplikácie.\n\n## Softvérová podpora a kompatibilita\n\nZ86_pc 0.2 prináša vylepšenia v IPC (instructions per cycle) a v reakcii vstupných periférií. Projekt poskytuje kompletný balík – od zdrojového kódu na GitHub, cez návod na syntézu v Xilinx Vivado, až po programovanie FPGA. Súčasťou platformy je aj integrovaný hardvérový debugger, ktorý uľahčuje ladenie a vývoj.\n\n## Inštalácia a vývojové prostredie\n\nPoužívatelia najprv stiahnu kód z GitHubu, kde je k dispozícii pod licenciou Apache. Následne pomocou Xilinx Vivado syntetizujú dizajn pre svoju konkrétnu dosku a naprogramujú FPGA. Po nahratí obrazu je možné spustiť operačné systémy a aplikácie priamo na FPGA, pričom k dispozícii je aj integrovaný hardvérový debugger.\n\n## Licencia a komunitná podpora\n\nProjekt je úplne otvorený a distribuovaný pod Apache licenciou, čo umožňuje slobodné používanie, úpravy a redistribúciu. Vývojár nand2mario aktívne komunikuje s komunitou prostredníctvom blogu a GitHubu, kde zverejňuje aktualizácie a podrobnosti o implementácii z86 CPU. Po vydaní verzie 0.1 na začiatku týždňa už nasledovala verzia 0.2 s lepším výkonom a odozvou periférií, pričom projekt zostáva voľne dostupný a podporovaný komunitou.\n\n## Pre nadšencov retro hardvéru\n\nPre používateľov, ktorých zaujíma retro hardvér a majú prístup k Xilinx doskám, je z86_pc zaujímavou možnosťou, ako si vybudovať retro-PC bez nutnosti drahých originálnych komponentov. Projekt je open-source, takže si ho môžete stiahnuť, upraviť a prispieť k ďalšiemu vývoju."
+  }
+}
