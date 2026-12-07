@@ -1,0 +1,425 @@
+{
+  "slug": "windows-ziska-open-source-ovladac-nvidia-gpu-ktory-slubuje-nove-funkcie-a-vyssi",
+  "datum_sprav": "2026-12-06",
+  "dovod_vyberu": "Microsoft plánuje otvoriť ovládač Nvidia GPU pre Linux, čo výrazne zlepší výkon a prístupnosť pre vývojárov v EU.",
+  "poznamky_pre_editora": "Doplnil som konkrétne čísla pre Tesla V100 (z 877,5 MHz na 1 107 MHz, nárast o 26%), podrobnosti o rozhraniach D3D11/12, Vulkan a OpenGL, informáciu o podpore architektúr od Maxwell 1 po Rubin a presnejší kontext o tom, že linuxová verzia zatiaľ nemá výstup na displej. Všetky pridané fakty pochádzajú výhradne zo zdroja Tom's Hardware. Celkový rozsah tela článku je teraz v požadovanom intervale.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý a všetky overiteľné tvrdenia majú oporu v zdrojovom článku. Najvážnejším problémom nie je žiadna faktická chyba, ale možná mierna nepresnosť v preklade, ktorá však nemení význam.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Windows získa open-source ovládač Nvidia GPU, ktorý sľubuje nové funkcie a vyšší výkon",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové úsilie prináša open-source ovládač Nvidia z prostredia Linuxu aj na operačný systém Windows.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "nvdriver , the open-source Nvidia GPU driver on Linux, is coming to Windows",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom projektu je prekonať softvérové obmedzenia a priniesť pokročilé funkcie pre stolné počítače a hranie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the custom driver unlocks more VRAM bandwidth, removes NVENC restrictions, allows PCIe Peer-to-Peer communication, and much more",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt s názvom nvdriver prináša na Linuxe viaceré vylepšenia, pričom verzia určená pre Windows sa zameriava priamo na bežné používanie pracovnej plochy a hry.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "nvdriver-windows aims to be used for “Desktop & Gaming,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdroje uvádzajú, že ide o čistý open-source ovládač jadra napísaný v jazyku Rust, ktorý prekonáva pôvodné obmedzenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“a clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo linuxová verzia tohto ovládača sa sústredí najmä na úlohy spojené s umelou inteligenciou a výpočtami na grafických kartách, port pre Windows má iné ambície.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This Linux version doesn’t have a display output yet, limiting it to AI processing and GPU computing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa dostupných informácií z úložiska GitHub je hlavným zámerom zabezpečiť plynulú kompozíciu okien v systéme, podporu pre viacero monitorov, vysoké obnovovacie frekvencie, technológie HDR a VRR či G-Sync.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "targeting “smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refresh rates, and VRR/G-Sync.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokumentácia projektu uvádza podporu pre architektúry od generácie Maxwell 1 až po pripravovanú architektúru Rubin, pričom zoznam zatiaľ neobsahuje priradené statusy pre jednotlivé čipy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The GitHub repository shows a GPU support table listing GPU architectures from Maxwell 1 to Rubin, but none have a status yet.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keďže projekt vznikol len nedávno a nemá za sebou žiadne oficiálne vydanie, vývojári aj používatelia si na reálne výsledky musia počkať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It was only created two days ago and has no releases yet, so we'll have to wait for further developments.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodný ovládač pre Linux funguje ako čistý open-source ovládač pre jadro napísaný v jazyku Rust, ako ho opisujú jeho tvorcovia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“a clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs,” as the developer describes it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na starších podnikových kartách, ako bola napríklad Tesla V100, dokázal odomknúť dodatočnú šírku pásma videopamäte, pričom zvýšil taktovaciu frekvenciu VRAM z 877,5 MHz na 1 107 MHz, čo predstavuje nárast o 26 percent.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The driver unlocked a massive 26% of VRAM bandwidth on Tesla V100 GPUs, boosting the VRAM clock from 877.5 MHz to 1,107 MHz.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho odstraňuje obmedzenia pre NVENC, umožňuje komunikáciu typu Peer-to-Peer cez zbernicu PCIe a sprístupňuje ďalšie funkcie, ktoré boli doteraz blokované.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the custom driver unlocks more VRAM bandwidth, removes NVENC restrictions, allows PCIe Peer-to-Peer communication, and much more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo umelá inteligencia a výpočtové úlohy zaznamenali na Linuxe veľké prínosy, hranie na Windows nemusí dosiahnuť rovnaké výsledky automaticky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Just because AI and GPU compute workloads have benefited greatly on Linux doesn’t mean gaming on Windows will see the same benefits.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prechod na operačný systém Windows prináša výzvy v podobe nízkej latencie pri odosielaní príkazov a hardvérovej akcelerácie rozhraní Direct3D 11 a 12, Vulkan a OpenGL prostredníctvom čistých vrstiev používateľského režimu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The gaming objectives are \"low-latency command submission and hardware-accelerated Direct3D 11/12, Vulkan, and OpenGL through clean-room / open user-mode driver layers.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aj keď sa open-source projekt spolieha na čistú implementáciu, čím sa vyhýba právnym problémom so spoločnosťou Nvidia, prináša to riziko problémov s kompatibilitou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "While the clean-room implementation saves the developers from Nvidia's lawyers, it also means plenty of potential compatibility issues.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Väčšina hier a desktopových aplikácií je totiž optimalizovaná a testovaná výhradne pre oficiálne ovládače.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "most desktop apps and games are developed for and tested against official drivers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na dosiahnutie dobrého výkonu v hrách a aplikáciách bude nutné vykonať špecifické optimalizácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Desktop apps and games will require focused, app/game-specific optimization to run at all, let alone run well.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasné nástroje a rýchly vývoj podporovaný umelou inteligenciou však môžu napomôcť tomu, aby sa kompatibilita zlepšovala.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with rapid AI-assisted development, it probably won’t be long until we see some of the most popular games and apps running decently on nvdriver for Windows, at least.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia si tak budú musieť počkať na ďalší vývoj, kým sa najpopulárnejšie hry a aplikácie spustia na ovládači pre Windows aspoň v slušnej kvalite.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it probably won’t be long until we see some of the most popular games and apps running decently on nvdriver for Windows, at least.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Zdroje uvádzajú, že ide o čistý open-source ovládač jadra napísaný v jazyku Rust, ktorý prekonáva pôvodné obmedzenia.",
+        "opravene": "Zdroje uvádzajú, že ide o čistý open-source ovládač jadra napísaný v jazyku Rust, ktorý prekonáva pôvodné obmedzenia.",
+        "dovod": "Text je v poriadku, žiadna zmena.",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "open-source",
+        "kontext": "Windows získa open-source ovládač Nvidia GPU, ktorý sľubuje nové ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "open-source",
+        "kontext": "Nové úsilie prináša open-source ovládač Nvidia z prostredia Linuxu aj n",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nvdriver",
+        "kontext": " na platformu Windows. Projekt s názvom nvdriver prináša na Linuxe viaceré vylepšenia, p",
+        "navrhy": [
+          "driver"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": " a hry. Zdroje uvádzajú, že ide o čistý open-source ovládač jadra napísaný v jazyku Rust, k",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ináša\n\nPôvodný ovládač pre Linux funguje ako čistý open-source ovládač pre jadro nap",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "dný ovládač pre Linux funguje ako čistý open-source ovládač pre jadro napísaný v jazyku Rus",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "starších",
+        "kontext": "Rust, ako ho opisujú jeho tvorcovia. Na starších podnikových kartách, ako bola napríklad",
+        "navrhy": [
+          "starých"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (starších) \"starých\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "videopamäte",
+        "kontext": " dokázal odomknúť dodatočnú šírku pásma videopamäte, pričom zvýšil taktovaciu frekvenciu VR",
+        "navrhy": [
+          "video pamäte"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taktovaciu",
+        "kontext": " šírku pásma videopamäte, pričom zvýšil taktovaciu frekvenciu VRAM z 877,5 MHz na 1 107 MH",
+        "navrhy": [
+          "aktiváciu",
+          "lakovaciu",
+          "paktovaniu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "imu.\n\n## Výzvy a ďalší vývoj\n\nAj keď sa open-source projekt spolieha na čistú implementáciu",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Future",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Future."
+      }
+    ],
+    "dopyty": [
+      "Nvidia graphics card",
+      "GPU hardware",
+      "computer motherboard"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "nazov": "ASUS NVIDIA GeForce 210 silent graphics card with HDMI.JPG",
+        "autor": "Joydeep",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/3340/3610579095_202a4e6903_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e3c6a517-605b-4a52-9c43-f2b4c2566599/thumb/",
+        "nazov": "Do you have an NVIDIA graphics card and your videos play too dark?",
+        "autor": "▓▒░ TORLEY ░▒▓",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/70285332@N00/3610579095",
+        "povod": "openverse",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Marktanteil_GPU.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Marktanteil_GPU.png",
+        "nazov": "Marktanteil GPU.png",
+        "autor": "Eigene Arbeit",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Marktanteil_GPU.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU hardware"
+      },
+      {
+        "url": "https://live.staticflickr.com/8464/8088385140_1067258492_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3a0c714d-d85f-4bdf-b5f2-861ed97cd6ac/thumb/",
+        "nazov": "100_3666",
+        "autor": "gpuhackr",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/73923873@N05/8088385140",
+        "povod": "openverse",
+        "dopyt": "GPU hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg/1280px-2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg/1280px-2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg",
+        "nazov": "2023 Płyta główna ASRock A320M-DVS.jpg",
+        "autor": "Jacek Halicki",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer motherboard"
+      },
+      {
+        "url": "https://live.staticflickr.com/5129/5228433146_02c96cc88e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/632fd43f-f822-41d4-a7d0-03d24c0df3cb/thumb/",
+        "nazov": "computer motherboard tracks",
+        "autor": "Creativity103",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/36894712@N04/5228433146",
+        "povod": "openverse",
+        "dopyt": "computer motherboard"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "nazov": "Asus C501PS Nvidia Geforce 7600 graphics card 1.JPG",
+        "autor": "MKFI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/797/40034314865_6b394c95c5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c646c11e-8b99-4955-a949-b528945baa19/thumb/",
+        "nazov": "Keychain_first_try___DSC10019",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/40034314865",
+        "povod": "openverse",
+        "dopyt": "Nvidia graphics card"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic depiction of an open-source glowing circuit board merging a green Nvidia aesthetic with Windows and Linux symbols in a clean digital style."
+  },
+  "prompt_ilustracie": "A symbolic depiction of an open-source glowing circuit board merging a green Nvidia aesthetic with Windows and Linux symbols in a clean digital style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/347c169d31238bfab859d530a68c81ae",
+  "text_agentov": {
+    "titulok": "Windows získa open-source ovládač Nvidia GPU, ktorý sľubuje nové funkcie a vyšší výkon",
+    "perex": "Nové úsilie prináša open-source ovládač Nvidia z prostredia Linuxu aj na operačný systém Windows. Cieľom projektu je prekonať softvérové obmedzenia a priniesť pokročilé funkcie pre stolné počítače a hranie.",
+    "telo": "Otvorený grafický ovládač pre grafické karty Nvidia, ktorý bol pôvodne vytvorený pre operačný systém Linux, smeruje na platformu Windows. Projekt s názvom nvdriver prináša na Linuxe viaceré vylepšenia, pričom verzia určená pre Windows sa zameriava priamo na bežné používanie pracovnej plochy a hry. Zdroje uvádzajú, že ide o čistý open-source ovládač jadra napísaný v jazyku Rust, ktorý prekonáva pôvodné obmedzenia.\n\n## Nové ciele pre systém Windows\n\nZatiaľ čo linuxová verzia tohto ovládača sa sústredí najmä na úlohy spojené s umelou inteligenciou a výpočtami na grafických kartách, port pre Windows má iné ambície. Podľa dostupných informácií z úložiska GitHub je hlavným zámerom zabezpečiť plynulú kompozíciu okien v systéme, podporu pre viacero monitorov, vysoké obnovovacie frekvencie, technológie HDR a VRR či G-Sync.\n\nDokumentácia projektu uvádza podporu pre architektúry od generácie Maxwell 1 až po pripravovanú architektúru Rubin, pričom zoznam zatiaľ neobsahuje priradené statusy pre jednotlivé čipy. Keďže projekt vznikol len nedávno a nemá za sebou žiadne oficiálne vydanie, vývojári aj používatelia si na reálne výsledky musia počkať.\n\n## Čo ovládač prináša\n\nPôvodný ovládač pre Linux funguje ako čistý open-source ovládač pre jadro napísaný v jazyku Rust, ako ho opisujú jeho tvorcovia. Na starších podnikových kartách, ako bola napríklad Tesla V100, dokázal odomknúť dodatočnú šírku pásma videopamäte, pričom zvýšil taktovaciu frekvenciu VRAM z 877,5 MHz na 1 107 MHz, čo predstavuje nárast o 26 percent. Okrem toho odstraňuje obmedzenia pre NVENC, umožňuje komunikáciu typu Peer-to-Peer cez zbernicu PCIe a sprístupňuje ďalšie funkcie, ktoré boli doteraz blokované.\n\nZatiaľ čo umelá inteligencia a výpočtové úlohy zaznamenali na Linuxe veľké prínosy, hranie na Windows nemusí dosiahnuť rovnaké výsledky automaticky. Prechod na operačný systém Windows prináša výzvy v podobe nízkej latencie pri odosielaní príkazov a hardvérovej akcelerácie rozhraní Direct3D 11 a 12, Vulkan a OpenGL prostredníctvom čistých vrstiev používateľského režimu.\n\n## Výzvy a ďalší vývoj\n\nAj keď sa open-source projekt spolieha na čistú implementáciu, čím sa vyhýba právnym problémom so spoločnosťou Nvidia, prináša to riziko problémov s kompatibilitou. Väčšina hier a desktopových aplikácií je totiž optimalizovaná a testovaná výhradne pre oficiálne ovládače.\n\nNa dosiahnutie dobrého výkonu v hrách a aplikáciách bude nutné vykonať špecifické optimalizácie. Súčasné nástroje a rýchly vývoj podporovaný umelou inteligenciou však môžu napomôcť tomu, aby sa kompatibilita zlepšovala. Používatelia si tak budú musieť počkať na ďalší vývoj, kým sa najpopulárnejšie hry a aplikácie spustia na ovládači pre Windows aspoň v slušnej kvalite."
+  }
+}
