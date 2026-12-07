@@ -3,14 +3,14 @@ title: Open-source Pentium Pro-class PC pre Xilinx FPGA dosiahol verziu 0.2
 perex: Vývojár nand2mario spustil z86_pc – úplne otvorenú platformu, ktorá na Xilinx UltraScale+ doskách emuluje 32-bitový Pentium Pro vrátane Windows 95, NT 4 a Quake.
 sekcia: hardver
 tagy:
-- FPGA
-- Retro
-- Open Source
-- Hardvér
-publikovane: '2026-12-07T14:49:21+00:00'
+  - FPGA
+  - Retro
+  - Open Source
+  - Hardvér
+publikovane: 2026-12-07T17:07:26Z
 obrazok:
   src: /obrazky/open-source-pentium-pro-class-pc-pre-xilinx-fpga-dosiahol-verziu-0-2.webp
-  alt: 'Ilustrácia k článku: Open-source Pentium Pro-class PC pre Xilinx FPGA dosiahol verziu 0.2'
+  alt: "Ilustrácia k článku: Open-source Pentium Pro-class PC pre Xilinx FPGA dosiahol verziu 0.2"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Homemade Pentium Pro-class PC released for Xilinx FPGA users'
-  url: https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake
+  - nazov: "Tom's Hardware: Homemade Pentium Pro-class PC released for Xilinx FPGA users"
+    url: https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake
 ---
 
 ## Kompletná retro-počítačová platforma na FPGA
