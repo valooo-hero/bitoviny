@@ -3,15 +3,15 @@ title: Cez tristo firiem poslalo do Ruska čipy Nvidia za milióny dolárov napr
 perex: Medzinárodné vyšetrovanie odhalilo, že do Ruska prúdili milióny dolárov v súčiastkach Nvidia cez sieť sprostredkovateľov. Zariadenia sa neskôr našli v ruských dronoch a raketách.
 sekcia: bezpecnost
 tagy:
-- Nvidia
-- Rusko
-- sankcie
-- umelá inteligencia
-- bezpečnosť
-publikovane: '2026-12-07T14:37:19+00:00'
+  - Nvidia
+  - Rusko
+  - sankcie
+  - umelá inteligencia
+  - bezpečnosť
+publikovane: 2026-12-07T14:37:19+00:00
 obrazok:
   src: /obrazky/cez-tristo-firiem-poslalo-do-ruska-cipy-nvidia-za-miliony-dolarov-napriek-sankci.webp
-  alt: 'Ilustrácia k článku: Cez tristo firiem poslalo do Ruska čipy Nvidia za milióny dolárov napriek sankciám'
+  alt: "Ilustrácia k článku: Cez tristo firiem poslalo do Ruska čipy Nvidia za milióny dolárov napriek sankciám"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -22,8 +22,10 @@ redaktori:
   korektura: ciarka
   schvalil: redakcia
 zdroje:
-- nazov: 'Tom''s Hardware: At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions'
-  url: https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
+  - nazov: "Tom's Hardware: At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions"
+    url: https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
+stiahnute: true
+stiahnute_kedy: 2026-12-07T17:07:57Z
 ---
 
 Podľa zistení vyšetrovania, ktoré podporila fínska verejnoprávna televízia Yle, sa do Ruska podarilo prepraviť súčiastky od spoločnosti Nvidia v hodnote najmenej 108 miliónov dolárov napriek platným západným sankciám. Do obchádzania exportných obmedzení sa zapojilo minimálne tristo rôznych spoločností, ktoré pôsobia v rôznych krajinách sveta. Colné údaje ukázali, že materiál potrebný na výrobu dronov, rakiet, satelitov a vojenskej umelej inteligencie prúdil cez rôznych sprostredkovateľov s cieľom obísť západné reštrikcie.
