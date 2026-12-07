@@ -24,8 +24,6 @@ redaktori:
 zdroje:
   - nazov: "Tom's Hardware: At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions"
     url: https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
-stiahnute: true
-stiahnute_kedy: 2026-12-07T17:07:57Z
 ---
 
 Podľa zistení vyšetrovania, ktoré podporila fínska verejnoprávna televízia Yle, sa do Ruska podarilo prepraviť súčiastky od spoločnosti Nvidia v hodnote najmenej 108 miliónov dolárov napriek platným západným sankciám. Do obchádzania exportných obmedzení sa zapojilo minimálne tristo rôznych spoločností, ktoré pôsobia v rôznych krajinách sveta. Colné údaje ukázali, že materiál potrebný na výrobu dronov, rakiet, satelitov a vojenskej umelej inteligencie prúdil cez rôznych sprostredkovateľov s cieľom obísť západné reštrikcie.
