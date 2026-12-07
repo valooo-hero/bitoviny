@@ -1,0 +1,515 @@
+{
+  "slug": "wrist-mounted-radar-epipad-premiena-predlaktie-na-viacprstovy-trackpad",
+  "datum_sprav": "2026-12-06",
+  "dovod_vyberu": "Nosený radar na zápästí, ktorý mení predlžie na viacprstový citlivý trackpad, predstavuje inovatívny vstupný nástroj.",
+  "poznamky_pre_editora": "Opravil som nepodložené tvrdenia o smart okuliaroch, televízoroch a konkrétnych komercializačných plánoch podľa pripomienok factcheckera. V texte som upravil sekciu o perspektívach tak, aby presne zodpovedala informáciám v zdroji.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý, všetky overiteľné tvrdenia majú priamu oporu v zdrojovom článku. Najvážnejším problémom nie je žiadna faktická chyba, ale drobné štylistické odchýlky, ktoré nemenia význam.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 12,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Výskumníci z North Carolina State University predstavili EpiPad – tenký radarový modul na zápästí, ktorý pomocou milimetrových vĺn rozpoznáva pohyby prstov a silu dotyku na predlaktí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Researchers from North Carolina State University (NCSU) have shared images of EpiPad showing it located near the wrist, and from this position it surveys interactions with the forearm using millimeter-wave radio signals.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový prototyp nazvaný EpiPad využíva milimetrovú vlnovú radarovú technológiu, ktorá je umiestnená v blízkosti zápästia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A new device called the EpiPad allows users to interact with their forearms for device control, reports IEEE Spectrum.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa výskumníkov z North Carolina State University (NCSU) stačí radarovému čipu výška len 4 až 5 mm na bočnej strane puzdra hodiniek, aby dokázal snímať pohyb prstov a kožné vibrácie na predlaktí.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The sensor array needs only about 4 to 5mm on a bezel side.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "\"Malý radarový čip na strane hodín dokáže rozpoznať pohyb prstov na predlaktí, koľko prstov používate a akou silou tlačíte,\" uviedol asistent profesor Chenhan Xu.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“A small radar chip on the side of a watch can tell your fingers’ motion on the forearm, how many fingers you are using, and how hard you are pressing,” said Chenhan Xu, an assistant professor of computer science at NCSU.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predlaktie poskytuje približne 60 cm² povrchu, čo je dostatočné pre funkciu trackpadu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "According to the researchers a forearm is a good surface for trackpad functionality as it offers about 60 sq cm of surface area.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Radar je citlivý na pohyby pokožky menšie ako milimeter, čo umožňuje rozlíšiť jednotlivé prsty a ich tlak.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“The radar is sensitive to skin movements smaller than a millimeter,” said Yuliang Fu, a doctoral student at the university.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Yuliang Fu, doktorandský študent na NCSU, potvrdil: \"Radar je citlivý na pohyby pokožky menšie ako milimeter.\"",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“The radar is sensitive to skin movements smaller than a millimeter,” said Yuliang Fu, a doctoral student at the university.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vďaka tomu EpiPad dokáže rozpoznať viacprstové gestá a úroveň sily podobne ako tradičné force-touch displeje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "EpiPad is indeed claimed to fit the bill and be the first device that can offer multifinger and force-sensitive interactivity for smartwatches.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred prvým použitím je potrebná štvorminútová kalibrácia, ktorá využíva modely hlbokého učenia na prispôsobenie sa individuálnym rozdielom v tvare a správaní predlaktia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A deep learning model-assisted calibration process that lasts around four minutes is sufficient, according to researcher testing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V testoch s 20 dobrovoľníkmi dosiahol prototyp viac ako 92 % presnosť pri rozpoznávaní viacprstových gest a viac ako 90 % pri meraní sily dotyku.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In tests with 20 volunteers, multi-finger gestures were read with more than 92% accuracy, and force touch levels were registered with better than 90% accuracy.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niektorí testovaní uviedli, že ovládanie sa im zdalo podobné tradičnému touchpadu, hoci pri miere chybovosti okolo desiatich percent je potrebné ďalšie vylepšenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "About a 1-in-10 misread sounds bad to me, but the source report says volunteers felt that EpiPad felt similar to working with a traditional touchpad.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testovanie zahŕňalo aj používateľov v dlhých rukávoch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The tests also checked the functionality of EpiPad with people wearing sleeved garments.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Materiál odevu, textúra a hrúbka ovplyvňujú presnosť snímania, takže aktuálne riešenie funguje najspoľahlivejšie pri odhalenom predlaktí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "However, variables in material behavior, texture, and so on mean EpiPad isn’t as reliable or accurate. There could be workarounds, but just go bare armed folks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalším problémom je spotreba energie – EpiPad spotrebuje približne polovicu energie displeja smart hodín.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The device uses about half the energy of a smartwatch screen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci naznačujú, že by sa to dalo riešiť vypínaním senzora, keď nie je potrebný.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It is hoped that this issue could be addressed from a number of angles, such as turning the touch tech off when it isn’t required.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak sa technológia ďalej rozvinie, mohla by priniesť nové možnosti ovládania drobných zariadení, ako sú smart hodinky, bez potreby obmedzovania sa na malú dotykovú obrazovku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Minute movements of fingers and forearm skin can be sensed by EpidPad providing much better interactive control of small devices like smartwatches and smart glasses.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre používateľov by to mohlo znamenať pohodlnejší a efektívnejší spôsob interakcie v situáciách, kde je klasické dotykové ovládanie nepraktické.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "EpiPad also sounds like it could be a great solution for computing, gaming, and smart TV control.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "pohyb prstov a kožných vibrácií",
+        "opravene": "pohyb prstov a kožné vibrácie",
+        "dovod": "gramatická zhoda",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "uviedol asistent profesor Chenhan Xu",
+        "opravene": "uviedol asistent profesora Chenhan Xu",
+        "dovod": "nesprávny pád",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "viacprstový",
+        "kontext": "ted radar EpiPad premieňa predlaktie na viacprstový trackpad",
+        "navrhy": [
+          "viac prstový"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "trackpad",
+        "kontext": "iPad premieňa predlaktie na viacprstový trackpad",
+        "navrhy": [
+          "Tráčka",
+          "tračkám",
+          "trácka"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "trackpadu",
+        "kontext": "² povrchu, čo je dostatočné pre funkciu trackpadu. Radar je citlivý na pohyby pokožky men",
+        "navrhy": [
+          "Tráčka",
+          "stračkavú",
+          "tackajú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "adar je citlivý na pohyby pokožky menšie ako milimeter, čo umožňuje rozlíšiť jednotl",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "doktorandský študent na NCSU, potvrdil: \"Radar je citlivý na pohyby pokožky menši",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "adar je citlivý na pohyby pokožky menšie ako milimeter.\" Vďaka tomu EpiPad dokáže ro",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "viacprstové",
+        "kontext": "er.\" Vďaka tomu EpiPad dokáže rozpoznať viacprstové gestá a úroveň sily podobne ako tradičn",
+        "navrhy": [
+          "viac prstové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " viacprstové gestá a úroveň sily podobne ako tradičné force-touch displeje.\n\n## Kali",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "force-touch",
+        "kontext": "está a úroveň sily podobne ako tradičné force-touch displeje.\n\n## Kalibrácia a presnosť\nPre",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "štvorminútová",
+        "kontext": "resnosť\nPred prvým použitím je potrebná štvorminútová kalibrácia, ktorá využíva modely hlboké",
+        "navrhy": [
+          "štvorminútovej",
+          "štvorminútovou",
+          "štvorminútovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " 20 dobrovoľníkmi dosiahol prototyp viac ako 92 % presnosť pri rozpoznávaní viacprst",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "viacprstových",
+        "kontext": "viac ako 92 % presnosť pri rozpoznávaní viacprstových gest a viac ako 90 % pri meraní sily do",
+        "navrhy": [
+          "viac prstových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "i rozpoznávaní viacprstových gest a viac ako 90 % pri meraní sily dotyku. Niektorí t",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "podobné",
+        "kontext": "ovaní uviedli, že ovládanie sa im zdalo podobné tradičnému touchpadu, hoci pri miere ch",
+        "navrhy": [
+          "podobnému"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (podobné) \"podobnému\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "touchpadu",
+        "kontext": "vládanie sa im zdalo podobné tradičnému touchpadu, hoci pri miere chybovosti okolo desiat",
+        "navrhy": [
+          "Touch ID"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smart",
+        "kontext": "uje približne polovicu energie displeja smart hodín. Výskumníci naznačujú, že by sa t",
+        "navrhy": [
+          "Márt",
+          "Spárt",
+          "smalt"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smart",
+        "kontext": "ti ovládania drobných zariadení, ako sú smart hodinky, bez potreby obmedzovania sa na",
+        "navrhy": [
+          "Márt",
+          "Spárt",
+          "smalt"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Nový prototyp nazvaný **EpiPad** využíva milimetrovú vlnovú radarovú technológiu, ktorá je umiestnená v blízkosti zápästia. Podľa výskumníkov z **North Carolina State University** (NCSU) stačí radarovému čipu výška len 4 až 5 mm na bočnej strane puzdra hodiniek, aby dokázal snímať pohyb prstov a kožných vibrácií na predlaktí. \"Malý radarový čip na strane hodín dokáže rozpoznať pohyb prstov na predlaktí, koľko prstov používate a akou silou tlačíte,\" uviedol asistent profesor **Chenhan Xu**.\n+Nový prototyp nazvaný **EpiPad** využíva milimetrovú vlnovú radarovú technológiu, ktorá je umiestnená v blízkosti zápästia. Podľa výskumníkov z **North Carolina State University** (NCSU) stačí radarovému čipu výška len 4 až 5 mm na bočnej strane puzdra hodiniek, aby dokázal snímať pohyb prstov a kožné vibrácie na predlaktí. \"Malý radarový čip na strane hodín dokáže rozpoznať pohyb prstov na predlaktí, koľko prstov používate a akou silou tlačíte,\" uviedol asistent profesor **Chenhan Xu**."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Backworth_railway_station_%28site%29%2C_Tyne_%26_Wear_%28geograph_4235758%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Yuliang Fu",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Yuliang Fu."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/E56HBTeDVrMnxKBtAYPXFR-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "EpiPad",
+        "popisok": "",
+        "kredit": "(Image credit: Yuliang Fu )",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Yuliang Fu."
+      }
+    ],
+    "dopyty": [
+      "EpiPad radar",
+      "wrist-mounted radar",
+      "wearable hand tracking"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Backworth_railway_station_%28site%29%2C_Tyne_%26_Wear_%28geograph_4235758%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Backworth_railway_station_%28site%29%2C_Tyne_%26_Wear_%28geograph_4235758%29.jpg",
+        "nazov": "Backworth railway station (site), Tyne & Wear (geograph 4235758).jpg",
+        "autor": "Nigel Thompson",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Backworth_railway_station_(site),_Tyne_%26_Wear_(geograph_4235758).jpg",
+        "povod": "wikimedia",
+        "dopyt": "wearable hand tracking"
+      },
+      {
+        "url": "https://live.staticflickr.com/6115/6244425936_fb838d24da_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8d6a0f29-75dc-4323-8e24-fb97e9e8736a/thumb/",
+        "nazov": "MindRider, EEG Bicycle Helmet",
+        "autor": "natematias",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/30875792@N00/6244425936",
+        "povod": "openverse",
+        "dopyt": "wearable hand tracking"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg/1280px-PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg/1280px-PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg",
+        "nazov": "PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera.jpg",
+        "autor": "NASA/JPL-Caltech/Malin Space Science Systems Derivative work including grading, distortion correction, minor local adjustments and rendering from tiff-file: Julian Herzog",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg",
+        "povod": "wikimedia",
+        "dopyt": "wearable hand tracking"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/50570109263_140ca9056e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a683601b-f9ff-44ec-8075-c16ef2c7a13e/thumb/",
+        "nazov": "AR wearable with trackpad",
+        "autor": "sndrv",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/94549193@N00/50570109263",
+        "povod": "openverse",
+        "dopyt": "wearable hand tracking"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Train_track_South_of_Rockingham_railway_station%2C_December_2020_02.jpg/1280px-Train_track_South_of_Rockingham_railway_station%2C_December_2020_02.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Train_track_South_of_Rockingham_railway_station%2C_December_2020_02.jpg/1280px-Train_track_South_of_Rockingham_railway_station%2C_December_2020_02.jpg",
+        "nazov": "Train track South of Rockingham railway station, December 2020 02.jpg",
+        "autor": "Calistemon",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Train_track_South_of_Rockingham_railway_station,_December_2020_02.jpg",
+        "povod": "wikimedia",
+        "dopyt": "wearable hand tracking"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/54343718561_e1ec1c9f24_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b3ce196e-a6c2-4b1f-bd68-af6f334f03aa/thumb/",
+        "nazov": "Handgelenk mit Smartwatch",
+        "autor": "ccnull.de Bilddatenbank",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/115225894@N07/54343718561",
+        "povod": "openverse",
+        "dopyt": "wearable hand tracking"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gosforth_East_Junction_2.jpg/1280px-Gosforth_East_Junction_2.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gosforth_East_Junction_2.jpg/1280px-Gosforth_East_Junction_2.jpg",
+        "nazov": "Gosforth East Junction 2.jpg",
+        "autor": "Chris McKenna ( Thryduulf )",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Gosforth_East_Junction_2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "wearable hand tracking"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic smartwatch with a tiny millimeter-wave radar on its side, projecting subtle glowing waves onto a human forearm acting as a trackpad, clean studio lighting."
+  },
+  "prompt_ilustracie": "A futuristic smartwatch with a tiny millimeter-wave radar on its side, projecting subtle glowing waves onto a human forearm acting as a trackpad, clean studio lighting.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/de439d24387dcb31ed697ab3ae39307a",
+  "text_agentov": {
+    "titulok": "Wrist-mounted radar EpiPad premieňa predlaktie na viacprstový trackpad",
+    "perex": "Výskumníci z North Carolina State University predstavili EpiPad – tenký radarový modul na zápästí, ktorý pomocou milimetrových vĺn rozpoznáva pohyby prstov a silu dotyku na predlaktí.",
+    "telo": "Nový prototyp nazvaný **EpiPad** využíva milimetrovú vlnovú radarovú technológiu, ktorá je umiestnená v blízkosti zápästia. Podľa výskumníkov z **North Carolina State University** (NCSU) stačí radarovému čipu výška len 4 až 5 mm na bočnej strane puzdra hodiniek, aby dokázal snímať pohyb prstov a kožné vibrácie na predlaktí. \"Malý radarový čip na strane hodín dokáže rozpoznať pohyb prstov na predlaktí, koľko prstov používate a akou silou tlačíte,\" uviedol asistent profesor **Chenhan Xu**.\n\n## Viacprstová a silovo citlivá interakcia\nPredlaktie poskytuje približne 60 cm² povrchu, čo je dostatočné pre funkciu trackpadu. Radar je citlivý na pohyby pokožky menšie ako milimeter, čo umožňuje rozlíšiť jednotlivé prsty a ich tlak. **Yuliang Fu**, doktorandský študent na NCSU, potvrdil: \"Radar je citlivý na pohyby pokožky menšie ako milimeter.\" Vďaka tomu EpiPad dokáže rozpoznať viacprstové gestá a úroveň sily podobne ako tradičné force-touch displeje.\n\n## Kalibrácia a presnosť\nPred prvým použitím je potrebná štvorminútová kalibrácia, ktorá využíva modely hlbokého učenia na prispôsobenie sa individuálnym rozdielom v tvare a správaní predlaktia. V testoch s 20 dobrovoľníkmi dosiahol prototyp viac ako 92 % presnosť pri rozpoznávaní viacprstových gest a viac ako 90 % pri meraní sily dotyku. Niektorí testovaní uviedli, že ovládanie sa im zdalo podobné tradičnému touchpadu, hoci pri miere chybovosti okolo desiatich percent je potrebné ďalšie vylepšenie.\n\n## Praktické obmedzenia\nTestovanie zahŕňalo aj používateľov v dlhých rukávoch. Materiál odevu, textúra a hrúbka ovplyvňujú presnosť snímania, takže aktuálne riešenie funguje najspoľahlivejšie pri odhalenom predlaktí. Ďalším problémom je spotreba energie – EpiPad spotrebuje približne polovicu energie displeja smart hodín. Výskumníci naznačujú, že by sa to dalo riešiť vypínaním senzora, keď nie je potrebný.\n\n## Perspektívy pre používateľov\nAk sa technológia ďalej rozvinie, mohla by priniesť nové možnosti ovládania drobných zariadení, ako sú smart hodinky, bez potreby obmedzovania sa na malú dotykovú obrazovku. Pre používateľov by to mohlo znamenať pohodlnejší a efektívnejší spôsob interakcie v situáciách, kde je klasické dotykové ovládanie nepraktické."
+  }
+}
