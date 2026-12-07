@@ -4,9 +4,6 @@ name: Redakcia
 # Neuzavreté redakčné nálezy ostávajú na posúdenie v pull requestoch.
 
 on:
-  schedule:
-    # 04:00 UTC je 05:00 CET, v lete 06:00 CEST.
-    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       datum:
