@@ -139,5 +139,14 @@ const ogImage = new URL(image, Astro.site);
         } catch {}
       });
     </script>
+    {!noindex && !/^\/admin(?:\/|$)/.test(Astro.url.pathname) && <script is:inline>
+      if (location.origin === 'https://bitoviny.pages.dev' && !/^\/(?:admin|api|internal)(?:\/|$)/i.test(location.pathname)) {
+        const meranie = document.createElement('script');
+        meranie.type = 'module';
+        meranie.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+        meranie.dataset.cfBeacon = JSON.stringify({ token: 'ad7945ddc83649e0a2de80546139bf0b' });
+        document.body.append(meranie);
+      }
+    </script>}
   </body>
 </html>
