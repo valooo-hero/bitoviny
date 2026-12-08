@@ -1,0 +1,122 @@
+const zona = 'Europe/Bratislava';
+const datum = new Intl.DateTimeFormat('sv-SE', { timeZone: zona, year: 'numeric', month: '2-digit', day: '2-digit' });
+const hodiny = new Intl.DateTimeFormat('sv-SE', { timeZone: zona, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+const produkcia = new Set(['vyber-tem', 'clanok', 'factcheck-po-korekture', 'kontrola-duplicit']);
+export const den = (cas) => datum.format(new Date(cas));
+export const mesiac = (cas) => den(cas).slice(0, 7);
+
+export function posunMesiac(m, posun) {
+  const [rok, cislo] = m.split('-').map(Number);
+  return new Date(Date.UTC(rok, cislo - 1 + posun, 1)).toISOString().slice(0, 7);
+}
+
+function polnoc(m) {
+  const utc = Date.parse(m + '-01T00:00:00Z');
+  const [h, min] = hodiny.format(new Date(utc)).split(':').map(Number);
+  return new Date(utc - (h * 60 + min) * 60_000).toISOString();
+}
+
+export function obdobie(m, pocet = 1) {
+  if (!/^20\d\d-(0[1-9]|1[0-2])$/.test(m ?? '') || m > mesiac(Date.now())) return null;
+  const od = posunMesiac(m, 1 - pocet);
+  const doM = posunMesiac(m, 1);
+  return { od, doM, odUtc: polnoc(od), doUtc: polnoc(doM) };
+}
+
+export async function redakcnePocty(gh, rozsah) {
+  const dni = new Map();
+  const cisla = new Set();
+  const od = Date.parse(rozsah.odUtc), doUtc = Date.parse(rozsah.doUtc);
+  for (let strana = 1; strana <= 30; strana++) {
+    const { data: prs, link } = await gh.api('GET',
+      '/pulls?state=all&base=main&sort=created&direction=desc&per_page=100&page=' + strana, undefined, true);
+    for (const pr of prs) {
+      if (cisla.has(pr.number)) continue;
+      cisla.add(pr.number);
+      const vytvorene = Date.parse(pr.created_at);
+      if (!(vytvorene >= od && vytvorene < doUtc)) continue;
+      if (!pr.head?.ref?.startsWith('koncept/')) continue;
+      if (pr.head.repo?.full_name ? pr.head.repo.full_name !== gh.repo :
+        pr.head.label?.split(':')[0]?.toLowerCase() !== gh.repo.split('/')[0].toLowerCase()) continue;
+      const kluc = den(pr.created_at);
+      const d = dni.get(kluc) ?? { vytvorene: 0, zahodene: 0, zverejnene: 0, koncepty: 0 };
+      d.vytvorene++;
+      if (pr.merged_at) d.zverejnene++;
+      else if (pr.state === 'closed') d.zahodene++;
+      else d.koncepty++;
+      dni.set(kluc, d);
+    }
+    if (!link?.includes('rel="next"') || Date.parse(prs.at(-1)?.created_at) < od) {
+      return Object.fromEntries(dni);
+    }
+  }
+  throw new Error('GitHub nevrátil úplné údaje pre vybraný mesiac.');
+}
+
+const prazdne = () => ({ volania: 0, chyby: 0, bezplatne: 0, bezCeny: 0, cena: 0 });
+const jeCena = (n) => typeof n === 'number' && Number.isFinite(n) && n >= 0;
+
+export function zaznamenaj(pozorovanie, rozsah, dni, mesiace) {
+  const o = pozorovanie;
+  if (o.type !== 'GENERATION' || !produkcia.has(o.traceName) || !Number.isFinite(Date.parse(o.startTime))) return;
+  const d = den(o.startTime);
+  const m = d.slice(0, 7);
+  if (m < rozsah.od || m >= rozsah.doM) return;
+  const meta = o.metadata && typeof o.metadata === 'object' ? o.metadata : {};
+  const provider = meta.bitoviny_provider || meta.ls_provider || '';
+  const model = meta.bitoviny_model || o.providedModelName || meta.ls_model_name || 'Neznámy model';
+  const chyba = o.level === 'ERROR';
+  const zadarmoPodlaTarify = model.endsWith(':free') || meta.bitoviny_free === '1';
+  const cena = zadarmoPodlaTarify ? 0 : jeCena(o.costDetails?.total) ? o.costDetails.total :
+    (jeCena(o.totalCost) && o.totalCost > 0) ? o.totalCost : null;
+  const zadarmo = cena === 0;
+  const sucty = mesiace[m] ??= prazdne();
+  const denny = dni[d] ??= { ...prazdne(), modely: Object.create(null) };
+  const key = JSON.stringify([provider, model]);
+  const riadok = denny.modely[key] ??= { provider, model, ...prazdne() };
+  for (const x of [sucty, denny, riadok]) {
+    x.volania++;
+    x.chyby += Number(chyba);
+    x.bezplatne += Number(zadarmo);
+    x.bezCeny += Number(cena === null && !zadarmo);
+    x.cena += cena ?? 0;
+  }
+}
+
+export async function naklady(env, rozsah, nacitaj = fetch) {
+  const url = new URL('/api/public/v2/observations', env.LANGFUSE_HOST || 'https://cloud.langfuse.com');
+  if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Neplatná adresa Langfuse.');
+  const auth = btoa(env.LANGFUSE_PUBLIC_KEY + ':' + env.LANGFUSE_SECRET_KEY);
+  const dni = Object.create(null), mesiace = Object.create(null);
+  for (let m = rozsah.od; m < rozsah.doM; m = posunMesiac(m, 1)) mesiace[m] = prazdne();
+  const parametre = {
+    fromStartTime: rozsah.odUtc, toStartTime: rozsah.doUtc, type: 'GENERATION',
+    fields: 'core,basic,model,usage,metadata,trace_context', limit: '1000',
+  };
+  const cursory = new Set();
+  const ids = new Set();
+  for (let strana = 0, cursor; strana < 42; strana++) {
+    url.search = new URLSearchParams(cursor ? { cursor } : parametre).toString();
+    const r = await nacitaj(url, {
+      headers: { Authorization: 'Basic ' + auth, Accept: 'application/json' },
+      redirect: 'error', signal: AbortSignal.timeout(12_000),
+    });
+    if (!r.ok) throw new Error('Langfuse nevrátil údaje (HTTP ' + r.status + ').');
+    const data = await r.json();
+    if (!Array.isArray(data.data) || !data.meta) throw new Error('Neúplná odpoveď Langfuse.');
+    for (const o of data.data) {
+      if (ids.has(o.id)) continue;
+      ids.add(o.id);
+      zaznamenaj(o, rozsah, dni, mesiace);
+    }
+    cursor = data.meta.cursor ?? data.meta.nextCursor;
+    if (!cursor) {
+      for (const d of Object.values(dni)) d.modely = Object.values(d.modely)
+        .sort((a, b) => b.cena - a.cena || b.volania - a.volania || a.model.localeCompare(b.model));
+      return { dni, mesiace };
+    }
+    if (cursory.has(cursor)) break;
+    cursory.add(cursor);
+  }
+  throw new Error('Langfuse nevrátil celé obdobie. Skúste jeden mesiac.');
+}
