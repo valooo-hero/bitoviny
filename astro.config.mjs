@@ -1,5 +1,5 @@
 import { readdirSync, readFileSync } from 'node:fs';
-import { join, sep } from 'node:path';
+import { join } from 'node:path';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { jeJpeg, jeWebp } from './functions-lib/format-obrazka.js';
@@ -21,8 +21,8 @@ export default defineConfig({
             if (subor.isDirectory() || !/\.(jpe?g|png|webp|gif|avif|svg|ico|bmp|tiff?|heic)$/i.test(subor.name)) continue;
             const cesta = join(subor.parentPath, subor.name);
             const bajty = readFileSync(cesta);
-            const jeClankovyWebp = cesta.startsWith(join('public', 'obrazky') + sep) && subor.name.endsWith('.webp') && jeWebp(bajty);
-            if (!jeClankovyWebp && !(subor.name.endsWith('.jpg') && jeJpeg(bajty))) {
+            const jePlatnyWebp = subor.name.endsWith('.webp') && jeWebp(bajty);
+            if (!jePlatnyWebp && !(subor.name.endsWith('.jpg') && jeJpeg(bajty))) {
               throw new Error(`Nepodporovaný formát obrázka: ${cesta}`);
             }
           }
