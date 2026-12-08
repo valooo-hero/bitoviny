@@ -57,7 +57,8 @@ test('GitHub OIDC validates signature, audience, workflow, branch and expiration
     if (rozbity) podpis[0] ^= 1;
     return new Request(endpoint, { method:'POST', headers: { Authorization: 'Bearer ' + t + '.' + podpis.toString('base64url') } });
   }
-  const nacitaj = async (url) => {
+  const nacitaj = async (url, opts) => {
+    assert.equal(opts.redirect, 'manual');
     assert.equal(url, 'https://token.actions.githubusercontent.com/.well-known/jwks');
     return Response.json({ keys: [jwk] });
   };
@@ -65,5 +66,19 @@ test('GitHub OIDC validates signature, audience, workflow, branch and expiration
   for (const extra of [{ event_name: 'pull_request' }, { workflow_ref: 'other' }, { ref: 'refs/heads/fork' }, { aud: 'other' }, { exp: now - 1 }]) {
     assert.equal(await overArchiv(await req(extra), nacitaj, now * 1000), false);
   }
+  assert.equal(await overArchiv(await req(), async () => Response.redirect('https://example.test/other'), now * 1000), false);
   assert.equal(await overArchiv(await req({}, true), nacitaj, now * 1000), false);
+});
+
+test('Langfuse rejects redirects without forwarding the credentials', async () => {
+  const { naklady } = await import('../functions-lib/statistiky.js');
+  const env = { LANGFUSE_PUBLIC_KEY: 'public', LANGFUSE_SECRET_KEY: 'secret' };
+  let requests = 0;
+  await assert.rejects(naklady(env, obdobie('2026-12', 1), async (url, opts) => {
+    requests++;
+    assert.equal(url.origin, 'https://cloud.langfuse.com');
+    assert.equal(opts.redirect, 'manual');
+    return Response.redirect('https://example.test/other');
+  }), /HTTP 302/);
+  assert.equal(requests, 1);
 });

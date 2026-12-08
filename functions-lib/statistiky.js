@@ -110,7 +110,7 @@ export async function naklady(env, rozsah, nacitaj = fetch) {
     url.search = new URLSearchParams(cursor ? { cursor } : parametre).toString();
     const r = await nacitaj(url, {
       headers: { Authorization: 'Basic ' + auth, Accept: 'application/json' },
-      redirect: 'error', signal: AbortSignal.timeout(12_000),
+      redirect: 'manual', signal: AbortSignal.timeout(12_000),
     });
     if (!r.ok) throw new Error('Langfuse nevrátil údaje (HTTP ' + r.status + ').');
     const data = await r.json();
