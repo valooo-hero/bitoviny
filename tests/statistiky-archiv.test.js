@@ -1,0 +1,69 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { DatabaseSync } from 'node:sqlite';
+import { obnovArchiv, citajArchiv } from '../functions-lib/statistiky-archiv.js';
+import { obdobie, prazdne } from '../functions-lib/statistiky.js';
+import { overArchiv } from '../functions-lib/archiv-oidc.js';
+
+function databaza() {
+  const local = new DatabaseSync(':memory:');
+  return { local, prepare(sql) {
+    // SQLite Node uses named objects for numbered placeholders.
+    const build = (args = []) => {
+      const prep = local.prepare(sql);
+      const params = sql.includes('?2') ? [{ '?1': args[0], '?2': args[1] }] : args;
+      return { run: () => prep.run(...params), first: () => prep.get(...params), all: () => ({ results: prep.all(...params) }) };
+    };
+    return { ...build(), bind: (...args) => build(args) };
+  } };
+}
+
+test('D1 preserves past windows and distinguishes recorded zero from missing data', async () => {
+  const STATISTIKY_DB = databaza();
+  const env = { STATISTIKY_DB };
+  const datum = Date.parse('2026-12-08T21:40:00Z');
+  const suma = { ...prazdne(), volania: 3, cena: 0.015, bezplatne: 2, modely: [{ model: 'n', ...prazdne() }] };
+  const stub = async () => ({ dni: { '2026-12-07': suma } });
+  assert.deepEqual(await obnovArchiv(env, datum, stub), { ulozeneDni: 28, od: '2026-11-10', do: '2026-12-07' });
+  assert.equal((await obnovArchiv(env, datum, stub)).ulozeneDni, 7);
+  await assert.rejects(obnovArchiv(env, datum, async () => { throw Error('timeout'); }));
+  const r = await citajArchiv(env, obdobie('2026-12', 3), datum, async () => { throw Error('timeout'); });
+  assert.equal(r.dni['2026-12-07'].volania, 3);
+  assert.equal(r.dni['2026-11-10'].volania, 0);
+  assert.equal(r.dni['2026-11-09'], undefined);
+  assert.equal(r.mesiace['2026-12'].cena, 0.015);
+  assert.deepEqual(r.pokrytie['2026-11'], { ulozeneDni: 21, celeDni: 30, dnesPriebezne: false });
+  assert.equal(r.dnesNedostupne, true);
+  assert.equal(STATISTIKY_DB.local.prepare('SELECT count(*) AS n FROM langfuse_den').get().n, 28);
+  STATISTIKY_DB.local.close();
+});
+
+test('GitHub OIDC validates signature, audience, workflow, branch and expiration', async () => {
+  const c = crypto.subtle;
+  const { publicKey, privateKey } = await c.generateKey({ name: 'RSASSA-PKCS1-v1_5', modulusLength: 2048,
+    publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign', 'verify']);
+  const jwk = { ...await c.exportKey('jwk', publicKey), kid: 'test', use: 'sig' };
+  const now = 1796763000;
+  const endpoint = 'https://bitoviny.pages.dev/internal/archiv-statistik';
+  const claims = { iss: 'https://token.actions.githubusercontent.com', aud: endpoint, repository: 'valooo-hero/bitoviny',
+    repository_id: '1455590405', ref: 'refs/heads/main', event_name: 'workflow_dispatch',
+    workflow_ref: 'valooo-hero/bitoviny/.github/workflows/archiv-statistik.yml@refs/heads/main',
+    iat: now, nbf: now, exp: now + 300 };
+  const enc = (j) => Buffer.from(JSON.stringify(j)).toString('base64url');
+  async function req(extra = {}, rozbity = false) {
+    const t = enc({ alg:'RS256', kid:'test' }) + '.' + enc({ ...claims, ...extra });
+    const pod = await c.sign('RSASSA-PKCS1-v1_5', privateKey, Buffer.from(t));
+    const podpis = Buffer.from(pod);
+    if (rozbity) podpis[0] ^= 1;
+    return new Request(endpoint, { method:'POST', headers: { Authorization: 'Bearer ' + t + '.' + podpis.toString('base64url') } });
+  }
+  const nacitaj = async (url) => {
+    assert.equal(url, 'https://token.actions.githubusercontent.com/.well-known/jwks');
+    return Response.json({ keys: [jwk] });
+  };
+  assert.equal(await overArchiv(await req(), nacitaj, now * 1000), true);
+  for (const extra of [{ event_name: 'pull_request' }, { workflow_ref: 'other' }, { ref: 'refs/heads/fork' }, { aud: 'other' }, { exp: now - 1 }]) {
+    assert.equal(await overArchiv(await req(extra), nacitaj, now * 1000), false);
+  }
+  assert.equal(await overArchiv(await req({}, true), nacitaj, now * 1000), false);
+});

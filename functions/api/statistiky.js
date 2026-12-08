@@ -1,6 +1,7 @@
 import { GitHub } from '../../functions-lib/github.js';
 import { chyba } from '../../functions-lib/pristup.js';
-import { mesiac, naklady, obdobie, redakcnePocty } from '../../functions-lib/statistiky.js';
+import { mesiac, obdobie, redakcnePocty } from '../../functions-lib/statistiky.js';
+import { citajArchiv } from '../../functions-lib/statistiky-archiv.js';
 
 export async function onRequestGet({ env, data, request }) {
   const params = new URL(request.url).searchParams;
@@ -17,9 +18,10 @@ export async function onRequestGet({ env, data, request }) {
   if (!env.LANGFUSE_PUBLIC_KEY || !env.LANGFUSE_SECRET_KEY) {
     return chyba(503, 'Chýba pripojenie k Langfuse. Správca musí nastaviť kľúče v Cloudflare Pages.');
   }
+  if (!env.STATISTIKY_DB) return chyba(503, 'Archív nákladov nie je pripojený.');
   try {
-    const vysledok = await naklady(env, rozsah);
-    return Response.json(typ === 'mesiace' ? { mesiace: vysledok.mesiace } : { dni: vysledok.dni });
+    const { dni, mesiace, pokrytie, dnesNedostupne } = await citajArchiv(env, rozsah);
+    return Response.json(typ === 'mesiace' ? { mesiace, pokrytie, dnesNedostupne } : { dni, dnesNedostupne });
   } catch {
     return chyba(502, 'Langfuse neposkytol úplné údaje. Skúste načítať jeden mesiac alebo overte pripojenie.');
   }
