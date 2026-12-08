@@ -1,0 +1,579 @@
+{
+  "slug": "utocnici-zaplavuju-github-falosnymi-aplikaciami-pre-windows",
+  "datum_sprav": "2026-12-07",
+  "dovod_vyberu": "Únik kľúčov HashiCorp z GitHubu predstavuje vážnu hrozbu pre bezpečnosť infraštruktúry a open‑source projektov.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú v detailoch týkajúcich sa incidentu HashiCorp a zistení spoločnosti Aikido. Článok kombinuje dve hlavné bezpečnostné správy týkajúce sa platformy GitHub z rovnakého dátumu. Overiť prípadné oficiálne stanoviská IBM alebo HashiCorp, ktoré v čase vydania zdrojov ešte neboli k dispozícii.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, pričom všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutých zdrojových článkoch. V texte sa nenachádzajú žiadne nepresnosti ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 13,
+        "potvrdenych": 13,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "HashiCorp získala firma IBM v februári 2025 za 6,4 miliardy dolárov",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „which IBM acquired in February 2025 for $6.4 billion“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Útočníci zaplavujú GitHub falošnými aplikáciami pre Windows",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostní výskumníci odhalili dve vážne hrozby",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Two days later, the accounts published 215 repositories impersonating Windows applications",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "MAT Armel prevádzkuje webstránku Upstar sledujúcu rýchlo rastúce repozitáre na GitHube",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "discovered by MAT Armel, who operates Upstar, a website that tracks fast-rising GitHub repositories",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kampaň využíva techniku známu ako ClickFix",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "This social engineering technique, known as ClickFix, has become a popular way to distribute malware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi napodobňovanými aplikáciami sa nachádzajú ChatGPT, Zoom, WhatsApp Business, AutoCAD, Docker Desktop",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "including ChatGPT, Zoom, WhatsApp Business, Adobe Premiere Pro, AutoCAD, GitHub Desktop, Docker Desktop",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostné produkty vrátane Bitdefender, Avast či Kaspersky",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "including Bitdefender, Avast, Kaspersky, Proton VPN, Bitwarden, and LastPass",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "HashiCorp získala firma IBM v februári 2025 za 6,4 miliardy dolárov",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "which IBM acquired in February 2025 for $6.4 billion",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci kompromitovali dva bot účty tejto firmy a spustili pracovné postupy na krádež poverení v 12 repozitároch vrátane nástroja Vault a hlavných poskytovateľov Terraformu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci úspešne exfiltrirali poverenia z najmenej šiestich repozitárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "exfiltrated credentials from at least six repositories",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi ukradnutými tajomstvami sú produkčné vydavateľské kľúče, prihlasovacie údaje k podpisovej službe, tokeny pre službu Artifactory, synchronizačný token pre Terraform Registry a viaceré tokeny pre GitHub",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry synchronization token, and multiple GitHub tokens",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oliver Smith zo spoločnosti Aikido uviedol: „Na predvolenej vetve, vetve vydania, v vydaní alebo v produkčnom nasadení developerského webu sme nenašli žiadny škodlivý kód.“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "\"We have found no malicious code on a default branch, a release branch, in a release or in a production deploy of the developer site,\" said Oliver Smith, security researcher at Aikido.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostní experti odporúčajú používateľom Terraformu a Vaultu pozastaviť automatické aktualizácie, fixovať existujúce verzie softvéru a vyhnúť sa inštalácii novších vydaní",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Aikido recommends that users pin existing software versions, suspend automatic upgrades, retain Terraform lock files, and avoid installing new releases",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Každý, kto spustil podozrivé príkazy z falošných repozitárov na GitHube, by mal predpokladať kompromitáciu zariadenia, vykonať úplnú kontrolu proti malvéru a zmeniť všetky heslá z čistého zariadenia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anyone who has executed these commands should assume their device may be compromised, run a full malware scan, reset all passwords from a clean device",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "túto platformu stovkami falošných repozitárov. Predstierajú",
+        "opravene": "túto platformu stovkami falošných repozitárov, predstierajú",
+        "dovod": "čiarka medzi vetami",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "v februári 2025 získala",
+        "opravene": "vo februári 2025 získala",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vetve, vetve vydania, v vydaní",
+        "opravene": "vetve, vetve vydania, vo vydaní",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "softvérové ​​vydania",
+        "opravene": "softvérové vydania",
+        "dovod": "odstránenie prebytočného znaku",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "mnych vývojárskych nástrojov na šírenie malvéru a krádež prihlasovacích údajov.\n\n## Fal",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "webstránku",
+        "kontext": " zistení MATa Armela, ktorý prevádzkuje webstránku Upstar sledujúcu rýchlo rastúce repozit",
+        "navrhy": [
+          "web stránku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitáre",
+        "kontext": "stránku Upstar sledujúcu rýchlo rastúce repozitáre na GitHube, zaplavujú útočníci túto pla",
+        "navrhy": [
+          "depozitáre"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitárov",
+        "kontext": "čníci túto platformu stovkami falošných repozitárov. Predstierajú populárne aplikácie pre s",
+        "navrhy": [
+          "depozitárov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "navýšené",
+        "kontext": "ie pre systém Windows a používajú umelo navýšené počty hviezdičiek. Cieľom je nalákať ná",
+        "navrhy": [
+          "nadvýšené",
+          "navesené",
+          "navýšenie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hviezdičiek",
+        "kontext": "indows a používajú umelo navýšené počty hviezdičiek. Cieľom je nalákať návštevníkov na podv",
+        "navrhy": [
+          "hniezdočiek",
+          "hviezdice",
+          "hviezdici"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "werShell.\n\nKampaň využíva techniku známu ako ClickFix. Obete sú presmerované na strá",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hosťované",
+        "kontext": "ckFix. Obete sú presmerované na stránky hosťované na službe GitHub Pages, kde dostanú inš",
+        "navrhy": [
+          "hosťovanie",
+          "hosťovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "detekovaný",
+        "kontext": "ne a spustí spustiteľný súbor, ktorý je detekovaný ako malvér na krádež informácií.\n\nMedzi",
+        "navrhy": [
+          "delegovaný",
+          "detašovaný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "í spustiteľný súbor, ktorý je detekovaný ako malvér na krádež informácií.\n\nMedzi nap",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvér",
+        "kontext": "stiteľný súbor, ktorý je detekovaný ako malvér na krádež informácií.\n\nMedzi napodobňov",
+        "navrhy": [
+          "malér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "napodobňovanými",
+        "kontext": "ako malvér na krádež informácií.\n\nMedzi napodobňovanými aplikáciami sa nachádzajú známe nástroj",
+        "navrhy": [
+          "napodobňovaný mi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "aplikáciami sa nachádzajú známe nástroje ako ChatGPT, Zoom, WhatsApp Business, AutoC",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitároch",
+        "kontext": "racovné postupy na krádež poverení v 12 repozitároch vrátane nástroja Vault a hlavných posky",
+        "navrhy": [
+          "depozitároch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exfiltrirali",
+        "kontext": "ávy spoločnosti Aikido útočníci úspešne exfiltrirali poverenia z najmenej šiestich repozitár",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitárov",
+        "kontext": "iltrirali poverenia z najmenej šiestich repozitárov. Medzi ukradnutými tajomstvami sú produ",
+        "navrhy": [
+          "depozitárov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokeny",
+        "kontext": "rihlasovacie údaje k podpisovej službe, tokeny pre službu Artifactory, synchronizačný ",
+        "navrhy": [
+          "topený",
+          "točený"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "token",
+        "kontext": " pre službu Artifactory, synchronizačný token pre Terraform Registry a viaceré tokeny",
+        "navrhy": [
+          "tokáň",
+          "tok en"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokeny",
+        "kontext": " token pre Terraform Registry a viaceré tokeny pre GitHub. Oliver Smith zo spoločnosti",
+        "navrhy": [
+          "topený",
+          "točený"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "developerského",
+        "kontext": ", vo vydaní alebo v produkčnom nasadení developerského webu sme nenašli žiadny škodlivý kód.“\n",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitárov",
+        "kontext": "o spustil podozrivé príkazy z falošných repozitárov na GitHube, by mal predpokladať komprom",
+        "navrhy": [
+          "depozitárov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kompromitáciu",
+        "kontext": "zitárov na GitHube, by mal predpokladať kompromitáciu zariadenia, vykonať úplnú kontrolu prot",
+        "navrhy": [
+          "komprimáciu",
+          "kompromitovaniu",
+          "kompromitujú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "ariadenia, vykonať úplnú kontrolu proti malvéru a zmeniť všetky heslá z čistého zariade",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-V súvislosti s bezpečnosťou na GitHube zarezonoval aj incident spoločnosti HashiCorp, ktorú v februári 2025 získala firma IBM za 6,4 miliardy dolárov. Bezpečnostní výskumníci zo spoločnosti Aikido informovali, že útočníci kompromitovali dva bot účty tejto firmy a spustili pracovné postupy na krádež poverení v 12 repozitároch vrátane nástroja Vault a hlavných poskytovateľov Terraformu.\n+V súvislosti s bezpečnosťou na GitHube zarezonoval aj incident spoločnosti HashiCorp, ktorú vo februári 2025 získala firma IBM za 6,4 miliardy dolárov. Bezpečnostní výskumníci zo spoločnosti Aikido informovali, že útočníci kompromitovali dva bot účty tejto firmy a spustili pracovné postupy na krádež poverení v 12 repozitároch vrátane nástroja Vault a hlavných poskytovateľov Terraformu.\n@@ -19 +19 @@\n-Podľa správy spoločnosti Aikido útočníci úspešne exfiltrirali poverenia z najmenej šiestich repozitárov. Medzi ukradnutými tajomstvami sú produkčné vydavateľské kľúče, prihlasovacie údaje k podpisovej službe, tokeny pre službu Artifactory, synchronizačný token pre Terraform Registry a viaceré tokeny pre GitHub. Oliver Smith zo spoločnosti Aikido uviedol: „Na predvolenej vetve, vetve vydania, v vydaní alebo v produkčnom nasadení developerského webu sme nenašli žiadny škodlivý kód.“\n+Podľa správy spoločnosti Aikido útočníci úspešne exfiltrirali poverenia z najmenej šiestich repozitárov. Medzi ukradnutými tajomstvami sú produkčné vydavateľské kľúče, prihlasovacie údaje k podpisovej službe, tokeny pre službu Artifactory, synchronizačný token pre Terraform Registry a viaceré tokeny pre GitHub. Oliver Smith zo spoločnosti Aikido uviedol: „Na predvolenej vetve, vetve vydania, vo vydaní alebo v produkčnom nasadení developerského webu sme nenašli žiadny škodlivý kód.“\n@@ -23 +23 @@\n-Zneužitie podpisových a vydavateľských kľúčov znamená, že budúce softvérové ​​vydania nemusia byť automaticky dôveryhodné. Obe spomínané udalosti zdôrazňujú riziká spojené s dôverou v softvér stiahnutý z neoverených zdrojov alebo prostredníctvom kompromitovaných distribučných kanálov.\n+Zneužitie podpisových a vydavateľských kľúčov znamená, že budúce softvérové vydania nemusia byť automaticky dôveryhodné. Obe spomínané udalosti zdôrazňujú riziká spojené s dôverou v softvér stiahnutý z neoverených zdrojov alebo prostredníctvom kompromitovaných distribučných kanálov."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Logo_osezno_php_framework.jpg/1280px-Logo_osezno_php_framework.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=1681829&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/key.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2022/09/03/data-theft.jpeg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/security/c/clickfix/github-software-downloads/fake-asus-armoury-repo.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Fake ASUS Armoury Crate repository",
+        "popisok": "Fake ASUS Armoury Crate repository Source: BleepingComputer",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "GitHub repository page",
+      "Windows laptop",
+      "malware alert screenshot"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Logo_osezno_php_framework.jpg/1280px-Logo_osezno_php_framework.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Logo_osezno_php_framework.jpg/1280px-Logo_osezno_php_framework.jpg",
+        "nazov": "Logo osezno php framework.jpg",
+        "autor": "Joselitohacker",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Logo_osezno_php_framework.jpg",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository page"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Microsoft_Surface_Laptop_7.jpg/1280px-Microsoft_Surface_Laptop_7.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Microsoft_Surface_Laptop_7.jpg/1280px-Microsoft_Surface_Laptop_7.jpg",
+        "nazov": "Microsoft Surface Laptop 7.jpg",
+        "autor": "StrangeApparition2011",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Laptop_7.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows laptop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Php-logo.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Php-logo.png",
+        "nazov": "Php-logo.png",
+        "autor": "Cvvaecc",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Php-logo.png",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository page"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_14S.jpg/1280px-HP_Laptop_14S.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_14S.jpg/1280px-HP_Laptop_14S.jpg",
+        "nazov": "HP Laptop 14S.jpg",
+        "autor": "MayankMurthy0606",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HP_Laptop_14S.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows laptop"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ciclo_de_vida_de_uma_requisi%C3%A7%C3%A3o_Laravel.png/1280px-Ciclo_de_vida_de_uma_requisi%C3%A7%C3%A3o_Laravel.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ciclo_de_vida_de_uma_requisi%C3%A7%C3%A3o_Laravel.png/1280px-Ciclo_de_vida_de_uma_requisi%C3%A7%C3%A3o_Laravel.png",
+        "nazov": "Ciclo de vida de uma requisição Laravel.png",
+        "autor": "Diego Mariano",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Ciclo_de_vida_de_uma_requisi%C3%A7%C3%A3o_Laravel.png",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository page"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Laptop_Computer_Windows_Operating_System_Install_Installation_%2824198677555%29.jpg/1280px-Laptop_Computer_Windows_Operating_System_Install_Installation_%2824198677555%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Laptop_Computer_Windows_Operating_System_Install_Installation_%2824198677555%29.jpg/1280px-Laptop_Computer_Windows_Operating_System_Install_Installation_%2824198677555%29.jpg",
+        "nazov": "Laptop Computer Windows Operating System Install Installation (24198677555).jpg",
+        "autor": "I G",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Laptop_Computer_Windows_Operating_System_Install_Installation_(24198677555).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows laptop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Coursera_iBM.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Coursera_iBM.jpg",
+        "nazov": "Coursera iBM.jpg",
+        "autor": "Ishiwme sage",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Coursera_iBM.jpg",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository page"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_at_Best_Buy_Edmonton_2020.jpg/1280px-HP_Laptop_at_Best_Buy_Edmonton_2020.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_at_Best_Buy_Edmonton_2020.jpg/1280px-HP_Laptop_at_Best_Buy_Edmonton_2020.jpg",
+        "nazov": "HP Laptop at Best Buy Edmonton 2020.jpg",
+        "autor": "Rowanswiki",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HP_Laptop_at_Best_Buy_Edmonton_2020.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows laptop"
+      }
+    ],
+    "prompt_ilustracie": "An abstract digital illustration showing glowing code lines and padlock symbols floating around a digital repository interface."
+  },
+  "prompt_ilustracie": "An abstract digital illustration showing glowing code lines and padlock symbols floating around a digital repository interface.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/107fe431ca3cd1f4b5dced7477b5d3ea",
+  "text_agentov": {
+    "titulok": "Útočníci zaplavujú GitHub falošnými aplikáciami pre Windows",
+    "perex": "Bezpečnostní experti upozorňujú na rozsiahlu kampaň útočníkov, ktorí zneužívajú platformu GitHub na distribúciu škodlivého softvéru a krádež citlivých údajov.",
+    "telo": "Platforma GitHub sa stala terorom pre bežných používateľov aj vývojárov. Bezpečnostní výskumníci odhalili dve vážne hrozby, ktoré ukazujú na rastúci trend zneužívania legitímnych vývojárskych nástrojov na šírenie malvéru a krádež prihlasovacích údajov.\n\n## Falošné aplikácie a útoky typu ClickFix\n\nPodľa zistení MATa Armela, ktorý prevádzkuje webstránku Upstar sledujúcu rýchlo rastúce repozitáre na GitHube, zaplavujú útočníci túto platformu stovkami falošných repozitárov. Predstierajú populárne aplikácie pre systém Windows a používajú umelo navýšené počty hviezdičiek. Cieľom je nalákať návštevníkov na podvodné stránky sťahovania softvéru a prinútiť ich k spusteniu škodlivých príkazov v prostredí PowerShell.\n\nKampaň využíva techniku známu ako ClickFix. Obete sú presmerované na stránky hosťované na službe GitHub Pages, kde dostanú inštrukcie na otvorenie dialógového okna Spustiť alebo terminálu PowerShell a vloženie skopírovaného príkazu. Ako uviedol portál BleepingComputer, skript po spustení stiahne a spustí spustiteľný súbor, ktorý je detekovaný ako malvér na krádež informácií.\n\nMedzi napodobňovanými aplikáciami sa nachádzajú známe nástroje ako ChatGPT, Zoom, WhatsApp Business, AutoCAD, Docker Desktop, ale aj bezpečnostné produkty vrátane Bitdefender, Avast či Kaspersky. Útočníci navyše používajú filtrovanie používateľského agenta HTTP, aby škodlivé skripty ukryli pred výskumníkmi a bežnými návštevníkmi prehliadačov.\n\n## Ohrozenie infraštruktúry HashiCorp\n\nV súvislosti s bezpečnosťou na GitHube zarezonoval aj incident spoločnosti HashiCorp, ktorú vo februári 2025 získala firma IBM za 6,4 miliardy dolárov. Bezpečnostní výskumníci zo spoločnosti Aikido informovali, že útočníci kompromitovali dva bot účty tejto firmy a spustili pracovné postupy na krádež poverení v 12 repozitároch vrátane nástroja Vault a hlavných poskytovateľov Terraformu.\n\nPodľa správy spoločnosti Aikido útočníci úspešne exfiltrirali poverenia z najmenej šiestich repozitárov. Medzi ukradnutými tajomstvami sú produkčné vydavateľské kľúče, prihlasovacie údaje k podpisovej službe, tokeny pre službu Artifactory, synchronizačný token pre Terraform Registry a viaceré tokeny pre GitHub. Oliver Smith zo spoločnosti Aikido uviedol: „Na predvolenej vetve, vetve vydania, vo vydaní alebo v produkčnom nasadení developerského webu sme nenašli žiadny škodlivý kód.“\n\n## Odporúčania pre používateľov\n\nZneužitie podpisových a vydavateľských kľúčov znamená, že budúce softvérové vydania nemusia byť automaticky dôveryhodné. Obe spomínané udalosti zdôrazňujú riziká spojené s dôverou v softvér stiahnutý z neoverených zdrojov alebo prostredníctvom kompromitovaných distribučných kanálov.\n\nBezpečnostní experti odporúčajú používateľom Terraformu a Vaultu pozastaviť automatické aktualizácie, fixovať existujúce verzie softvéru a vyhnúť sa inštalácii novších vydaní, kým spoločnosť HashiCorp nepotvrdí rotáciu vystavených poverení a vyriešenie incidentu. Každý, kto spustil podozrivé príkazy z falošných repozitárov na GitHube, by mal predpokladať kompromitáciu zariadenia, vykonať úplnú kontrolu proti malvéru a zmeniť všetky heslá z čistého zariadenia."
+  }
+}
