@@ -102,7 +102,10 @@ export class ChybaLangfuse extends Error {
   }
 }
 
-export async function naklady(env, rozsah, nacitaj = fetch) {
+export async function naklady(env, rozsah, nacitaj = fetch, {
+  opakujPriLimite = false,
+  pockaj = ms => new Promise(resolve => setTimeout(resolve, ms)),
+} = {}) {
   const url = new URL('/api/public/v2/observations', env.LANGFUSE_HOST || 'https://cloud.langfuse.com');
   if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Neplatná adresa Langfuse.');
   const auth = btoa(env.LANGFUSE_PUBLIC_KEY + ':' + env.LANGFUSE_SECRET_KEY);
@@ -110,10 +113,11 @@ export async function naklady(env, rozsah, nacitaj = fetch) {
   for (let m = rozsah.od; m < rozsah.doM; m = posunMesiac(m, 1)) mesiace[m] = prazdne();
   const parametre = {
     fromStartTime: rozsah.odUtc, toStartTime: rozsah.doUtc, type: 'GENERATION',
-    fields: 'core,basic,model,usage,metadata,trace_context', limit: '500',
+    fields: 'core,basic,model,usage,metadata,trace_context', limit: '1000',
   };
   const cursory = new Set();
   const ids = new Set();
+  let opakovane = false;
   for (let strana = 0, cursor; strana < 42; strana++) {
     url.search = new URLSearchParams(cursor ? { cursor } : parametre).toString();
     const signal = AbortSignal.timeout(30_000);
@@ -126,6 +130,18 @@ export async function naklady(env, rozsah, nacitaj = fetch) {
       if (r.ok) data = await r.json();
     } catch {
       throw new ChybaLangfuse(signal.aborted ? 'langfuse_timeout' : r ? 'langfuse_odpoved' : 'langfuse_spojenie');
+    }
+    if (r.status === 429 && opakujPriLimite && !opakovane) {
+      // Hobby účty zdieľajú limit; počkáme najviac na jedno minútové okno.
+      const hlavicka = r.headers.get('Retry-After');
+      const sekundy = hlavicka === null ? 60 : /^\d+$/.test(hlavicka) ? Number(hlavicka) :
+        Math.ceil((Date.parse(hlavicka) - Date.now()) / 1000);
+      if (Number.isFinite(sekundy) && sekundy <= 60) {
+        opakovane = true;
+        await pockaj((Math.max(1, sekundy) + 1) * 1000);
+        strana--;
+        continue;
+      }
     }
     if (!r.ok) throw new ChybaLangfuse('langfuse_http', r.status);
     if (!Array.isArray(data?.data) || !data.meta) throw new ChybaLangfuse('langfuse_odpoved');
