@@ -3,14 +3,14 @@ title: LG Energy Solution zastavila výrobu po kybernetickom útoku
 perex: Južnokórejský výrobca batérií pre elektromobily LG Energy Solution po odhalení kybernetického útoku pozastavil výrobu vo všetkých 15 závodoch po celom svete.
 sekcia: bezpecnost
 tagy:
-- bezpecnost
-- lg
-- baterie
-- kyberneticky-utok
-publikovane: '2026-12-08T04:25:51+00:00'
+  - bezpecnost
+  - lg
+  - baterie
+  - kyberneticky-utok
+publikovane: 2026-12-08T07:31:19Z
 obrazok:
   src: /obrazky/lg-energy-solution-zastavila-vyrobu-po-kybernetickom-utoku.webp
-  alt: 'Ilustrácia k článku: LG Energy Solution zastavila výrobu po kybernetickom útoku'
+  alt: "Ilustrácia k článku: LG Energy Solution zastavila výrobu po kybernetickom útoku"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,13 +19,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: LG Energy Solution cyberattack disrupts global production'
-  url: https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
-- nazov: 'The Register: LG battery biz pulls plug on factories worldwide after cyberattack'
-  url: https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932
-- nazov: 'TechCrunch: LG’s battery business resumes partial production after cyberattack'
-  url: https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/
+  - nazov: "BleepingComputer: LG Energy Solution cyberattack disrupts global production"
+    url: https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
+  - nazov: "The Register: LG battery biz pulls plug on factories worldwide after cyberattack"
+    url: https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932
+  - nazov: "TechCrunch: LG’s battery business resumes partial production after cyberattack"
+    url: https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/
 ---
 
 Pripravené AI, schválené redaktorom
