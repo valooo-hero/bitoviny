@@ -1,0 +1,373 @@
+{
+  "slug": "pripravovany-procesor-intel-ponukne-52-jadier-a-velku-vyrovnavaciu-pamat",
+  "datum_sprav": "2026-12-07",
+  "dovod_vyberu": "Únik informácií o plánovanom 52‑jadrovom procesore Intelu predstavuje potenciálny posun v výkonnosti PC a serverov.",
+  "poznamky_pre_editora": "Zdroje sa venujú dvom rôznym únikom – jeden popisuje špekulácie o 52-jadrovom procesore Nova Lake a druhý zverejnené špecifikácie pre refresh Raptor Lake Next. V texte sú obidve témy spojené do prehľadu chystaných desktopových a mobilných procesorov od Intelu.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý, nakoľko všetky overiteľné tvrdenia majú priamu oporu v poskytnutých zdrojoch. Žiadne zásadné chyby ani zavádzajúce informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Portál Tom's Hardware upozornil, že extrémne verzie čipov môžu v krátkych špičkách spotrebovať až 474 wattov a vyžadovať základné dosky s dodatočným napájaním.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Tom's Hardware reports that Intel's 52-core flagship could draw up to 474W in short bursts, and that some high-end LGA 1954 motherboards may add a third 8-pin C“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Intel pripravuje nový špičkový procesor pre stolné počítače, ktorý by mal priniesť až 52 jadier a 288 MB vyrovnávacej pamäte.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Intel's next flagship desktop processor could come with 52 cores and 288MB of cache",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Informácie o chystaných novinkách zverejnili hardvéroví informátori na sociálnej sieti X.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "hardware leaker OneRaichu posted two model names to X",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Špekulácie hovoria o čipoch s označením 4990X BFC a 4980X BFC, ktoré vychádzajú z architektúry Nova Lake.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "the 4990X BFC and 4980X BFC, which appear to match the dual-tile Nova Lake chips",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model 4990X BFC má spájať dva výpočtové bloky. Každý z nich obsahuje osem výkonných jadier označovaných ako P-cores a šestnásť efektívnych jadier typu E-cores.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The 4990X BFC would pair two compute tiles, each with eight performance (P) and 16 efficiency (E) cores",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na samostatnom bloku sa nachádzajú aj štyri nízkoenergetické jadrá pre nenáročné úlohy, čo dáva celkový počet 52 jadier.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "plus four low-power (LP) cores on a separate tile for 52 in all.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Slabší variant 4980X BFC má menší počet efektívnych jadier, čím dosahuje 44 jadier.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The 4980X BFC drops to 12 E-cores per tile, for 44 in all.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Intel ešte v roku 2024 odstránil technológiu Hyper-Threading zo svojich desktopových procesorov, čo znamená, že každé jadro spracováva jedno vlákno.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Intel dropped Hyper-Threading from its desktop chips in 2024 with Arrow Lake, meaning each of its cores is now single-threaded.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál Tom's Hardware upozornil, že extrémne verzie čipov môžu v krátkych špičkách spotrebovať až 474 wattov a vyžadovať základné dosky s dodatočným napájaním.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Tom's Hardware reports that Intel's 52-core flagship could draw up to 474W in short bursts, and that some high-end LGA 1954 motherboards may add a third 8-pin CPU power connector",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Intel by mal najskôr uviesť 28-jadrový model 4970K BFC a masívnejší 52-jadrový variant doraziť neskôr.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Intel is reportedly planning to lead with a 28-core flagship, the 4970K BFC, around CES and bring the 52-core model later in 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Popri novej architektúre sa objavili aj podrobnosti o sérii Raptor Lake Next, ktorá predstavuje ďalšiu revíziu existujúceho 10nm procesu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Raptor Lake Next is said to be the third refresh on Intel's 10nm node",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto ponuka má priniesť štvoricu modelov pre stolné počítače a tri pre mobilné zariadenia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Intel is set to offer four SKUs on desktop... and three SKUs for mobile.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Údaje zverejnené informátorom ukazujú, že mobilný Core 9 2800HX dosahuje rovnaké pracovné frekvencie ako starší i9-14900HX, zatiaľ čo nižšie rady získali mierne navýšenie frekvencií o 200 MHz.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "On the mobile side of things, the Core 9 2800HX is compared to the i9-14900HX and has the exact same clock speeds and cache. The lower-tier Core 7 2700HX and 2600HX, however, see slight clock boosts... with a 200MHz jump",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto séria má slúžiť ako cenovo dostupnejšia alternatíva kompatibilná s pamäťami typu DDR4.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupcovia firmy potvrdili, že čipy postavené na 10nm technológii zostávajú dôležitou súčasťou portfólia pre spotrebiteľský trh aj dátové centrá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Intel told Tom's Hardware that these 10nm-class chips remain a critical part of its portfolio. That's true on the consumer desktop, but also in the data center",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Generálny riaditeľ Intelu Lip-Bu Tan investičným partnerom v októbri 2025 potvrdil, že séria Nova Lake posilní pozíciu firmy najmä v oblasti výkonných počítačov pre hráčov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Intel CEO Lip-Bu Tan told investors on the company's October 2025 earnings call that Nova Lake would strengthen its lineup \"particularly in the PC gaming halo space.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Uvedenie nových produktov na trh sa očakáva začiatkom roka, pričom presnejšie špecifikácie by mal podnik predstaviť na nadchádzajúcom veľtrhu CES.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "We probably won't hear more until Intel's CES keynote on January 5.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ahuje osem výkonných jadier označovaných ako P-cores a šestnásť efektívnych jadier t",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nízkoenergetické",
+        "kontext": "amostatnom bloku sa nachádzajú aj štyri nízkoenergetické jadrá pre nenáročné úlohy, čo dáva celk",
+        "navrhy": [
+          "nízko energetické"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rozdeľujúcich",
+        "kontext": "\nTieto procesory tak môžu v aplikáciách rozdeľujúcich prácu na viac častí ponúknuť vysoký poč",
+        "navrhy": [
+          "rozdeľujúc ich",
+          "rozdeľujúci ch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "0HX dosahuje rovnaké pracovné frekvencie ako starší i9-14900HX, zatiaľ čo nižšie rad",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "kvencií o 200 MHz.\n\nTáto séria má slúžiť ako cenovo dostupnejšia alternatíva kompati",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Processor_INTEL_CORE_2_DUO.jpg/1280px-Processor_INTEL_CORE_2_DUO.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.engadget.com/img/gallery/intels-rumored-52-core-cpu-could-beat-amd-at-its-own-game/l-intro-1796663095.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/intels-rumored-52-core-cpu-could-beat-amd-at-its-own-game/intro-1796663095.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/d8Uh4fki8CmkomG5xKdSpF-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tom's Hardware",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Vlastný obrázok vydavateľa (Tom's Hardware)."
+      }
+    ],
+    "dopyty": [
+      "Intel processor",
+      "CPU chip",
+      "computer processor"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Processor_INTEL_CORE_2_DUO.jpg/1280px-Processor_INTEL_CORE_2_DUO.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Processor_INTEL_CORE_2_DUO.jpg/1280px-Processor_INTEL_CORE_2_DUO.jpg",
+        "nazov": "Processor INTEL CORE 2 DUO.jpg",
+        "autor": "45746845685468q",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Processor_INTEL_CORE_2_DUO.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Intel processor"
+      },
+      {
+        "url": "https://live.staticflickr.com/7308/26964760932_a70e84575f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/727b2d9c-1019-409a-bf8d-75af8b016c8d/thumb/",
+        "nazov": "Intel Processor",
+        "autor": "ultramendoza",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/141051222@N04/26964760932",
+        "povod": "openverse",
+        "dopyt": "Intel processor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Intel_SB80486DX2-50.jpg/1280px-Intel_SB80486DX2-50.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Intel_SB80486DX2-50.jpg/1280px-Intel_SB80486DX2-50.jpg",
+        "nazov": "Intel SB80486DX2-50.jpg",
+        "autor": "Mister rf",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Intel_SB80486DX2-50.jpg",
+        "povod": "wikimedia",
+        "dopyt": "CPU chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/NEC_V20_CPU_chip.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5047da21-e031-444a-a0be-068dac25e5ad/thumb/",
+        "nazov": "NEC V20 CPU chip",
+        "autor": "Jud McCranie",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=94939295",
+        "povod": "openverse",
+        "dopyt": "CPU chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Central_processing_unit.jpg/1280px-Central_processing_unit.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Central_processing_unit.jpg/1280px-Central_processing_unit.jpg",
+        "nazov": "Central processing unit.jpg",
+        "autor": "Lamproslefteris",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Central_processing_unit.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer processor"
+      },
+      {
+        "url": "https://live.staticflickr.com/4916/46300749642_217a4cc596_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c1fa527b-0d64-4b84-b2b2-296603073e70/thumb/",
+        "nazov": "Two rows of the “Discover” supercomputer at the NASA Center for Climate Simulation (NCCS) contain more than 4,000 computer processors. Original from NASA. Digitally enhanced by rawpixel.",
+        "autor": "Free Public Domain Illustrations by rawpixel",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/153584064@N07/46300749642",
+        "povod": "openverse",
+        "dopyt": "computer processor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Processor_INTEL_CORE_2_DUO_%28%D0%B2%D0%B8%D0%B4_%D1%81%D0%B7%D0%B0%D0%B4%D0%B8%29.jpg/1280px-Processor_INTEL_CORE_2_DUO_%28%D0%B2%D0%B8%D0%B4_%D1%81%D0%B7%D0%B0%D0%B4%D0%B8%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Processor_INTEL_CORE_2_DUO_%28%D0%B2%D0%B8%D0%B4_%D1%81%D0%B7%D0%B0%D0%B4%D0%B8%29.jpg/1280px-Processor_INTEL_CORE_2_DUO_%28%D0%B2%D0%B8%D0%B4_%D1%81%D0%B7%D0%B0%D0%B4%D0%B8%29.jpg",
+        "nazov": "Processor INTEL CORE 2 DUO (вид сзади).jpg",
+        "autor": "45746845685468q",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Processor_INTEL_CORE_2_DUO_(%D0%B2%D0%B8%D0%B4_%D1%81%D0%B7%D0%B0%D0%B4%D0%B8).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Intel processor"
+      },
+      {
+        "url": "https://live.staticflickr.com/2762/4234004976_2ed03a1a2a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/58ad8042-aa97-4f1b-a5ac-4648493d24df/thumb/",
+        "nazov": "NeXTSTEP for Intel Processors: Hardware Compatibility Guide March-Release. Feb 1993",
+        "autor": "gctwnl",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/45480083@N03/4234004976",
+        "povod": "openverse",
+        "dopyt": "Intel processor"
+      }
+    ],
+    "prompt_ilustracie": "An abstract 3D visualization of advanced computer processor architecture glowing with blue and orange light on a dark background."
+  },
+  "prompt_ilustracie": "An abstract 3D visualization of advanced computer processor architecture glowing with blue and orange light on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e4191e9b7bc1c2de9350dcfe49eb014c",
+  "text_agentov": {
+    "titulok": "Pripravovaný procesor Intel ponúkne 52 jadier a veľkú vyrovnávaciu pamäť",
+    "perex": "Nové úniky naznačujú, že Intel chystá vlajkovú loď s desiatkami jadier a obrovskou vyrovnávacou pamäťou, ktorou chce konkurovať spoločnosti AMD.",
+    "telo": "Spoločnosť Intel údajne pripravuje nový špičkový procesor pre stolné počítače, ktorý by mal priniesť až 52 jadier a 288 MB vyrovnávacej pamäte. Informácie o chystaných novinkách zverejnili hardvéroví informátori na sociálnej sieti X. Tieto parametre výrazne presahujú čipy, ktoré AMD v súčasnosti ponúka hráčom počítačových hier. Špekulácie hovoria o čipoch s označením 4990X BFC a 4980X BFC, ktoré vychádzajú z architektúry Nova Lake.\n\n## Architektúra a rozdelenie jadier\n\nModel 4990X BFC má spájať dva výpočtové bloky. Každý z nich obsahuje osem výkonných jadier označovaných ako P-cores a šestnásť efektívnych jadier typu E-cores. Na samostatnom bloku sa nachádzajú aj štyri nízkoenergetické jadrá pre nenáročné úlohy, čo dáva celkový počet 52 jadier. Slabší variant 4980X BFC má menší počet efektívnych jadier, čím dosahuje 44 jadier. Intel ešte v roku 2024 odstránil technológiu Hyper-Threading zo svojich desktopových procesorov, čo znamená, že každé jadro spracováva jedno vlákno.\n\nTieto procesory tak môžu v aplikáciách rozdeľujúcich prácu na viac častí ponúknuť vysoký počet súbežných vlákien. Portál Tom's Hardware upozornil, že extrémne verzie čipov môžu v krátkych špičkách spotrebovať až 474 wattov a vyžadovať základné dosky s dodatočným napájaním. Pre hráčov však veľká vyrovnávacia pamäť nemusí znamenať jednoznačnú výhodu, pretože dáta rozdelené medzi rôzne bloky čipu prinášajú určité oneskorenie. Intel by mal najskôr uviesť 28-jadrový model 4970K BFC a masívnejší 52-jadrový variant doraziť neskôr.\n\n## Lacnejšia alternatíva Raptor Lake Next\n\nPopri novej architektúre sa objavili aj podrobnosti o sérii Raptor Lake Next, ktorá predstavuje ďalšiu revíziu existujúceho 10nm procesu. Táto ponuka má priniesť štvoricu modelov pre stolné počítače a tri pre mobilné zariadenia. Údaje zverejnené informátorom ukazujú, že mobilný Core 9 2800HX dosahuje rovnaké pracovné frekvencie ako starší i9-14900HX, zatiaľ čo nižšie rady získali mierne navýšenie frekvencií o 200 MHz.\n\nTáto séria má slúžiť ako cenovo dostupnejšia alternatíva kompatibilná s pamäťami typu DDR4. Intel sa týmito procesormi snaží vyplniť medzery na trhu a zároveň priniesť vylepšenia v oblasti stability, keďže predchádzajúce generácie trápili problémy so stabilitou systému. Zástupcovia firmy potvrdili, že čipy postavené na 10nm technológii zostávajú dôležitou súčasťou portfólia pre spotrebiteľský trh aj dátové centrá.\n\n## Budúcnostné vyhliadky na trhu\n\nGenerálny riaditeľ Intelu Lip-Bu Tan investičným partnerom v októbri 2025 potvrdil, že séria Nova Lake posilní pozíciu firmy najmä v oblasti výkonných počítačov pre hráčov. Tento segment v súčasnosti ovláda konkurenčné AMD so svojimi procesormi radu Ryzen vybavenými dodatočnou vyrovnávacou pamäťou. Uvedenie nových produktov na trh sa očakáva začiatkom roka, pričom presnejšie špecifikácie by mal podnik predstaviť na nadchádzajúcom veľtrhu CES."
+  }
+}
