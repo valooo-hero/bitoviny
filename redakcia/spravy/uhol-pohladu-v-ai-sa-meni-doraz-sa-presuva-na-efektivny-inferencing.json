@@ -1,0 +1,394 @@
+{
+  "slug": "uhol-pohladu-v-ai-sa-meni-doraz-sa-presuva-na-efektivny-inferencing",
+  "datum_sprav": "2026-12-07",
+  "dovod_vyberu": "Japonskí výskumníci pomocou AI objavili materiály pre 60 TB+ pevné disky, čo urýchľuje vývoj úložných technológií.",
+  "poznamky_pre_editora": "Zdroje obsahovali dva úplne odlišné články (prvý o AI inferencii a energetickej efektivite serverov Fujitsu MONAKA, druhý o japonskom výskume materiálov pre 60TB pevné disky pomocou AI). Rozhodol som sa písať výhradne o hlavnej téme prvého zdroja, teda o presune k AI inferencii a energetickej efektivite na procesoroch, aby bol článok ucelený. Druhý zdroj o pevných diskoch som úplne vynechal.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý, pretože všetky overiteľné tvrdenia presne vychádzajú zo zdrojového článku. Neobsahuje žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 8,
+        "potvrdenych": 8,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 8,
+        "potvrdenych": 8,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Posledné dva roky sa rozhovory o umelej inteligencii v podnikovom sektore točili najmä okolo toho, koľko grafických akcelerátorov sa zmestí do jedného racku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "For the last two years, the enterprise AI conversation has been dominated by one obsession: how many GPUs can you squeeze into a rack?",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa spoločnosti McKinsey sa inferencing stane dominantnou úlohou v dátových centrách do roku 2030 a bude tvoriť viac ako polovicu všetkých výpočtov pre umelú inteligenciu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "McKinsey believes that it will become the dominant AI datacenter workload by 2030, accounting for more than half of all AI compute.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Gartner prognózuje, že až 55 percent výdavkov na infraštruktúru Infrastructure-as-a-Service optimalizovanú pre AI bude tento rok založených práve na inferencii.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Gartner projects 55 percent of AI-optimized Infrastructure-as-a-Service spending as inference-based this year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzinárodná agentúra pre energiu predpokladá, že inštalovaná kapacita dátových centier v Európe vzrastie do roku 2030 zhruba o 70 percent oproti úrovni v roku 2024.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The International Energy Agency (IEA) expects installed datacenter capacity in Europe to spike by about 70 percent on 2024 levels by 2030.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "delegované nariadenie EÚ 2024/1364, ktoré vyžaduje vykazovanie kľúčových ukazovateľov výkonnosti pre centrá s inštalovaným výkonom nad 500 kilowattov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Under the EU's Delegated Regulation 2024/1364, datacenters with at least 500 kilowatts of installed IT power must report their key performance indicators",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "menšie a stredné modely s približne 70 miliardami parametrov dokážu podľa spoločnosti Fujitsu efektívne fungovať na samotných procesoroch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "inference on small and medium-sized models of up to around 70 billion parameters can do quite well on CPU servers alone.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Arm poukázala na príklad projektu Arcee.ai, ktorý spustil model s 32 miliardami parametrov na procesore Arm.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Arm, for example, points to Arcee.ai running a 32 billion parameter model on an Arm CPU.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "server Fujitsu MONAKA využíva procesory založené na architektúre Armv9, ktoré boli navrhnuté priamo spoločnosťou Fujitsu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Unlike many Arm-based CPUs which integrate Arm's reference cores, Fujitsu developed its own Armv9 core microarchitecture for these chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Finančný dopad tejto zmeny je",
+        "opravene": "Finančný vplyv tejto zmeny je",
+        "dovod": "zahraničný vplyv, vhodnejšie je vplyv",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "s približne do 70 miliardami",
+        "opravene": "s približne 70 miliardami",
+        "dovod": "duplicitná predložka/výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "inferencing",
+        "kontext": " sa mení, dôraz sa presúva na efektívny inferencing",
+        "navrhy": [
+          "inferencia",
+          "inferencii",
+          "inferenčné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "racku",
+        "kontext": "kých akcelerátorov sa zmestí do jedného racku. Táto etapa definovaná trénovaním a obr",
+        "navrhy": [
+          "Báčku",
+          "Račko",
+          "Račou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "trénovaním",
+        "kontext": "do jedného racku. Táto etapa definovaná trénovaním a obrovskou spotrebou energie bola pome",
+        "navrhy": [
+          "tieňovaním",
+          "trénovania",
+          "trénovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inferencing",
+        "kontext": "úva inam. Podľa spoločnosti McKinsey sa inferencing stane dominantnou úlohou v dátových cen",
+        "navrhy": [
+          "inferencia",
+          "inferencii",
+          "inferenčné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "centrách do roku 2030 a bude tvoriť viac ako polovicu všetkých výpočtov pre umelú in",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inferenciu",
+        "kontext": "jto zmeny je značný, pretože náklady na inferenciu prichádzajú každý mesiac ako prevádzkov",
+        "navrhy": [
+          "inferencia",
+          "inferencii",
+          "ingerenciu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "y na inferenciu prichádzajú každý mesiac ako prevádzkový výdavok. Spoločnosť Gartner",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "datacentier",
+        "kontext": "00 kilowattov.\n\n## Návrat procesorov do datacentier\n\nSpoločnosti hľadajú cesty, ako znížiť ",
+        "navrhy": [
+          "fitcentier"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agentickej",
+        "kontext": "nto trend podporuje aj nástup takzvanej agentickej umelej inteligencie, kde časti systému ",
+        "navrhy": [
+          "agentskej",
+          "agonickej",
+          "antickej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "j umelej inteligencie, kde časti systému ako spracovanie úloh či riadenie cyklu beži",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ai",
+        "kontext": "Arm poukázala na príklad projektu Arcee.ai, ktorý spustil model s 32 miliardami pa",
+        "navrhy": [
+          "A",
+          "AC",
+          "AD"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Finančný dopad tejto zmeny je značný, pretože náklady na inferenciu prichádzajú každý mesiac ako prevádzkový výdavok. Spoločnosť Gartner prognózuje, že až 55 percent výdavkov na infraštruktúru Infrastructure-as-a-Service optimalizovanú pre AI bude tento rok založených práve na inferencii. Každý plytvaný watt tak neustále ukrajuje zo ziskov firmy. Okrem financií narážajú prevádzkovatelia centier aj na limity elektrickej siete. Medzinárodná agentúra pre energiu predpokladá, že inštalovaná kapacita dátových centier v Európe vzrastie do roku 2030 zhruba o 70 percent oproti úrovni v roku 2024. Úsilie firiem navyše regulujú európske predpisy, ako napríklad delegované nariadenie EÚ 2024/1364, ktoré vyžaduje vykazovanie kľúčových ukazovateľov výkonnosti pre centrá s inštalovaným výkonom nad 500 kilowattov.\n+Finančný vplyv tejto zmeny je značný, pretože náklady na inferenciu prichádzajú každý mesiac ako prevádzkový výdavok. Spoločnosť Gartner prognózuje, že až 55 percent výdavkov na infraštruktúru Infrastructure-as-a-Service optimalizovanú pre AI bude tento rok založených práve na inferencii. Každý plytvaný watt tak neustále ukrajuje zo ziskov firmy. Okrem financií narážajú prevádzkovatelia centier aj na limity elektrickej siete. Medzinárodná agentúra pre energiu predpokladá, že inštalovaná kapacita dátových centier v Európe vzrastie do roku 2030 zhruba o 70 percent oproti úrovni v roku 2024. Úsilie firiem navyše regulujú európske predpisy, ako napríklad delegované nariadenie EÚ 2024/1364, ktoré vyžaduje vykazovanie kľúčových ukazovateľov výkonnosti pre centrá s inštalovaným výkonom nad 500 kilowattov.\n@@ -13 +13 @@\n-Spoločnosti hľadajú cesty, ako znížiť energetické náklady, a jednou z možností je obmedzenie výlučnej závislosti od obrovských fariem s grafickými kartami. Zatiaľ čo trénovanie a veľké modely naďalej vyžadujú akcelerátory, menšie a stredné modely s približne do 70 miliardami parametrov dokážu podľa spoločnosti Fujitsu efektívne fungovať na samotných procesoroch. Tento trend podporuje aj nástup takzvanej agentickej umelej inteligencie, kde časti systému ako spracovanie úloh či riadenie cyklu bežia nezávisle od akcelerátorov. Spoločnosť Arm poukázala na príklad projektu Arcee.ai, ktorý spustil model s 32 miliardami parametrov na procesore Arm.\n+Spoločnosti hľadajú cesty, ako znížiť energetické náklady, a jednou z možností je obmedzenie výlučnej závislosti od obrovských fariem s grafickými kartami. Zatiaľ čo trénovanie a veľké modely naďalej vyžadujú akcelerátory, menšie a stredné modely s približne 70 miliardami parametrov dokážu podľa spoločnosti Fujitsu efektívne fungovať na samotných procesoroch. Tento trend podporuje aj nástup takzvanej agentickej umelej inteligencie, kde časti systému ako spracovanie úloh či riadenie cyklu bežia nezávisle od akcelerátorov. Spoločnosť Arm poukázala na príklad projektu Arcee.ai, ktorý spustil model s 32 miliardami parametrov na procesore Arm."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg/1280px-Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5314592&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/qKMoYjF2xb8PkjboYSaQ8j-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Toshiba",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Toshiba."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/tQfXVLoWXU59adg7amaaPX-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Seagate",
+        "popisok": "",
+        "kredit": "(Image credit: Seagate)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Seagate."
+      }
+    ],
+    "dopyty": [
+      "Fujitsu AI processor",
+      "Arm processor",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg/1280px-Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg/1280px-Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg",
+        "nazov": "Multimedia Player of ARM Processor (6279085643).jpg",
+        "autor": "VIA Gallery from Hsintien, Taiwan",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Multimedia_Player_of_ARM_Processor_(6279085643).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Arm processor"
+      },
+      {
+        "url": "https://live.staticflickr.com/131/355436363_ab483594a6_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3ea0d204-699a-4cd9-8f3e-2857a7f3e6f1/thumb/",
+        "nazov": "iPhone uses ARM processor - Roland N80i in Vancouver 106",
+        "autor": "roland",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/35034347371@N01/355436363",
+        "povod": "openverse",
+        "dopyt": "Arm processor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/NXP_ARM_processor.JPG/1280px-NXP_ARM_processor.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/NXP_ARM_processor.JPG/1280px-NXP_ARM_processor.JPG",
+        "nazov": "NXP ARM processor.JPG",
+        "autor": "AAAndrey A",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NXP_ARM_processor.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Arm processor"
+      },
+      {
+        "url": "https://live.staticflickr.com/6237/6279085643_e0934e098e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/347cbd0d-6b85-48bb-b50e-2e55bf0ce18d/thumb/",
+        "nazov": "Multimedia Player of ARM Processor",
+        "autor": "viagallery.com",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/15932083@N05/6279085643",
+        "povod": "openverse",
+        "dopyt": "Arm processor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Tramp_smoking_cigar_with_cane_over_arm_-_restoration.jpg/1280px-Tramp_smoking_cigar_with_cane_over_arm_-_restoration.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Tramp_smoking_cigar_with_cane_over_arm_-_restoration.jpg/1280px-Tramp_smoking_cigar_with_cane_over_arm_-_restoration.jpg",
+        "nazov": "Tramp smoking cigar with cane over arm - restoration.jpg",
+        "autor": "Russel-Morgan Print, published by the U.S. Printing Co.",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Tramp_smoking_cigar_with_cane_over_arm_-_restoration.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Arm processor"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Multimedia_Player_of_ARM_Processor_%286279085643%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1d53cb24-0db9-4a76-9ce9-3b689a97ba04/thumb/",
+        "nazov": "File:Multimedia Player of ARM Processor (6279085643).jpg",
+        "autor": "VIA Gallery from Hsintien, Taiwan",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=38933958",
+        "povod": "openverse",
+        "dopyt": "Arm processor"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic server room with glowing blue and green data streams flowing through modern high performance processors."
+  },
+  "prompt_ilustracie": "A futuristic server room with glowing blue and green data streams flowing through modern high performance processors.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/a332ac54b03e1c70435f7fc0606b15fa",
+  "text_agentov": {
+    "titulok": "Uhol pohľadu v AI sa mení, dôraz sa presúva na efektívny inferencing",
+    "perex": "Éra náročného trénovania modelov ustupuje prevádzke a hľadaniu maximálnej energetickej efektivity v dátových centrách. Firmy preto čoraz častejšie využívajú procesory.",
+    "telo": "Posledné dva roky sa rozhovory o umelej inteligencii v podnikovom sektore točili najmä okolo toho, koľko grafických akcelerátorov sa zmestí do jedného racku. Táto etapa definovaná trénovaním a obrovskou spotrebou energie bola pomerne krátka. Súčasný vývoj však ukazuje, že ťažisko sa presúva inam. Podľa spoločnosti McKinsey sa inferencing stane dominantnou úlohou v dátových centrách do roku 2030 a bude tvoriť viac ako polovicu všetkých výpočtov pre umelú inteligenciu. Na rozdiel od trénovania modelov bežia inferenčné úlohy nepretržite a vyžadujú energiu pri každej jednej požiadavke.\n\n## Náklady a energetické obmedzenia\n\nFinančný vplyv tejto zmeny je značný, pretože náklady na inferenciu prichádzajú každý mesiac ako prevádzkový výdavok. Spoločnosť Gartner prognózuje, že až 55 percent výdavkov na infraštruktúru Infrastructure-as-a-Service optimalizovanú pre AI bude tento rok založených práve na inferencii. Každý plytvaný watt tak neustále ukrajuje zo ziskov firmy. Okrem financií narážajú prevádzkovatelia centier aj na limity elektrickej siete. Medzinárodná agentúra pre energiu predpokladá, že inštalovaná kapacita dátových centier v Európe vzrastie do roku 2030 zhruba o 70 percent oproti úrovni v roku 2024. Úsilie firiem navyše regulujú európske predpisy, ako napríklad delegované nariadenie EÚ 2024/1364, ktoré vyžaduje vykazovanie kľúčových ukazovateľov výkonnosti pre centrá s inštalovaným výkonom nad 500 kilowattov.\n\n## Návrat procesorov do datacentier\n\nSpoločnosti hľadajú cesty, ako znížiť energetické náklady, a jednou z možností je obmedzenie výlučnej závislosti od obrovských fariem s grafickými kartami. Zatiaľ čo trénovanie a veľké modely naďalej vyžadujú akcelerátory, menšie a stredné modely s približne 70 miliardami parametrov dokážu podľa spoločnosti Fujitsu efektívne fungovať na samotných procesoroch. Tento trend podporuje aj nástup takzvanej agentickej umelej inteligencie, kde časti systému ako spracovanie úloh či riadenie cyklu bežia nezávisle od akcelerátorov. Spoločnosť Arm poukázala na príklad projektu Arcee.ai, ktorý spustil model s 32 miliardami parametrov na procesore Arm.\n\n## Konštrukcia pre maximálny výkon\n\nNové čipy sú navrhované s dôrazom na výkon na jeden watt. Napríklad server Fujitsu MONAKA využíva procesory založené na architektúre Armv9, ktoré boli navrhnuté priamo spoločnosťou Fujitsu. Čip kombinuje vysoký počet jadier a pokročilú technológiu nízkeho napätia, čo podľa odhadov výrobcu vedie k výraznej úspore energie. Zariadenie spracováva AI inštrukcie pomocou špecializovaných vektorových jednotiek, čím dokáže poskytnúť potrebný výkon pre moderné podnikové aplikácie priamo na procesoroch."
+  }
+}
