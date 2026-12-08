@@ -3,15 +3,15 @@ title: Pripravovaný procesor Intel ponúkne 52 jadier a veľkú vyrovnávaciu p
 perex: Nové úniky naznačujú, že Intel chystá vlajkovú loď s desiatkami jadier a obrovskou vyrovnávacou pamäťou, ktorou chce konkurovať spoločnosti AMD.
 sekcia: hardver
 tagy:
-- Intel
-- AMD
-- Nova Lake
-- Raptor Lake Next
-- procesory
-publikovane: '2026-12-08T04:27:23+00:00'
+  - Intel
+  - AMD
+  - Nova Lake
+  - Raptor Lake Next
+  - procesory
+publikovane: 2026-12-08T07:31:49Z
 obrazok:
   src: /obrazky/pripravovany-procesor-intel-ponukne-52-jadier-a-velku-vyrovnavaciu-pamat.webp
-  alt: 'Ilustrácia k článku: Pripravovaný procesor Intel ponúkne 52 jadier a veľkú vyrovnávaciu pamäť'
+  alt: "Ilustrácia k článku: Pripravovaný procesor Intel ponúkne 52 jadier a veľkú vyrovnávaciu pamäť"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: Intel''s rumored 52-core CPU could beat AMD at its own game'
-  url: https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/
-- nazov: 'Tom''s Hardware: Intel Core 2000 ''Raptor Lake Next'' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips'
-  url: https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips
+  - nazov: "Engadget: Intel's rumored 52-core CPU could beat AMD at its own game"
+    url: https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/
+  - nazov: "Tom's Hardware: Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips"
+    url: https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips
 ---
 
 Spoločnosť Intel údajne pripravuje nový špičkový procesor pre stolné počítače, ktorý by mal priniesť až 52 jadier a 288 MB vyrovnávacej pamäte. Informácie o chystaných novinkách zverejnili hardvéroví informátori na sociálnej sieti X. Tieto parametre výrazne presahujú čipy, ktoré AMD v súčasnosti ponúka hráčom počítačových hier. Špekulácie hovoria o čipoch s označením 4990X BFC a 4980X BFC, ktoré vychádzajú z architektúry Nova Lake.
