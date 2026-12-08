@@ -141,6 +141,14 @@ h3 {
   background: var(--accent);
   display: inline-block;
 }
+.logo-img { height: 44px; width: auto; }
+.logo-img-dark { display: none; }
+:root[data-theme='dark'] .logo-img-light { display: none; }
+:root[data-theme='dark'] .logo-img-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .logo-img-light { display: none; }
+  :root:not([data-theme='light']) .logo-img-dark { display: block; }
+}
 .hlavicka-akcie {
   display: flex;
   align-items: center;
