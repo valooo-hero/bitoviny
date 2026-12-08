@@ -24,7 +24,12 @@ test('D1 preserves past windows and distinguishes recorded zero from missing dat
   const datum = Date.parse('2026-12-08T21:40:00Z');
   const suma = { ...prazdne(), volania: 3, cena: 0.015, bezplatne: 2, modely: [{ model: 'n', ...prazdne() }] };
   const stub = async () => ({ dni: { '2026-12-07': suma } });
-  assert.deepEqual(await obnovArchiv(env, datum, stub), { ulozeneDni: 28, od: '2026-11-10', do: '2026-12-07' });
+  await obnovArchiv(env, datum, async () => ({ dni: {} }));
+  // Simulate rows written before trace matching was fixed.
+  STATISTIKY_DB.local.exec("UPDATE langfuse_den SET statistika=json_remove(statistika,'$.verziaZberu')");
+  assert.equal((await citajArchiv(env, obdobie('2026-12', 3), datum, stub)).dni['2026-12-07'], undefined);
+  assert.deepEqual(await obnovArchiv(env, datum, stub),
+    { ulozeneDni: 28, od: '2026-11-10', do: '2026-12-07', uspesneSparovane: true });
   assert.equal((await obnovArchiv(env, datum, stub)).ulozeneDni, 7);
   await assert.rejects(obnovArchiv(env, datum, async () => { throw Error('timeout'); }));
   const r = await citajArchiv(env, obdobie('2026-12', 3), datum, async () => { throw Error('timeout'); });
@@ -92,9 +97,9 @@ test('Langfuse archive honors Retry-After and retries the same cursor only once'
   await naklady(env, obdobie('2026-12', 1), async (url) => {
     sequence.push(url.searchParams.get('cursor'));
     return [Response.json({ data: [], meta: { cursor: 'next' } }), retry(),
-      Response.json({ data: [], meta: {} })][i++];
+      Response.json({ data: [], meta: {} }), Response.json({ data: [], meta: {} })][i++];
   }, { opakujPriLimite: true, pockaj: async ms => sequence.push(ms) });
-  assert.deepEqual(sequence, [null, 'next', 9000, 'next']);
+  assert.deepEqual(sequence, [null, 'next', 9000, 'next', null]);
   let requests = 0, pauses = 0;
   await assert.rejects(naklady(env, obdobie('2026-12', 1), async () => { requests++; return retry(); },
     { opakujPriLimite: true, pockaj: async () => { pauses++; } }), { status: 429 });
