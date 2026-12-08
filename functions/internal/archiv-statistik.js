@@ -1,4 +1,5 @@
 import { overArchiv } from '../../functions-lib/archiv-oidc.js';
+import { ChybaLangfuse } from '../../functions-lib/statistiky.js';
 import { obnovArchiv } from '../../functions-lib/statistiky-archiv.js';
 
 const odpoved = (x, status) => Response.json(x, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -11,7 +12,9 @@ export async function onRequestPost({ env, request }) {
   }
   try {
     return odpoved(await obnovArchiv(env), 200);
-  } catch {
-    return odpoved({ chyba: 'Obnova archívu zlyhala; ukladanie sa nedokončilo.' }, 502);
+  } catch (e) {
+    // Stav až po overení workflow; nikdy nevraciame telo odpovede ani údaje z výnimky.
+    const diagnostika = e instanceof ChybaLangfuse ? { krok: e.kod, http: e.status } : { krok: 'archiv' };
+    return odpoved({ chyba: 'Obnova archívu zlyhala; ukladanie sa nedokončilo.', ...diagnostika }, 502);
   }
 }

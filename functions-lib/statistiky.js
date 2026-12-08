@@ -94,6 +94,14 @@ export function zaznamenaj(pozorovanie, rozsah, dni, mesiace) {
   }
 }
 
+export class ChybaLangfuse extends Error {
+  constructor(kod, status) {
+    super(kod === 'langfuse_http' ? 'Langfuse nevrátil údaje (HTTP ' + status + ').' : 'Langfuse: ' + kod);
+    this.kod = kod;
+    this.status = status;
+  }
+}
+
 export async function naklady(env, rozsah, nacitaj = fetch) {
   const url = new URL('/api/public/v2/observations', env.LANGFUSE_HOST || 'https://cloud.langfuse.com');
   if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Neplatná adresa Langfuse.');
@@ -102,19 +110,25 @@ export async function naklady(env, rozsah, nacitaj = fetch) {
   for (let m = rozsah.od; m < rozsah.doM; m = posunMesiac(m, 1)) mesiace[m] = prazdne();
   const parametre = {
     fromStartTime: rozsah.odUtc, toStartTime: rozsah.doUtc, type: 'GENERATION',
-    fields: 'core,basic,model,usage,metadata,trace_context', limit: '1000',
+    fields: 'core,basic,model,usage,metadata,trace_context', limit: '500',
   };
   const cursory = new Set();
   const ids = new Set();
   for (let strana = 0, cursor; strana < 42; strana++) {
     url.search = new URLSearchParams(cursor ? { cursor } : parametre).toString();
-    const r = await nacitaj(url, {
-      headers: { Authorization: 'Basic ' + auth, Accept: 'application/json' },
-      redirect: 'manual', signal: AbortSignal.timeout(12_000),
-    });
-    if (!r.ok) throw new Error('Langfuse nevrátil údaje (HTTP ' + r.status + ').');
-    const data = await r.json();
-    if (!Array.isArray(data.data) || !data.meta) throw new Error('Neúplná odpoveď Langfuse.');
+    const signal = AbortSignal.timeout(30_000);
+    let r, data;
+    try {
+      r = await nacitaj(url, {
+        headers: { Authorization: 'Basic ' + auth, Accept: 'application/json' },
+        redirect: 'manual', signal,
+      });
+      if (r.ok) data = await r.json();
+    } catch {
+      throw new ChybaLangfuse(signal.aborted ? 'langfuse_timeout' : r ? 'langfuse_odpoved' : 'langfuse_spojenie');
+    }
+    if (!r.ok) throw new ChybaLangfuse('langfuse_http', r.status);
+    if (!Array.isArray(data?.data) || !data.meta) throw new ChybaLangfuse('langfuse_odpoved');
     for (const o of data.data) {
       if (ids.has(o.id)) continue;
       ids.add(o.id);
@@ -129,5 +143,5 @@ export async function naklady(env, rozsah, nacitaj = fetch) {
     if (cursory.has(cursor)) break;
     cursory.add(cursor);
   }
-  throw new Error('Langfuse nevrátil celé obdobie. Skúste jeden mesiac.');
+  throw new ChybaLangfuse('langfuse_strankovanie');
 }
