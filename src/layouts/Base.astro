@@ -37,7 +37,7 @@ const ogImage = new URL(image, Astro.site);
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex ? <meta name="robots" content="noindex" /> : typ === 'article' && <meta name="robots" content="max-image-preview:large" />}
-    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
+    <link rel="icon" type="image/webp" href="/favicon.webp" />
     <link rel="alternate" type="application/rss+xml" title="Bitoviny" href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:site_name" content={NAZOV} />
@@ -64,7 +64,8 @@ const ogImage = new URL(image, Astro.site);
       <div class="obal">
         <div class="hlavicka-riadok">
           <a class="logo" href="/" aria-label="Bitoviny, domov">
-            <span class="logo-bit" aria-hidden="true"></span>Bitoviny
+            <img class="logo-img logo-img-light" src="/logo-light.webp" alt="Bitoviny" width="180" height="60" />
+          <img class="logo-img logo-img-dark" src="/logo-dark.webp" alt="" aria-hidden="true" width="180" height="60" />
           </a>
           <div class="hlavicka-akcie">
             <a class="ikona-tlacidlo" href="/hladat/" aria-label="Hľadať">
