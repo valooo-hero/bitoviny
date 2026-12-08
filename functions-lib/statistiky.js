@@ -11,7 +11,7 @@ export function posunMesiac(m, posun) {
 }
 
 function polnoc(m) {
-  const utc = Date.parse(m + '-01T00:00:00Z');
+  const utc = Date.parse(m + (m.length === 7 ? '-01' : '') + 'T00:00:00Z');
   const [h, min] = hodiny.format(new Date(utc)).split(':').map(Number);
   return new Date(utc - (h * 60 + min) * 60_000).toISOString();
 }
@@ -53,7 +53,18 @@ export async function redakcnePocty(gh, rozsah) {
   throw new Error('GitHub nevrátil úplné údaje pre vybraný mesiac.');
 }
 
-const prazdne = () => ({ volania: 0, chyby: 0, bezplatne: 0, bezCeny: 0, cena: 0 });
+export function rozsahDni(odDen, doDen) {
+  const koniec = doDen.slice(0, 7);
+  return { odDen, doDen, od: odDen.slice(0, 7),
+    doM: doDen.endsWith('-01') ? koniec : posunMesiac(koniec, 1),
+    odUtc: polnoc(odDen), doUtc: polnoc(doDen) };
+}
+
+export function posunDen(d, posun) {
+  return new Date(Date.parse(d + 'T00:00:00Z') + posun * 86400000).toISOString().slice(0, 10);
+}
+
+export const prazdne = () => ({ volania: 0, chyby: 0, bezplatne: 0, bezCeny: 0, cena: 0 });
 const jeCena = (n) => typeof n === 'number' && Number.isFinite(n) && n >= 0;
 
 export function zaznamenaj(pozorovanie, rozsah, dni, mesiace) {
@@ -61,7 +72,7 @@ export function zaznamenaj(pozorovanie, rozsah, dni, mesiace) {
   if (o.type !== 'GENERATION' || !produkcia.has(o.traceName) || !Number.isFinite(Date.parse(o.startTime))) return;
   const d = den(o.startTime);
   const m = d.slice(0, 7);
-  if (m < rozsah.od || m >= rozsah.doM) return;
+  if (m < rozsah.od || m >= rozsah.doM || d < (rozsah.odDen ?? "") || d >= (rozsah.doDen ?? "9999")) return;
   const meta = o.metadata && typeof o.metadata === 'object' ? o.metadata : {};
   const provider = meta.bitoviny_provider || meta.ls_provider || '';
   const model = meta.bitoviny_model || o.providedModelName || meta.ls_model_name || 'Neznámy model';

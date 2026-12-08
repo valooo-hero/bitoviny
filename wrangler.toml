@@ -17,3 +17,8 @@ ADMIN_GITHUB_LOGIN = "valooo-hero"
 ADMIN_ORIGIN = "https://bitoviny.pages.dev"
 # Client ID OAuth aplikácie GitHubu „Bitoviny redakcia“ (nie je tajné).
 GITHUB_CLIENT_ID = "Ov23lim5NhJm2eii9ApW"
+
+[[d1_databases]]
+binding = "STATISTIKY_DB"
+database_name = "bitoviny-statistiky"
+database_id = "0ef17c8e-2d98-4d15-952e-83fdc7c515c7"

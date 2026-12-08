@@ -16,7 +16,7 @@ import Base from '../../layouts/Base.astro';
     </form>
     <section aria-labelledby="mesacne">
       <h2 id="mesacne">Mesačné náklady</h2>
-      <p class="meta">Vybraný mesiac a dva predchádzajúce. V aktuálnom mesiaci sú priebežné údaje.</p>
+      <p class="meta">Vybraný mesiac a dva predchádzajúce. Pokrytie ukazuje, za koľko celých dní máme uložené údaje.</p>
       <p id="stav-mesiace" role="status"></p>
       <ul id="sucty" class="sucty"></ul>
     </section>
@@ -83,7 +83,8 @@ import Base from '../../layouts/Base.astro';
     riadok.insertCell().textContent = String(text);
   }
   function suma(x?: Sucet) {
-    if (!x?.volania) return 'Bez záznamov';
+    if (!x) return 'Neuložené';
+    if (!x.volania) return 'Bez volaní';
     if (x.bezCeny === x.volania) return 'Cena neznáma';
     return cena.format(x.cena) + (x.bezCeny ? ' *' : '');
   }
@@ -151,28 +152,35 @@ import Base from '../../layouts/Base.astro';
         if (req.signal.aborted) return;
         if (r.status === 401) { location.assign('/admin/'); return; }
         if (!r.ok) throw new Error(j.chyba || 'Údaje sa nepodarilo načítať.');
-        stav.textContent = '';
+        stav.textContent = j.dnesNedostupne ? 'Dnešné údaje z Langfuse sa nepodarilo načítať.' : '';
         if (typ === 'mesiace') {
           for (const [k, x] of (Object.entries(j.mesiace) as [string, Sucet][]).reverse()) {
             const li = document.createElement('li');
             const popis = document.createElement('div');
             popis.textContent = nazovMesiaca.format(new Date(k + '-01T00:00:00Z'));
             const hodnota = document.createElement('strong');
-            hodnota.textContent = suma(x);
+            const p = j.pokrytie?.[k];
+            hodnota.textContent = suma(p?.ulozeneDni || p?.dnesPriebezne ? x : undefined);
             const statistika = document.createElement('div');
             statistika.textContent = x.volania + ' volaní, z toho ' + x.bezplatne + ' bezplatných' +
               (x.bezCeny ? '; bez ceny: ' + x.bezCeny : '');
-            li.append(popis, hodnota, statistika);
+            const pokrytie = document.createElement('div');
+            pokrytie.textContent = p ? p.ulozeneDni + '/' + p.celeDni + ' celých dní' +
+              (p.dnesPriebezne ? ' + dnešné priebežné údaje' : '') +
+              (p.ulozeneDni < p.celeDni ? ' · neúplné obdobie' : '') : '';
+            li.append(popis, hodnota);
+            if (p?.ulozeneDni || p?.dnesPriebezne) li.append(statistika);
+            li.append(pokrytie);
             id('sucty').append(li);
           }
           if (Object.values(j.mesiace as Record<string, Sucet>).some((x) => x.bezCeny)) {
-            stav.textContent = '* Neúplný súčet. Niektorým volaniam chýba cena.';
+            stav.textContent += (stav.textContent ? ' ' : '') + '* Neúplný súčet. Niektorým volaniam chýba cena.';
           }
         } else {
           if (typ === 'clanky') clanky = j.dni;
           else {
             naklady = j.dni as Record<string, Den>;
-            if (Object.values(naklady).some((x) => x.bezCeny)) stav.textContent = '* Neúplný súčet. Niektorým volaniam chýba cena.';
+            if (Object.values(naklady).some((x) => x.bezCeny)) stav.textContent += (stav.textContent ? ' ' : '') + '* Neúplný súčet. Niektorým volaniam chýba cena.';
           }
           kresli(m, clanky, naklady);
         }

@@ -147,3 +147,23 @@ Mesačný prehľad ukazuje vybraný kalendárny mesiac a dva predchádzajúce.
 Po nasadení v privátnom okne skontrolujte presmerovanie na `/admin/`.
 Po prihlásení vyberte mesiac s reálnym behom, porovnajte denný počet s PR a
 kliknutím na cenu overte modely a nulové ceny oproti projektu v Langfuse.
+
+### Trvalá história nákladov
+
+Databáza Cloudflare D1 `bitoviny-statistiky` (EÚ, väzba `STATISTIKY_DB`)
+uchováva po jednom súhrne na ukončený kalendárny deň: cenu, počty volaní,
+chýbajúce ceny, chyby a rovnaké ukazovatele po modeloch. Neobsahuje prompty,
+výstupy ani kľúče. Články ďalej čítame z trvalej histórie GitHubu.
+
+Workflow **Archív štatistík** beží denne (07:41 UTC) a dá sa spustiť ručne
+z hlavnej vetvy. Podpísaným GitHub OIDC tokenom zavolá interný endpoint.
+Cloudflare použije existujúce Viewer kľúče, načíta pri prvom behu posledných
+28 celých dní a potom dopĺňa chýbajúce dni v tomto okne a opakovane overí
+posledný týždeň. Nevyžaduje nové trvalé tajomstvo ani volania LLM.
+Existujúci deň sa aktualizuje, staré dni sa nemažú. Neúplný mesiac sa
+označí počtom dostupných dní. Dnešné priebežné údaje sa načítavajú živo
+a do archívu prídu až po skončení dňa. Zdrojové údaje mimo okna, ktoré sme
+ešte nestihli uložiť, sa spätne nedopĺňajú odhadom.
+
+Po prvom produkčnom nasadení spustite workflow **Archív štatistík**
+ručne na hlavnej vetve. Výsledok obsahuje len počet a rozsah uložených dní.
