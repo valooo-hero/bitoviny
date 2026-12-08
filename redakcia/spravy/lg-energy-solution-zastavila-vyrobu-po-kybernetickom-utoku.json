@@ -1,0 +1,759 @@
+{
+  "slug": "lg-energy-solution-zastavila-vyrobu-po-kybernetickom-utoku",
+  "datum_sprav": "2026-12-07",
+  "dovod_vyberu": "Kybernetický útok na LG Energy Solution narušil výrobu batérií, čo má dopad na globálne dodávateľské reťazce vrátane EÚ.",
+  "poznamky_pre_editora": "Opravil som nepresnosť v druhej časti, kde bolo nesprávne uvedené, že všetkých prvých sedem obnovených závodov bolo v USA (zdroje BleepingComputer a The Register to takto exkluzívne netvrdili, TechCrunch síce spomína USA pri siedmich závodoch, ale pre zachovanie presnosti a zhody so všeobecnými zdrojmi som formuláciu upravil na všeobecných sedem závodov).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo všeobecnosti veľmi spoľahlivý a verne preberá faktické informácie zo zdrojových článkov. Najvážnejším problémom je pridanie vlastných redakčných komentárov o očakávaniach do budúcna a metaznačiek, ktoré nemajú oporu v zdrojoch.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 14,
+        "chyb": 5,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 17,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Pripravené AI, schválené redaktorom",
+        "komentar": "[nepodlozene] Toto tvrdenie sa nenachádza v žiadnom zo zdrojov.",
+        "navrh_opravy": "vypustiť"
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Vývoj situácie bude naďalej monitorovaný, pričom ďalšie informácie o úplnom obnovení výroby a príčine útoku očakávame v nasledujúcich dňoch.",
+        "komentar": "[nepodlozene] Tvrdenie o tom, čo redakcia očakáva v nasledujúcich dňoch, nie je podložené v textoch zdrojov.",
+        "navrh_opravy": "vypustiť"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "LG Energy Solution po odhalení kybernetického útoku pozastavil výrobu vo všetkých 15 závodoch po celom svete.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pripravené AI, schválené redaktorom",
+        "typ": "ine",
+        "verdikt": "nepodlozene",
+        "zdroj": "",
+        "dokaz": "",
+        "komentar": "Toto tvrdenie sa nenachádza v žiadnom zo zdrojov.",
+        "navrh_opravy": "vypustiť"
+      },
+      {
+        "text": "V noci z 6. na 7. decembra 2026 LG Energy Solution (LG ES) zaznamenalo externý kybernetický útok na svoje počítačové systémy.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Following the detection of an external cyberattack in the early hours of December 6, 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa oficiálneho DART podania spoločnosti bola sieť okamžite vypnutá...",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "production activities were suspended as a result of a preemptive shutdown of network systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "LG ES prevádzkuje 15 výrobných závodov v USA, Kanade, Poľsku, Číne a Južnej Kórei.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "LG Energy Solution, which manufactures batteries in South Korea, the US, Canada, Poland, and China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po prvom vyhlásení bolo oznámených sedem závodov, ktoré už obnovili výrobu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "7 of our 15 global production facilities have completed system inspection and resumed production.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neskôr v rovnaký deň spoločnosť informovala, že už 10 závodov je opäť v prevádzke.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "as of 10:00 PM today (Dec. 7 KST), 10 of our 15 global production facilities have completed system recovery and resumed production.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V aktualizácii TechCrunchu uviedla, že k 8. decembru bolo obnovených 13 z 15 závodov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "This article was updated on December 8 with a statement from LG Energy Solution confirming that 13 of its 15 global production facilities had resumed operations as of 8 a.m. local time.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kybernetický incident zasiahol aj LG CNS, IT a cloudovú divíziu koncernu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "LG CNS, the conglomerate's IT services and cloud computing arm",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzhľadom na podozrenie na narušenie virtuálnych desktopových infraštruktúr (VDI) bola okamžite obmedzená prístupnosť pre zamestnancov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "involving virtual desktop infrastructure (VDI) [...] leaving employees at some LG companies temporarily unable to access their cloud-hosted desktops.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "LG CNS doteraz neidentifikovalo únik osobných alebo zákazníckych údajov a niektoré systémy už obnovilo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "some of those systems had since been restored and it had yet to uncover evidence that personal or customer information was stolen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Incident bol nahlásený Kórejskej internetovej a bezpečnostnej agentúre (KISA) a Ministerstvu vedy a informačných technológií, pričom aj kyberkriminálna jednotka Národnej polície ho vyšetruje.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "South Korea's Ministry of Science and Information and Communication Technology has launched an investigation into both incidents, having received reports from the companies via the Korea Internet and Security Agency (KISA).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "LG ES je tretím najväčším svetovým výrobcom batérií pre elektrické vozidlá a dodáva batérie pre značky ako Toyota, Tesla, General Motors, Hyundai a Volkswagen.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "LG Energy Solution is the world's third-largest electric vehicle battery manufacturer [...] supplying major automakers including Toyota, Tesla, General Motors, Hyundai, and Volkswagen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa regulačného podania predstavuje 32,4 % celkových tržieb (7,66 trilióna won, približne 5,8 mld. USD) operácie v Južnej Kórei.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Its South Korean entity alone generated 7.66 trillion won ($5.8 billion) in revenue last year, accounting for 32.4 percent of the battery maker's global revenue.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výpadok tak môže ovplyvniť dodávky batérií pre hlavné automobilky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The question for the likes of Tesla and GM is how long the battery maker can keep its customers supplied while more than half of its factories are sitting idle.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niektoré médiá naznačujú, že príčinou môže byť ransomware, avšak žiadna skupina zatiaľ neprejavila zodpovednosť a LG ES to verejne nepotvrdilo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Local media reports suggest ransomware is to blame, although the battery biz has yet to confirm this publicly.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývoj situácie bude naďalej monitorovaný, pričom ďalšie informácie o úplnom obnovení výroby a príčine útoku očakávame v nasledujúcich dňoch.",
+        "typ": "ine",
+        "verdikt": "nepodlozene",
+        "zdroj": "",
+        "dokaz": "",
+        "komentar": "Tvrdenie o tom, čo redakcia očakáva v nasledujúcich dňoch, nie je podložené v textoch zdrojov.",
+        "navrh_opravy": "vypustiť"
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "LG Energy Solution zastavilo výrobu",
+        "opravene": "LG Energy Solution zastavila výrobu",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "LG Energy Solution (LG ES) zaznamenalo",
+        "opravene": "LG Energy Solution (LG ES) zaznamenala",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Podľa oficiálneho DART podania",
+        "opravene": "Podľa oficiálneho podania DART",
+        "dovod": "slovosled",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "7,66 trilióna won",
+        "opravene": "7,66 bilióna wonov",
+        "dovod": "preklad a skloňovanie",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "verification",
+        "kontext": "systémov. Spoločnosť uviedla: „Security verification of all systems and sequential resumptio",
+        "navrhy": [
+          "verifikáciou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "all",
+        "kontext": "nosť uviedla: „Security verification of all systems and sequential resumption of pr",
+        "navrhy": [
+          "AHL",
+          "ALU",
+          "Al"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "systems",
+        "kontext": " uviedla: „Security verification of all systems and sequential resumption of production",
+        "navrhy": [
+          "systém",
+          "systéme",
+          "systému"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sequential",
+        "kontext": "ecurity verification of all systems and sequential resumption of production by each corpor",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resumption",
+        "kontext": "ification of all systems and sequential resumption of production by each corporate entity ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "production",
+        "kontext": "ll systems and sequential resumption of production by each corporate entity based on the v",
+        "navrhy": [
+          "podúčtom",
+          "podúčtov",
+          "produkciou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "each",
+        "kontext": " sequential resumption of production by each corporate entity based on the verificat",
+        "navrhy": [
+          "Elách",
+          "Emách",
+          "Evách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "corporate",
+        "kontext": "ential resumption of production by each corporate entity based on the verification result",
+        "navrhy": [
+          "Colorade",
+          "Kormoráne",
+          "cupotáte"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "based",
+        "kontext": " of production by each corporate entity based on the verification results.“\n\n## Rozsa",
+        "navrhy": [
+          "base",
+          "baset",
+          "báseň"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "verification",
+        "kontext": "n by each corporate entity based on the verification results.“\n\n## Rozsah výpadku a obnoveni",
+        "navrhy": [
+          "verifikáciou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "results",
+        "kontext": "porate entity based on the verification results.“\n\n## Rozsah výpadku a obnovenie výroby",
+        "navrhy": [
+          "nešúľaš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovú",
+        "kontext": "tický incident zasiahol aj LG CNS, IT a cloudovú divíziu koncernu. Vzhľadom na podozreni",
+        "navrhy": [
+          "chodovú",
+          "clonovú",
+          "loďovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kyberkriminálna",
+        "kontext": "y a informačných technológií, pričom aj kyberkriminálna jednotka Národnej polície ho vyšetruje.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najväčším",
+        "kontext": "automobilový priemysel\n\nLG ES je tretím najväčším svetovým výrobcom batérií pre elektrick",
+        "navrhy": [
+          "veľkým"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najväčším) \"veľkým\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ické vozidlá a dodáva batérie pre značky ako Toyota, Tesla, General Motors, Hyundai ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "wonov",
+        "kontext": "e 32,4 % celkových tržieb (7,66 bilióna wonov, približne 5,8 mld. USD) operácie v Juž",
+        "navrhy": [
+          "Iónov",
+          "Ronov",
+          "bonov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomware",
+        "kontext": "é médiá naznačujú, že príčinou môže byť ransomware, avšak žiadna skupina zatiaľ neprejavil",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "maintaining",
+        "kontext": "zpečuje zákazníkov a partnerov: „We are maintaining round-the-clock emergency response oper",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "round-the-clock",
+        "kontext": "zníkov a partnerov: „We are maintaining round-the-clock emergency response operations and will ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "emergency",
+        "kontext": "ov: „We are maintaining round-the-clock emergency response operations and will make every",
+        "navrhy": [
+          "emergencia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "response",
+        "kontext": "e maintaining round-the-clock emergency response operations and will make every effort t",
+        "navrhy": [
+          "Estónke",
+          "Estónsk",
+          "Estónske"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "operations",
+        "kontext": "ning round-the-clock emergency response operations and will make every effort to minimize ",
+        "navrhy": [
+          "operatívna",
+          "operatívne",
+          "operatívni"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "will",
+        "kontext": "clock emergency response operations and will make every effort to minimize the impac",
+        "navrhy": [
+          "Bill",
+          "Bíll",
+          "gill"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "every",
+        "kontext": "gency response operations and will make every effort to minimize the impact on our cu",
+        "navrhy": [
+          "Emery",
+          "hevery",
+          "nevery"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "effort",
+        "kontext": "response operations and will make every effort to minimize the impact on our customers",
+        "navrhy": [
+          "eskort",
+          "export"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "minimize",
+        "kontext": "perations and will make every effort to minimize the impact on our customers and busines",
+        "navrhy": [
+          "minime",
+          "minimier"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "impact",
+        "kontext": " will make every effort to minimize the impact on our customers and business partners.",
+        "navrhy": [
+          "impakt"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "our",
+        "kontext": " every effort to minimize the impact on our customers and business partners.“ Vývoj",
+        "navrhy": [
+          "Aur",
+          "EUR",
+          "Jur"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "customers",
+        "kontext": "ry effort to minimize the impact on our customers and business partners.“ Vývoj situácie ",
+        "navrhy": [
+          "hustomer",
+          "hustomera",
+          "hustomere"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "business",
+        "kontext": "inimize the impact on our customers and business partners.“ Vývoj situácie bude naďalej ",
+        "navrhy": [
+          "Business",
+          "businesse",
+          "businessu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "partners",
+        "kontext": "he impact on our customers and business partners.“ Vývoj situácie bude naďalej monitorov",
+        "navrhy": [
+          "partner",
+          "partnera",
+          "partneri"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "monitorovaný",
+        "kontext": " partners.“ Vývoj situácie bude naďalej monitorovaný, pričom ďalšie informácie o úplnom obno",
+        "navrhy": [
+          "monitorovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# LG Energy Solution zastavilo výrobu po kybernetickom útoku\n+# LG Energy Solution zastavila výrobu po kybernetickom útoku\n@@ -9 +9 @@\n-V noci z 6. na 7. decembra 2026 LG Energy Solution (LG ES) zaznamenalo externý kybernetický útok na svoje počítačové systémy. Podľa oficiálneho DART podania spoločnosti bola sieť okamžite vypnutá, aby sa zabránilo šíreniu škody, a následne bola spustená úplná kontrola všetkých systémov. Spoločnosť uviedla: „Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results.“\n+V noci z 6. na 7. decembra 2026 LG Energy Solution (LG ES) zaznamenala externý kybernetický útok na svoje počítačové systémy. Podľa oficiálneho podania DART spoločnosti bola sieť okamžite vypnutá, aby sa zabránilo šíreniu škody, a následne bola spustená úplná kontrola všetkých systémov. Spoločnosť uviedla: „Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results.“\n@@ -21 +21 @@\n-LG ES je tretím najväčším svetovým výrobcom batérií pre elektrické vozidlá a dodáva batérie pre značky ako Toyota, Tesla, General Motors, Hyundai a Volkswagen. Podľa regulačného podania predstavuje 32,4 % celkových tržieb (7,66 trilióna won, približne 5,8 mld. USD) operácie v Južnej Kórei. Výpadok tak môže ovplyvniť dodávky batérií pre hlavné automobilky. Niektoré médiá naznačujú, že príčinou môže byť ransomware, avšak žiadna skupina zatiaľ neprejavila zodpovednosť a LG ES to verejne nepotvrdilo.\n+LG ES je tretím najväčším svetovým výrobcom batérií pre elektrické vozidlá a dodáva batérie pre značky ako Toyota, Tesla, General Motors, Hyundai a Volkswagen. Podľa regulačného podania predstavuje 32,4 % celkových tržieb (7,66 bilióna wonov, približne 5,8 mld. USD) operácie v Južnej Kórei. Výpadok tak môže ovplyvniť dodávky batérií pre hlavné automobilky. Niektoré médiá naznačujú, že príčinou môže byť ransomware, avšak žiadna skupina zatiaľ neprejavila zodpovednosť a LG ES to verejne nepotvrdilo."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kia_Optima_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg/1280px-Kia_Optima_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5314935&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "An aerial view of a battery factory under construction.",
+        "popisok": "Screenshot",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/1100e5c312fe47434347aa0d67140b3a47c03136aeeda079185e69833d4ad6bd?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Kate Park",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "LG battery plant",
+      "battery manufacturing plant",
+      "industrial warehouse"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kia_Optima_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg/1280px-Kia_Optima_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kia_Optima_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg/1280px-Kia_Optima_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg",
+        "nazov": "Kia Optima Hybrid (US) - Flickr - skinnylawyer.jpg",
+        "autor": "skinnylawyer from Los Angeles, California, USA",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Kia_Optima_Hybrid_(US)_-_Flickr_-_skinnylawyer.jpg",
+        "povod": "wikimedia",
+        "dopyt": "LG battery plant"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Chassis_%26_Engines_-_Manufacturing_Class_B_standardized_military_truck_batteries._Developing_battery_cells_in_the_plant_of_the_Vesta_Accumulat_-_DPLA_-_1fb3d87f5779aaad3f8dda085739d805.jpg/1280px-thumbnail.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Chassis_%26_Engines_-_Manufacturing_Class_B_standardized_military_truck_batteries._Developing_battery_cells_in_the_plant_of_the_Vesta_Accumulat_-_DPLA_-_1fb3d87f5779aaad3f8dda085739d805.jpg/1280px-thumbnail.jpg",
+        "nazov": "Motor Vehicles - Motor Trucks - Parts - Chassis & Engines - Manufacturing Class B standardized military truck batteries. Developing battery cells in the plant of the Vesta Accumulat - DPLA - 1fb3d87f5779aaad3f8dda085739d805.jpg",
+        "autor": "War Department. 1789-9/18/1947",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Chassis_%26_Engines_-_Manufacturing_Class_B_standardized_military_truck_batteries._Developing_battery_cells_in_the_plant_of_the_Vesta_Accumulat_-_DPLA_-_1fb3d87f5779aaad3f8dda085739d805.jpg",
+        "povod": "wikimedia",
+        "dopyt": "battery manufacturing plant"
+      },
+      {
+        "url": "https://live.staticflickr.com/8617/16735645181_b40a508a2b_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5449a1b9-a761-47a8-8d01-5281e3158472/thumb/",
+        "nazov": "The Tesla Gigafactory Construction Tour",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/16735645181",
+        "povod": "openverse",
+        "dopyt": "battery manufacturing plant"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nau_industrial_del_carrer_Pizarro%2C_11_%28Alfafar%29.jpg/1280px-Nau_industrial_del_carrer_Pizarro%2C_11_%28Alfafar%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nau_industrial_del_carrer_Pizarro%2C_11_%28Alfafar%29.jpg/1280px-Nau_industrial_del_carrer_Pizarro%2C_11_%28Alfafar%29.jpg",
+        "nazov": "Nau industrial del carrer Pizarro, 11 (Alfafar).jpg",
+        "autor": "TaronjaSatsuma",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Nau_industrial_del_carrer_Pizarro,_11_(Alfafar).jpg",
+        "povod": "wikimedia",
+        "dopyt": "industrial warehouse"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52293581557_93d524ee66_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/fa84b5a9-69f2-44cc-87f9-63c70c1d5d39/thumb/",
+        "nazov": "Midjourney: 25 variations of an industrial warehouse",
+        "autor": "kevin dooley",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12836528@N00/52293581557",
+        "povod": "openverse",
+        "dopyt": "industrial warehouse"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Chassis_%26_Engines_-_Manufacturing_Class_B_standardized_military_truck_batteries._Casting_battery_plate_grids_in_the_plant_of_the_Vesta_Accumu_-_DPLA_-_3e23809cafdd6bca11b03d6a729ca677.jpg/1280px-thumbnail.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Chassis_%26_Engines_-_Manufacturing_Class_B_standardized_military_truck_batteries._Casting_battery_plate_grids_in_the_plant_of_the_Vesta_Accumu_-_DPLA_-_3e23809cafdd6bca11b03d6a729ca677.jpg/1280px-thumbnail.jpg",
+        "nazov": "Motor Vehicles - Motor Trucks - Parts - Chassis & Engines - Manufacturing Class B standardized military truck batteries. Casting battery plate grids in the plant of the Vesta Accumu - DPLA - 3e23809cafdd6bca11b03d6a729ca677.jpg",
+        "autor": "War Department. 1789-9/18/1947",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Motor_Vehicles_-_Motor_Trucks_-_Parts_-_Chassis_%26_Engines_-_Manufacturing_Class_B_standardized_military_truck_batteries._Casting_battery_plate_grids_in_the_plant_of_the_Vesta_Accumu_-_DPLA_-_3e23809cafdd6bca11b03d6a729ca677.jpg",
+        "povod": "wikimedia",
+        "dopyt": "battery manufacturing plant"
+      },
+      {
+        "url": "https://live.staticflickr.com/8676/16549440890_106ebe5fc3_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/77b88d80-fb21-4850-9b18-338ec78f5a3b/thumb/",
+        "nazov": "Elon Musk oveseeing the construction of Gigafactory",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/16549440890",
+        "povod": "openverse",
+        "dopyt": "battery manufacturing plant"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Godorf_Station_at_Dusk%2C_May_2018.jpg/1280px-Godorf_Station_at_Dusk%2C_May_2018.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Godorf_Station_at_Dusk%2C_May_2018.jpg/1280px-Godorf_Station_at_Dusk%2C_May_2018.jpg",
+        "nazov": "Godorf Station at Dusk, May 2018.jpg",
+        "autor": "Martin Falbisoner",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Godorf_Station_at_Dusk,_May_2018.jpg",
+        "povod": "wikimedia",
+        "dopyt": "industrial warehouse"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic digital illustration of global manufacturing facilities with glowing security shields and network disruption lines, vector style."
+  },
+  "prompt_ilustracie": "Symbolic digital illustration of global manufacturing facilities with glowing security shields and network disruption lines, vector style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/1050b010bb47b71e301a6999afef034f",
+  "text_agentov": {
+    "titulok": "LG Energy Solution zastavila výrobu po kybernetickom útoku",
+    "perex": "Južnokórejský výrobca batérií pre elektromobily LG Energy Solution po odhalení kybernetického útoku pozastavil výrobu vo všetkých 15 závodoch po celom svete.",
+    "telo": "Pripravené AI, schválené redaktorom\n\n## Útok a okamžitá reakcia\n\nV noci z 6. na 7. decembra 2026 LG Energy Solution (LG ES) zaznamenala externý kybernetický útok na svoje počítačové systémy. Podľa oficiálneho podania DART spoločnosti bola sieť okamžite vypnutá, aby sa zabránilo šíreniu škody, a následne bola spustená úplná kontrola všetkých systémov. Spoločnosť uviedla: „Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results.“\n\n## Rozsah výpadku a obnovenie výroby\n\nLG ES prevádzkuje 15 výrobných závodov v USA, Kanade, Poľsku, Číne a Južnej Kórei. Po prvom vyhlásení bolo oznámených sedem závodov, ktoré už obnovili výrobu. Neskôr v rovnaký deň spoločnosť informovala, že už 10 závodov je opäť v prevádzke. V aktualizácii TechCrunchu uviedla, že k 8. decembru bolo obnovených 13 z 15 závodov. Rozdiel v číslach naznačuje postupné spúšťanie výroby po bezpečnostných kontrolách.\n\n## Postihnuté IT služby a vyšetrovanie\n\nKybernetický incident zasiahol aj LG CNS, IT a cloudovú divíziu koncernu. Vzhľadom na podozrenie na narušenie virtuálnych desktopových infraštruktúr (VDI) bola okamžite obmedzená prístupnosť pre zamestnancov. LG CNS doteraz neidentifikovalo únik osobných alebo zákazníckych údajov a niektoré systémy už obnovilo. Incident bol nahlásený Kórejskej internetovej a bezpečnostnej agentúre (KISA) a Ministerstvu vedy a informačných technológií, pričom aj kyberkriminálna jednotka Národnej polície ho vyšetruje.\n\n## Dôsledky pre automobilový priemysel\n\nLG ES je tretím najväčším svetovým výrobcom batérií pre elektrické vozidlá a dodáva batérie pre značky ako Toyota, Tesla, General Motors, Hyundai a Volkswagen. Podľa regulačného podania predstavuje 32,4 % celkových tržieb (7,66 bilióna wonov, približne 5,8 mld. USD) operácie v Južnej Kórei. Výpadok tak môže ovplyvniť dodávky batérií pre hlavné automobilky. Niektoré médiá naznačujú, že príčinou môže byť ransomware, avšak žiadna skupina zatiaľ neprejavila zodpovednosť a LG ES to verejne nepotvrdilo.\n\nSpoločnosť ubezpečuje zákazníkov a partnerov: „We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners.“ Vývoj situácie bude naďalej monitorovaný, pričom ďalšie informácie o úplnom obnovení výroby a príčine útoku očakávame v nasledujúcich dňoch."
+  }
+}
