@@ -35,17 +35,23 @@ test('PR redakcie sa zoskupujú podľa vytvorenia a dnešného stavu', async () 
 test('Langfuse: stránkovanie, chyby, nulové a neznáme ceny, bez dvojitého započítania', async () => {
   const gen = (id, model, zmeny = {}) => ({ id, type: 'GENERATION', traceName: 'clanok',
     startTime: '2026-11-30T23:05:00Z', providedModelName: model, ...zmeny });
-  const platene = gen('a', 'gemini', { totalCost: 0.015, metadata: { bitoviny_provider: 'google' } });
+  const platene = gen('a', undefined, { traceName: null, traceId: 'editorial', model: 'gemini', totalCost: 0.015, metadata: '{"bitoviny_provider":"google"}' });
   const nula = gen('b', 'bezplatny', { costDetails: { total: 0 } });
   const neznama = gen('c', 'deepseek', { totalCost: 0, costDetails: {} });
   const chyba = gen('d', undefined, { level: 'ERROR', metadata: { bitoviny_model: 'baidu/model:free', bitoviny_provider: 'openrouter' } });
   const november = gen('n', 'm', { startTime: '2026-11-30T22:59:59Z', totalCost: 0.05 });
-  const vynechat = gen('x', 'm', { traceName: 'eval-factcheck-chyby', totalCost: 50 });
+  const vynechat = gen('x', 'm', { traceId: 'test', traceName: null, totalCost: 50 });
   let strany = 0;
   const { dni, mesiace } = await naklady({ LANGFUSE_PUBLIC_KEY: 'test', LANGFUSE_SECRET_KEY: 'test' },
     obdobie('2026-12', 3), async (url, opts) => {
       assert.equal(opts.redirect, 'manual');
       assert.ok(opts.headers.Authorization.startsWith('Basic '));
+      if (url.searchParams.get('isRootObservation') === 'true') {
+        return Response.json({ data: [
+          { id: 'root', traceId: 'editorial', name: 'clanok' },
+          { id: 'eval', traceId: 'test', name: 'eval-factcheck-chyby' },
+        ], meta: {} });
+      }
       if (++strany === 1) {
         assert.equal(url.searchParams.get('type'), 'GENERATION');
         assert.ok(!url.searchParams.get('fields').includes('io'));
@@ -57,6 +63,7 @@ test('Langfuse: stránkovanie, chyby, nulové a neznáme ceny, bez dvojitého za
   assert.equal(mesiace['2026-11'].cena, 0.05);
   assert.equal(mesiace['2026-10'].volania, 0);
   assert.deepEqual(mesiace['2026-12'], { cena: 0.015, volania: 4, bezplatne: 2, bezCeny: 1, chyby: 1 });
+  assert.equal(dni['2026-12-01'].modely.find(m => m.provider === 'google').model, 'gemini');
   assert.equal(dni['2026-12-01'].modely.find((m) => m.provider === 'openrouter').bezplatne, 1);
 });
 

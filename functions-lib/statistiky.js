@@ -67,15 +67,19 @@ export function posunDen(d, posun) {
 export const prazdne = () => ({ volania: 0, chyby: 0, bezplatne: 0, bezCeny: 0, cena: 0 });
 const jeCena = (n) => typeof n === 'number' && Number.isFinite(n) && n >= 0;
 
-export function zaznamenaj(pozorovanie, rozsah, dni, mesiace) {
+export function zaznamenaj(pozorovanie, rozsah, dni, mesiace, redakcneTrasy = new Set()) {
   const o = pozorovanie;
-  if (o.type !== 'GENERATION' || !produkcia.has(o.traceName) || !Number.isFinite(Date.parse(o.startTime))) return;
+  if (o.type !== 'GENERATION' || (!produkcia.has(o.traceName) && !redakcneTrasy.has(o.traceId)) || !Number.isFinite(Date.parse(o.startTime))) return;
   const d = den(o.startTime);
   const m = d.slice(0, 7);
   if (m < rozsah.od || m >= rozsah.doM || d < (rozsah.odDen ?? "") || d >= (rozsah.doDen ?? "9999")) return;
-  const meta = o.metadata && typeof o.metadata === 'object' ? o.metadata : {};
+  let meta = o.metadata;
+  if (typeof meta === 'string') {
+    try { meta = JSON.parse(meta); } catch { meta = null; }
+  }
+  meta = meta && typeof meta === 'object' ? meta : {};
   const provider = meta.bitoviny_provider || meta.ls_provider || '';
-  const model = meta.bitoviny_model || o.providedModelName || meta.ls_model_name || 'Neznámy model';
+  const model = meta.bitoviny_model || o.model || o.providedModelName || meta.ls_model_name || 'Neznámy model';
   const chyba = o.level === 'ERROR';
   const zadarmoPodlaTarify = model.endsWith(':free') || meta.bitoviny_free === '1';
   const cena = zadarmoPodlaTarify ? 0 : jeCena(o.costDetails?.total) ? o.costDetails.total :
@@ -111,53 +115,64 @@ export async function naklady(env, rozsah, nacitaj = fetch, {
   const auth = btoa(env.LANGFUSE_PUBLIC_KEY + ':' + env.LANGFUSE_SECRET_KEY);
   const dni = Object.create(null), mesiace = Object.create(null);
   for (let m = rozsah.od; m < rozsah.doM; m = posunMesiac(m, 1)) mesiace[m] = prazdne();
-  const parametre = {
-    fromStartTime: rozsah.odUtc, toStartTime: rozsah.doUtc, type: 'GENERATION',
-    fields: 'core,basic,model,usage,metadata,trace_context', limit: '1000',
-  };
-  const cursory = new Set();
-  const ids = new Set();
+  const limit = '1000';
+  // Jeden spoločný rozpočet: Hobby Worker má limit podpožiadaviek.
+  let zvysneDopyty = 42;
   let opakovane = false;
-  for (let strana = 0, cursor; strana < 42; strana++) {
-    url.search = new URLSearchParams(cursor ? { cursor } : parametre).toString();
-    const signal = AbortSignal.timeout(30_000);
-    let r, data;
-    try {
-      r = await nacitaj(url, {
-        headers: { Authorization: 'Basic ' + auth, Accept: 'application/json' },
-        redirect: 'manual', signal,
-      });
-      if (r.ok) data = await r.json();
-    } catch {
-      throw new ChybaLangfuse(signal.aborted ? 'langfuse_timeout' : r ? 'langfuse_odpoved' : 'langfuse_spojenie');
-    }
-    if (r.status === 429 && opakujPriLimite && !opakovane) {
-      // Hobby účty zdieľajú limit; počkáme najviac na jedno minútové okno.
-      const hlavicka = r.headers.get('Retry-After');
-      const sekundy = hlavicka === null ? 60 : /^\d+$/.test(hlavicka) ? Number(hlavicka) :
-        Math.ceil((Date.parse(hlavicka) - Date.now()) / 1000);
-      if (Number.isFinite(sekundy) && sekundy <= 60) {
-        opakovane = true;
-        await pockaj((Math.max(1, sekundy) + 1) * 1000);
-        strana--;
-        continue;
+  async function strankuj(parametre, spracuj) {
+    const cursory = new Set(), ids = new Set();
+    let cursor;
+    while (zvysneDopyty-- > 0) {
+      url.search = new URLSearchParams(cursor ? { cursor } : parametre).toString();
+      const signal = AbortSignal.timeout(30_000);
+      let r, data;
+      try {
+        r = await nacitaj(url, {
+          headers: { Authorization: 'Basic ' + auth, Accept: 'application/json' },
+          redirect: 'manual', signal,
+        });
+        if (r.ok) data = await r.json();
+      } catch {
+        throw new ChybaLangfuse(signal.aborted ? 'langfuse_timeout' : r ? 'langfuse_odpoved' : 'langfuse_spojenie');
       }
+      if (r.status === 429 && opakujPriLimite && !opakovane) {
+        const hlavicka = r.headers.get('Retry-After');
+        const sekundy = hlavicka === null ? 60 : /^\d+$/.test(hlavicka) ? Number(hlavicka) :
+          Math.ceil((Date.parse(hlavicka) - Date.now()) / 1000);
+        if (Number.isFinite(sekundy) && sekundy <= 60) {
+          opakovane = true;
+          await pockaj((Math.max(1, sekundy) + 1) * 1000);
+          continue;
+        }
+      }
+      if (!r.ok) throw new ChybaLangfuse('langfuse_http', r.status);
+      if (!Array.isArray(data?.data) || !data.meta) throw new ChybaLangfuse('langfuse_odpoved');
+      for (const o of data.data) {
+        if (ids.has(o.id)) continue;
+        ids.add(o.id);
+        spracuj(o);
+      }
+      cursor = data.meta.cursor ?? data.meta.nextCursor;
+      if (!cursor) return;
+      if (cursory.has(cursor)) break;
+      cursory.add(cursor);
     }
-    if (!r.ok) throw new ChybaLangfuse('langfuse_http', r.status);
-    if (!Array.isArray(data?.data) || !data.meta) throw new ChybaLangfuse('langfuse_odpoved');
-    for (const o of data.data) {
-      if (ids.has(o.id)) continue;
-      ids.add(o.id);
-      zaznamenaj(o, rozsah, dni, mesiace);
-    }
-    cursor = data.meta.cursor ?? data.meta.nextCursor;
-    if (!cursor) {
-      for (const d of Object.values(dni)) d.modely = Object.values(d.modely)
-        .sort((a, b) => b.cena - a.cena || b.volania - a.volania || a.model.localeCompare(b.model));
-      return { dni, mesiace };
-    }
-    if (cursory.has(cursor)) break;
-    cursory.add(cursor);
+    throw new ChybaLangfuse('langfuse_strankovanie');
   }
-  throw new ChybaLangfuse('langfuse_strankovanie');
+
+  // Názov redakčnej úlohy je na koreňovom pozorovaní. Pole traceName
+  // v zázname vnoreného GENERATION je v tomto projekte prázdne.
+  const redakcneTrasy = new Set();
+  await strankuj({
+    fromStartTime: new Date(Date.parse(rozsah.odUtc) - 86400_000).toISOString(),
+    toStartTime: rozsah.doUtc, isRootObservation: 'true', fields: 'core,basic', limit,
+  }, o => { if (typeof o.traceId === 'string' && produkcia.has(o.name)) redakcneTrasy.add(o.traceId); });
+
+  await strankuj({
+    fromStartTime: rozsah.odUtc, toStartTime: rozsah.doUtc, type: 'GENERATION',
+    fields: 'core,basic,model,usage,metadata,trace_context', limit,
+  }, o => zaznamenaj(o, rozsah, dni, mesiace, redakcneTrasy));
+  for (const d of Object.values(dni)) d.modely = Object.values(d.modely)
+    .sort((a, b) => b.cena - a.cena || b.volania - a.volania || a.model.localeCompare(b.model));
+  return { dni, mesiace };
 }
