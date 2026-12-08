@@ -1,0 +1,548 @@
+{
+  "slug": "unik-dat-z-doordash-zasiahol-vyse-273-milionov-emailovych-adries",
+  "datum_sprav": "2026-12-07",
+  "dovod_vyberu": "Únik údajov DoorDash postihol viac ako 270 miliónov používateľov, čo je jeden z najväčších dátových únikov poslednej doby.",
+  "poznamky_pre_editora": "Doplnila som špecifické štatistiky zo zdrojov BleepingComputer a The Register: celkový počet zákazníkov DoorDash (56 miliónov), podrobnosti o hackerskej skupine The Cabal (jej manifest, počet 3 napadnutých organizácií a vyhlásenie, že nevyjednávajú), vyjadrenia Troya Hunta o tom, že jeho rodina notifikáciu nedostala, odporúčania pre zákazníkov (phishing), ako aj detaily o tom, že DoorDash oslovil úrady a najal externých expertov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo všeobecnosti veľmi spoľahlivý a drží sa poskytnutých zdrojov. Jediným menším problémom je nepresnosť pri tvrdení o plošnom informovaní používateľov, ktoré zdroje opisujú detailnejšie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 28,
+        "potvrdenych": 27,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "hoci spoločnosť tvrdila, že priamo informovala všetkých zasiahnutých používateľov",
+        "komentar": "[nepresne] Koncept zamieňa formuláciu o notifikácii všetkých zasiahnutých používateľov so skutočným tvrdením v inom zdroji, avšak BleepingComputer uvádza, že to platilo len pre partnerov, a The Register uvádza priame informovanie zasiahnutých používateľov.",
+        "navrh_opravy": "hoci spoločnosť tvrdila, že priamo informovala zasiahnutých používateľov"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Únik dát z DoorDash zasiahol vyše 273 miliónov emailových adries",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Have I Been Pwned potvrdila autenticitu údajov z kybernetického útoku na platformu DoorDash, pri ktorom útočníci využili umelú inteligenciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "HIBP's verification confirmed the data's authenticity",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "databázu obsahujúcu 273,9 milióna unikátnych emailových adries",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "DoorDash zákaznícku základňu čítajúcu 56 miliónov používateľov, pričom väčšina z nich sa nachádza v Spojených štátoch",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the company has a customer base of 56 million, most of it in the United States.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť DoorDash zverejnila informácie o incidente 3. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "American online food ordering and delivery platform DoorDash disclosed on December 3",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "útočníci využili nástroje umelej inteligencie na prekonanie zraniteľnosti v systémoch firmy a získali neoprávnený prístup",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "threat actors using AI tools exploited a vulnerability in its systems and gained unauthorized access",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci testovali systémy na zraniteľnosti už 22. októbra a 25. novembra, pričom presný dátum prieniku zatiaľ nie je známy",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The attacker checked its systems for vulnerabilities on October 22 and November 25. It is unclear when the hacker breached the systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi ukradnuté údaje patria mená, emailové adresy, telefónne čísla, doručovacie adresy a miesta vyzdvihnutia objednávok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "stole data such as names, email addresses, phone numbers, delivery addresses, and drop-off locations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre menšiu skupinu kuriérov, známych ako Dashers, unikli aj štatistiky doručení, dátumy prvých doručení a výšky niektorých bonusov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "For a small subset of delivery drivers, known as Dashers, the exposed information may also include delivery counts, first delivery dates, and certain referral bonus amounts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "DoorDash potvrdil, že heslá, údaje o platobných kartách, kompletné bankové detaily ani vládne identifikačné čísla kuriérov napadnuté neboli",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K zodpovednosti za útok sa 4. decembra prihlásila nová hackerská skupina s názvom The Cabal",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A new ransomware group called ‘The Cabal’ claimed the DoorDash attack on December 4",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zverejnila vzorku 6,9 milióna riadkov dát",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "published on their extortion site a data sample of 6.9 million rows.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tvrdí, že vlastní korpus s viac ako 300 miliónmi spotrebiteľských záznamov vrátane mien, adries, emailov a telefónnych čísel",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "claimed to hold a \"row corpus\" of more than 300 million consumer records, including names, addresses, emails, emailmd5, and phone numbers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skupina The Cabal doteraz v USA, Kanade a Japonsku napadla tri veľké organizácie",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Cabal is a new ransomware group that has so far claimed three major organizations in the U.S., Japan, and Canada.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vo svojom manifeste vystupuje ako tajná organizácia, ktorá sa obrátila proti inštitúciám za to, že komercionalizovali a zle zaobchádzali s osobnými údajmi ľudí",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Cabal portrays itself as a clandestine organization that has conducted surveillance for centuries, but has now decided to turn against those it previously served after they commercialized, mishandled, and leaked people’s private information.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek zverejneniu kontaktných údajov však skupina deklaruje, že s obeťami nevyjednáva a na správy nereaguje",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Despite providing a set of contact details, the terms under its ‘modus operandi’ mention that they do not negotiate or respond to communications.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bylo 56 percent uniknutých emailových adries už v ich databáze z predchádzajúcich únikov, čo znamená približne 120,5 milióna novo kompromitovaných adries",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "56% of the email addresses were already in its database from previous data breaches, leaving approximately 120.5 million newly exposed addresses.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zakladateľ HIBP Troy Hunt upozornil, že dáta obsahovali aj adresy členov jeho rodiny, pričom DoorDash ich o incidente neinformoval",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Troy Hunt, who runs HIBP, said his wife and son were both in the dataset but neither had received a notification from DoorDash.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hoci spoločnosť tvrdila, že priamo informovala všetkých zasiahnutých používateľov",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "BleepingComputer",
+        "dokaz": "DoorDash said that it notified all impacted users",
+        "komentar": "Koncept zamieňa formuláciu o notifikácii všetkých zasiahnutých používateľov so skutočným tvrdením v inom zdroji, avšak BleepingComputer uvádza, že to platilo len pre partnerov, a The Register uvádza priame informovanie zasiahnutých používateľov.",
+        "navrh_opravy": "hoci spoločnosť tvrdila, že priamo informovala zasiahnutých používateľov"
+      },
+      {
+        "text": "Zástupcovia platformy BleepingComputer sa na spoločnosť obrátili so žiadosťou o vyjadrenie, no odpoveď zatiaľ nedostali",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "BleepingComputer has contacted the company with a related request, but we have not received a response yet.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "DoorDash uviedol, že zraniteľnosť okamžite zatvoril, neoprávnený prístup zrušil, kontaktoval orgány činné v trestnom konaní, informoval úrady a prizval externých bezpečnostných expertov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "It said that it \"closed the vulnerability\" and revoked the unauthorized access, notified law enforcement, engaged outside cybersecurity experts",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma zároveň plánuje rozšíriť využívanie umelej inteligencie na posilnenie svojich obranných mechanizmov, aby boli systémy voči podobným útokom odolnejšie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "is expanding its existing work with AI so that its cyber defenses become more resilient to AI-assisted attacks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákazníkom zatiaľ odporúča zvýšiť opatrnosť pred potenciálnymi pokusmi o phishing cez email, telefón či SMS správy a nezdieľať heslá ani prihlasovacie kódy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "remain vigilant for potential phishing attempts via email, phone, and SMS, and to not share passwords or sign-in codes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o druhý známy únik dát v histórii spoločnosti DoorDash",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "This is DoorDash’s second-known data breach.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V roku 2019 firma priznala incident, pri ktorom hackeri ukradli 4,9 milióna záznamov zákazníkov, pracovníkov a obchodníkov takmer rok po samotnom útoku",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The company in 2019 disclosed a security incident almost a year after hackers stole 4.9 million records relating to DoorDash customers, workers, and merchants.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technologické portály upozorňujú, že ide o ďalší prípad v rastúcom zozname firiem, ktoré sa stali terčom kybernetických útokov poháňaných umelou inteligenciou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The food and grocery delivery app is the latest in a growing list of companies hit by AI-powered cyberattacks in recent months.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Takéto útoky využívajú open-source nástroje na rýchle vyhľadávanie bezpečnostných slabín v sieťach cieľových organizácií, pričom namiesto utajenia volia rýchlosť a zahltenie siete požiadavkami",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "open source penetration tools that use AI models to look for security vulnerabilities in a target’s network. These tools often trade stealth for speed by overwhelming a network with floods of requests",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "DoorDash na žiadosti o komentár zo strany médií zatiaľ nereagoval",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "DoorDash did not respond to our request for comment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "že nepochádzajú z older leaks.",
+        "opravene": "že nepochádzajú z predchádzajúcich únikov.",
+        "dovod": "cudzojazyčný výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "že s obťahmi nevyjednáva",
+        "opravene": "že s obeťami nevyjednáva",
+        "dovod": "preklep v slove",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ok. Pre menšiu skupinu kuriérov, známych ako Dashers, unikli aj štatistiky doručení,",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hackerská",
+        "kontext": " za útok sa 4. decembra prihlásila nová hackerská skupina s názvom The Cabal. Tá na svoji",
+        "navrhy": [
+          "hackera",
+          "hračkárska",
+          "maskérska"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ov dát a tvrdí, že vlastní korpus s viac ako 300 miliónmi spotrebiteľských záznamov ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "anizácie a vo svojom manifeste vystupuje ako tajná organizácia, ktorá sa obrátila pr",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "komercionalizovali",
+        "kontext": "sa obrátila proti inštitúciám za to, že komercionalizovali a zle zaobchádzali s osobnými údajmi ľu",
+        "navrhy": [
+          "skomercionalizovali"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "phishing",
+        "kontext": " opatrnosť pred potenciálnymi pokusmi o phishing cez email, telefón či SMS správy a nezd",
+        "navrhy": [
+          "Priskin",
+          "fisting",
+          "kvisling"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "u inteligenciou. Takéto útoky využívajú open-source nástroje na rýchle vyhľadávanie bezpečn",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Americká donášková platforma DoorDash čelí následkom vážneho bezpečnostného incidentu. Služba Have I Been Pwned (HIBP), ktorá monitoruje úniky údajov, získala databázu obsahujúcu 273,9 milióna unikátnych emailových adries pochádzajúcich z nedávneho narušenia systémov tejto spoločnosti. Samotná firma pritom presný počet dotknutých používateľov nezverejnila, zatiaľ čo HIBP overila pravosť údajov a potvrdila, že nepochádzajú z older leaks. Podľa najnovších štatistík má pritom spoločnosť DoorDash zákaznícku základňu čítajúcu 56 miliónov používateľov, pričom väčšina z nich sa nachádza v Spojených štátoch.\n+Americká donášková platforma DoorDash čelí následkom vážneho bezpečnostného incidentu. Služba Have I Been Pwned (HIBP), ktorá monitoruje úniky údajov, získala databázu obsahujúcu 273,9 milióna unikátnych emailových adries pochádzajúcich z nedávneho narušenia systémov tejto spoločnosti. Samotná firma pritom presný počet dotknutých používateľov nezverejnila, zatiaľ čo HIBP overila pravosť údajov a potvrdila, že nepochádzajú z predchádzajúcich únikov. Podľa najnovších štatistík má pritom spoločnosť DoorDash zákaznícku základňu čítajúcu 56 miliónov používateľov, pričom väčšina z nich sa nachádza v Spojených štátoch.\n@@ -11 +11 @@\n-K zodpovednosti za útok sa 4. decembra prihlásila nová hackerská skupina s názvom The Cabal. Tá na svojich stránkach zverejnila vzorku 6,9 milióna riadkov dát a tvrdí, že vlastní korpus s viac ako 300 miliónmi spotrebiteľských záznamov vrátane mien, adries, emailov a telefónnych čísel. Skupina The Cabal doteraz v USA, Kanade a Japonsku napadla tri veľké organizácie a vo svojom manifeste vystupuje ako tajná organizácia, ktorá sa obrátila proti inštitúciám za to, že komercionalizovali a zle zaobchádzali s osobnými údajmi ľudí. Napriek zverejneniu kontaktných údajov však skupina deklaruje, že s obťahmi nevyjednáva a na správy nereaguje.\n+K zodpovednosti za útok sa 4. decembra prihlásila nová hackerská skupina s názvom The Cabal. Tá na svojich stránkach zverejnila vzorku 6,9 milióna riadkov dát a tvrdí, že vlastní korpus s viac ako 300 miliónmi spotrebiteľských záznamov vrátane mien, adries, emailov a telefónnych čísel. Skupina The Cabal doteraz v USA, Kanade a Japonsku napadla tri veľké organizácie a vo svojom manifeste vystupuje ako tajná organizácia, ktorá sa obrátila proti inštitúciám za to, že komercionalizovali a zle zaobchádzali s osobnými údajmi ľudí. Napriek zverejneniu kontaktných údajov však skupina deklaruje, že s obeťami nevyjednáva a na správy nereaguje."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bolt_Food_courier_with_delivery_bag.jpg/1280px-Bolt_Food_courier_with_delivery_bag.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://secure.gravatar.com/avatar/1099c2a5bc8d3b9d36c58466359702654ca1d0824999adb24660b78d8e685d76?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Zack Whittaker",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/doordash.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1220909/2026/December/cabal.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "The Cabal",
+        "popisok": "Source: BleepingComputer",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=234203&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Tony Xu, co-founder and chief executive officer of DoorDash Inc., speaks during the Dash Forward event in San Francisco, California, US, on Tuesday, Sept. 29, 2026. DoorDash is allowing some users to order food by text message, stepping up efforts to integrate personal AI assistants ahead of its e-commerce rivals. Photographer: Jason Henry/Bloomberg",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Bloomberg)."
+      }
+    ],
+    "dopyty": [
+      "DoorDash delivery bag",
+      "food delivery bag",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bolt_Food_courier_with_delivery_bag.jpg/1280px-Bolt_Food_courier_with_delivery_bag.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bolt_Food_courier_with_delivery_bag.jpg/1280px-Bolt_Food_courier_with_delivery_bag.jpg",
+        "nazov": "Bolt Food courier with delivery bag.jpg",
+        "autor": "Alexander Corkhill",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Bolt_Food_courier_with_delivery_bag.jpg",
+        "povod": "wikimedia",
+        "dopyt": "food delivery bag"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Food_delivery_driver_in_car.jpg/1280px-Food_delivery_driver_in_car.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Food_delivery_driver_in_car.jpg/1280px-Food_delivery_driver_in_car.jpg",
+        "nazov": "Food delivery driver in car.jpg",
+        "autor": "Meanwell Packaging",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Food_delivery_driver_in_car.jpg",
+        "povod": "wikimedia",
+        "dopyt": "food delivery bag"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Food_delivery_driver_delivering_online_order.jpg/1280px-Food_delivery_driver_delivering_online_order.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Food_delivery_driver_delivering_online_order.jpg/1280px-Food_delivery_driver_delivering_online_order.jpg",
+        "nazov": "Food delivery driver delivering online order.jpg",
+        "autor": "Meanwell Packaging",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Food_delivery_driver_delivering_online_order.jpg",
+        "povod": "wikimedia",
+        "dopyt": "food delivery bag"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nazov": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment.jpg",
+        "autor": "Federal Bureau of Investigation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A_man_carrying_takeaway_delivery_packages.jpg/1280px-A_man_carrying_takeaway_delivery_packages.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A_man_carrying_takeaway_delivery_packages.jpg/1280px-A_man_carrying_takeaway_delivery_packages.jpg",
+        "nazov": "A man carrying takeaway delivery packages.jpg",
+        "autor": "Meanwell Packaging",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:A_man_carrying_takeaway_delivery_packages.jpg",
+        "povod": "wikimedia",
+        "dopyt": "food delivery bag"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Door_of_Rack_Server_Cabinet_Fujitsu_Primecenter.jpg/1280px-Door_of_Rack_Server_Cabinet_Fujitsu_Primecenter.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Door_of_Rack_Server_Cabinet_Fujitsu_Primecenter.jpg/1280px-Door_of_Rack_Server_Cabinet_Fujitsu_Primecenter.jpg",
+        "nazov": "Door of Rack Server Cabinet Fujitsu Primecenter.jpg",
+        "autor": "Trique303",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Door_of_Rack_Server_Cabinet_Fujitsu_Primecenter.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Digital lock shield being targeted by abstract artificial intelligence data streams with glowing red warning indicators."
+  },
+  "prompt_ilustracie": "Digital lock shield being targeted by abstract artificial intelligence data streams with glowing red warning indicators.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/896e6a011f2ba27e6663dd5678e4240a",
+  "text_agentov": {
+    "titulok": "Únik dát z DoorDash zasiahol vyše 273 miliónov emailových adries",
+    "perex": "Služba Have I Been Pwned potvrdila autenticitu údajov z kybernetického útoku na platformu DoorDash, pri ktorom útočníci využili umelú inteligenciu.",
+    "telo": "Americká donášková platforma DoorDash čelí následkom vážneho bezpečnostného incidentu. Služba Have I Been Pwned (HIBP), ktorá monitoruje úniky údajov, získala databázu obsahujúcu 273,9 milióna unikátnych emailových adries pochádzajúcich z nedávneho narušenia systémov tejto spoločnosti. Samotná firma pritom presný počet dotknutých používateľov nezverejnila, zatiaľ čo HIBP overila pravosť údajov a potvrdila, že nepochádzajú z predchádzajúcich únikov. Podľa najnovších štatistík má pritom spoločnosť DoorDash zákaznícku základňu čítajúcu 56 miliónov používateľov, pričom väčšina z nich sa nachádza v Spojených štátoch.\n\n## Priebeh útoku a zistené dáta\n\nSpoločnosť DoorDash zverejnila informácie o incidente 3. decembra. Podľa jej vyhlásenia útočníci využili nástroje umelej inteligencie na prekonanie zraniteľnosti v systémoch firmy a získali neoprávnený prístup. Útočníci testovali systémy na zraniteľnosti už 22. októbra a 25. novembra, pričom presný dátum prieniku zatiaľ nie je známy. Medzi ukradnuté údaje patria mená, emailové adresy, telefónne čísla, doručovacie adresy a miesta vyzdvihnutia objednávok. Pre menšiu skupinu kuriérov, známych ako Dashers, unikli aj štatistiky doručení, dátumy prvých doručení a výšky niektorých bonusov. DoorDash potvrdil, že heslá, údaje o platobných kartách, kompletné bankové detaily ani vládne identifikačné čísla kuriérov napadnuté neboli.\n\nK zodpovednosti za útok sa 4. decembra prihlásila nová hackerská skupina s názvom The Cabal. Tá na svojich stránkach zverejnila vzorku 6,9 milióna riadkov dát a tvrdí, že vlastní korpus s viac ako 300 miliónmi spotrebiteľských záznamov vrátane mien, adries, emailov a telefónnych čísel. Skupina The Cabal doteraz v USA, Kanade a Japonsku napadla tri veľké organizácie a vo svojom manifeste vystupuje ako tajná organizácia, ktorá sa obrátila proti inštitúciám za to, že komercionalizovali a zle zaobchádzali s osobnými údajmi ľudí. Napriek zverejneniu kontaktných údajov však skupina deklaruje, že s obeťami nevyjednáva a na správy nereaguje.\n\n## Pozadie a reakcia platformy\n\nPodľa platformy HIBP bolo 56 percent uniknutých emailových adries už v ich databáze z predchádzajúcich únikov, čo znamená približne 120,5 milióna novo kompromitovaných adries. Zakladateľ HIBP Troy Hunt upozornil, že dáta obsahovali aj adresy členov jeho rodiny, pričom DoorDash ich o incidente neinformoval, hoci spoločnosť tvrdila, že priamo informovala všetkých zasiahnutých používateľov. Zástupcovia platformy BleepingComputer sa na spoločnosť obrátili so žiadosťou o vyjadrenie, no odpoveď zatiaľ nedostali.\n\nDoorDash uviedol, že zraniteľnosť okamžite zatvoril, neoprávnený prístup zrušil, kontaktoval orgány činné v trestnom konaní, informoval úrady a prizval externých bezpečnostných expertov. Firma zároveň plánuje rozšíriť využívanie umelej inteligencie na posilnenie svojich obranných mechanizmov, aby boli systémy voči podobným útokom odolnejšie. Zákazníkom zatiaľ odporúča zvýšiť opatrnosť pred potenciálnymi pokusmi o phishing cez email, telefón či SMS správy a nezdieľať heslá ani prihlasovacie kódy.\n\n## Súvislosti a predchádzajúci vývoj\n\nIde o druhý známy únik dát v histórii spoločnosti DoorDash. V roku 2019 firma priznala incident, pri ktorom hackeri ukradli 4,9 milióna záznamov zákazníkov, pracovníkov a obchodníkov takmer rok po samotnom útoku.\n\nTechnologické portály upozorňujú, že ide o ďalší prípad v rastúcom zozname firiem, ktoré sa stali terčom kybernetických útokov poháňaných umelou inteligenciou. Takéto útoky využívajú open-source nástroje na rýchle vyhľadávanie bezpečnostných slabín v sieťach cieľových organizácií, pričom namiesto utajenia volia rýchlosť a zahltenie siete požiadavkami. DoorDash na žiadosti o komentár zo strany médií zatiaľ nereagoval."
+  }
+}
