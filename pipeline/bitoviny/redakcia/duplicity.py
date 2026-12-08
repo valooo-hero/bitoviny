@@ -115,7 +115,7 @@ class KontrolaTem:
         self.model = model
         self.prompt = PROMPT.read_text(encoding="utf-8")
 
-    def over(self, tema: Zaznam, archiv: list[Zaznam]) -> Vysledok:
+    def over(self, tema: Zaznam, archiv: list[Zaznam], *, config: dict | None = None) -> Vysledok:
         for zaznam in archiv:
             if tie_iste_zdroje(tema, zaznam):
                 return Vysledok("duplicita", "Všetky zdrojové URL už boli použité.", zaznam)
@@ -128,7 +128,7 @@ class KontrolaTem:
             vstup = {"tema": tema.pre_model(), "existujuce": [z.pre_model() for z in davka]}
             spravy = [SystemMessage(self.prompt), HumanMessage(json.dumps(vstup, ensure_ascii=False))]
             try:
-                odpoved = self.model.invoke(spravy)
+                odpoved = self.model.invoke(spravy, **({"config": config} if config else {}))
             except Exception:
                 return Vysledok(
                     "neoverena", "Kontrola duplicít nedostupná. Téma vyžaduje ručné posúdenie.",

@@ -142,7 +142,11 @@ def spusti(
         if len(schvalene) >= ciel:
             break
         tema = z_temy(stav["tema"], i)
-        nalez = kontrola.over(tema, snimka.zaznamy + [z for _, z in schvalene])
+        nalez, _ = s_trasovanim(
+            "kontrola-duplicit", {"faza": "vyber"},
+            lambda cfg: kontrola.over(tema, snimka.zaznamy + [z for _, z in schvalene],
+                                      **({"config": cfg} if cfg else {})),
+        )
         zapis = log.warning if nalez.verdikt == "neoverena" else log.info
         zapis("Róbert | %s | %s", tema.titulok, popis_vysledku(nalez))
         if nalez.postupuje:
@@ -185,7 +189,7 @@ def spusti(
                 try:
                     novy_factcheck, _ = s_trasovanim(
                         "factcheck-po-korekture", {"tema": titulok},
-                        lambda _: uzol_factcheck()({**stav, **vysledok}),
+                        lambda cfg: uzol_factcheck()({**stav, **vysledok}, llm_config=cfg) if cfg else uzol_factcheck()({**stav, **vysledok}),
                     )
                     vysledok.update(novy_factcheck)
                 except Exception as e:

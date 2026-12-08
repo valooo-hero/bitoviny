@@ -115,3 +115,35 @@ Zoznam zverejnených článkov je statický súbor `/admin/clanky.json`, ktorý 
 
 - Vrátiť článok agentom s komentárom. Editor zatiaľ môže text upraviť sám alebo koncept zahodiť.
 - Zmenšovanie a orezávanie nahraných obrázkov. Ukladajú sa v pôvodnej veľkosti.
+
+## Štatistiky
+
+**Štatistiky** v redakcii otvoria `/admin/statistiky/`. Stránka aj API vyžadujú
+existujúcu reláciu jediného správcu; údaje sa necachujú. Cloudflare Pages v
+prostredí Production potrebuje ako serverové tajomstvá `LANGFUSE_PUBLIC_KEY`
+a `LANGFUSE_SECRET_KEY` pre ten istý projekt ako workflow Redakcia. V prípade
+potreby nastavte aj `LANGFUSE_HOST` (predvolené `https://cloud.langfuse.com`).
+GitHub Secrets sa do Cloudflare neprenášajú automaticky. Kľúče nikdy
+nevkladajte do klientského kódu ani do repozitára.
+
+Riadky článkov sa zoskupujú podľa dňa založenia PR z redakčnej vetvy
+`koncept/`, v zóne Europe/Bratislava. Aktuálny stav je otvorený koncept,
+zlúčený (zverejnený z pohľadu redakcie) alebo zatvorený bez zlúčenia
+(zahodený). Priamy commit, oprava cudzieho PR, vyradená téma pred PR ani
+oneskorenie samotného nasadenia stránky do týchto čísel nepatria.
+
+Denné a mesačné súčty jazykových modelov používajú čas začiatku generácie
+a cenu v USD z Langfuse, nie z faktúry. Nové záznamy majú v Langfuse
+poskytovateľa, názov modelu a označenie bezplatnej tarify. Pre výhradne
+bezplatné účty nastavuje workflow premennú `BITOVINY_FREE_LLM_PROVIDERS`
+(zodpovedá tarife účtov, nie verejnému cenníku; predvolená hodnota je
+`google,groq` podľa [dokumentácie taríf](LLM-PROVIDERY.md)). Historické
+záznamy bez označenia používajú evidovanú cenu Langfuse. Pri modeloch
+je vidieť aj zlyhania, výslovne bezplatné volania a volania bez známej ceny.
+Historické záznamy môžu byť neúplné a SDK môže v rámci jednej generácie interne
+zopakovať požiadavku. Obrazové API a lokálne embeddingy sa do ceny LLM nerátajú.
+Mesačný prehľad ukazuje vybraný kalendárny mesiac a dva predchádzajúce.
+
+Po nasadení v privátnom okne skontrolujte presmerovanie na `/admin/`.
+Po prihlásení vyberte mesiac s reálnym behom, porovnajte denný počet s PR a
+kliknutím na cenu overte modely a nulové ceny oproti projektu v Langfuse.

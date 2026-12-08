@@ -42,6 +42,9 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          # Podľa zdokumentovaných taríf Redakcie. Pri zmene účtu nastavte
+          # premennú v GitHube (napr. "none", ak už nie je bezplatný žiadny).
+          BITOVINY_FREE_LLM_PROVIDERS: ${{ vars.BITOVINY_FREE_LLM_PROVIDERS || 'google,groq' }}
           LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
           LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
           LANGFUSE_HOST: https://cloud.langfuse.com

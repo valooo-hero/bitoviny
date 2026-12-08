@@ -101,11 +101,11 @@ def prekazka_zapisu(
     slug: str,
     tema: Zaznam,
     overene: list[Zaznam] | None = None,
-    *, teraz: datetime | None = None,
+    *, teraz: datetime | None = None, config: dict | None = None,
 ) -> str | None:
     snimka = archiv.nacitaj(teraz or datetime.now(timezone.utc))
     if f"{CLANKY}{slug}.md" in snimka.cesty_main:
         return f"Článok s adresou {slug} už existuje na main."
     zmeny = [z for z in snimka.zaznamy if z not in (overene or [])]
-    nalez = kontrola.over(tema, zmeny)
+    nalez = kontrola.over(tema, zmeny, **({"config": config} if config else {}))
     return None if nalez.postupuje else popis_vysledku(nalez)

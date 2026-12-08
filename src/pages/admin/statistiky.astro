@@ -1,0 +1,186 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base title="Štatistiky redakcie" noindex>
+  <div data-pagefind-ignore class="dashboard">
+    <nav aria-label="Redakcia"><a href="/admin/">← Späť do redakcie</a></nav>
+    <header>
+      <h1>Štatistiky redakcie</h1>
+      <p>Články a náklady na jazykové modely. Časy podľa Bratislavy, náklady v USD.</p>
+    </header>
+    <form id="obdobie">
+      <label for="mesiac">Kalendárny mesiac</label>
+      <input id="mesiac" type="month" min="2020-01" required />
+      <button type="submit">Zobraziť</button>
+    </form>
+    <section aria-labelledby="mesacne">
+      <h2 id="mesacne">Mesačné náklady</h2>
+      <p class="meta">Vybraný mesiac a dva predchádzajúce. V aktuálnom mesiaci sú priebežné údaje.</p>
+      <p id="stav-mesiace" role="status"></p>
+      <ul id="sucty" class="sucty"></ul>
+    </section>
+    <section aria-labelledby="denne">
+      <h2 id="denne">Denný prehľad</h2>
+      <p class="meta">Články sú zaradené podľa dňa vytvorenia konceptu na GitHube. Zverejnené, zahodené a otvorené koncepty ukazujú ich dnešný stav, nie deň rozhodnutia. Témy vyradené pred vytvorením konceptu sa nepočítajú.</p>
+      <p class="meta">Jazykové modely sú zaradené podľa času volania v Langfuse. Cena je súčet zaznamenaných cien, nie faktúra; obrázky sa nepočítajú. Chýbajúca cena sa neberie ako nula. Kliknutím na sumu otvoríš rozpis modelov vrátane bezplatných volaní.</p>
+      <p id="stav-clanky" role="status"></p>
+      <p id="stav-naklady" role="status"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Tabuľka denných štatistík">
+        <table>
+          <thead><tr><th scope="col">Dátum</th><th scope="col">Vytvorené</th><th scope="col">Zahodené</th><th scope="col">Zverejnené</th><th scope="col">Koncepty</th><th scope="col">Náklad LLM</th></tr></thead>
+          <tbody id="dni"></tbody>
+        </table>
+      </div>
+    </section>
+    <dialog id="detail-ceny" aria-labelledby="nadpis-detailu">
+      <form method="dialog"><button>Zavrieť</button></form>
+      <h2 id="nadpis-detailu"></h2>
+      <div class="scroll" tabindex="0" role="region" aria-label="Rozpis modelov">
+        <table>
+          <thead><tr><th scope="col">Model</th><th scope="col">Volania</th><th scope="col">Bezplatné</th><th scope="col">Chyby</th><th scope="col">Bez ceny</th><th scope="col">USD</th></tr></thead>
+          <tbody id="modely"></tbody>
+        </table>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<style>
+  .dashboard { max-width: 64rem; margin-inline: auto; }
+  .dashboard header, .dashboard section { margin-block: 1.5rem; }
+  #obdobie { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+  .dashboard button, .dashboard input { border: 1px solid currentColor; border-radius: .4rem; padding: .35rem .65rem; font: inherit; color: inherit; background: transparent; }
+  .dashboard button { cursor: pointer; }
+  .sucty { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .7rem; list-style: none; padding: 0; }
+  .sucty :global(li) { border: 1px solid color-mix(in srgb, currentColor 28%, transparent); border-radius: .5rem; padding: .75rem; }
+  .scroll { overflow-x: auto; }
+  .dashboard table { width: 100%; min-width: 35rem; border-collapse: collapse; }
+  .dashboard :global(th), .dashboard :global(td) { padding: .55rem; text-align: right; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+  .dashboard :global(th:first-child), .dashboard :global(td:first-child) { text-align: left; }
+  .dashboard :global(tbody button) { white-space: nowrap; text-decoration: underline; }
+  dialog { max-width: min(94vw, 58rem); width: max-content; color: CanvasText; background: Canvas; border: 1px solid currentColor; border-radius: .55rem; }
+  dialog::backdrop { background: rgb(0 0 0 / .55); }
+  dialog form { text-align: right; }
+</style>
+
+<script>
+  type Sucet = { cena: number; volania: number; chyby: number; bezplatne: number; bezCeny: number };
+  type Model = Sucet & { provider: string; model: string };
+  type Den = Sucet & { modely: Model[] };
+  type Clanky = { vytvorene: number; zahodene: number; zverejnene: number; koncepty: number };
+  const id = (x: string) => document.getElementById(x)!;
+  const vyber = id('mesiac') as HTMLInputElement;
+  const dialog = id('detail-ceny') as HTMLDialogElement;
+  const zona = 'Europe/Bratislava';
+  const dnes = new Intl.DateTimeFormat('sv-SE', { timeZone: zona, dateStyle: 'short' }).format(new Date());
+  vyber.max = vyber.value = dnes.slice(0, 7);
+  const cena = new Intl.NumberFormat('sk-SK', { style: 'currency', currency: 'USD', maximumFractionDigits: 8 });
+  const nazovMesiaca = new Intl.DateTimeFormat('sk-SK', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  let aktualne: AbortController | undefined;
+
+  function bunka(riadok: HTMLTableRowElement, text: string | number) {
+    riadok.insertCell().textContent = String(text);
+  }
+  function suma(x?: Sucet) {
+    if (!x?.volania) return 'Bez záznamov';
+    if (x.bezCeny === x.volania) return 'Cena neznáma';
+    return cena.format(x.cena) + (x.bezCeny ? ' *' : '');
+  }
+
+  function detail(datum: string, den: Den) {
+    id('nadpis-detailu').textContent = 'Volania modelov · ' + datum;
+    const telo = id('modely') as HTMLTableSectionElement;
+    telo.replaceChildren();
+    for (const m of den.modely) {
+      const r = telo.insertRow();
+      bunka(r, m.model + (m.provider ? ' · ' + m.provider : ''));
+      for (const n of [m.volania, m.bezplatne, m.chyby, m.bezCeny]) bunka(r, n);
+      bunka(r, suma(m));
+    }
+    dialog.showModal();
+  }
+
+  function kresli(mesiac: string, clanky?: Record<string, Clanky>, naklady?: Record<string, Den>) {
+    const telo = id('dni') as HTMLTableSectionElement;
+    telo.replaceChildren();
+    const [rok, m] = mesiac.split('-').map(Number);
+    const posledny = new Date(Date.UTC(rok, m, 0)).getUTCDate();
+    let zobrazi = 0;
+    for (let d = posledny; d > 0; d--) {
+      const kluc = mesiac + '-' + String(d).padStart(2, '0');
+      if (kluc > dnes) continue;
+      const c = clanky?.[kluc], n = naklady?.[kluc];
+      const r = telo.insertRow();
+      zobrazi++;
+      bunka(r, d + '. ' + m + '. ' + rok);
+      for (const k of ['vytvorene', 'zahodene', 'zverejnene', 'koncepty'] as const) {
+        bunka(r, clanky ? (c?.[k] ?? 0) : '—');
+      }
+      const td = r.insertCell();
+      td.textContent = naklady ? suma(n) : '—';
+      if (n?.volania) {
+        const tl = document.createElement('button');
+        tl.type = 'button';
+        tl.textContent = suma(n);
+        tl.setAttribute('aria-label', 'Rozpis modelov za ' + kluc + ': ' + suma(n));
+        tl.addEventListener('click', () => detail(kluc, n));
+        td.replaceChildren(tl);
+      }
+    }
+    if (!zobrazi) bunka(telo.insertRow(), 'Žiadne dni.');
+  }
+
+  async function nacitaj() {
+    aktualne?.abort();
+    const req = new AbortController();
+    aktualne = req;
+    const m = vyber.value;
+    if (!/^\d{4}-\d{2}$/.test(m)) return;
+    if (dialog.open) dialog.close();
+    kresli(m);
+    id('sucty').replaceChildren();
+    let clanky: Record<string, Clanky> | undefined;
+    let naklady: Record<string, Den> | undefined;
+    await Promise.all(['clanky', 'naklady', 'mesiace'].map(async (typ) => {
+      const stav = id('stav-' + typ);
+      stav.textContent = 'Načítavam…';
+      try {
+        const r = await fetch('/api/statistiky?' + new URLSearchParams({ typ, mesiac: m }), { signal: req.signal, cache: 'no-store' });
+        const j = await r.json().catch(() => ({}));
+        if (req.signal.aborted) return;
+        if (r.status === 401) { location.assign('/admin/'); return; }
+        if (!r.ok) throw new Error(j.chyba || 'Údaje sa nepodarilo načítať.');
+        stav.textContent = '';
+        if (typ === 'mesiace') {
+          for (const [k, x] of (Object.entries(j.mesiace) as [string, Sucet][]).reverse()) {
+            const li = document.createElement('li');
+            const popis = document.createElement('div');
+            popis.textContent = nazovMesiaca.format(new Date(k + '-01T00:00:00Z'));
+            const hodnota = document.createElement('strong');
+            hodnota.textContent = suma(x);
+            const statistika = document.createElement('div');
+            statistika.textContent = x.volania + ' volaní, z toho ' + x.bezplatne + ' bezplatných' +
+              (x.bezCeny ? '; bez ceny: ' + x.bezCeny : '');
+            li.append(popis, hodnota, statistika);
+            id('sucty').append(li);
+          }
+          if (Object.values(j.mesiace as Record<string, Sucet>).some((x) => x.bezCeny)) {
+            stav.textContent = '* Neúplný súčet. Niektorým volaniam chýba cena.';
+          }
+        } else {
+          if (typ === 'clanky') clanky = j.dni;
+          else {
+            naklady = j.dni as Record<string, Den>;
+            if (Object.values(naklady).some((x) => x.bezCeny)) stav.textContent = '* Neúplný súčet. Niektorým volaniam chýba cena.';
+          }
+          kresli(m, clanky, naklady);
+        }
+      } catch (e) {
+        if (!req.signal.aborted) stav.textContent = e instanceof Error ? e.message : 'Údaje sa nepodarilo načítať.';
+      }
+    }));
+  }
+  id('obdobie').addEventListener('submit', (e) => { e.preventDefault(); void nacitaj(); });
+  void nacitaj();
+</script>

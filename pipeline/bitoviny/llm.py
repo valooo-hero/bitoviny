@@ -136,9 +136,18 @@ def model_pre(rola: str, schema: Any | None = None, *, so_zdrojom: bool = False,
         if schema is not None:
             kw = {"method": s["metoda"]} if s.get("metoda") else {}
             m = m.with_structured_output(schema, **kw) | RunnableLambda(_over_vystup)
+        # Metadáta rozlišujú rovnaký model u rôznych providerov aj pri chybe
+        # pred odpoveďou, keď poskytovateľ nevráti názov modelu ani tokeny.
+        bezplatni = {p.strip() for p in os.getenv("BITOVINY_FREE_LLM_PROVIDERS", "").split(",")}
+        m = m.with_config(metadata={
+            "bitoviny_provider": s["provider"],
+            "bitoviny_model": s["model"],
+            "bitoviny_free": "1" if (s["provider"] in bezplatni or
+                                      (s["provider"] == "openrouter" and s["model"].endswith(":free"))) else "0",
+        })
         if over_vystup is not None:
-            def over(spravy, m=m):
-                vystup = m.invoke(spravy)
+            def over(spravy, config: RunnableConfig, m=m):
+                vystup = m.invoke(spravy, config=config)
                 over_vystup(vystup, spravy)
                 return vystup
 

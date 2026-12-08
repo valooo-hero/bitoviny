@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from langchain_core.messages import HumanMessage, SystemMessage
+from langchain_core.runnables import RunnableConfig
 from langgraph.graph import END, START, StateGraph
 
 from ..llm import KOREN, model_pre
@@ -182,12 +183,15 @@ def koncept_ako_text(k: Koncept) -> str:
 
 
 def uzol_factcheck(model: Any | None = None) -> Callable[[StavClanku], dict]:
-    def factcheck(stav: StavClanku) -> dict:
+    def factcheck(stav: StavClanku, llm_config: RunnableConfig | None = None) -> dict:
         m = model or model_pre("factcheck", Factcheck)
         k = stav["koncept"]
         sprava = "\n".join([sprava_autorky(stav), koncept_ako_text(k)])
         try:
-            fc: Factcheck = m.invoke([SystemMessage(_prompt("factcheck")), HumanMessage(sprava)])
+            fc: Factcheck = m.invoke(
+                [SystemMessage(_prompt("factcheck")), HumanMessage(sprava)],
+                **({"config": llm_config} if llm_config else {}),
+            )
         except Exception as e:
             raise RuntimeError(f"Povinný factcheck zlyhal: {e}") from e
         nalezy = zostav_nalezy(fc, k, zdrojove_texty(stav["tema"]))
