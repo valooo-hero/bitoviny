@@ -16,7 +16,7 @@ export async function obnovArchiv(env, teraz = Date.now(), nacitaj = naklady) {
     .bind(dnes).first())?.den;
   const od = posledny ? [najstarsi, posunDen(posledny, -6)].sort().at(-1) : najstarsi;
   // Pri chybe Langfuse sa nič neprepíše. Ukladáme len uzavreté celé dni.
-  const { dni } = await nacitaj(env, rozsahDni(od, dnes));
+  const { dni } = await nacitaj(env, rozsahDni(od, dnes), undefined, { opakujPriLimite: true });
   const hodnoty = [];
   for (let d = od; d < dnes; d = posunDen(d, 1)) {
     hodnoty.push([d, dni[d] ?? { ...prazdne(), modely: [] }]);

@@ -82,3 +82,22 @@ test('Langfuse rejects redirects without forwarding the credentials', async () =
   }), { kod: 'langfuse_http', status: 302 });
   assert.equal(requests, 1);
 });
+
+test('Langfuse archive honors Retry-After and retries the same cursor only once', async () => {
+  const { naklady } = await import('../functions-lib/statistiky.js');
+  const env = { LANGFUSE_PUBLIC_KEY: 'public', LANGFUSE_SECRET_KEY: 'secret' };
+  const retry = () => new Response(null, { status: 429, headers: { 'Retry-After': '8' } });
+  const sequence = [];
+  let i = 0;
+  await naklady(env, obdobie('2026-12', 1), async (url) => {
+    sequence.push(url.searchParams.get('cursor'));
+    return [Response.json({ data: [], meta: { cursor: 'next' } }), retry(),
+      Response.json({ data: [], meta: {} })][i++];
+  }, { opakujPriLimite: true, pockaj: async ms => sequence.push(ms) });
+  assert.deepEqual(sequence, [null, 'next', 9000, 'next']);
+  let requests = 0, pauses = 0;
+  await assert.rejects(naklady(env, obdobie('2026-12', 1), async () => { requests++; return retry(); },
+    { opakujPriLimite: true, pockaj: async () => { pauses++; } }), { status: 429 });
+  assert.equal(requests, 2);
+  assert.equal(pauses, 1);
+});
