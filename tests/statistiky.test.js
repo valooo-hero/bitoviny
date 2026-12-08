@@ -44,7 +44,7 @@ test('Langfuse: stránkovanie, chyby, nulové a neznáme ceny, bez dvojitého za
   let strany = 0;
   const { dni, mesiace } = await naklady({ LANGFUSE_PUBLIC_KEY: 'test', LANGFUSE_SECRET_KEY: 'test' },
     obdobie('2026-12', 3), async (url, opts) => {
-      assert.equal(opts.redirect, 'error');
+      assert.equal(opts.redirect, 'manual');
       assert.ok(opts.headers.Authorization.startsWith('Basic '));
       if (++strany === 1) {
         assert.equal(url.searchParams.get('type'), 'GENERATION');

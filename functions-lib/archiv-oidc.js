@@ -29,7 +29,7 @@ export async function overArchiv(request, nacitaj = fetch, teraz = Date.now()) {
     const hlav = json(h), tvrdenia = json(p);
     if (hlav.alg !== 'RS256' || typeof hlav.kid !== 'string' ||
       !povoleneTvrdenia(tvrdenia, Math.floor(teraz / 1000))) return false;
-    const r = await nacitaj(ISS + '/.well-known/jwks', { redirect: 'error', signal: AbortSignal.timeout(6000) });
+    const r = await nacitaj(ISS + '/.well-known/jwks', { redirect: 'manual', signal: AbortSignal.timeout(6000) });
     if (!r.ok) return false;
     const { keys } = await r.json();
     const jwk = keys.find(k => k.kid === hlav.kid && k.kty === 'RSA' && k.use === 'sig');
