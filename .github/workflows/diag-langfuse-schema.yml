@@ -1,0 +1,59 @@
+name: Jednorazová kontrola schémy Langfuse
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+permissions: {}
+jobs:
+  schema:
+    if: github.repository == 'valooo-hero/bitoviny' && github.event.pull_request.head.repo.full_name == 'valooo-hero/bitoviny' && github.head_ref == 'diag/langfuse-schema'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Over len príznaky schémy
+        env:
+          PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+          SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.parse, urllib.error
+          names = {'clanok', 'vyber-tem', 'kontrola-duplicit', 'factcheck-po-korekture'}
+          auth = 'Basic ' + base64.b64encode((os.environ['PUBLIC_KEY'] + ':' + os.environ['SECRET_KEY']).encode()).decode()
+          base = 'https://cloud.langfuse.com/api/public/'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          client = urllib.request.build_opener(NoRedirect)
+          limits = {'fromStartTime':'2026-12-08T03:30:00Z','toStartTime':'2026-12-08T06:00:00Z','limit':100}
+          def get(label, path, args):
+              q = urllib.request.Request(base + path + '?' + urllib.parse.urlencode(args),
+                  headers={'Authorization':auth, 'Accept':'application/json'})
+              try:
+                  with client.open(q, timeout=30) as f:
+                      body = json.load(f)
+                      return body['data']
+              except urllib.error.HTTPError as e:
+                  print(label, 'HTTP', e.code)
+              except (OSError, ValueError, KeyError) as e:
+                  print(label, type(e).__name__)
+              return []
+          select = 'core,basic,model,usage,metadata,trace_context'
+          gen = get('gen-v2','v2/observations',dict(limits,type='GENERATION',fields=select))
+          root = get('roots-v2','v2/observations',dict(limits,isRootObservation='true',fields='core,basic,trace_context'))
+          traces = get('traces-v1','traces',{'fromTimestamp':limits['fromStartTime'],'toTimestamp':limits['toStartTime'],'limit':100})
+          known = {x.get('traceId') for x in root if x.get('name') in names}
+          legacy_known = {x.get('id') for x in traces if x.get('name') in names}
+          for k,v in {
+              'v2_generations_present':bool(gen),
+              'v2_generations_with_editorial_trace_name':any(x.get('traceName') in names for x in gen),
+              'v2_generations_with_present_non_empty_trace_name':any(x.get('traceName') for x in gen),
+              'v2_generations_with_model_field':any(x.get('model') for x in gen),
+              'v2_generations_with_legacy_model_field':any(x.get('providedModelName') for x in gen),
+              'v2_generations_with_start_time':any(x.get('startTime') for x in gen),
+              'v2_generations_with_editorial_metadata':any(x.get('metadata',{}).get('bitoviny_model') for x in gen if isinstance(x.get('metadata'),dict)),
+              'v2_editorial_roots_present':bool(known),
+              'v2_generations_match_v2_editorial_roots':any(x.get('traceId') in known for x in gen),
+              'v1_editorial_traces_present':bool(legacy_known),
+              'v2_generations_match_v1_editorial_traces':any(x.get('traceId') in legacy_known for x in gen),
+          }.items(): print(k, bool(v))
+          PY
