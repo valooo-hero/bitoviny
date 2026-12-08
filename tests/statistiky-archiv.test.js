@@ -79,6 +79,6 @@ test('Langfuse rejects redirects without forwarding the credentials', async () =
     assert.equal(url.origin, 'https://cloud.langfuse.com');
     assert.equal(opts.redirect, 'manual');
     return Response.redirect('https://example.test/other');
-  }), /HTTP 302/);
+  }), { kod: 'langfuse_http', status: 302 });
   assert.equal(requests, 1);
 });
