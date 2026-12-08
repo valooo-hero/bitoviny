@@ -1,0 +1,650 @@
+{
+  "slug": "teamviewer-varuje-pred-kritickou-zranitelnostou-a-vyzyva-na-okamzitu-aktualizaci",
+  "datum_sprav": "2026-12-07",
+  "dovod_vyberu": "TeamViewer varuje pred kritickou zraniteľnosťou umožňujúcou vzdialené spustenie kódu, čo ohrozuje tisíce podnikov.",
+  "poznamky_pre_editora": "Odstránila som nepodložené geografické zacielenie na používateľov na Slovensku a v EÚ a opravila som nepresný preklad pomenovania Midnight Blizzard na „ruskej štátom podporovanej hackerskej skupine“. Zdroje si v týchto bodoch neodporovali.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podporené poskytnutými zdrojmi. Žiadne významné problémy ani rozpory sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 15,
+        "potvrdenych": 13,
+        "chyb": 2,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "TeamViewer varuje pred kritickou zraniteľnosťou a vyzýva na okamžitú aktualizácii",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť TeamViewer upozornila používateľov na reťazec zraniteľností CVE-2026-125690, ktorý umožňuje neautentifikovaným útočníkom vzdialené spustenie kódu, a žiada ich, aby ihneď nainštalovali najnovší bezpečnostný patch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely... CVE-2026-125690",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť TeamViewer, líder v oblasti vzdialeného prístupu, v pondelok 7. decembra 2026 vydala výstrahu o maximálnej závažnosti zraniteľnosti, evidovanou pod identifikátorom CVE-2026-125690.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Remote access software company TeamViewer warned customers on Monday... CVE-2026-125690",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o reťazec chýb, ktorý postihuje verzie TeamViewer Remote, TeamViewer Tensor aj TeamViewer ONE a umožňuje neautentifikovaným útočníkom spustiť kód na napadnutých zariadeniach bez akýchkoľvek interakcií používateľa.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, and unauthenticated threat actors can exploit it in low-complexity attacks that don't require user interaction.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa oznámenia neexistuje žiadny verejne dostupný proof-of-concept a tím nemá dôkazy o tom, že by bola zraniteľnosť zneužitá v reálnom svete.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The company said there are no proof-of-concept exploits targeting this flaw and that it has no evidence it was exploited in the wild",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "TeamViewer uviedol, že technické detaily o chybe zatiaľ neodhalí, aby znížil riziko zneužitia pred tým, než používatelia stihnú aktualizovať svoje inštalácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The company didn't share further technical details to give customers enough time to update",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť však implementovala server-side ochranné opatrenie, ktoré obmedzuje pripojenia na zariadenia s postihnutou verziou len na partnerov, s ktorými už predtým komunikovali.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Devices running an affected version will only accept connections from partners that have successfully connected to them before",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Toto opatrenie nenahrádza samotnú aktualizáciu, ale má za cieľ znížiť pravdepodobnosť útoku do času, kým bude nainštalovaný bezpečnostný patch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "This measure does not replace the security update.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "\"A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed,\" uviedol tím TeamViewer.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho TeamViewer dôrazne odporúča okamžite aktualizovať na najnovšiu verziu a v prípade, že aktualizáciu nie je možné nasadiť okamžite, dočasne zastaviť všetky aplikácie TeamViewer a služby.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "TeamViewer advised customers to update their software to the latest version and asked those who can't immediately deploy patches to stop all TeamViewer applications and services",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V správe sa tiež uvádza, že produkty TeamViewer DEX, Frontline a Engage nie sú touto zraniteľnosťou postihnuté.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not affected",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosť získala maximálne skóre 10/10 v CVSS, čo ju radí medzi najkritickejšie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "received a perfect 10 out of 10 CVSS critical severity rating",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V správe The Register sa upozorňuje, že v posledných rokoch sa čas medzi vydaním opravy a prvými útokmi skracuje, pričom útočníci čoraz častejšie využívajú AI na reverzný inžiniering záplat a automatizované rámce ako ARTEX na rýchle nasadenie exploitov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Across the industry, the time between the release of a security update and the first attacks... using AI to reverse engineer... ARTEX also make it easier",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto trendy zvyšujú tlak na organizácie, aby povolili automatické aktualizácie, čím sa zabezpečí, že bezpečnostné opravy dorazia čo najrýchlejšie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "recommended that all users enable automatic updates so that security patches reach their devices as quickly as possible",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skontrolovať verziu TeamVieweru a ihneď nainštalovať najnovší update dostupný na oficiálnych stránkach.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "TeamViewer advised customers to update their software to the latest version",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak aktualizácia nie je možná, dočasne vypnúť všetky TeamViewer služby a čakať na opravu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "asked those who can't immediately deploy patches to stop all TeamViewer applications and services until they can apply the update",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Povoliť automatické aktualizácie, aby sa v budúcnosti predišlo podobným rizikám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "recommended that all users enable automatic updates",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Overiť, že nie sú použité produkty DEX, Frontline alebo Engage, ktoré nie sú touto chybou ovplyvnené.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not affected",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzhľadom na historické zneužitie TeamVieweru ransomware gangmi a predchádzajúce incidenty, vrátane úniku z roku 2016 a ruskej štátom podporovanej hackerskej skupiny Midnight Blizzard, je rýchle nasadenie opravy kľúčové pre ochranu firemných i osobných zariadení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Cybercriminals (including ransomware gangs) have often abused TeamViewer... Winnti Chinese threat actors... Midnight Blizzard",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "zraniteľnosťou a vyzýva k okamžitej",
+        "opravene": "zraniteľnosťou a vyzýva na okamžitú",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ktorá bola evidovaná pod",
+        "opravene": "evidovanou pod",
+        "dovod": "neobratná formulácia",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "až do času, kým",
+        "opravene": "do času, kým",
+        "dovod": "nadbytočné slovo",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "všetky TeamViewer aplikácie",
+        "opravene": "všetky aplikácie TeamViewer",
+        "dovod": "slovosled",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Dopad a širší",
+        "opravene": "Vplyv a širší",
+        "dovod": "čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "overiť, že nie sú",
+        "opravene": "overiť, či nie sú",
+        "dovod": "gramatika",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "neautentifikovaným",
+        "kontext": "eľností CVE‑2026‑125690, ktorý umožňuje neautentifikovaným útočníkom vzdialené spustenie kódu, a ž",
+        "navrhy": [
+          "neautentifikoval",
+          "neautentifikovala",
+          "neautentifikovali"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "najnovší",
+        "kontext": "u, a žiada ich, aby ihneď nainštalovali najnovší bezpečnostný patch.",
+        "navrhy": [
+          "nový"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najnovší) \"nový\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "patch",
+        "kontext": "neď nainštalovali najnovší bezpečnostný patch.",
+        "navrhy": [
+          "Pasch",
+          "match",
+          "pach"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neautentifikovaným",
+        "kontext": "nsor** aj **TeamViewer ONE** a umožňuje neautentifikovaným útočníkom spustiť kód na napadnutých za",
+        "navrhy": [
+          "neautentifikoval",
+          "neautentifikovala",
+          "neautentifikovali"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "proof‑of‑concept",
+        "kontext": "enia neexistuje žiadny verejne dostupný proof‑of‑concept a tím nemá dôkazy o tom, že by bola zra",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "server‑side",
+        "kontext": "lácie. Spoločnosť však implementovala **server‑side ochranné opatrenie**, ktoré obmedzuje p",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "patch",
+        "kontext": "su, kým bude nainštalovaný bezpečnostný patch.\n\n> \"A critical vulnerability chain in ",
+        "navrhy": [
+          "Pasch",
+          "match",
+          "pach"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "de nainštalovaný bezpečnostný patch.\n\n> \"A critical vulnerability chain in TeamVi",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "critical",
+        "kontext": "nainštalovaný bezpečnostný patch.\n\n> \"A critical vulnerability chain in TeamViewer clien",
+        "navrhy": [
+          "pricical"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vulnerability",
+        "kontext": "vaný bezpečnostný patch.\n\n> \"A critical vulnerability chain in TeamViewer clients, reported t",
+        "navrhy": [
+          "vulnerabilný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chain",
+        "kontext": "tný patch.\n\n> \"A critical vulnerability chain in TeamViewer clients, reported through",
+        "navrhy": [
+          "chabín",
+          "chán",
+          "cháni"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reported",
+        "kontext": "nerability chain in TeamViewer clients, reported through our bug bounty program, has bee",
+        "navrhy": [
+          "reportér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "through",
+        "kontext": "y chain in TeamViewer clients, reported through our bug bounty program, has been fixed,",
+        "navrhy": [
+          "howgh",
+          "hroch",
+          "hrou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "our",
+        "kontext": "in TeamViewer clients, reported through our bug bounty program, has been fixed,\" uv",
+        "navrhy": [
+          "Aur",
+          "EUR",
+          "Jur"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bug",
+        "kontext": "eamViewer clients, reported through our bug bounty program, has been fixed,\" uviedo",
+        "navrhy": [
+          "Bug",
+          "BMG",
+          "BU"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bounty",
+        "kontext": "iewer clients, reported through our bug bounty program, has been fixed,\" uviedol tím T",
+        "navrhy": [
+          "Boboty",
+          "Bogoty",
+          "Bonny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "been",
+        "kontext": "ted through our bug bounty program, has been fixed,\" uviedol tím TeamViewer.\n\nOkrem ",
+        "navrhy": [
+          "Bern",
+          "bene",
+          "besň"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "fixed",
+        "kontext": "hrough our bug bounty program, has been fixed,\" uviedol tím TeamViewer.\n\nOkrem toho T",
+        "navrhy": [
+          "Fidél",
+          "bied",
+          "bieď"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inžiniering",
+        "kontext": "oraz častejšie využívajú AI na reverzný inžiniering záplat a automatizované rámce ako **ART",
+        "navrhy": [
+          "inžinieri"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "nžiniering záplat a automatizované rámce ako **ARTEX** na rýchle nasadenie exploitov",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exploitov",
+        "kontext": "rámce ako **ARTEX** na rýchle nasadenie exploitov. Tieto trendy zvyšujú tlak na organizác",
+        "navrhy": [
+          "exportov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": "tné opravy dorazia čo najrýchlejšie.\n\n## Ako postupovať\nNajdôležitejšie je:\n1. Skont",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hackerskej",
+        "kontext": " roku 2016 a ruskej štátom podporovanej hackerskej skupiny Midnight Blizzard, je rýchle na",
+        "navrhy": [
+          "hračkárskej",
+          "maskérskej",
+          "áčkarskej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# TeamViewer varuje pred kritickou zraniteľnosťou a vyzýva k okamžitej aktualizácii\n+# TeamViewer varuje pred kritickou zraniteľnosťou a vyzýva na okamžitú aktualizácii\n@@ -6 +6 @@\n-Spoločnosť TeamViewer, líder v oblasti vzdialeného prístupu, v pondelok 7. decembra 2026 vydala výstrahu o maximálnej závažnosti zraniteľnosti, ktorá bola evidovaná pod identifikátorom CVE‑2026‑125690. Ide o reťazec chýb, ktorý postihuje verzie **TeamViewer Remote**, **TeamViewer Tensor** aj **TeamViewer ONE** a umožňuje neautentifikovaným útočníkom spustiť kód na napadnutých zariadeniach bez akýchkoľvek interakcií používateľa. Podľa oznámenia neexistuje žiadny verejne dostupný proof‑of‑concept a tím nemá dôkazy o tom, že by bola zraniteľnosť zneužitá v reálnom svete.\n+Spoločnosť TeamViewer, líder v oblasti vzdialeného prístupu, v pondelok 7. decembra 2026 vydala výstrahu o maximálnej závažnosti zraniteľnosti, evidovanou pod identifikátorom CVE‑2026‑125690. Ide o reťazec chýb, ktorý postihuje verzie **TeamViewer Remote**, **TeamViewer Tensor** aj **TeamViewer ONE** a umožňuje neautentifikovaným útočníkom spustiť kód na napadnutých zariadeniach bez akýchkoľvek interakcií používateľa. Podľa oznámenia neexistuje žiadny verejne dostupný proof‑of‑concept a tím nemá dôkazy o tom, že by bola zraniteľnosť zneužitá v reálnom svete.\n@@ -13 +13 @@\n-Okrem toho TeamViewer dôrazne odporúča **okamžite aktualizovať na najnovšiu verziu** a v prípade, že aktualizáciu nie je možné nasadiť okamžite, dočasne zastaviť všetky TeamViewer aplikácie a služby. V správe sa tiež uvádza, že produkty **TeamViewer DEX, Frontline a Engage** nie sú touto zraniteľnosťou postihnuté.\n+Okrem toho TeamViewer dôrazne odporúča **okamžite aktualizovať na najnovšiu verziu** a v prípade, že aktualizáciu nie je možné nasadiť okamžite, dočasne zastaviť všetky aplikácie TeamViewer a služby. V správe sa tiež uvádza, že produkty **TeamViewer DEX, Frontline a Engage** nie sú touto zraniteľnosťou postihnuté.\n@@ -15 +15 @@\n-## Dopad a širší kontext\n+## Vplyv a širší kontext"
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/TeamViewer_Remote_15_IT.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/07/TeamViewer-headpic.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5310947&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "TeamViewer interface",
+      "computer monitor",
+      "laptop"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/TeamViewer_Remote_15_IT.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/53/TeamViewer_Remote_15_IT.png",
+        "nazov": "TeamViewer Remote 15 IT.png",
+        "autor": "TeamViewer",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:TeamViewer_Remote_15_IT.png",
+        "povod": "wikimedia",
+        "dopyt": "TeamViewer interface"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/TeamViewer_Remote_15_EN.png",
+        "nahlad": "https://api.openverse.org/v1/images/3753b68f-2e2f-47cc-972c-31a5d22ce6bb/thumb/",
+        "nazov": "TeamViewer Remote 15 EN",
+        "autor": "TeamViewer",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=133289458",
+        "povod": "openverse",
+        "dopyt": "TeamViewer interface"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Amiga500_system.jpg/1280px-Amiga500_system.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Amiga500_system.jpg/1280px-Amiga500_system.jpg",
+        "nazov": "Amiga500 system.jpg",
+        "autor": "Bill Bertram",
+        "licencia": "CC BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Amiga500_system.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer monitor"
+      },
+      {
+        "url": "https://live.staticflickr.com/3293/3126952638_de8f1c04d0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/fef32b07-171a-4850-87be-91d33abd5106/thumb/",
+        "nazov": "new computer / monitor setup",
+        "autor": "hodgers",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/35468147887@N01/3126952638",
+        "povod": "openverse",
+        "dopyt": "computer monitor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg",
+        "nazov": "IBM Thinkpad R51.jpg",
+        "autor": "André Karwath aka Aka",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg",
+        "povod": "wikimedia",
+        "dopyt": "laptop"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/TeamViewer_Management_Console_Russian.png/1280px-TeamViewer_Management_Console_Russian.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/TeamViewer_Management_Console_Russian.png/1280px-TeamViewer_Management_Console_Russian.png",
+        "nazov": "TeamViewer Management Console Russian.png",
+        "autor": "TeamViewer AG",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:TeamViewer_Management_Console_Russian.png",
+        "povod": "wikimedia",
+        "dopyt": "TeamViewer interface"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/TeamViewer_15_Desktop_Win_English.png",
+        "nahlad": "https://api.openverse.org/v1/images/fc7487d9-c8df-4140-8344-a54f01e08369/thumb/",
+        "nazov": "TeamViewer 15 Desktop Win English",
+        "autor": "TeamViewer AG",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=113002618",
+        "povod": "openverse",
+        "dopyt": "TeamViewer interface"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png/1280px-EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png/1280px-EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png",
+        "nazov": "EIZO Foris FG2421 VGA computer monitor displaying test pattern.png",
+        "autor": "Lucasbosch",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png",
+        "povod": "wikimedia",
+        "dopyt": "computer monitor"
+      }
+    ],
+    "prompt_ilustracie": "Create a symbolic illustration of a remote access connection protected by a security patch, with abstract devices and a shield, no logos and no realistic people."
+  },
+  "prompt_ilustracie": "Create a symbolic illustration of a remote access connection protected by a security patch, with abstract devices and a shield, no logos and no realistic people.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/14e6b4ec3bce31bd10da0c0e64e2d949",
+  "text_agentov": {
+    "titulok": "TeamViewer varuje pred kritickou zraniteľnosťou a vyzýva na okamžitú aktualizácii",
+    "perex": "Spoločnosť TeamViewer upozornila používateľov na reťazec zraniteľností CVE‑2026‑125690, ktorý umožňuje neautentifikovaným útočníkom vzdialené spustenie kódu, a žiada ich, aby ihneď nainštalovali najnovší bezpečnostný patch.",
+    "telo": "## Kritický reťazec zraniteľností\nSpoločnosť TeamViewer, líder v oblasti vzdialeného prístupu, v pondelok 7. decembra 2026 vydala výstrahu o maximálnej závažnosti zraniteľnosti, evidovanou pod identifikátorom CVE‑2026‑125690. Ide o reťazec chýb, ktorý postihuje verzie **TeamViewer Remote**, **TeamViewer Tensor** aj **TeamViewer ONE** a umožňuje neautentifikovaným útočníkom spustiť kód na napadnutých zariadeniach bez akýchkoľvek interakcií používateľa. Podľa oznámenia neexistuje žiadny verejne dostupný proof‑of‑concept a tím nemá dôkazy o tom, že by bola zraniteľnosť zneužitá v reálnom svete.\n\n## Opatrenia TeamVieweru\nTeamViewer uviedol, že technické detaily o chybe zatiaľ neodhalí, aby znížil riziko zneužitia pred tým, než používatelia stihnú aktualizovať svoje inštalácie. Spoločnosť však implementovala **server‑side ochranné opatrenie**, ktoré obmedzuje pripojenia na zariadenia s postihnutou verziou len na partnerov, s ktorými už predtým komunikovali. Toto opatrenie nenahrádza samotnú aktualizáciu, ale má za cieľ znížiť pravdepodobnosť útoku do času, kým bude nainštalovaný bezpečnostný patch.\n\n> \"A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed,\" uviedol tím TeamViewer.\n\nOkrem toho TeamViewer dôrazne odporúča **okamžite aktualizovať na najnovšiu verziu** a v prípade, že aktualizáciu nie je možné nasadiť okamžite, dočasne zastaviť všetky aplikácie TeamViewer a služby. V správe sa tiež uvádza, že produkty **TeamViewer DEX, Frontline a Engage** nie sú touto zraniteľnosťou postihnuté.\n\n## Vplyv a širší kontext\nZraniteľnosť získala maximálne skóre **10/10** v CVSS, čo ju radí medzi najkritickejšie. V správe The Register sa upozorňuje, že v posledných rokoch sa čas medzi vydaním opravy a prvými útokmi skracuje, pričom útočníci čoraz častejšie využívajú AI na reverzný inžiniering záplat a automatizované rámce ako **ARTEX** na rýchle nasadenie exploitov. Tieto trendy zvyšujú tlak na organizácie, aby **povolili automatické aktualizácie**, čím sa zabezpečí, že bezpečnostné opravy dorazia čo najrýchlejšie.\n\n## Ako postupovať\nNajdôležitejšie je:\n1. Skontrolovať verziu TeamVieweru a **ihneď nainštalovať najnovší update** dostupný na oficiálnych stránkach.\n2. Ak aktualizácia nie je možná, **dočasne vypnúť všetky TeamViewer služby** a čakať na opravu.\n3. Povoliť **automatické aktualizácie**, aby sa v budúcnosti predišlo podobným rizikám.\n4. Overiť, že nie sú použité produkty DEX, Frontline alebo Engage, ktoré nie sú touto chybou ovplyvnené.\n\nVzhľadom na historické zneužitie TeamVieweru ransomware gangmi a predchádzajúce incidenty, vrátane úniku z roku 2016 a ruskej štátom podporovanej hackerskej skupiny Midnight Blizzard, je rýchle nasadenie opravy kľúčové pre ochranu firemných i osobných zariadení."
+  }
+}
