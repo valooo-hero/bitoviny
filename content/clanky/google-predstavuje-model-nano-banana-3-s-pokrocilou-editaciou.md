@@ -8,7 +8,7 @@ tagy:
   - Nano Banana 3
   - umelá inteligencia
   - grafika
-publikovane: 2026-12-09T04:37:13+00:00
+publikovane: 2026-12-09T08:24:22Z
 obrazok:
   src: /obrazky/google-predstavuje-model-nano-banana-3-s-pokrocilou-editaciou-mxfv3fq0.jpg
   alt: Gemini Nano Banana 3
@@ -20,6 +20,7 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
   - nazov: "9to5Mac: Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
     url: https://9to5google.com/2026/12/08/nano-banana-3-launch/
