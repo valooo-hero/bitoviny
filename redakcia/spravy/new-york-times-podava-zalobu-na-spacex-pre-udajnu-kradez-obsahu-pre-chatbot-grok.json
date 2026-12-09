@@ -1,0 +1,713 @@
+{
+  "slug": "new-york-times-podava-zalobu-na-spacex-pre-udajnu-kradez-obsahu-pre-chatbot-grok",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Súdny spor NYT proti SpaceXAI o autorské práva pri tréningu AI upozorňuje na právne riziká v EÚ.",
+  "poznamky_pre_editora": "Vypustila som časť o tom, k čomu presne by úspešná žaloba viedla z pohľadu regulácie a príjmov novinárov, pretože išlo o autorské úvahy bez priamej opory v textoch zdrojov. Upravila som aj perec a posledný odsek, aby zodpovedali dĺžke a faktom zo zdrojov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je celkovo veľmi spoľahlivý a verne odráža predložené zdrojové články. Najvážnejším problémom je len drobná nepresnosť v označení subjektu, keď zamieňa divíziu SpaceXSI/SpaceXAI za materskú spoločnosť.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 20,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Denník tvrdí, že SpaceX \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\"",
+        "komentar": "[nepresne] Zdroj uvádza divíziu SpaceXSI, nie samotnú SpaceX.",
+        "navrh_opravy": "Denník tvrdí, že SpaceXSI \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\""
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "SpaceX doteraz nekomentoval sťažnosť",
+        "komentar": "[nepresne] Zdroj hovorí, že spoločnosť Elona Muska (prípadne SpaceXAI v iných zdrojoch) nekomentovala vývoj, pričom presný názov entity sa líši, ale samotná inštitúcia bola označená ako spoločnosť Elona Muska.",
+        "navrh_opravy": "Spoločnosť SpaceX zatiaľ sťažnosť nekomentovala."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "New York Times podáva žalobu na SpaceX pre údajnú krádež obsahu pre chatbot Grok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The New York Times has sued SpaceX, alleging that it used millions of the newspaper's articles to train its chatbot Grok without permission.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The New York Times obvinil spoločnosť SpaceX, že na trénovanie svojho chatbotu Grok použila milióny článkov bez povolenia",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The New York Times has sued SpaceX, alleging that it used millions of the newspaper's articles to train its chatbot Grok without permission.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom hľadá odškodnenie v miliardových sumách",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The lawsuit requests what The Guardian and others estimate could total billions in damages.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The New York Times v pondelok podal súdnu sťažnosť proti spoločnosti SpaceX",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Around midnight on Monday, The New York Times sued SpaceX",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "konkrétne jej divízii SpaceXAI",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The New York Times filed a lawsuit against Elon Musk’s SpaceXAI on Monday evening",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "že chatbot Grok bol trénovaný na miliónoch článkov z denníka bez povolenia",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "alleging that it used millions of the newspaper's articles to train its chatbot Grok without permission.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Grok 'recituje Times obsah doslovne, úzko ho sumarizuje a napodobňuje jeho expresívny štýl'",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "recites Times content verbatim, closely ‌summarizes it and mimics its ‌expressive style",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "odkláňa webovú návštevnosť, ktorá by inak smerovala na stránky alebo aplikáciu NYT",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "diverts web traffic which would otherwise need to pass through the NYT site or app",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Denník tvrdí, že SpaceX \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\"",
+        "typ": "citat",
+        "verdikt": "nepresne",
+        "zdroj": "Engadget",
+        "dokaz": "\"SpaceXSI has stolen millions of our copyrighted works without permission or compensation",
+        "komentar": "Zdroj uvádza divíziu SpaceXSI, nie samotnú SpaceX.",
+        "navrh_opravy": "Denník tvrdí, že SpaceXSI \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\""
+      },
+      {
+        "text": "ide o porušenie autorských práv, ktoré nie sú pokryté doktrínou fair use",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "this is illegal and not fair use",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Žaloba požaduje náhradu, ktorú odhadujú médiá ako The Guardian na miliardy dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The lawsuit requests what The Guardian and others estimate could total billions in damages.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ide o ochranu 'celého priemyslu novinárskeho vydávania'",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "the entire news publishing industry",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ak by AI firmy mohli voľne kopírovať obsah, tradičné noviny by stratili nevyhnutné príjmy na tvorbu nových článkov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "if AI companies can simply copy this work for free, depriving ‌the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original news articles",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Ars Technica Grok nie je bežným vyhľadávačom, ale „náhradou za spravodajstvo“",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Grok is marketed as a news substitute, NYT alleged. It “does not function like a search product”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v reálnom čase získava a rekonštruuje novinové príbehy, aby udržala používateľov na platforme X",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "chatbot poskytuje používateľom pokyny na obchádzanie paywallov a prístup k miliónom článkov vrátane investigatívnych reportáží, názorových príspevkov a návodov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "the chatbot provides instructions to users to help them bypass paywalls and access millions of NYT articles. On top of breaking news stories, swiped content includes “in-depth investigations, opinion pieces, reviews, how-to guides, and more,” NYT alleged.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testy, ktoré NYT vykonal, údajne preukázali, že Grok dokáže generovať výstupy, ktoré doslovne citujú Times, úzko ich sumarizujú a napodobňujú ich štýl",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "When NYT conducted testing, it allegedly showed that Grok won’t hesitate to generate an “output that recites Times content verbatim, closely summarizes it, and mimics its expressive style.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NYT už v minulosti podával žaloby proti viacerým AI firmám, vrátane OpenAI, Microsoftu a Perplexity",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tieto prípady sa taktiež týkajú použitia chránených textov na trénovanie modelov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "alleging that the Grok chatbot maker trained its AI on copyrighted works from the newspaper.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Elon Musk v minulých rokoch prejavil \"otvorenú neúctu k autorskému zákonu\"",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Musk has shown “open contempt for copyright law,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "sa smial z právnych sporov, pričom predpovedal, že do času, kým sa rozhodne o porušení autorských práv, bude existovať \"Digital God\"",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "He has even laughed off litigation defending rights holders by suggesting that “by the time lawsuits relating to copyright infringement are decided, ‘we’ll have Digital God,’” NYT noted.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceX doteraz nekomentoval sťažnosť",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "Engadget",
+        "dokaz": "Elon Musk's company has yet to comment on today's development.",
+        "komentar": "Zdroj hovorí, že spoločnosť Elona Muska (prípadne SpaceXAI v iných zdrojoch) nekomentovala vývoj, pričom presný názov entity sa líši, ale samotná inštitúcia bola označená ako spoločnosť Elona Muska.",
+        "navrh_opravy": "Spoločnosť SpaceX zatiaľ sťažnosť nekomentovala."
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "New York Times podáva žalobu na SpaceX kvôli údajnej krádeži",
+        "opravene": "New York Times podáva žalobu na SpaceX pre údajnú krádež",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "perex",
+        "povodne": "trénovanie svojho chatbotu Grok",
+        "opravene": "trénovanie svojho chatbotu Grok",
+        "dovod": "gramatika",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Deník tvrdí, že",
+        "opravene": "Denník tvrdí, že",
+        "dovod": "čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ktoré nie je pokrytý doktrínou",
+        "opravene": "ktoré nie sú pokryté doktrínou",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ale „náhrada za spravodajstvo“,",
+        "opravene": "ale „náhradou za spravodajstvo“,",
+        "dovod": "gramatika",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "do doby, kým sa rozhodnú",
+        "opravene": "do času, kým sa rozhodne",
+        "dovod": "čechizmus a zhoda",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že takýmto",
+        "opravene": "a, že takýmto",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že ide",
+        "opravene": "a, že ide",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že sa",
+        "opravene": "a, že sa",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "chatbot",
+        "kontext": " na SpaceX pre údajnú krádež obsahu pre chatbot Grok",
+        "navrhy": [
+          "chabo",
+          "chabol",
+          "chabom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "chatbotu",
+        "kontext": "ločnosť SpaceX, že na trénovanie svojho chatbotu Grok použila milióny článkov bez povole",
+        "navrhy": [
+          "chabou",
+          "chatkou",
+          "chatou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatbot",
+        "kontext": "e jej divízii SpaceXAI, s obžalobou, že chatbot **Grok** bol trénovaný na miliónoch člá",
+        "navrhy": [
+          "chabo",
+          "chabol",
+          "chabom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "volenia. V sťažnosti sa uvádza, že Grok \"recituje Times obsah doslovne, úzko ho s",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "izuje a napodobňuje jeho expresívny štýl\" a že takýmto spôsobom odkláňa webovú ná",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "né odškodnenie\n\nDenník tvrdí, že SpaceX \"ukradol milióny našich chránených diel b",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "ých diel bez povolenia alebo kompenzácie\" a že ide o porušenie autorských práv, k",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "use",
+        "kontext": "áv, ktoré nie sú pokryté doktrínou fair use. Žaloba požaduje náhradu, ktorú odhaduj",
+        "navrhy": [
+          "Ase",
+          "Aše",
+          "BSE"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "a požaduje náhradu, ktorú odhadujú médiá ako The Guardian na **miliardy dolárov**. O",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "nzácie NYT zdôrazňuje, že ide o ochranu \"celého priemyslu novinárskeho vydávania\"",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "\"celého priemyslu novinárskeho vydávania\", pretože ak by AI firmy mohli voľne kop",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": "tné príjmy na tvorbu nových článkov.\n\n## Ako Grok údajne funguje\n\nPodľa Ars Technica",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatbot",
+        "kontext": "ľov na platforme X. Sťažnosť uvádza, že chatbot poskytuje používateľom pokyny na obchád",
+        "navrhy": [
+          "chabo",
+          "chabol",
+          "chabom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "paywallov",
+        "kontext": "tuje používateľom pokyny na obchádzanie paywallov a prístup k miliónom článkov vrátane in",
+        "navrhy": [
+          "pascalov",
+          "paušálov",
+          "paškálov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reportáží",
+        "kontext": "liónom článkov vrátane investigatívnych reportáží, názorových príspevkov a návodov. Testy",
+        "navrhy": [
+          "reportáž",
+          "reportážni",
+          "reportáž í"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "že Elon Musk v minulých rokoch prejavil \"otvorenú neúctu k autorskému zákonu\" a ž",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "vil \"otvorenú neúctu k autorskému zákonu\" a že sa smial z právnych sporov, pričom",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "orušení autorských práv, bude existovať \"Digital God\". SpaceX doteraz nekomentova",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "rských práv, bude existovať \"Digital God\". SpaceX doteraz nekomentoval sťažnosť.\n",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# New York Times podáva žalobu na SpaceX kvôli údajnej krádeži obsahu pre chatbot Grok\n+# New York Times podáva žalobu na SpaceX pre údajnú krádež obsahu pre chatbot Grok\n@@ -7 +7 @@\n-The New York Times v pondelok podal súdnu sťažnosť proti spoločnosti SpaceX, konkrétne jej divízii SpaceXAI, s obžalobou, že chatbot **Grok** bol trénovaný na miliónoch článkov z denníka bez povolenia. V sťažnosti sa uvádza, že Grok \"recituje Times obsah doslovne, úzko ho sumarizuje a napodobňuje jeho expresívny štýl\" a že takýmto spôsobom odkláňa webovú návštevnosť, ktorá by inak smerovala na stránky alebo aplikáciu NYT.\n+The New York Times v pondelok podal súdnu sťažnosť proti spoločnosti SpaceX, konkrétne jej divízii SpaceXAI, s obžalobou, že chatbot **Grok** bol trénovaný na miliónoch článkov z denníka bez povolenia. V sťažnosti sa uvádza, že Grok \"recituje Times obsah doslovne, úzko ho sumarizuje a napodobňuje jeho expresívny štýl\" a, že takýmto spôsobom odkláňa webovú návštevnosť, ktorá by inak smerovala na stránky alebo aplikáciu NYT.\n@@ -11 +11 @@\n-Deník tvrdí, že SpaceX \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\" a že ide o porušenie autorských práv, ktoré nie je pokrytý doktrínou fair use. Žaloba požaduje náhradu, ktorú odhadujú médiá ako The Guardian na **miliardy dolárov**. Okrem finančnej kompenzácie NYT zdôrazňuje, že ide o ochranu \"celého priemyslu novinárskeho vydávania\", pretože ak by AI firmy mohli voľne kopírovať obsah, tradičné noviny by stratili nevyhnutné príjmy na tvorbu nových článkov.\n+Denník tvrdí, že SpaceX \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\" a, že ide o porušenie autorských práv, ktoré nie sú pokryté doktrínou fair use. Žaloba požaduje náhradu, ktorú odhadujú médiá ako The Guardian na **miliardy dolárov**. Okrem finančnej kompenzácie NYT zdôrazňuje, že ide o ochranu \"celého priemyslu novinárskeho vydávania\", pretože ak by AI firmy mohli voľne kopírovať obsah, tradičné noviny by stratili nevyhnutné príjmy na tvorbu nových článkov.\n@@ -15 +15 @@\n-Podľa Ars Technica Grok nie je bežným vyhľadávačom, ale „náhrada za spravodajstvo“, ktorá v reálnom čase získava a rekonštruuje novinové príbehy, aby udržala používateľov na platforme X. Sťažnosť uvádza, že chatbot poskytuje používateľom pokyny na obchádzanie paywallov a prístup k miliónom článkov vrátane investigatívnych reportáží, názorových príspevkov a návodov. Testy, ktoré NYT vykonal, údajne preukázali, že Grok dokáže generovať výstupy, ktoré doslovne citujú Times, úzko ich sumarizujú a napodobňujú ich štýl.\n+Podľa Ars Technica Grok nie je bežným vyhľadávačom, ale „náhradou za spravodajstvo“, ktorá v reálnom čase získava a rekonštruuje novinové príbehy, aby udržala používateľov na platforme X. Sťažnosť uvádza, že chatbot poskytuje používateľom pokyny na obchádzanie paywallov a prístup k miliónom článkov vrátane investigatívnych reportáží, názorových príspevkov a návodov. Testy, ktoré NYT vykonal, údajne preukázali, že Grok dokáže generovať výstupy, ktoré doslovne citujú Times, úzko ich sumarizujú a napodobňujú ich štýl.\n@@ -19 +19 @@\n-NYT už v minulosti podával žaloby proti viacerým AI firmám, vrátane OpenAI, Microsoftu a Perplexity, pričom tieto prípady sa taktiež týkajú použitia chránených textov na trénovanie modelov. V súvislosti s aktuálnou žalobou sa v sťažnosti uvádza, že Elon Musk v minulých rokoch prejavil \"otvorenú neúctu k autorskému zákonu\" a že sa smial z právnych sporov, pričom predpovedal, že do doby, kým sa rozhodnú o porušení autorských práv, bude existovať \"Digital God\". SpaceX doteraz nekomentoval sťažnosť.\n+NYT už v minulosti podával žaloby proti viacerým AI firmám, vrátane OpenAI, Microsoftu a Perplexity, pričom tieto prípady sa taktiež týkajú použitia chránených textov na trénovanie modelov. V súvislosti s aktuálnou žalobou sa v sťažnosti uvádza, že Elon Musk v minulých rokoch prejavil \"otvorenú neúctu k autorskému zákonu\" a, že sa smial z právnych sporov, pričom predpovedal, že do času, kým sa rozhodne o porušení autorských práv, bude existovať \"Digital God\". SpaceX doteraz nekomentoval sťažnosť."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Manhattan_from_Weehawken%2C_NJ.jpg/1280px-Manhattan_from_Weehawken%2C_NJ.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Amanda Silberling",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/intro-1796752297.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "NEW YORK, NEW YORK - FEBRUARY 08: A view of the New York Times building on 8th Avenue during a snow storm on February 8, 2025 in New York City. (Photo by Craig T Fruchtman/Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Adam Gray / Stringer | Getty Images Entertainment",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-500x500-1796755336.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Adam Gray / Stringer | Getty Images Entertainment",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "NYT building",
+      "SpaceX headquarters",
+      "rocket launch"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Manhattan_from_Weehawken%2C_NJ.jpg/1280px-Manhattan_from_Weehawken%2C_NJ.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Manhattan_from_Weehawken%2C_NJ.jpg/1280px-Manhattan_from_Weehawken%2C_NJ.jpg",
+        "nazov": "Manhattan from Weehawken, NJ.jpg",
+        "autor": "Dmitry Avdeev",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg",
+        "povod": "wikimedia",
+        "dopyt": "NYT building"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Alain_Robert_NYT-Building_2008-06-05.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7a2184c0-3213-4e9d-b189-b0add2ad16e1/thumb/",
+        "nazov": "File:Alain Robert NYT-Building 2008-06-05.jpg",
+        "autor": "Markus Poessel (Mapos)",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=5541981",
+        "povod": "openverse",
+        "dopyt": "NYT building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CRS-20_Dragon%E2%80%93Enhanced.jpg/1280px-CRS-20_Dragon%E2%80%93Enhanced.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CRS-20_Dragon%E2%80%93Enhanced.jpg/1280px-CRS-20_Dragon%E2%80%93Enhanced.jpg",
+        "nazov": "CRS-20 Dragon–Enhanced.jpg",
+        "autor": "Original: NASA Johnson Space Center Derivative work: Nythar",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:CRS-20_Dragon%E2%80%93Enhanced.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Entrance_to_SpaceX_headquarters.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2894babe-104d-49eb-a6fa-2498b1424fef/thumb/",
+        "nazov": "Entrance to SpaceX headquarters",
+        "autor": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=12035680",
+        "povod": "openverse",
+        "dopyt": "SpaceX headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/First_NASA_ISINGLASS_rocket_launch.jpg/1280px-First_NASA_ISINGLASS_rocket_launch.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/First_NASA_ISINGLASS_rocket_launch.jpg/1280px-First_NASA_ISINGLASS_rocket_launch.jpg",
+        "nazov": "First NASA ISINGLASS rocket launch.jpg",
+        "autor": "NASA",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:First_NASA_ISINGLASS_rocket_launch.jpg",
+        "povod": "wikimedia",
+        "dopyt": "rocket launch"
+      },
+      {
+        "url": "https://live.staticflickr.com/8647/16389062375_6053319c0f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b516d4fb-39f8-492d-84f0-9c54e5f249ba/thumb/",
+        "nazov": "Sounding Rocket Launches Successfully from Alaska",
+        "autor": "NASA Goddard Photo and Video",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24662369@N07/16389062375",
+        "povod": "openverse",
+        "dopyt": "rocket launch"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/NewYork_Times_building_1140917.jpg/1280px-NewYork_Times_building_1140917.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/NewYork_Times_building_1140917.jpg/1280px-NewYork_Times_building_1140917.jpg",
+        "nazov": "NewYork Times building 1140917.jpg",
+        "autor": "Ermell",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NewYork_Times_building_1140917.jpg",
+        "povod": "wikimedia",
+        "dopyt": "NYT building"
+      },
+      {
+        "url": "https://live.staticflickr.com/3189/2562090457_6328a2c1e3_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/af5f9cf4-bff9-43e9-9711-2b84dcee7207/thumb/",
+        "nazov": "NYT building sign",
+        "autor": "Kevin Prichard Photography",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/18081829@N00/2562090457",
+        "povod": "openverse",
+        "dopyt": "NYT building"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a large newspaper office and a futuristic digital chatbot interface connected by data streams in a courtroom setting."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a large newspaper office and a futuristic digital chatbot interface connected by data streams in a courtroom setting.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/9bce327d57dad3675b5bfec18c612ab5",
+  "text_agentov": {
+    "titulok": "New York Times podáva žalobu na SpaceX pre údajnú krádež obsahu pre chatbot Grok",
+    "perex": "The New York Times obvinil spoločnosť SpaceX, že na trénovanie svojho chatbotu Grok použila milióny článkov bez povolenia, pričom hľadá odškodnenie v miliardových sumách.",
+    "telo": "## New York Times podáva žalobu na SpaceX\n\nThe New York Times v pondelok podal súdnu sťažnosť proti spoločnosti SpaceX, konkrétne jej divízii SpaceXAI, s obžalobou, že chatbot **Grok** bol trénovaný na miliónoch článkov z denníka bez povolenia. V sťažnosti sa uvádza, že Grok \"recituje Times obsah doslovne, úzko ho sumarizuje a napodobňuje jeho expresívny štýl\" a, že takýmto spôsobom odkláňa webovú návštevnosť, ktorá by inak smerovala na stránky alebo aplikáciu NYT.\n\n## Tvrdé obvinenia a požadované odškodnenie\n\nDenník tvrdí, že SpaceX \"ukradol milióny našich chránených diel bez povolenia alebo kompenzácie\" a, že ide o porušenie autorských práv, ktoré nie sú pokryté doktrínou fair use. Žaloba požaduje náhradu, ktorú odhadujú médiá ako The Guardian na **miliardy dolárov**. Okrem finančnej kompenzácie NYT zdôrazňuje, že ide o ochranu \"celého priemyslu novinárskeho vydávania\", pretože ak by AI firmy mohli voľne kopírovať obsah, tradičné noviny by stratili nevyhnutné príjmy na tvorbu nových článkov.\n\n## Ako Grok údajne funguje\n\nPodľa Ars Technica Grok nie je bežným vyhľadávačom, ale „náhradou za spravodajstvo“, ktorá v reálnom čase získava a rekonštruuje novinové príbehy, aby udržala používateľov na platforme X. Sťažnosť uvádza, že chatbot poskytuje používateľom pokyny na obchádzanie paywallov a prístup k miliónom článkov vrátane investigatívnych reportáží, názorových príspevkov a návodov. Testy, ktoré NYT vykonal, údajne preukázali, že Grok dokáže generovať výstupy, ktoré doslovne citujú Times, úzko ich sumarizujú a napodobňujú ich štýl.\n\n## Širší kontext a reakcie\n\nNYT už v minulosti podával žaloby proti viacerým AI firmám, vrátane OpenAI, Microsoftu a Perplexity, pričom tieto prípady sa taktiež týkajú použitia chránených textov na trénovanie modelov. V súvislosti s aktuálnou žalobou sa v sťažnosti uvádza, že Elon Musk v minulých rokoch prejavil \"otvorenú neúctu k autorskému zákonu\" a, že sa smial z právnych sporov, pričom predpovedal, že do času, kým sa rozhodne o porušení autorských práv, bude existovať \"Digital God\". SpaceX doteraz nekomentoval sťažnosť.\n\n## Čo to môže znamenať pre AI a novinárstvo\n\nCelý prípad tak zostáva jedným z najvýznamnejších stretov medzi tradičnými médiami a rýchlo rastúcim sektorom generatívnej AI, pričom otvára otázky ohľadom trénovania veľkých jazykových modelov na chránených dátach."
+  }
+}
