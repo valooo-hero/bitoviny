@@ -10,11 +10,12 @@ tagy:
   - grafika
 publikovane: 2026-12-09T04:37:13+00:00
 obrazok:
-  src: /obrazky/zastupny.jpg
-  alt: Zástupný obrázok, čaká na výber editora
-  popisok: Obrázok čaká na výber editora.
-  kredit: Bitoviny
-  licencia: vlastná ilustrácia
+  src: /obrazky/google-predstavuje-model-nano-banana-3-s-pokrocilou-editaciou-mxfv3fq0.jpg
+  alt: Gemini Nano Banana 3
+  popisok: Gemini Nano Banana 3
+  kredit: google
+  licencia: tlačový materiál
+  ai: false
 redaktori:
   autor: klara
   factcheck: tomas
