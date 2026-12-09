@@ -1,0 +1,103 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Návštevnosť Bitovín" noindex>
+  <div class="prehliadac" data-pagefind-ignore>
+    <nav aria-label="Redakcia"><a href="/admin/">← Redakcia</a> · <a href="/admin/statistiky/">Články a náklady</a></nav>
+    <h1>Návštevnosť Bitovín</h1>
+    <p>Verejný web, uzavreté dni podľa Bratislavy. Zobrazenia z Cloudflare nemusia zachytiť návštevy s blokovaným meraním.</p>
+    <p id="stav" role="status">Načítavam návštevnosť…</p>
+    <section aria-labelledby="porovnanie">
+      <h2 id="porovnanie">Posledných 7 dní</h2>
+      <div class="karty">
+        <article><h3>Posledných 7 dní</h3><p id="teraz">—</p></article>
+        <article><h3>Predchádzajúcich 7 dní</h3><p id="predtym">—</p></article>
+        <article><h3>Zmena zobrazení</h3><p id="zmena">—</p></article>
+      </div>
+    </section>
+    <section aria-labelledby="poradie">
+      <h2 id="poradie">Najčítanejšie za posledných 7 dní</h2>
+      <div class="karty">
+        <article><h3>Top 10 článkov</h3><ol id="clanky"></ol></article>
+        <article><h3>Top 10 zdrojov návštev</h3><ol id="zdroje"></ol></article>
+      </div>
+      <p id="rozsah-top"></p>
+    </section>
+    <section aria-labelledby="historia">
+      <h2 id="historia">Kalendárne mesiace</h2>
+      <dl id="mesiace"></dl>
+    </section>
+    <section aria-labelledby="google">
+      <h2 id="google">Kliknutia z Google</h2>
+      <p>Search, Google News a Discover sú samostatné prehľady. Nepripočítavajú sa k Cloudflare. Dni sú podľa času Google (Pacific) a údaje prichádzajú s oneskorením.</p>
+      <p><a href="https://search.google.com/search-console">Otvoriť Search Console</a></p>
+      <p id="stav-google" role="status">—</p>
+      <dl id="google-vysledky"></dl>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .prehliadac { max-width: 62rem; margin-inline: auto; }
+  section { border-top: 1px solid color-mix(in srgb,currentColor 24%,transparent); padding-block: 1.15rem; }
+  .karty { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: .9rem; }
+  article { border:1px solid color-mix(in srgb,currentColor 25%,transparent); border-radius:.6rem; padding:.75rem 1rem; overflow-wrap:anywhere; }
+  h3 { margin-top:.3rem; } .karty p { margin-bottom:.3rem; }
+  ol { padding-left:1.6rem; }
+  dl :global(dt) { font-weight:650; } dl :global(dd) { margin: .25rem 0 .85rem; }
+</style>
+
+<script>
+  const id = (k: string) => document.getElementById(k)!;
+  const fmt = new Intl.NumberFormat('sk-SK', {maximumFractionDigits:0});
+  const mes = new Intl.DateTimeFormat('sk-SK', {month:'long',year:'numeric',timeZone:'UTC'});
+  const nazov = (k: string) => mes.format(new Date(k+'-01T00:00:00Z'));
+  type Okno = { navstevy:number; zobrazenia:number; dni:number };
+  function text(x: Okno, cele?:number) {
+    return x.dni ? fmt.format(x.zobrazenia)+' zobrazení · '+fmt.format(x.navstevy)+' návštev · '+x.dni+(cele?'/'+cele:'')+' dní údajov' : 'Zatiaľ bez údajov';
+  }
+  function par(telo: HTMLElement, a: string, b: string) {
+    const dt=document.createElement('dt'), dd=document.createElement('dd');
+    dt.textContent=a; dd.textContent=b; telo.append(dt,dd);
+  }
+  function rebricek(telo: HTMLElement, udaje: [string,number][], clanky: boolean) {
+    if (!udaje.length) {const li=document.createElement('li');li.textContent='Zatiaľ bez údajov.';telo.append(li);}
+    for (const [k,v] of udaje) {
+      const li=document.createElement('li');
+      if (clanky && /^\/clanok\/[a-z0-9-]+\/$/.test(k)) {
+        const a=document.createElement('a');a.href=k;a.textContent=k.split('/')[2].replace(/-/g,' ');li.append(a);
+      } else li.append(k);
+      li.append(' · '+fmt.format(v));
+      telo.append(li);
+    }
+  }
+  try {
+    const r=await fetch('/api/navstevnost',{cache:'no-store'});
+    if (r.status===401) location.assign('/admin/');
+    else {
+      const x=await r.json();
+      if (!r.ok) throw Error(x.chyba ?? 'Návštevnosť sa nepodarilo načítať.');
+      id('stav').textContent=!x.conf.cloudflare ? 'Archív Cloudflare zatiaľ nie je pripojený.' :
+        !Object.keys(x.mesiace).length ? 'Čaká sa na prvý uzavretý deň merania.' : '';
+      id('teraz').textContent=text(x.aktualne,7);
+      id('predtym').textContent=text(x.predtym,7);
+      id('zmena').textContent=x.aktualne.dni===7 && x.predtym.dni===7 && x.predtym.zobrazenia>0 ?
+        new Intl.NumberFormat('sk-SK',{style:'percent',signDisplay:'exceptZero',maximumFractionDigits:0})
+          .format(x.aktualne.zobrazenia/x.predtym.zobrazenia-1) : 'Porovnanie zatiaľ nie je dostupné';
+      rebricek(id('clanky'),x.clanky,true);rebricek(id('zdroje'),x.zdroje,false);
+      id('rozsah-top').textContent=x.obmedzene?'Zdroj obmedzil počet riadkov; poradie je orientačné.':'';
+      const mesiace=Object.entries(x.mesiace).sort(([a],[b])=>b.localeCompare(a));
+      for (const [k,v] of mesiace) par(id('mesiace'),nazov(k),text(v as Okno));
+      if (!mesiace.length) par(id('mesiace'),'História','Zatiaľ bez údajov.');
+      id('stav-google').textContent=x.conf.google?'Ak prehľad nemá údaje, nezobrazuje sa ako nula.':'Automatický import zo Search Console zatiaľ nie je pripojený.';
+      for (const [kod,label] of [['web','Vyhľadávanie Google'],['googleNews','Google News'],['discover','Discover']]) {
+        const hodnoty=Object.entries(x.google['google:'+kod]??{}).sort(([a],[b])=>b.localeCompare(a));
+        if (!hodnoty.length) par(id('google-vysledky'),label,'Zatiaľ bez údajov.');
+        for (const [k,v] of hodnoty) {
+          const g=v as {kliknutia:number;zobrazenia:number};
+          par(id('google-vysledky'),label+' · '+nazov(k),fmt.format(g.kliknutia)+' kliknutí · '+fmt.format(g.zobrazenia)+' zobrazení');
+        }
+      }
+    }
+  } catch(e) { id('stav').textContent=e instanceof Error?e.message:'Návštevnosť sa nepodarilo načítať.'; }
+</script>
