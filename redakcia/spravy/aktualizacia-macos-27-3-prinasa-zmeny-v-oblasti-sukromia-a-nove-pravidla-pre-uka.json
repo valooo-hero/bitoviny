@@ -1,0 +1,580 @@
+{
+  "slug": "aktualizacia-macos-27-3-prinasa-zmeny-v-oblasti-sukromia-a-nove-pravidla-pre-uka",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Nový macOS malware skrýva vzdialený prístup za virtuálnym displejom, ohrozuje používateľov Apple v EU.",
+  "poznamky_pre_editora": "Zdroje sa venovali dvom úplne odlišným témam z ekosystému macOS – zmenám v RC verzii macOS 27.3 týkajúcim sa súkromia a novému malvéru LawfulRAT. Obie témy sú spojené v jednom spravodajskom prehľade pre platformu Mac.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú presnú oporu v poskytnutých zdrojových článkoch. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 27,
+        "potvrdenych": 27,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Aktualizácia macOS 27.3 prináša zmeny v oblasti súkromia a nové pravidlá pre ukazovatele",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "macOS 27.3 RC makes more changes to the new privacy Live Activity",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová verzia systému macOS upravuje funkciu Live Activity pre ochranu systému a aplikácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "macOS 27.3 includes new privacy controls for Full Disk Access and System & App Protection Override. One part of this is a new indicator that appears when an app is controlling another app.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasne bezpečnostní experti varujú pred novým malvérom LawfulRAT.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pripravovaná aktualizácia macOS 27.3 Release Candidate prináša dodatočné úpravy pre nové kontroly súkromia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "macOS 27.3 RC makes more changes to the new privacy Live Activity",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "týkajú prístupu k celému disku a prepisu ochrany systému a aplikácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "macOS 27.3 includes new privacy controls for Full Disk Access and System & App Protection Override.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "špeciálny indikátor, ktorý sa zobrazuje v situáciách, keď jedna aplikácia ovláda inú aplikáciu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "One part of this is a new indicator that appears when an app is controlling another app.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na nových modeloch notebookov MacBook Pro s funkciou Dynamic Island sa tento indikátor zobrazuje vo forme funkcie Live Activity.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On the new MacBook Pro with Dynamic Island, this indicator shows up as a Live Activity.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zaberá popredné miesto, zatiaľ čo ostatné spustené aktivity sú zatlačené do menšieho krúžku druhej úrovne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "This means it’s front and center, and any other Live Activity you have running is relegated to the second-tier, smaller circle.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas testovacej fázy to medzi používateľmi vyvolalo vlnu kritiky pre svoju prílišnú agresivitu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "This has annoyed many Mac users throughout the macOS 27.3 beta cycle",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V tejto verzii RC spoločnosť Apple zablokovala pôvodné obchádzania cez Terminál, ktorými sa dal indikátor vypnúť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "With this week’s macOS 27.3 RC, Apple blocked Terminal workarounds that allowed you to disable this indicator.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto toho však pridal novú priamu možnosť v Systémových nastaveniach.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "It also added a new option in System Settings to disable the Live Activity.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu prejsť do sekcie Súkromie a bezpečnosť, následne do položky Prepisu ochrany systému a aplikácií a po kliknutí na ikonu „i“ vedľa jednotlivých aplikácií nájdu prepínač na vypnutie tejto aktivity.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Choose Privacy & Security -> Choose System & App Protection Override -> Click the “i” next to each app -> Here, you’ll find that new toggle",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa odborných vyjadrení portálu Daring Fireball je však správanie tohto nastavenia pomerne mätúce.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "John Gruber at Daring Fireball has a great explanation of these changes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak je funkcia zapnutá hoci aj pre jedinú aplikáciu, Live Activity sa opäť zobrazí a zobrazí číselný súhrn všetkých zapojených nástrojov bez jasného rozlíšenia, ktorá konkrétna aplikácia danú aktivitu spustila.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "If you use any privileged app with this Live Activity option enabled, the Live Activity will appear, and the numeric count in the Live Activity will show all apps... there’s no indication of which one — or ones, plural — still have their Live Activity switch enabled.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Apple navyše uvádza, že samotný odznak aktivity v panelovom menu zostane viditeľný vždy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Apple notes, however, that the app activity badge will always appear in the menu bar.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "výskumníci zo spoločnosti Jamf Threat Labs upozornili na nový info-stealing malvér s názvom LawfulRAT.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A new Rust-based macOS info-stealing malware called LawfulRAT... Researchers at Jamf Threat Labs... discovered the malware and named it LawfulRAT",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento nástroj napísaný v jazyku Rust napodobňuje systémové súčasti, aby útočníkom umožnil vzdialené ovládanie napadnutého počítača a manipuláciu s nainštalovanými prehliadačmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Malvér sa šíri v podobe 3,2-megabajtového obrazu disku DMG prevlečeného za nástroj TradingView.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The malware is disguised as a TradingView tool... packed as a 3.2 MB DMG file",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aplikácia podporuje počítače s procesormi Intel aj Apple Silicon, avšak nie je digitálne podpísaná ani notarizovaná.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The application supports both Intel-based and Apple Silicon Macs but is neither digitally signed nor notarized.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obete tak musia jej spustenie výslovne povoliť, čím obchádzajú bezpečnostný systém Gatekeeper.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "As a result, victims must explicitly approve its launch to bypass Gatekeeper defenses",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po spustení sa malvér skryje v priečinku pre úložisko aplikácií a vytvorí viacero mechanizmov pre trvalú prítomnosť v systéme vrátane skriptov spúšťaných pri prihlásení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Once launched, LawfulRAT copies itself under ‘~/Library/Application Support/com.apple.updateservice/core’ and sets three persistence mechanisms: - A LaunchAgent that starts the malware at login",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Najvýraznejšou vlastnosťou malvéru LawfulRAT je schopnosť vytvárať neviditeľný virtuálny displej.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The researchers note that the most distinctive feature in LawfulRAT is creating an invisible virtual display",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočník tak môže interagovať s aplikáciami, zatiaľ čo celá aktivita zostáva pred zrakom používateľa skrytá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "that lets operators interact with applications, hiding the activity from the user.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade zlyhania tohto postupu systém presunie okná aplikácií mimo viditeľnú oblasť obrazovky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "When creating the virtual display fails, a fallback mechanism positions the application windows outside the visible screen area.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér dokáže kradnúť prihlasovacie údaje, súbory cookie, dáta z kľúčenky, kryptomenové peňaženky či dokumenty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "LawfulRAT supports extensive information theft, including all hallmarks of an infostealer, such as browser credentials, cookies... keychain... cryptocurrency wallets, databases... and documents.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho podporuje zaznamenávanie úderov klávesnice, monitorovanie schránky na výmenu adries peňaženiek a zachytávanie obrazovky či webkamery.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the malware can perform keylogging, monitor the clipboard to replace wallet addresses, take screenshots, and capture webcam and microphone feeds.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostné tímy odporúčajú používateľom sťahovať softvér len z overených zdrojov, dbať na bezpečnostné varovania systému a udržiavať softvér neustále aktualizovaný.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Mac users are advised not to download software from dubious sites, to pay attention to macOS security warnings... and to keep their software up to date.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "druhej k úrovne. Počas",
+        "opravene": "druhej úrovne. Počas",
+        "dovod": "prebytočné predložkové slovo",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "V tejto verzie RC",
+        "opravene": "V tejto verzii RC",
+        "dovod": "gramatický pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "týchto noviniek je aj špeciálny indikátor, ktorý",
+        "opravene": "týchto noviniek je aj špeciálny indikátor, ktorý",
+        "dovod": "bez chýb",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "3.2 megabajtového",
+        "opravene": "3,2-megabajtového",
+        "dovod": "desatinná čiarka a spojený výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "malvérom",
+        "kontext": " bezpečnostní experti varujú pred novým malvérom LawfulRAT.",
+        "navrhy": [
+          "malérom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "info-stealing",
+        "kontext": "sti Jamf Threat Labs upozornili na nový info-stealing malvér s názvom LawfulRAT. Tento nástro",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvér",
+        "kontext": "t Labs upozornili na nový info-stealing malvér s názvom LawfulRAT. Tento nástroj napís",
+        "navrhy": [
+          "malér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prevlečeného",
+        "kontext": "dobe 3,2-megabajtového obrazu disku DMG prevlečeného za nástroj TradingView. Aplikácia podpo",
+        "navrhy": [
+          "prezlečeného"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "notarizovaná",
+        "kontext": "n, avšak nie je digitálne podpísaná ani notarizovaná. Obete tak musia jej spustenie výslovne",
+        "navrhy": [
+          "motorizovaná",
+          "polarizovaná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvér",
+        "kontext": "ostný systém Gatekeeper. Po spustení sa malvér skryje v priečinku pre úložisko aplikác",
+        "navrhy": [
+          "malér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "a odber dát\n\nNajvýraznejšou vlastnosťou malvéru LawfulRAT je schopnosť vytvárať nevidit",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "interagovať",
+        "kontext": "ľný virtuálny displej. Útočník tak môže interagovať s aplikáciami, zatiaľ čo celá aktivita ",
+        "navrhy": [
+          "interesovať",
+          "internovať",
+          "intrigovať"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cookie",
+        "kontext": "áže kradnúť prihlasovacie údaje, súbory cookie, dáta z kľúčenky, kryptomenové peňaženk",
+        "navrhy": [
+          "chorie",
+          "poorie",
+          "Coolio"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomenové",
+        "kontext": " údaje, súbory cookie, dáta z kľúčenky, kryptomenové peňaženky či dokumenty. Okrem toho podp",
+        "navrhy": [
+          "kryptónové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "webkamery",
+        "kontext": " peňaženiek a zachytávanie obrazovky či webkamery. Bezpečnostné tímy odporúčajú používate",
+        "navrhy": [
+          "web kamery"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Na nových modeloch notebookov MacBook Pro s funkciou Dynamic Island sa tento indikátor zobrazuje vo forme funkcie Live Activity. V praxi to znamená, že zaberá popredné miesto, zatiaľ čo ostatné spustené aktivity sú zatlačené do menšieho krúžku druhej k úrovne. Počas testovacej fázy to medzi používateľmi vyvolalo vlnu kritiky pre svoju prílišnú agresivitu.\n+Na nových modeloch notebookov MacBook Pro s funkciou Dynamic Island sa tento indikátor zobrazuje vo forme funkcie Live Activity. V praxi to znamená, že zaberá popredné miesto, zatiaľ čo ostatné spustené aktivity sú zatlačené do menšieho krúžku druhej úrovne. Počas testovacej fázy to medzi používateľmi vyvolalo vlnu kritiky pre svoju prílišnú agresivitu.\n@@ -13 +13 @@\n-V tejto verzie RC spoločnosť Apple zablokovala pôvodné obchádzania cez Terminál, ktorými sa dal indikátor vypnúť. Namiesto toho však pridal novú priamu možnosť v Systémových nastaveniach. Používatelia môžu prejsť do sekcie Súkromie a bezpečnosť, následne do položky Prepisu ochrany systému a aplikácií a po kliknutí na ikonu „i“ vedľa jednotlivých aplikácií nájdu prepínač na vypnutie tejto aktivity. \n+V tejto verzii RC spoločnosť Apple zablokovala pôvodné obchádzania cez Terminál, ktorými sa dal indikátor vypnúť. Namiesto toho však pridal novú priamu možnosť v Systémových nastaveniach. Používatelia môžu prejsť do sekcie Súkromie a bezpečnosť, následne do položky Prepisu ochrany systému a aplikácií a po kliknutí na ikonu „i“ vedľa jednotlivých aplikácií nájdu prepínač na vypnutie tejto aktivity. \n@@ -21 +21 @@\n-Malvér sa šíri v podobe 3.2 megabajtového obrazu disku DMG prevlečeného za nástroj TradingView. Aplikácia podporuje počítače s procesormi Intel aj Apple Silicon, avšak nie je digitálne podpísaná ani notarizovaná. Obete tak musia jej spustenie výslovne povoliť, čím obchádzajú bezpečnostný systém Gatekeeper. Po spustení sa malvér skryje v priečinku pre úložisko aplikácií a vytvorí viacero mechanizmov pre trvalú prítomnosť v systéme vrátane skriptov spúšťaných pri prihlásení.\n+Malvér sa šíri v podobe 3,2-megabajtového obrazu disku DMG prevlečeného za nástroj TradingView. Aplikácia podporuje počítače s procesormi Intel aj Apple Silicon, avšak nie je digitálne podpísaná ani notarizovaná. Obete tak musia jej spustenie výslovne povoliť, čím obchádzajú bezpečnostný systém Gatekeeper. Po spustení sa malvér skryje v priečinku pre úložisko aplikácií a vytvorí viacero mechanizmov pre trvalú prítomnosť v systéme vrátane skriptov spúšťaných pri prihlásení."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg/1280px-Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/05/18/Apple.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1220909/2026/December/recording.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Prompt generated by the malware activity",
+        "popisok": "Prompt generated by the malware activity Source: Jamf",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macOS-27.3-hero.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "macOS 27.3 hero",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/57682250b4cca117adc866947cd168039296d63a504baa8880c2572e95a78ca7?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Chance Miller",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "MacBook screen privacy",
+      "laptop security concept",
+      "cyber security code"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg/1280px-Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg/1280px-Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg",
+        "nazov": "Entrance and sign for Benjamin Harrison's law office - DPLA - abe8e5e4a01dc34f51ebda17dff13e76.jpg",
+        "autor": "Rose, Harrie",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Entrance_and_sign_for_Benjamin_Harrison%27s_law_office_-_DPLA_-_abe8e5e4a01dc34f51ebda17dff13e76.jpg",
+        "povod": "wikimedia",
+        "dopyt": "MacBook screen privacy"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/49568734517_3cab701e52_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/cfe7ac63-748a-4ec7-8251-c1004b48ee60/thumb/",
+        "nazov": "grey-and-black-macbook-pro-showing-vpn-2064586",
+        "autor": "topten5",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/185174148@N07/49568734517",
+        "povod": "openverse",
+        "dopyt": "MacBook screen privacy"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Crypto_Passwords_%26_Security.jpg/1280px-Crypto_Passwords_%26_Security.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Crypto_Passwords_%26_Security.jpg/1280px-Crypto_Passwords_%26_Security.jpg",
+        "nazov": "Crypto Passwords & Security.jpg",
+        "autor": "Edwin.images",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Crypto_Passwords_%26_Security.jpg",
+        "povod": "wikimedia",
+        "dopyt": "laptop security concept"
+      },
+      {
+        "url": "https://live.staticflickr.com/4807/40015823563_d50e44484c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7db9d748-99a4-4412-82e0-86d0ede2c49f/thumb/",
+        "nazov": "Dirty Old Computer",
+        "autor": "dejankrsmanovic",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/155403590@N07/40015823563",
+        "povod": "openverse",
+        "dopyt": "laptop security concept"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kosovo_Security_Force_-_Cyber_security.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kosovo_Security_Force_-_Cyber_security.webp",
+        "nazov": "Kosovo Security Force - Cyber security.webp",
+        "autor": "Sgt. Samantha Hircock",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Kosovo_Security_Force_-_Cyber_security.webp",
+        "povod": "wikimedia",
+        "dopyt": "cyber security code"
+      },
+      {
+        "url": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/",
+        "nazov": "Data Security Breach",
+        "autor": "Visual Content",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/143601516@N03/29723649810",
+        "povod": "openverse",
+        "dopyt": "cyber security code"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Infrared_St_Andrew%27s_church_Brinton_Norfolk_%282991927430%29.jpg/1280px-Infrared_St_Andrew%27s_church_Brinton_Norfolk_%282991927430%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Infrared_St_Andrew%27s_church_Brinton_Norfolk_%282991927430%29.jpg/1280px-Infrared_St_Andrew%27s_church_Brinton_Norfolk_%282991927430%29.jpg",
+        "nazov": "Infrared St Andrew's church Brinton Norfolk (2991927430).jpg",
+        "autor": "David from Colorado Springs, United States",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Infrared_St_Andrew%27s_church_Brinton_Norfolk_(2991927430).jpg",
+        "povod": "wikimedia",
+        "dopyt": "MacBook screen privacy"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/49773665111_01cdeca9fb_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c8669dd7-1245-4d24-8e87-87db174ab98d/thumb/",
+        "nazov": "Working macbook computer keyboard - Credit to https://homegets.com/",
+        "autor": "homegets.com",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/141436406@N04/49773665111",
+        "povod": "openverse",
+        "dopyt": "MacBook screen privacy"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration of system security shields and abstract app windows glowing on a dark screen."
+  },
+  "prompt_ilustracie": "Abstract digital illustration of system security shields and abstract app windows glowing on a dark screen.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/68d11e1e8e1016182eb371c7b9080efc",
+  "text_agentov": {
+    "titulok": "Aktualizácia macOS 27.3 prináša zmeny v oblasti súkromia a nové pravidlá pre ukazovatele",
+    "perex": "Nová verzia systému macOS upravuje funkciu Live Activity pre ochranu systému a aplikácií. Súčasne bezpečnostní experti varujú pred novým malvérom LawfulRAT.",
+    "telo": "## Zmeny v správaní systému macOS 27.3 RC\n\nPripravovaná aktualizácia macOS 27.3 Release Candidate prináša dodatočné úpravy pre nové kontroly súkromia, ktoré sa týkajú prístupu k celému disku a prepisu ochrany systému a aplikácií. Súčasťou týchto noviniek je aj špeciálny indikátor, ktorý sa zobrazuje v situáciách, keď jedna aplikácia ovláda inú aplikáciu. \n\nNa nových modeloch notebookov MacBook Pro s funkciou Dynamic Island sa tento indikátor zobrazuje vo forme funkcie Live Activity. V praxi to znamená, že zaberá popredné miesto, zatiaľ čo ostatné spustené aktivity sú zatlačené do menšieho krúžku druhej úrovne. Počas testovacej fázy to medzi používateľmi vyvolalo vlnu kritiky pre svoju prílišnú agresivitu.\n\n## Možnosti vypnutia a komplikované nastavenia\n\nV tejto verzii RC spoločnosť Apple zablokovala pôvodné obchádzania cez Terminál, ktorými sa dal indikátor vypnúť. Namiesto toho však pridal novú priamu možnosť v Systémových nastaveniach. Používatelia môžu prejsť do sekcie Súkromie a bezpečnosť, následne do položky Prepisu ochrany systému a aplikácií a po kliknutí na ikonu „i“ vedľa jednotlivých aplikácií nájdu prepínač na vypnutie tejto aktivity. \n\nPodľa odborných vyjadrení portálu Daring Fireball je však správanie tohto nastavenia pomerne mätúce. Ak je funkcia zapnutá hoci aj pre jedinú aplikáciu, Live Activity sa opäť zobrazí a zobrazí číselný súhrn všetkých zapojených nástrojov bez jasného rozlíšenia, ktorá konkrétna aplikácia danú aktivitu spustila. Apple navyše uvádza, že samotný odznak aktivity v panelovom menu zostane viditeľný vždy.\n\n## Hrozba menom LawfulRAT\n\nKým používatelia riešia novinky v nastaveniach systému, výskumníci zo spoločnosti Jamf Threat Labs upozornili na nový info-stealing malvér s názvom LawfulRAT. Tento nástroj napísaný v jazyku Rust napodobňuje systémové súčasti, aby útočníkom umožnil vzdialené ovládanie napadnutého počítača a manipuláciu s nainštalovanými prehliadačmi.\n\nMalvér sa šíri v podobe 3,2-megabajtového obrazu disku DMG prevlečeného za nástroj TradingView. Aplikácia podporuje počítače s procesormi Intel aj Apple Silicon, avšak nie je digitálne podpísaná ani notarizovaná. Obete tak musia jej spustenie výslovne povoliť, čím obchádzajú bezpečnostný systém Gatekeeper. Po spustení sa malvér skryje v priečinku pre úložisko aplikácií a vytvorí viacero mechanizmov pre trvalú prítomnosť v systéme vrátane skriptov spúšťaných pri prihlásení.\n\n## Neviditeľný virtuálny displej a odber dát\n\nNajvýraznejšou vlastnosťou malvéru LawfulRAT je schopnosť vytvárať neviditeľný virtuálny displej. Útočník tak môže interagovať s aplikáciami, zatiaľ čo celá aktivita zostáva pred zrakom používateľa skrytá. V prípade zlyhania tohto postupu systém presunie okná aplikácií mimo viditeľnú oblasť obrazovky.\n\nSoftvér dokáže kradnúť prihlasovacie údaje, súbory cookie, dáta z kľúčenky, kryptomenové peňaženky či dokumenty. Okrem toho podporuje zaznamenávanie úderov klávesnice, monitorovanie schránky na výmenu adries peňaženiek a zachytávanie obrazovky či webkamery. Bezpečnostné tímy odporúčajú používateľom sťahovať softvér len z overených zdrojov, dbať na bezpečnostné varovania systému a udržiavať softvér neustále aktualizovaný."
+  }
+}
