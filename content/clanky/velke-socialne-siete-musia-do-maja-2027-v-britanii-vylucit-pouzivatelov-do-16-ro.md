@@ -1,6 +1,6 @@
 ---
-title: Veľké sociálne siete musia do mája 2027 v Británii vylúčiť používateľov do 16 rokov
-perex: Britská vláda stanovila konečný termín 26. mája 2027, do ktorého musia sociálne platformy odstrániť prístup pre používateľov mladších 16 rokov, inak hrozia pokuty až 18 miliónov libier alebo 10 % celosvetového obratu.
+title: Británia chce od mája obmedziť účty na vybraných sociálnych sieťach na osoby od 16 rokov
+perex: Britská vláda predložila pravidlá, podľa ktorých deti mladšie ako 16 rokov nebudú môcť mať účty na dotknutých sociálnych sieťach. Plánovaný začiatok je 26. mája 2027, ak pravidlá schváli parlament.
 sekcia: slovensko-eu
 tagy:
   - Velka Britania
@@ -8,9 +8,10 @@ tagy:
   - regulacia
   - Ofcom
 publikovane: 2026-12-09T08:25:18Z
+aktualizovane: 2026-12-09T10:31:00Z
 obrazok:
   src: /obrazky/velke-socialne-siete-musia-do-maja-2027-v-britanii-vylucit-pouzivatelov-do-16-ro.webp
-  alt: "Ilustrácia k článku: Veľké sociálne siete musia do mája 2027 v Británii vylúčiť používateľov do 16 rokov"
+  alt: "Ilustrácia k britskému návrhu pravidiel pre účty na sociálnych sieťach"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -21,26 +22,25 @@ redaktori:
   korektura: ciarka
   schvalil: sefredaktor
 zdroje:
-  - nazov: "The Register: UK gives social media giants until May 26 to boot out under-16s"
-    url: https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248
-  - nazov: "Engadget: UK to implement under-16 social media ban in May 2027"
-    url: https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/
+  - nazov: "Ofcom: Vyhlásenie k obmedzeniam pre deti mladšie ako 16 rokov"
+    url: https://www.ofcom.org.uk/online-safety/protecting-children/ofcom-statement-on-social-media-restrictions-for-under-16s
+  - nazov: "Britská vláda: Návrh pravidiel pre účty na sociálnych sieťach"
+    url: https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
+opravy:
+  - datum: 2026-12-09T10:31:00Z
+    text: "Spresnili sme, že termín závisí od schválenia parlamentom a pravidlá sa týkajú účtov na vybraných službách, nie plošného zákazu prístupu."
 ---
 
-## Nové pravidlá a termín ich platnosti
-Britské ministerstvo kultúry, médií a športu oficiálne oznámilo, že od 26. mája 2027 bude v Spojenom kráľovstve zakázané poskytovať služby sociálnych sietí deťom mladším 16 rokov. Termín bol potvrdený tesne pred predložením regulácií parlamentu. Medzi platformy, o ktorých sa očakáva, že budú podliehať novým pravidlám, patria YouTube, X (predtým Twitter), Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest a Threads.
+## Nové pravidlá a plánovaný termín
 
-##, Ktoré služby budú výnimkou
-Vláda vylúčila z regulácie niektoré typy aplikácií – hlavne aplikácie na posielanie správ, hudobné a podcastové streamovacie služby, vzdelávacie platformy a aplikácie na sledovanie fitness. Konkrétne boli spomenuté Spotify, Duolingo a Strava. Tieto služby tak budú deťom naďalej dostupné.
+Britská vláda predložila parlamentu pravidlá, podľa ktorých deti mladšie ako 16 rokov nebudú môcť mať účet na dotknutých sociálnych sieťach. Začiatok je plánovaný na 26. mája 2027, ak pravidlá schváli parlament. Obmedzenie účtov neznamená plošný zákaz prezerania obsahu bez prihlásenia. Pravidlá pre niektoré funkcie dostupné bez účtu chce vláda predložiť osobitne.
 
-## Ako majú platformy splniť požiadavky
-Rozhodnutie, či služba spadá pod zákaz, bude závisieť od funkcií, ktoré ponúka. Ak platforma umožňuje používateľom prehliadať príspevky iných používateľov a neobmedzene ich posúvať (tzv. infinite scroll), alebo ak obsahuje algoritmické odporúčania, „miznúce“ príbehy a verejné počítadlá lajkov, bude považovaná za zakázanú. Vláda naznačuje, že platformy môžu obísť zákaz úpravou rozhrania – napríklad nahradiť nekonečné posúvanie statickým feedom, ktorý neumožňuje interakciu.
+## Na ktoré služby sa návrh vzťahuje
 
-## Vekové overovanie a možné úniky
-Ofcom už v októbri predstavil štyri spôsoby, ako môžu služby overiť vek používateľov: porovnávanie selfie s fotografickým ID, overovanie cez bankové údaje, digitálne identity a odhad veku pomocou rozpoznávania tváre. Regulačný orgán priznal, že niektorí mladí ľudia dokážu tieto kontroly obísť – výskum ukázal, že klamanie o dátume narodenia je častejšie ako použitie VPN a takmer tretina detí už podviedla vekové overovanie.
+Pravidlá sa majú týkať služieb, ktoré zobrazujú príspevky iných používateľov a ponúkajú buď nekonečný posun obsahu, alebo prvky podporujúce opakované používanie spolu s výraznou možnosťou interakcie medzi používateľmi. Medzi také prvky patria algoritmické odporúčania, miznúce príbehy či počty označení „páči sa mi“.
 
-## Sankcie a ďalšie kroky regulátora
-Veľkí operátori musia Ofcom oznámiť do 29. apríla, či ich služby spadajú pod nové pravidlá. Regulačný orgán má do 7. mája zverejniť zoznam dotknutých služieb. V prípade nedodržania termínu hrozia pokuty až 18 miliónov libier (približne 24 miliónov USD) alebo 10 % celosvetového obratu, podľa toho, ktorá suma je vyššia. Ofcom dostane ďalších 20 miliónov libier na presadzovanie nových pravidiel.
+Vláda očakáva, že pravidlá sa budú týkať napríklad YouTubu, X, Facebooku, Instagramu, Snapchatu, TikToku, Redditu, Discordu, Twitchu, Pinterestu a Threads. Konečný zoznam veľkých služieb má zverejniť Ofcom. Výnimky sa môžu vzťahovať napríklad na služby určené najmä na posielanie správ, vzdelávanie alebo streamovanie zvuku.
 
-## Reakcie politických predstaviteľov
-Premiér Andy Burnham vyhlásil: „Každé dieťa má právo užívať si detstvo bez škodlivého obsahu a neustáleho tlaku sociálnych sietí.“ Pripomenul, že ide o „vrátenie detstva späť deťom“ a zdôraznil, že technické giganty nesmú formovať životy mladých ľudí bez zodpovednosti.
+## Overovanie veku a ďalšie kroky
+
+Dotknuté služby budú musieť účinne overovať vek, aby osoby mladšie ako 16 rokov nemohli mať účet. Najväčšie služby sa majú prihlásiť Ofcomu do 29. apríla 2027 a regulátor má zverejniť zoznam dotknutých veľkých služieb do 7. mája. Podľa vlády môže Ofcom pri porušení pravidiel uložiť pokutu až 18 miliónov libier alebo 10 % relevantných celosvetových príjmov, podľa toho, ktorá suma je vyššia.
