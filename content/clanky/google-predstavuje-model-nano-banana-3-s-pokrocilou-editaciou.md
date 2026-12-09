@@ -3,30 +3,29 @@ title: Google predstavuje model Nano Banana 3 s pokročilou editáciou
 perex: Nový model umelej inteligencie prináša lepšiu presnosť, podporu vrstiev a pokročilé nástroje na úpravu obrázkov.
 sekcia: ai
 tagy:
-- Google
-- Gemini
-- Nano Banana 3
-- umelá inteligencia
-- grafika
-publikovane: '2026-12-09T04:37:13+00:00'
+  - Google
+  - Gemini
+  - Nano Banana 3
+  - umelá inteligencia
+  - grafika
+publikovane: 2026-12-09T04:37:13+00:00
 obrazok:
-  src: /obrazky/google-predstavuje-model-nano-banana-3-s-pokrocilou-editaciou.webp
-  alt: 'Ilustrácia k článku: Google predstavuje model Nano Banana 3 s pokročilou editáciou'
-  popisok: Ilustračný obrázok.
-  kredit: Bitoviny / FLUX.1-schnell
-  licencia: vygenerované AI
-  ai: true
+  src: /obrazky/zastupny.jpg
+  alt: Zástupný obrázok, čaká na výber editora
+  popisok: Obrázok čaká na výber editora.
+  kredit: Bitoviny
+  licencia: vlastná ilustrácia
 redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
 zdroje:
-- nazov: '9to5Mac: Google rolling out Nano Banana 3 with precise control, new Gemini app image editor'
-  url: https://9to5google.com/2026/12/08/nano-banana-3-launch/
-- nazov: 'TechCrunch: Google’s Nano Banana 3 adds layers to take on pro image editing'
-  url: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
-- nazov: 'Ars Technica: Google unveils Nano Banana 3 image model supporting transparency and layers'
-  url: https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
+  - nazov: "9to5Mac: Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
+    url: https://9to5google.com/2026/12/08/nano-banana-3-launch/
+  - nazov: "TechCrunch: Google’s Nano Banana 3 adds layers to take on pro image editing"
+    url: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+  - nazov: "Ars Technica: Google unveils Nano Banana 3 image model supporting transparency and layers"
+    url: https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
 ---
 
 Spoločnosť Google uviedla na trh nový generatívny model na tvorbu a úpravu obrázkov s názvom Nano Banana 3. Táto novinka prichádza po predchádzajúcom vydaní verzie Nano Banana 2 z februára a zameriava sa na zvýšenie presnosti a poskytnutie väčšej kontroly používateľom. Spoločnosť počas roka priebežne zapracovávala spätnú väzbu od verejnosti. Podľa informácií technologických portálov sa model vyznačuje lepšou schopnosťou rozlišovať objekty a prináša funkcie, ktoré mieria priamo do oblasti profesionálnej editácie.
