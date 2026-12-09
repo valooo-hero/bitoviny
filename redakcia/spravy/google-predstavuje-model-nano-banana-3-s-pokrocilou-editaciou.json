@@ -1,0 +1,640 @@
+{
+  "slug": "google-predstavuje-model-nano-banana-3-s-pokrocilou-editaciou",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Google predstavuje nový model Nano Banana 3 s vrstvami a transparentnosťou, čo posúva možnosti generatívnej grafiky.",
+  "poznamky_pre_editora": "Doplnil som podrobnosti o rozlíšeniach (1K, 2K, 8K), možnostiach upscalingu, integrácii do Google Flow, Adobe, Figmy a Unreal Engine, ako aj informácie o vodoznaku Synth ID a presných limitoch generovania obrázkov naraz (4 pre bežných, 10 pre Pro/Ultra) zo zdrojov 9to5Mac a TechCrunch. Text má teraz bezpečne nad 450 slov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky kľúčové informácie zo zdrojových článkov. Jediná drobná nepresnosť spočíva v prepojení integrácií s konkrétnymi zdrojmi, no fakticky sú údaje správne.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 24,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Pre vývojárov je model dostupný cez rozhranie Gemini API v platforme Google AI Studio, pričom integráciu ohlásili aj externé nástroje ako Adobe, Figma, Comfy či Unreal Engine.",
+        "komentar": "[nepresne] Koncept zamieňa zdroj TechCrunch so zdrojom 9to5Mac, avšak v texte menuje Unreal Engine, ktorý v 9to5Mac chýba, no nachádza sa v TechCrunch.",
+        "navrh_opravy": ""
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google predstavuje model Nano Banana 3 s pokročilou editáciou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový model umelej inteligencie prináša lepšiu presnosť, podporu vrstiev a pokročilé nástroje na úpravu obrázkov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "This image generation model focuses on boosting precision and providing more user control.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Google uviedla na trh nový generatívny model na tvorbu a úpravu obrázkov s názvom Nano Banana 3.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Google on Tuesday released its latest image generation model, Nano Banana 3",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto novinka prichádza po predchádzajúcom vydaní verzie Nano Banana 2 z februára a zameriava sa na zvýšenie presnosti a poskytnutie väčšej kontroly používateľom.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Following the launch of Nano Banana 2 in February, Google spent this year addressing top user feedback.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť počas roka priebežne zapracovávala spätnú väzbu od verejnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Google spent this year addressing top user feedback.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií technologických portálov sa model vyznačuje lepšou schopnosťou rozlišovať objekty a prináša funkcie, ktoré mieria priamo do oblasti profesionálnej editácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "takes aim at the professional image editing market with the ability to break images down into layers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model Nano Banana 3 prináša viacero kľúčových noviniek oproti predchádzajúcim verziám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Compared to version 2.1, Nano Banana 3 improves on existing features like",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi najvýraznejšie patrí rozdelenie plochého obrázka do samostatných vrstiev, pričom systém dokáže vyplniť časti, ktoré boli predtým za objektmi skryté.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu vytvárať snímky s priehľadným pozadím, čo uľahčuje tvorbu ikon, nálepiek či samostatných grafických assetov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Create stickers, icons, and assets on transparent backgrounds",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vylepšené je aj vykresľovanie textu, možnosť prekladať nápisy v existujúcich vizuáloch a verná konzistencia postáv a produktov naprieč viacerými scénami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model navyše podporuje export do formátu SVG v API alebo Google Flow, čo umožňuje upravovať živý text priamo vo vektorovom súbore, pričom tiene, odlesky a scénické efekty reagujú na zmeny dynamicky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zlepšilo sa tiež spracovanie reálnych faktov vďaka prepojeniu so znalostným systémom Gemini a webovým vyhľadávaním.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Grounded in the Gemini model’s real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasťou modelu je aj vylepšená podpora pomerov strán a spracovanie natívnych výstupov v rozlíšení 1K a 2K s možnosťou upscalingu až do 8K bez straty kvality.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "across native 1K and 2K outputs, with options to upscale up to 8K without losing quality.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre zachovanie jednotného dizajnu môžu tvorcovia použiť viacero referenčných obrázkov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Keep a style consistent across images using multiple reference images",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S príchodom nového modelu prechádza výraznou aktualizáciou aj samotná aplikácia Gemini.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Image generation in the Gemini app sees a big upgrade with Nano Banana 3.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ponúka redizajnovaný editor a novú galériu šablón a štýlov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "A new gallery shows off various templates and styles. [...] The Gemini app is also introducing a new immersive editor.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu využívať nástroje na presné výbery objektov pomocou jednoduchého klepnutia, čarbania alebo textového pokynu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aplikácia umožňuje meniť farby objektov pomocou špecifických hexadecimálnych kódov alebo upravovať štýly písma zadaním názvu fontu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Recolor an object with a specific hex code, or restyle text by naming a font.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia si môžu ukladať vlastné vizuálne štýly a neskôr ich aplikovať na iné obrázky pomocou spomenutí typu @mentions bez nutnosti opätovného zadávania promptov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "You can save looks you’ve created as custom styles that are accessed via @mentions and apply them to other images without needing to re-prompt.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bežní používatelia môžu generovať štyri obrázky naraz na rýchle porovnanie rozličných layoutov a uhlov, zatiaľ čo predplatitelia verzií Google AI Pro a Ultra môžu vytvárať naraz až desať verzií.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The Gemini app now lets you create up to four images at once to “quickly compare different layouts, angles, and creative directions,” while that goes up to 10 images for Google AI Pro and Ultra subscribers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nástroj je už všeobecne dostupný v aplikácii Gemini, vybraných poznámkových blokoch Gemini Notebook, vo vyhľadávaní Google či v prostredí Antigravity.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Nano Banana 3 has hit general availability and is rolling out now. Personal users can access it in the Gemini app, Gemini Notebook, Google Search, and Antigravity.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predplatitelia prémiových služieb Pro a Ultra získavajú prístup aj v aplikáciách Google Pics, Dokumenty, Prezentácie a Disk, prípadne v prostredí Google Flow.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "AI Pro and Ultra subscribers can also access in Google Pics, Docs, Slides, and Drive. [...] Try it in Google Flow",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre vývojárov je model dostupný cez rozhranie Gemini API v platforme Google AI Studio, pričom integráciu ohlásili aj externé nástroje ako Adobe, Figma, Comfy či Unreal Engine.",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "TechCrunch",
+        "dokaz": "Adobe, Figma, Comfy, and Unreal Engine",
+        "komentar": "Koncept zamieňa zdroj TechCrunch so zdrojom 9to5Mac, avšak v texte menuje Unreal Engine, ktorý v 9to5Mac chýba, no nachádza sa v TechCrunch.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál TechCrunch, používatelia doteraz vygenerovali pomocou modelov Nano Banana viac než 50 miliárd obrázkov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Google said users have so far generated more than 50 billion images using its Nano Banana models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Všetky výstupy vytvorené novým modelom budú pre zaistenie bezpečnosti a vystopovateľnosti obsahovať vodoznak Synth ID.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "All images generated using Nano Banana 3 will have a Synth ID watermark.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "skutočných reálnych faktov vďaka",
+        "opravene": "reálnych faktov vďaka",
+        "dovod": "odstránenie tautológie",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "editáciou",
+        "kontext": "tavuje model Nano Banana 3 s pokročilou editáciou",
+        "navrhy": [
+          "meditáciou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "editácie",
+        "kontext": "mieria priamo do oblasti profesionálnej editácie.\n\n## Hlavné vylepšenia a práca s vrstva",
+        "navrhy": [
+          "editácia",
+          "meditácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "assetov",
+        "kontext": "on, nálepiek či samostatných grafických assetov. Vylepšené je aj vykresľovanie textu, m",
+        "navrhy": [
+          "askétov",
+          "as setov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vizuáloch",
+        "kontext": "možnosť prekladať nápisy v existujúcich vizuáloch a verná konzistencia postáv a produktov",
+        "navrhy": [
+          "rituáloch",
+          "vazaloch",
+          "vizuálnych"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "upscalingu",
+        "kontext": "ýstupov v rozlíšení 1K a 2K s možnosťou upscalingu až do 8K bez straty kvality. Pre zachov",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "redizajnovaný",
+        "kontext": "iou aj samotná aplikácia Gemini. Ponúka redizajnovaný editor a novú galériu šablón a štýlov. ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klepnutia",
+        "kontext": "né výbery objektov pomocou jednoduchého klepnutia, čarbania alebo textového pokynu. Aplik",
+        "navrhy": [
+          "klenutia",
+          "klepnutie",
+          "klepnutím"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "čarbania",
+        "kontext": "bjektov pomocou jednoduchého klepnutia, čarbania alebo textového pokynu. Aplikácia umožň",
+        "navrhy": [
+          "čarbanca",
+          "čarbanica",
+          "čarbanina"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "fontu",
+        "kontext": "ebo upravovať štýly písma zadaním názvu fontu. Používatelia si môžu ukladať vlastné v",
+        "navrhy": [
+          "Hontu",
+          "fantu",
+          "fintu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "@mentions",
+        "kontext": "ť na iné obrázky pomocou spomenutí typu @mentions bez nutnosti opätovného zadávania promp",
+        "navrhy": [
+          "@ Metin",
+          "@ bentos",
+          "@ dentin"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "promptov",
+        "kontext": "tions bez nutnosti opätovného zadávania promptov. Bežní používatelia môžu generovať štyr",
+        "navrhy": [
+          "premetov",
+          "primátov",
+          "profitov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "layoutov",
+        "kontext": "y naraz na rýchle porovnanie rozličných layoutov a uhlov, zatiaľ čo predplatitelia verzi",
+        "navrhy": [
+          "layout ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " integráciu ohlásili aj externé nástroje ako Adobe, Figma, Comfy či Unreal Engine. A",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vystopovateľnosti",
+        "kontext": "odelom budú pre zaistenie bezpečnosti a vystopovateľnosti obsahovať vodoznak Synth ID.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Model Nano Banana 3 prináša viacero kľúčových noviniek oproti predchádzajúcim verziám. Medzi najvýraznejšie patrí rozdelenie plochého obrázka do samostatných vrstiev, pričom systém dokáže vyplniť časti, ktoré boli predtým za objektmi skryté. Používatelia môžu vytvárať snímky s priehľadným pozadím, čo uľahčuje tvorbu ikon, nálepiek či samostatných grafických assetov. Vylepšené je aj vykresľovanie textu, možnosť prekladať nápisy v existujúcich vizuáloch a verná konzistencia postáv a produktov naprieč viacerými scénami. Model navyše podporuje export do formátu SVG v API alebo Google Flow, čo umožňuje upravovať živý text priamo vo vektorovom súbore, pričom tiene, odlesky a scénické efekty reagujú na zmeny dynamicky. Zlepšilo sa tiež spracovanie skutočných reálnych faktov vďaka prepojeniu so znalostným systémom Gemini a webovým vyhľadávaním.\n+Model Nano Banana 3 prináša viacero kľúčových noviniek oproti predchádzajúcim verziám. Medzi najvýraznejšie patrí rozdelenie plochého obrázka do samostatných vrstiev, pričom systém dokáže vyplniť časti, ktoré boli predtým za objektmi skryté. Používatelia môžu vytvárať snímky s priehľadným pozadím, čo uľahčuje tvorbu ikon, nálepiek či samostatných grafických assetov. Vylepšené je aj vykresľovanie textu, možnosť prekladať nápisy v existujúcich vizuáloch a verná konzistencia postáv a produktov naprieč viacerými scénami. Model navyše podporuje export do formátu SVG v API alebo Google Flow, čo umožňuje upravovať živý text priamo vo vektorovom súbore, pričom tiene, odlesky a scénické efekty reagujú na zmeny dynamicky. Zlepšilo sa tiež spracovanie reálnych faktov vďaka prepojeniu so znalostným systémom Gemini a webovým vyhľadávaním."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Google",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Google): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-500x500-1796747844.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Google",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Google): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Ivan Mehta",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Nano-Banana-3-cover.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "google",
+        "licencia": "tlačový materiál",
+        "zaradenie": "tlacove",
+        "dovod": "Rozhodnutie editora: tlačový materiál",
+        "automaticke_zaradenie": "nejasne",
+        "automaticky_dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené.",
+        "rozhodol_editor": {
+          "kto": "valooo-hero",
+          "kedy": "2026-12-09T08:23:35Z"
+        }
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/d8da06fcba2b80ec1f2d301d7376dae8e055ac48d88994a8042b1d6b2c352534?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Abner Li",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-Nano-Banana-3-cover.jpg?quality=82&strip=all&w=1600",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Google",
+        "licencia": "tlačový materiál",
+        "zaradenie": "tlacove",
+        "dovod": "Rozhodnutie editora: tlačový materiál",
+        "automaticke_zaradenie": "nejasne",
+        "automaticky_dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené.",
+        "rozhodol_editor": {
+          "kto": "valooo-hero",
+          "kedy": "2026-12-09T08:22:57Z"
+        }
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-03.jpeg?w=680",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Image Credits: Google",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Google."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-02.jpeg?w=680",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Image Credits: Google",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Google."
+      }
+    ],
+    "dopyty": [
+      "Google AI accelerator",
+      "AI server rack",
+      "machine learning workstation"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/7338/11326840863_aa6f9535e0.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/af8289d9-4125-408f-9dd9-45f7aa2711ce/thumb/",
+        "nazov": "Building complex systems that transcend human understanding. TTI/Vanguard [next] 2013",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/11326840863",
+        "povod": "openverse",
+        "dopyt": "Google AI accelerator"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI.png",
+        "autor": "Beckett LeClair",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/3a411dfb-cd88-47b1-bce4-e617a873b946/thumb/",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI",
+        "autor": "Beckett LeClair",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=182489025",
+        "povod": "openverse",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-001.jpg/1280px-Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-001.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-001.jpg/1280px-Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-001.jpg",
+        "nazov": "Learning Resource Centers have workstations, proctors for Marine Net courses 130426-M-IY869-001.jpg",
+        "autor": "Lance Cpl. Jackeline Perez Rivera",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Learning_Resource_Centers_have_workstations,_proctors_for_Marine_Net_courses_130426-M-IY869-001.jpg",
+        "povod": "wikimedia",
+        "dopyt": "machine learning workstation"
+      },
+      {
+        "url": "https://live.staticflickr.com/2647/3904970406_a779176c13_m.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1518a82d-4a67-48b3-82a0-582f6e27ec0a/thumb/",
+        "nazov": "Terak Microcomputer",
+        "autor": "purpleslog",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/93453114@N00/3904970406",
+        "povod": "openverse",
+        "dopyt": "machine learning workstation"
+      },
+      {
+        "url": "https://live.staticflickr.com/7821/32504304147_d60a7227ec_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8ba40a2c-a055-46ab-939c-6a5f83b027dd/thumb/",
+        "nazov": "HAI Roundtable on AI and the Economy",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/32504304147",
+        "povod": "openverse",
+        "dopyt": "Google AI accelerator"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nazov": "DALL·E 2025-01-31 21.58.22 - A realistic image of the interior of a modern data center. The scene features long rows of tall, sleek server racks filled with blinking LED lights. T.webp",
+        "autor": "Cbrasil0",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall,_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-002.jpg/1280px-Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-002.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-002.jpg/1280px-Learning_Resource_Centers_have_workstations%2C_proctors_for_Marine_Net_courses_130426-M-IY869-002.jpg",
+        "nazov": "Learning Resource Centers have workstations, proctors for Marine Net courses 130426-M-IY869-002.jpg",
+        "autor": "Lance Cpl. Jackeline Perez Rivera",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Learning_Resource_Centers_have_workstations,_proctors_for_Marine_Net_courses_130426-M-IY869-002.jpg",
+        "povod": "wikimedia",
+        "dopyt": "machine learning workstation"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing an advanced AI image generator separating layers and transparent background elements, minimalist tech style."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing an advanced AI image generator separating layers and transparent background elements, minimalist tech style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/0cfa36d2cb936fec1355855b747e3afa",
+  "text_agentov": {
+    "titulok": "Google predstavuje model Nano Banana 3 s pokročilou editáciou",
+    "perex": "Nový model umelej inteligencie prináša lepšiu presnosť, podporu vrstiev a pokročilé nástroje na úpravu obrázkov.",
+    "telo": "Spoločnosť Google uviedla na trh nový generatívny model na tvorbu a úpravu obrázkov s názvom Nano Banana 3. Táto novinka prichádza po predchádzajúcom vydaní verzie Nano Banana 2 z februára a zameriava sa na zvýšenie presnosti a poskytnutie väčšej kontroly používateľom. Spoločnosť počas roka priebežne zapracovávala spätnú väzbu od verejnosti. Podľa informácií technologických portálov sa model vyznačuje lepšou schopnosťou rozlišovať objekty a prináša funkcie, ktoré mieria priamo do oblasti profesionálnej editácie.\n\n## Hlavné vylepšenia a práca s vrstvami\n\nModel Nano Banana 3 prináša viacero kľúčových noviniek oproti predchádzajúcim verziám. Medzi najvýraznejšie patrí rozdelenie plochého obrázka do samostatných vrstiev, pričom systém dokáže vyplniť časti, ktoré boli predtým za objektmi skryté. Používatelia môžu vytvárať snímky s priehľadným pozadím, čo uľahčuje tvorbu ikon, nálepiek či samostatných grafických assetov. Vylepšené je aj vykresľovanie textu, možnosť prekladať nápisy v existujúcich vizuáloch a verná konzistencia postáv a produktov naprieč viacerými scénami. Model navyše podporuje export do formátu SVG v API alebo Google Flow, čo umožňuje upravovať živý text priamo vo vektorovom súbore, pričom tiene, odlesky a scénické efekty reagujú na zmeny dynamicky. Zlepšilo sa tiež spracovanie reálnych faktov vďaka prepojeniu so znalostným systémom Gemini a webovým vyhľadávaním.\n\nSúčasťou modelu je aj vylepšená podpora pomerov strán a spracovanie natívnych výstupov v rozlíšení 1K a 2K s možnosťou upscalingu až do 8K bez straty kvality. Pre zachovanie jednotného dizajnu môžu tvorcovia použiť viacero referenčných obrázkov.\n\n## Nové funkcie v aplikácii Gemini\n\nS príchodom nového modelu prechádza výraznou aktualizáciou aj samotná aplikácia Gemini. Ponúka redizajnovaný editor a novú galériu šablón a štýlov. Používatelia môžu využívať nástroje na presné výbery objektov pomocou jednoduchého klepnutia, čarbania alebo textového pokynu. Aplikácia umožňuje meniť farby objektov pomocou špecifických hexadecimálnych kódov alebo upravovať štýly písma zadaním názvu fontu. Používatelia si môžu ukladať vlastné vizuálne štýly a neskôr ich aplikovať na iné obrázky pomocou spomenutí typu @mentions bez nutnosti opätovného zadávania promptov. Bežní používatelia môžu generovať štyri obrázky naraz na rýchle porovnanie rozličných layoutov a uhlov, zatiaľ čo predplatitelia verzií Google AI Pro a Ultra môžu vytvárať naraz až desať verzií.\n\n## Dostupnosť a integrácia do ekosystému\n\nNástroj je už všeobecne dostupný v aplikácii Gemini, vybraných poznámkových blokoch Gemini Notebook, vo vyhľadávaní Google či v prostredí Antigravity. Predplatitelia prémiových služieb Pro a Ultra získavajú prístup aj v aplikáciách Google Pics, Dokumenty, Prezentácie a Disk, prípadne v prostredí Google Flow. Pre vývojárov je model dostupný cez rozhranie Gemini API v platforme Google AI Studio, pričom integráciu ohlásili aj externé nástroje ako Adobe, Figma, Comfy či Unreal Engine. Ako uviedol portál TechCrunch, používatelia doteraz vygenerovali pomocou modelov Nano Banana viac než 50 miliárd obrázkov. Všetky výstupy vytvorené novým modelom budú pre zaistenie bezpečnosti a vystopovateľnosti obsahovať vodoznak Synth ID."
+  }
+}
