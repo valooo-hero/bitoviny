@@ -3,15 +3,15 @@ title: New York Times podáva žalobu na SpaceX pre údajnú krádež obsahu pre
 perex: The New York Times obvinil spoločnosť SpaceX, že na trénovanie svojho chatbotu Grok použila milióny článkov bez povolenia, pričom hľadá odškodnenie v miliardových sumách.
 sekcia: biznis
 tagy:
-- New York Times
-- SpaceX
-- Grok
-- autorske prava
-- umela inteligencia
-publikovane: '2026-12-09T04:29:36+00:00'
+  - New York Times
+  - SpaceX
+  - Grok
+  - autorske prava
+  - umela inteligencia
+publikovane: 2026-12-09T08:26:16Z
 obrazok:
   src: /obrazky/new-york-times-podava-zalobu-na-spacex-pre-udajnu-kradez-obsahu-pre-chatbot-grok.webp
-  alt: 'Ilustrácia k článku: New York Times podáva žalobu na SpaceX pre údajnú krádež obsahu pre chatbot Grok'
+  alt: "Ilustrácia k článku: New York Times podáva žalobu na SpaceX pre údajnú krádež obsahu pre chatbot Grok"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,13 +20,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: NYT sues SpaceX over copyright infringement'
-  url: https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/
-- nazov: 'Ars Technica: New York Times sues SpaceX to stop Grok from stealing news in real time'
-  url: https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
-- nazov: 'TechCrunch: The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work'
-  url: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+  - nazov: "Engadget: NYT sues SpaceX over copyright infringement"
+    url: https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/
+  - nazov: "Ars Technica: New York Times sues SpaceX to stop Grok from stealing news in real time"
+    url: https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
+  - nazov: "TechCrunch: The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+    url: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
 ---
 
 ## New York Times podáva žalobu na SpaceX
