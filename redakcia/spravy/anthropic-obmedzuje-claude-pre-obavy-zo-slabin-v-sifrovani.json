@@ -1,0 +1,489 @@
+{
+  "slug": "anthropic-obmedzuje-claude-pre-obavy-zo-slabin-v-sifrovani",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Anthropic zakázala používanie Claude na výskum zraniteľností, čo má dopad na AI bezpečnosť a reguláciu v EÚ.",
+  "poznamky_pre_editora": "Doplnené podrobnosti o NSA varovaní pred technikou Harvest Now Decrypt Later a detaily o matematickej podstate ECC zo zdroja BleepingComputer na dosiahnutie požadovaného rozsahu slov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v plnej miere podporené poskytnutými zdrojmi. Žiadne zásadné problémy ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "tieto objavy sa týkajú eliptickej krivkovej kryptografie (ECC), ktorú využíva webové prehliadanie, bankové transakcie či kryptomeny",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „The New York Times reported on Monday that the discoveries involve a mathematical attack against elliptic curve cryptography (ECC). ECC is a widely used form of“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Anthropic obmedzuje Claude pre obavy zo slabín v šifrovaní",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "umelecká inteligencia dokáže odhaliť slabiny v súčasných šifrovacích algoritmoch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic and OpenAI announced they independently discovered mathematical weaknesses in cryptography used to secure the internet while testing unreleased AI models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Anthropic sprísnila pravidlá pre svojich používateľov a zakázala využívať modely Claude na vývoj nových metód na prelomenie šifrovania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové opatrenia prichádzajú v čase rastúcich obáv z možných slabín v eliptickej krivkovej kryptografii (ECC).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "amid growing concerns over a reported weakness in elliptic curve cryptography (ECC).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "obmedzenia sa týkajú vývoja útokov na súčasné šifrovacie algoritmy, ich postkvantové náhrady a zabezpečené komunikačné protokoly",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The restrictions cover attacks against existing cryptographic algorithms, their post-quantum replacements, and secure communications protocols.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové bezpečnostné prvky sú už aktívne v modeloch Claude Opus 5.5, Fable 5.2 a Mythos 5.2.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The new safeguards are already active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzťahujú sa na všetkých zákazníkov vrátane bezpečnostných expertov zapojených do programu Cyber Verification Program od spoločnosti Anthropic.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "and apply to all customers, including security researchers participating in Anthropic's Cyber Verification Program.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť priznala, že nové pravidlá môžu omylom zablokovať aj legitímny matematický výskum, ktorý sa prekrýva s kryptografiou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematical research that overlaps with cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic odhaduje, že takýto zásah postihne menej ako 0,006 percenta relácií modelu Opus",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "estimates that fewer than 0.006% of Claude Opus sessions will be impacted.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákaz nemá brániť bežnému pridávaniu šifrovania do aplikácií ani oprave nezabezpečených konfigurácií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the safeguards are not intended to prevent users from identifying vulnerabilities in cryptographic implementations, fixing insecure configurations, or adding encryption to applications.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Začiatkom decembra vydali spoločnosti Anthropic a OpenAI spoločné vyhlásenie, v ktorom potvrdili nezávislý objav matematických slabín v šifrovaní",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In a joint statement on Saturday, OpenAI and Anthropic confirmed that they had independently discovered weaknesses in cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tieto objavy sa týkajú eliptickej krivkovej kryptografie (ECC), ktorú využíva webové prehliadanie, bankové transakcie či kryptomeny",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The New York Times reported on Monday that the discoveries involve a mathematical attack against elliptic curve cryptography (ECC). ECC is a widely used form of cryptography that helps secure web browsing, encrypted messaging, banking transactions, and cryptocurrencies.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic mal slabinu objaviť v októbri a OpenAI svoje zistenia replikovalo v novembri",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic first discovered the weakness in October, with OpenAI largely replicating the findings in November.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americká Národná bezpečnostná agentúra (NSA) zároveň vyzvala operátorov systémov národnej bezpečnosti na zrýchlenie prechodu na postkvantovú kryptografiu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the National Security Agency (NSA) urged owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom varovala pred technikou zberu zašifrovaných dát na neskoršie dešifrovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The NSA has also warned that attackers are already collecting encrypted information in hopes of decrypting it once the necessary weaknesses are discovered, a technique known as Harvest Now, Decrypt Later",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť Google oznámila ukončenie dôvery v certifikačné autority využívajúce kľúče ECDSA P-256 od 15. marca 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Chrome will stop trusting certificate authorities using ECDSA P-256 keys starting March 15, 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft vyzval na vytvorenie nových bezpečnostných regulácií pre súkromné subjekty vyvíjajúce AI na prelomenie šifrovania",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft also called for new AI safety regulations today, including restrictions on private parties deploying AI applications designed to break encryption.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupcovia americkej vlády, OpenAI aj Anthropic však uviedli, že momentálne neexistuje bezprostredná plošná hrozba pre súčasne používané šifrovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the U.S. government has said there is no immediate widespread threat to cryptography currently in use. OpenAI and Anthropic have also said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "objavené slabiny sa netýkajú nových postkvantových štandardov od NIST",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "OpenAI and Anthropic have also said their discoveries do not affect the post-quantum cryptographic standards developed by NIST",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technológia ECC sa opiera o matematické problémy, ktoré sú v jednom smere jednoduché, no ich obrátenie je veľmi náročné, čo teraz pokroky v AI-asistovanej kryptoanalýze menia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The technology relies on mathematical problems that are relatively easy for computers to perform in one direction but very difficult to reverse... AI models have demonstrated a growing ability to solve complex mathematical problems",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "že umelecká inteligencia dokáže",
+        "opravene": "že umelá inteligencia dokáže",
+        "dovod": "nesprávny preklad alebo preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantové",
+        "kontext": "ov na súčasné šifrovacie algoritmy, ich postkvantové náhrady a zabezpečené komunikačné proto",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "odhaduje, že takýto zásah postihne menej ako 0,006 percenta relácií modelu Opus. Zák",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomeny",
+        "kontext": "ové prehliadanie, bankové transakcie či kryptomeny. Anthropic mal slabinu objaviť v októbr",
+        "navrhy": [
+          "kryptomérny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "replikovalo",
+        "kontext": "javiť v októbri a OpenAI svoje zistenia replikovalo v novembri. Americká Národná bezpečnost",
+        "navrhy": [
+          "replikoval",
+          "replikovala",
+          "replikoval o"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "j bezpečnosti na zrýchlenie prechodu na postkvantovú kryptografiu, pričom varovala pred tech",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyvíjajúce",
+        "kontext": "ostných regulácií pre súkromné subjekty vyvíjajúce AI na prelomenie šifrovania. Zástupcovi",
+        "navrhy": [
+          "vyvíjajúc",
+          "vyvíjajúc e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantových",
+        "kontext": "e a objavené slabiny sa netýkajú nových postkvantových štandardov od NIST. Technológia ECC sa ",
+        "navrhy": [
+          "post kvantových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptoanalýze",
+        "kontext": "očné, čo teraz pokroky v AI-asistovanej kryptoanalýze menia.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Spoločnosť Anthropic aktualizovala pravidlá používania modelu Claude a zaviedla nové bezpečnostné opatrenia. Reaguje tak na zistenia, že umelecká inteligencia dokáže odhaliť slabiny v súčasných šifrovacích algoritmoch.\n+Spoločnosť Anthropic aktualizovala pravidlá používania modelu Claude a zaviedla nové bezpečnostné opatrenia. Reaguje tak na zistenia, že umelá inteligencia dokáže odhaliť slabiny v súčasných šifrovacích algoritmoch."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/65535/55524009054_fcf9cb6e5d_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/12/495cdfd5deaad915a1ad58ab35edcbaa84b90c4ce9b7ded356c5ad1b61884800.png?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Lucas Ropek",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "Anthropic logo on an orange background.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/anthropic-bans-using-claude-to-break-widely-used-cryptography/l-intro-1796770427.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-D5yCJJ-1773936560.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Ian Carlos Campbell, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/anthropic-bans-using-claude-to-break-widely-used-cryptography/intro-1796770427.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "LONDON, ENGLAND - SEPTEMBER 16: In this photo illustration, the icon for the AI app \"Claude\" by Anthropic is seen through running water as it is displayed on a digital screen on September 16, 2026 in London, England. (Photo by Leon Neal/Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Anthropic data center",
+      "encryption hardware",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/65535/55524009054_fcf9cb6e5d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/810bb0e1-28cb-4344-b7f9-ede7533d8852/thumb/",
+        "nazov": "Data Center",
+        "autor": "₡ґǘșϯγ Ɗᶏ Ⱪᶅṏⱳդ",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/148598741@N02/55524009054",
+        "povod": "openverse",
+        "dopyt": "Anthropic data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/NSA_Punch_Verification_and_Print_system.jpg/1280px-NSA_Punch_Verification_and_Print_system.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/NSA_Punch_Verification_and_Print_system.jpg/1280px-NSA_Punch_Verification_and_Print_system.jpg",
+        "nazov": "NSA Punch Verification and Print system.jpg",
+        "autor": "NSA/CSS",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NSA_Punch_Verification_and_Print_system.jpg",
+        "povod": "wikimedia",
+        "dopyt": "encryption hardware"
+      },
+      {
+        "url": "https://live.staticflickr.com/3283/2334027222_9b958e7d25_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/532b36a0-b7c0-4e89-8e2d-c2c5eab5ab8c/thumb/",
+        "nazov": "German / Deutsch Enigma Machine: World War II Museum, New Orleans, Lousiana, USA",
+        "autor": "Bogdan Migulski",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/20172348@N00/2334027222",
+        "povod": "openverse",
+        "dopyt": "encryption hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/KOI-18_General_Purpose_Tape_Reader_-_National_Cryptologic_Museum_-_DSC07990.JPG/1280px-KOI-18_General_Purpose_Tape_Reader_-_National_Cryptologic_Museum_-_DSC07990.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/KOI-18_General_Purpose_Tape_Reader_-_National_Cryptologic_Museum_-_DSC07990.JPG/1280px-KOI-18_General_Purpose_Tape_Reader_-_National_Cryptologic_Museum_-_DSC07990.JPG",
+        "nazov": "KOI-18 General Purpose Tape Reader - National Cryptologic Museum - DSC07990.JPG",
+        "autor": "Daderot",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:KOI-18_General_Purpose_Tape_Reader_-_National_Cryptologic_Museum_-_DSC07990.JPG",
+        "povod": "wikimedia",
+        "dopyt": "encryption hardware"
+      },
+      {
+        "url": "https://live.staticflickr.com/8304/7851125270_f4d33f7eed_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/147d51cc-5852-4008-adfb-53b6c7684ffd/thumb/",
+        "nazov": "liberte_linux_by_xp0s3-d596ah2",
+        "autor": "xp0s3",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/85719950@N06/7851125270",
+        "povod": "openverse",
+        "dopyt": "encryption hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital padlock surrounded by abstract mathematical curves and AI neural network connections, dark and secure tech aesthetic."
+  },
+  "prompt_ilustracie": "A symbolic digital padlock surrounded by abstract mathematical curves and AI neural network connections, dark and secure tech aesthetic.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/8cc55bb71693f1fb3fe252449f81eeb2",
+  "text_agentov": {
+    "titulok": "Anthropic obmedzuje Claude pre obavy zo slabín v šifrovaní",
+    "perex": "Spoločnosť Anthropic aktualizovala pravidlá používania modelu Claude a zaviedla nové bezpečnostné opatrenia. Reaguje tak na zistenia, že umelá inteligencia dokáže odhaliť slabiny v súčasných šifrovacích algoritmoch.",
+    "telo": "Spoločnosť Anthropic sprísnila pravidlá pre svojich používateľov a zakázala využívať modely Claude na vývoj nových metód na prelomenie šifrovania. Nové opatrenia prichádzajú v čase rastúcich obáv z možných slabín v eliptickej krivkovej kryptografii (ECC). Podľa informácií portálu BleepingComputer sa obmedzenia týkajú vývoja útokov na súčasné šifrovacie algoritmy, ich postkvantové náhrady a zabezpečené komunikačné protokoly.\n\n## Nové obmedzenia v praxi\n\nNové bezpečnostné prvky sú už aktívne v modeloch Claude Opus 5.5, Fable 5.2 a Mythos 5.2. Vzťahujú sa na všetkých zákazníkov vrátane bezpečnostných expertov zapojených do programu Cyber Verification Program od spoločnosti Anthropic. Ako uvádza portál TechCrunch, spoločnosť priznala, že nové pravidlá môžu omylom zablokovať aj legitímny matematický výskum, ktorý sa prekrýva s kryptografiou. Anthropic však odhaduje, že takýto zásah postihne menej ako 0,006 percenta relácií modelu Opus. Zákaz nemá brániť bežnému pridávaniu šifrovania do aplikácií ani oprave nezabezpečených konfigurácií.\n\nZačiatkom decembra vydali spoločnosti Anthropic a OpenAI spoločné vyhlásenie, v ktorom potvrdili nezávislý objav matematických slabín v šifrovaní. Podľa zistení denníka The New York Times sa tieto objavy týkajú eliptickej krivkovej kryptografie (ECC), ktorú využíva webové prehliadanie, bankové transakcie či kryptomeny. Anthropic mal slabinu objaviť v októbri a OpenAI svoje zistenia replikovalo v novembri. Americká Národná bezpečnostná agentúra (NSA) zároveň vyzvala operátorov systémov národnej bezpečnosti na zrýchlenie prechodu na postkvantovú kryptografiu, pričom varovala pred technikou zberu zašifrovaných dát na neskoršie dešifrovanie.\n\nSúčasný vývoj ovplyvňuje aj ďalšie spoločnosti na trhu. Portál BleepingComputer informoval, že spoločnosť Google oznámila ukončenie dôvery v certifikačné autority využívajúce kľúče ECDSA P-256 od 15. marca 2027 a Microsoft vyzval na vytvorenie nových bezpečnostných regulácií pre súkromné subjekty vyvíjajúce AI na prelomenie šifrovania. Zástupcovia americkej vlády, OpenAI aj Anthropic však uviedli, že momentálne neexistuje bezprostredná plošná hrozba pre súčasne používané šifrovanie a objavené slabiny sa netýkajú nových postkvantových štandardov od NIST. Technológia ECC sa opiera o matematické problémy, ktoré sú v jednom smere jednoduché, no ich obrátenie je veľmi náročné, čo teraz pokroky v AI-asistovanej kryptoanalýze menia."
+  }
+}
