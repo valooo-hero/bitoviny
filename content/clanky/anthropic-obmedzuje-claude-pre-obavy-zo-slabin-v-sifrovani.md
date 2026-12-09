@@ -3,15 +3,15 @@ title: Anthropic obmedzuje Claude pre obavy zo slabín v šifrovaní
 perex: Spoločnosť Anthropic aktualizovala pravidlá používania modelu Claude a zaviedla nové bezpečnostné opatrenia. Reaguje tak na zistenia, že umelá inteligencia dokáže odhaliť slabiny v súčasných šifrovacích algoritmoch.
 sekcia: ai
 tagy:
-- Anthropic
-- kryptografia
-- bezpecnost
-- umelej inteligencie
-- ECC
-publikovane: '2026-12-09T04:25:19+00:00'
+  - Anthropic
+  - kryptografia
+  - bezpecnost
+  - umelej inteligencie
+  - ECC
+publikovane: 2026-12-09T08:26:59Z
 obrazok:
   src: /obrazky/anthropic-obmedzuje-claude-pre-obavy-zo-slabin-v-sifrovani.webp
-  alt: 'Ilustrácia k článku: Anthropic obmedzuje Claude pre obavy zo slabín v šifrovaní'
+  alt: "Ilustrácia k článku: Anthropic obmedzuje Claude pre obavy zo slabín v šifrovaní"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,15 +20,16 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness'
-  url: https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/
-- nazov: 'TechCrunch: Anthropic bans use of Claude to research vulnerabilities in widely used encryption'
-  url: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
-- nazov: 'Engadget: Anthropic bans using Claude to break widely used cryptography'
-  url: https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/
-- nazov: 'The Verge: Anthropic blocks Claude from cybersecurity research that could crack encryption'
-  url: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+  - nazov: "BleepingComputer: Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness"
+    url: https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/
+  - nazov: "TechCrunch: Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+    url: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+  - nazov: "Engadget: Anthropic bans using Claude to break widely used cryptography"
+    url: https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/
+  - nazov: "The Verge: Anthropic blocks Claude from cybersecurity research that could crack encryption"
+    url: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
 ---
 
 Spoločnosť Anthropic sprísnila pravidlá pre svojich používateľov a zakázala využívať modely Claude na vývoj nových metód na prelomenie šifrovania. Nové opatrenia prichádzajú v čase rastúcich obáv z možných slabín v eliptickej krivkovej kryptografii (ECC). Podľa informácií portálu BleepingComputer sa obmedzenia týkajú vývoja útokov na súčasné šifrovacie algoritmy, ich postkvantové náhrady a zabezpečené komunikačné protokoly.
