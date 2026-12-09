@@ -3,7 +3,7 @@ import { overPoziadavku } from '../../functions-lib/pristup.js';
 // Ochrana samotnej stránky, nie iba údajov pod /api.
 export async function onRequest({ request, env, next }) {
   const path = new URL(request.url).pathname;
-  if (!/^\/admin\/statistiky(?:\/|\.html|\/index(?:\.html)?)?$/.test(path)) return next();
+  if (!/^\/admin\/(?:statistiky|navstevnost)(?:\/|\.html|\/index(?:\.html)?)?$/.test(path)) return next();
   if (!['GET', 'HEAD'].includes(request.method)) return new Response(null, {
     status: 405, headers: { Allow: 'GET, HEAD', 'Cache-Control': 'no-store' },
   });
@@ -19,3 +19,4 @@ export async function onRequest({ request, env, next }) {
   headers.set('X-Robots-Tag', 'noindex');
   return new Response(request.method === 'HEAD' ? null : r.body, { status: r.status, headers });
 }
+
