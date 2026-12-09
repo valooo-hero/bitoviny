@@ -3,14 +3,14 @@ title: Veľké sociálne siete musia do mája 2027 v Británii vylúčiť použ�
 perex: Britská vláda stanovila konečný termín 26. mája 2027, do ktorého musia sociálne platformy odstrániť prístup pre používateľov mladších 16 rokov, inak hrozia pokuty až 18 miliónov libier alebo 10 % celosvetového obratu.
 sekcia: slovensko-eu
 tagy:
-- Velka Britania
-- socialne siete
-- regulacia
-- Ofcom
-publikovane: '2026-12-09T04:33:53+00:00'
+  - Velka Britania
+  - socialne siete
+  - regulacia
+  - Ofcom
+publikovane: 2026-12-09T08:25:18Z
 obrazok:
   src: /obrazky/velke-socialne-siete-musia-do-maja-2027-v-britanii-vylucit-pouzivatelov-do-16-ro.webp
-  alt: 'Ilustrácia k článku: Veľké sociálne siete musia do mája 2027 v Británii vylúčiť používateľov do 16 rokov'
+  alt: "Ilustrácia k článku: Veľké sociálne siete musia do mája 2027 v Británii vylúčiť používateľov do 16 rokov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: UK gives social media giants until May 26 to boot out under-16s'
-  url: https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248
-- nazov: 'Engadget: UK to implement under-16 social media ban in May 2027'
-  url: https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/
+  - nazov: "The Register: UK gives social media giants until May 26 to boot out under-16s"
+    url: https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248
+  - nazov: "Engadget: UK to implement under-16 social media ban in May 2027"
+    url: https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/
 ---
 
 ## Nové pravidlá a termín ich platnosti
