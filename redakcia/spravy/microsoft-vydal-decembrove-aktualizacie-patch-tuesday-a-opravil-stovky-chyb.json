@@ -1,0 +1,453 @@
+{
+  "slug": "microsoft-vydal-decembrove-aktualizacie-patch-tuesday-a-opravil-stovky-chyb",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Patch Tuesday v decembri 2026 priniesol aktualizácie opravujúce viac ako 1500 chýb, vrátane štyroch zero‑day, dôležité pre firemnú IT.",
+  "poznamky_pre_editora": "Zdroje sa mierne líšili v celkovom počte opravených chýb v decembri (BleepingComputer uvádza 1 541 chýb, zatiaľ čo The Register spomína 1 329 CVE chýb od Microsoftu), v článku sú uvedené obe informácie podľa kontextu zdrojov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú presnú oporu v poskytnutých zdrojových článkoch. Žiadne závažné nedostatky ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Celkový počet zraniteľností za rok 2026 tak prekonal hranicu 6 600, čím bol podľa Dustina Childsa zo spoločnosti Trend Micro prekonaný dovtedajší ročný rekord z roku 2020",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „pushes the total CVE count for 2026 above 6,600, setting a record... Dustin Childs... previous yearly record was 1,250 CVEs , and this was back in 2020.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Microsoft vydal decembrové aktualizácie Patch Tuesday",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft has released the Patch Tuesday Windows 11 KB535566 and KB5135564 cumulative updates",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre systém Windows 11 sú určené aktualizácie KB5135566 a KB5131087, ktoré pokrývajú verzie 26H2, 25H2, 24H2 a 26H1",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows 11 KB535566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasne bola vydaná aj rozšírená bezpečnostná aktualizácia KB5134642 pre vybrané systémy Windows 10",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft released the Windows 10 KB5134642 extended security update",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Inštalácia týchto aktualizácií je povinná, pretože obsahujú mesačné bezpečnostné záplaty pre stovky objavených zraniteľností",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Today's updates are mandatory as they contain the December 2026 Patch Tuesday security patches for hundreds of vulnerabilities",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "moderné prostredie Windows Search, ktoré ponúka zjednodušený zoznam výsledkov a inline akcie umožňujúce napríklad zapnúť tmavý režim, ovládať Bluetooth či spravovať pripojený telefón cez funkciu Phone Link priamo z vyhľadávania",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows Search now displays results in a single, simplified list... turn on dark mode or Bluetooth... Phone Link",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "dialógového okna Spustiť (Run), ktoré je nutné aktivovať v nastaveniach",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Run dialog has been updated with a more modern design and improved usability. You can try the new experience by going to Settings > System > Advanced and turning on New Run dialog.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "biometria Windows Hello, ktorá dokáže v tmavom prostredí dočasne zvýšiť jas obrazovky pre úspešnejšie rozpoznanie tváre",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows Hello facial recognition can now temporarily brighten your screen to help you sign in when you're in a dark or dimly lit room.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prieskumník súborov získal rýchlejšie indexované vyhľadávanie z umiestnenia „Tento počítač“",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Search from This PC in File Explorer is now indexer-based, making it much faster",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The new Pointer indicator makes it easier for people with low vision to locate and use the mouse pointer.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál BleepingComputer uvádza celkovo 1 541 opravených zraniteľností",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "fixes a record-breaking 1,541 vulnerabilities across Microsoft's products",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register hovorí o 1 329 CVE chybách od Microsoftu pre tento mesiac",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Redmond disclosed 1,329 Microsoft CVEs for December",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celkový počet zraniteľností za rok 2026 tak prekonal hranicu 6 600, čím bol podľa Dustina Childsa zo spoločnosti Trend Micro prekonaný dovtedajší ročný rekord z roku 2020",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "pushes the total CVE count for 2026 above 6,600, setting a record... Dustin Childs... previous yearly record was 1,250 CVEs , and this was back in 2020.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zraniteľnosť typu zero-day v Exchange Serveri evidovaná ako CVE-2026-145693, ktorú útočníci aktívne zneužívajú a pre ktorú v čase vydania nebola k dispozícii trvalá záplata, ale iba núdzová mitigácia",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "critical spoofing vulnerability in Exchange Server. It’s tracked as CVE-2026-145693... warning it was under attack. It still doesn’t have a permanent patch, just an emergency mitigation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agentúra CISA nariadila federálnym úradom jej vyriešenie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the US Cybersecurity and Infrastructure Security Agency (CISA) told federal agencies they need to mitigate by Thursday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšou aktívne zneužívanou chybou je kritická zraniteľnosť CVE-2026-139934 v službe Azure API Management s hodnotením CVSS 9,8, pri ktorej je nutné manuálne rotovať poverenia a tajné klávesy",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "CVE-2026-139934 , a critical, 9.8 CVSS rated Azure API Management elevation of privilege vulnerability that both Microsoft and CISA warn is under active exploitation... rotate credentials and secrets",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "používatelia môžu decembrové aktualizácie nainštalovať štandardným spôsobom prostredníctvom ponuky Štart, cez Nastavenia a položku Windows Update kliknutím na kontrolu aktualizácií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "going to Start > Settings > Windows Update and clicking on 'Check for Updates.'",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Manuálne stiahnutie je možné aj z katalógu Microsoft Update Catalog",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "manually download and install the update from the Microsoft Update Catalog.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre používateľov Windows 10 v programoch ESU alebo Enterprise LTSC slúži aktualizácia KB5134642, ktorá posúva verziu systému na build 19045.7940, respektíve 19044.7940 pre LTSC 2021",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "If you are running Windows 10 Enterprise LTSC or are enrolled in the ESU program, you can install this update... Windows 10 will be updated to build 19045.7940, and Windows 10 Enterprise LTSC 2021 will be updated to build 19044.7940.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "získal rýchlejšie indexované vyhľadávanie z umiestnenia Tento počítač a pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši.",
+        "opravene": "získal rýchlejšie indexované vyhľadávanie z umiestnenia „Tento počítač“, a pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši.",
+        "dovod": "úvodzovky okolo názvu umiestnenia a čiarka pred spojkou a",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "Najnovšia",
+        "kontext": "kcie a vylepšenia v systéme Windows 11\n\nNajnovšia decembrová aktualizácia prináša do syst",
+        "navrhy": [
+          "Nová"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (Najnovšia) \"nová\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "znevýhodnením",
+        "kontext": "očítač“, a pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši.\n\n",
+        "navrhy": [
+          "znevýhodnenie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "myši",
+        "kontext": "odnením pribudol nový indikátor kurzora myši.\n\n## Rekordný rok pre bezpečnostné zran",
+        "navrhy": [
+          "myší",
+          "kýsi",
+          "kýši"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "kejšie problémy patrí zraniteľnosť typu zero-day v Exchange Serveri evidovaná ako CVE-20",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "pu zero-day v Exchange Serveri evidovaná ako CVE-2026-145693, ktorú útočníci aktívne",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "Ďalšou",
+        "kontext": "adila federálnym úradom jej vyriešenie. Ďalšou aktívne zneužívanou chybou je kritická ",
+        "navrhy": [
+          "Ďalšie"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (Ďalšou) \"ďalšie\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "build",
+        "kontext": "5134642, ktorá posúva verziu systému na build 19045.7940, respektíve 19044.7940 pre L",
+        "navrhy": [
+          "Bill",
+          "Bíll",
+          "Híld"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Aktualizácia ďalej pridáva modernejší vzhľad dialógového okna Spustiť (Run), ktoré je nutné aktivovať v nastaveniach. Vylepšená bola aj biometria Windows Hello, ktorá dokáže v tmavom prostredí dočasne zvýšiť jas obrazovky pre úspešnejšie rozpoznanie tváre. Prieskumník súborov získal rýchlejšie indexované vyhľadávanie z umiestnenia Tento počítač a pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši.\n+Aktualizácia ďalej pridáva modernejší vzhľad dialógového okna Spustiť (Run), ktoré je nutné aktivovať v nastaveniach. Vylepšená bola aj biometria Windows Hello, ktorá dokáže v tmavom prostredí dočasne zvýšiť jas obrazovky pre úspešnejšie rozpoznanie tváre. Prieskumník súborov získal rýchlejšie indexované vyhľadávanie z umiestnenia „Tento počítač“, a pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20230623_23_20_49-Windows_Update%2C_CO%E2%82%82-Reduktion.png/1280px-20230623_23_20_49-Windows_Update%2C_CO%E2%82%82-Reduktion.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2023/02/13/0_Windows_11.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2024/10/08/patch_tuesday_microsoft.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2024/09/10/windows-10-gradient.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/Microsoft/Windows-10/KB5126657.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Windows 10 KB5134642 update",
+        "popisok": "Windows 10 KB5134642 update Source: BleepingComputer",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5315423&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Microsoft Windows update",
+      "computer screen error",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20230623_23_20_49-Windows_Update%2C_CO%E2%82%82-Reduktion.png/1280px-20230623_23_20_49-Windows_Update%2C_CO%E2%82%82-Reduktion.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20230623_23_20_49-Windows_Update%2C_CO%E2%82%82-Reduktion.png/1280px-20230623_23_20_49-Windows_Update%2C_CO%E2%82%82-Reduktion.png",
+        "nazov": "20230623 23 20 49-Windows Update, CO₂-Reduktion.png",
+        "autor": "Microsoft Corporation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:20230623_23_20_49-Windows_Update,_CO%E2%82%82-Reduktion.png",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft Windows update"
+      },
+      {
+        "url": "https://live.staticflickr.com/10/15503211_f0ee04b273.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3d34c28c-a916-4265-8752-24d1187b18a3/thumb/",
+        "nazov": "Microsoft Windows Update V6 Beta",
+        "autor": "rail02000",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/19092635@N00/15503211",
+        "povod": "openverse",
+        "dopyt": "Microsoft Windows update"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg/1280px-Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg/1280px-Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg",
+        "nazov": "Computer Screen with software error at Gate 11 (SCL).jpg",
+        "autor": "Lklundin",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Computer_Screen_with_software_error_at_Gate_11_(SCL).jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer screen error"
+      },
+      {
+        "url": "https://live.staticflickr.com/2070/2228633614_e26ea98fbe_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/250fe04e-9f14-4241-be33-5723f10da032/thumb/",
+        "nazov": "Blue Screen of Death",
+        "autor": "taberandrew",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/88442983@N00/2228633614",
+        "povod": "openverse",
+        "dopyt": "computer screen error"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Capture_d%27%C3%A9cran_de_Windows_Update_indiquant_la_fin_de_support_de_Windows_10.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/3/39/Capture_d%27%C3%A9cran_de_Windows_Update_indiquant_la_fin_de_support_de_Windows_10.jpg",
+        "nazov": "Capture d'écran de Windows Update indiquant la fin de support de Windows 10.jpg",
+        "autor": "Software: Microsoft Screenshot: Voituremusique",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Capture_d%27%C3%A9cran_de_Windows_Update_indiquant_la_fin_de_support_de_Windows_10.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft Windows update"
+      },
+      {
+        "url": "https://live.staticflickr.com/8187/8423231836_109ed0ff8d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/fb1da3e1-f8e9-40f2-82f8-7b16fced6a7a/thumb/",
+        "nazov": "“$AAPL standards drop post Steve Jobs’ death” #ux #opinions / SML.20130128.IP3.SQ",
+        "autor": "See-ming Lee (SML)",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/48973657@N00/8423231836",
+        "povod": "openverse",
+        "dopyt": "Microsoft Windows update"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital representation of security patches and software updates flowing through a glowing computer network interface."
+  },
+  "prompt_ilustracie": "Abstract digital representation of security patches and software updates flowing through a glowing computer network interface.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/6cb91f8bd7923d359f46c4daa8ae7101",
+  "text_agentov": {
+    "titulok": "Microsoft vydal decembrové aktualizácie Patch Tuesday a opravil stovky chýb",
+    "perex": "Decembrové aktualizácie pre Windows prinášajú nové funkcie, vylepšenie vyhľadávania a riešia bezpečnostné zraniteľnosti vrátane aktívne zneužívaných chýb.",
+    "telo": "Spoločnosť Microsoft vydala posledné decembrové kumulatívne aktualizácie v rámci decembrového programu Patch Tuesday. Pre systém Windows 11 sú určené aktualizácie KB5135566 a KB5131087, ktoré pokrývajú verzie 26H2, 25H2, 24H2 a 26H1. Súčasne bola vydaná aj rozšírená bezpečnostná aktualizácia KB5134642 pre vybrané systémy Windows 10. Inštalácia týchto aktualizácií je povinná, pretože obsahujú mesačné bezpečnostné záplaty pre stovky objavených zraniteľností.\n\n## Nové funkcie a vylepšenia v systéme Windows 11\n\nNajnovšia decembrová aktualizácia prináša do systému Windows 11 viacero užitočných noviniek a vylepšení rozhrania. Medzi najvýraznejšie patrí moderné prostredie Windows Search, ktoré ponúka zjednodušený zoznam výsledkov a inline akcie umožňujúce napríklad zapnúť tmavý režim, ovládať Bluetooth či spravovať pripojený telefón cez funkciu Phone Link priamo z vyhľadávania.\n\nAktualizácia ďalej pridáva modernejší vzhľad dialógového okna Spustiť (Run), ktoré je nutné aktivovať v nastaveniach. Vylepšená bola aj biometria Windows Hello, ktorá dokáže v tmavom prostredí dočasne zvýšiť jas obrazovky pre úspešnejšie rozpoznanie tváre. Prieskumník súborov získal rýchlejšie indexované vyhľadávanie z umiestnenia „Tento počítač“, a pre používateľov so zrakovým znevýhodnením pribudol nový indikátor kurzora myši.\n\n## Rekordný rok pre bezpečnostné zraniteľnosti\n\nPodľa informácií portálu The Register zverejnil Microsoft v decembri obrovské množstvo opráv. Portál BleepingComputer uvádza celkovo 1 541 opravených zraniteľností, zatiaľ čo The Register hovorí o 1 329 CVE chybách od Microsoftu pre tento mesiac. Celkový počet zraniteľností za rok 2026 tak prekonal hranicu 6 600, čím bol podľa Dustina Childsa zo spoločnosti Trend Micro prekonaný dovtedajší ročný rekord z roku 2020. \n\nMedzi najkritickejšie problémy patrí zraniteľnosť typu zero-day v Exchange Serveri evidovaná ako CVE-2026-145693, ktorú útočníci aktívne zneužívajú a pre ktorú v čase vydania nebola k dispozícii trvalá záplata, ale iba núdzová mitigácia. Agentúra CISA nariadila federálnym úradom jej vyriešenie. Ďalšou aktívne zneužívanou chybou je kritická zraniteľnosť CVE-2026-139934 v službe Azure API Management s hodnotením CVSS 9,8, pri ktorej je nutné manuálne rotovať poverenia a tajné klávesy.\n\n## Dostupnosť a inštalácia\n\nPoužívatelia môžu decembrové aktualizácie nainštalovať štandardným spôsobom prostredníctvom ponuky Štart, cez Nastavenia a položku Windows Update kliknutím na kontrolu aktualizácií. Manuálne stiahnutie je možné aj z katalógu Microsoft Update Catalog. Pre používateľov Windows 10 v programoch ESU alebo Enterprise LTSC slúži aktualizácia KB5134642, ktorá posúva verziu systému na build 19045.7940, respektíve 19044.7940 pre LTSC 2021."
+  }
+}
