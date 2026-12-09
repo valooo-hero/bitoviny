@@ -1,0 +1,572 @@
+{
+  "slug": "americke-urady-obzalovali-cinskeho-manazera-z-pasovania-cipov-nvidia",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Odhalenie odklonu čipov Nvidia do Číny podnecuje bezpečnostné a obchodné obavy v EU.",
+  "poznamky_pre_editora": "Odstránené nepodložené tvrdenie o dopadoch na Slovensko a Európsku úniu, ktoré nemalo oporu v poskytnutých zdrojoch.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v úplnom súlade s poskytnutými zdrojmi. Neobsahuje žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 26,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Americké ministerstvo spravodlivosti zverejnilo obžalobu proti čínskemu manažérovi Šu-wej „Samovi“ Šaovi.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Shuwei “Sam” Shao, the CEO and owner of a Chinese electronics company, has been fingered by the U.S. Justice Department",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Viní ho zo zosnovania schémy, ktorej cieľom bolo obchádzať americké exportné reštrikcie a nelegálne presmerovať servery s pokročilými čipmi od spoločnosti Nvidia do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The Department of Justice has indicted a Chinese executive — who was said to have been working with Megaspeed — for allegedly helping to divert NVIDIA chips to China in violation of US export laws.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa agentúry Associated Press ide o vôbec prvé známe trestné stíhanie priamo spojené s nelegálnym presmerovaním hardvéru tejto značky na čínsky trh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "This is the first known prosecution related to redirecting NVIDIA chips to China, according to the Associated Press.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šao, ktorý zostáva na úteku, vlastní a riadi niekoľko firiem vrátane spoločnosti vyvíjajúcej súčiastky pre čínske raketové a radarové systémy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Shao is a Chinese national and remains a fugitive, the DOJ said. [...] Shao is said to own and run multiple companies, including one that develops parts for Chinese missile and radar systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto podniky mali podľa vyšetrovateľov slúžiť ako zástierka na nákup serverov pre singapurskú cloudovú spoločnosť Megaspeed a ďalších čínskych odberateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The DOJ said he used his companies as a front to cover up that he placed server orders for Megaspeed [...] as well as Chinese customers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jedna z firiem, ktorej dodávky sprostredkoval, je priamo prepojená s čínskou armádou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "One of the companies for which Shao facilitated the delivery of NVIDIA chips is linked to the Chinese military, according to the indictment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šao čelí obvineniam zo sprisahania s cieľom porušiť zákon o kontrole vývozu, kde hrozí trest až do dvadsať rokov väzenia",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The three have each been charged with one count of conspiring to violate the Export Controls Reform Act (with a maximum sentence of up to 20 years in prison)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "a z dvoch ďalších bodov týkajúcich sa pašovania tovaru a podvodu voči USA.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "one count of conspiring to smuggle goods from the US and one count of conspiring to defraud the US.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spolu s ním čelia obvineniam ďalšie dve osoby spojené so spoločnosťou Super Micro Computer.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "two of his co-defendants, both Supermicro employees, were charged in March this year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "I-sien Liaw, spoluzakladateľ tejto firmy a občan USA, bol obvinený už v marci.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Liaw, a cofounder of Super Micro Computer, is a US citizen who is awaiting trial. [...] The agency charged his alleged co-conspirators, Yih-Shyan Liaw and Ruei-Tsang Chang, in March.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spolu s ním bol obvinený aj Žuej-cchang Čang, bývalý manažér predaja v taiwanskej pobočke, ktorý je rovnako ako Šao na úteku.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Chang was a sales manager at Super Micro's Taiwan office and remains at large.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celá schéma zahŕňala dodávky technológií Nvidia v hodnote 2,5 miliardy dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "an alleged diversion of $2.5 billion worth of Nvidia hardware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americký federálny prokurátor Jamie McDonald uviedol, že obvinení obstarávali servery integrujúce citlivú technológiu a presmerovávali ich do Číny v prospech firmy Megaspeed a zákazníkov s väzbami na armádu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "\"These defendants procured servers integrating sensitive NVIDIA technology and diverted them to China on behalf of, among others, Megaspeed and its customers, including those with ties to the Chinese military,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké ministerstvo spravodlivosti na prípade pracovalo viac ako rok v spolupráci s FBI a ministerstvom obchodu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Attorney General Todd Blanche said the DOJ had been working with the Department of Commerce and the FBI for over a year to investigate alleged violations of export control laws",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prípad vrhá nové svetlo na singapurskú spoločnosť Megaspeed, ktorá sa prezentovala ako poskytovateľ bežných cloudových služieb.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Megaspeed is a company “that purports to provide legitimate cloud computing services but also facilitates the diversion”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po tom, ako v nej v roku 2023 získala kontrolný podiel Alice Huangová, firma nakúpila čipy a vybavenie Nvidia za viac ako štyri miliardy dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "After Alice Huang took over Megaspeed, the company reportedly bought over $4 billion worth of NVIDIA chips and equipment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Huangovú americké úrady podozrievajú z pôsobenia v prospech čínskej rozviedky.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Alice Huang, who U.S. officials believe to be a spy for China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Denník The New York Times uviedol, že kontakty s čínskym ministerstvom štátnej bezpečnosti udržiavali aj ďalší manažéri Megaspeedu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "On Tuesday, the Times reported that Alice Huang wasn't the only Megaspeed executive who maintained contact with the Ministry of State Security (MSS), China's principal spy agency.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Škandál v novembri zasiahol aj samotnú Nvidiu, keď jej výkonný riaditeľ Jensen Huang dočasne odstúpil po odhalení osobných pomerov s Alice Huangovou.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "In November, NVIDIA CEO Jensen Huang resigned following revelations of affairs — one with a direct report at his own company, and another with Alice Huang",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do funkcie sa vrátil po jedenástich dňoch s podporou prezidenta Donalda Trumpa a po ubezpečeniach, že nepredstavuje bezpečnostné riziko.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The company reinstated Huang just 11 days later after receiving assurances from government officials that bringing him back into the fold posed no risk to national security. President Donald Trump pushed for Huang's reinstatement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Minulý týždeň však Huang čelil ostrému vypočúvaniu v americkom Kongrese, kde priznal, že podozrivá žena mala v Šanghaji bez dozoru prístup k jeho telefónu a počítaču s neverejnými obchodnými údajmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Huang, who is said to have had high-level US security clearance, testified before House and Senate committees last week. [...] However, he admitted to House panels that on at least one occasion (in Shanghai in 2024), she had unmonitored access to his phone and PC, which held nonpublic NVIDIA business information.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americkí zákonodarcovia podrobili kritike aj právneho zástupcu Nvidie Tima Tetera.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "As it turns out, lawmakers pressed Nvidia’s own general counsel, Tim Teter, on why so much of the relevant information came from newspapers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pýtali sa, prečo na nelegálne presmerovanie čipov – vrátane procesorov Blackwell objavených v dátovom centre na rieke Jang-c’-ťiang – museli opakovane upozorniť investigatívni novinári a nie interné kontrolné mechanizmy spoločnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "it was journalists at Bloomberg who found diverted Blackwell processors linked to Megaspeed in a data center on the Yangtze River Delta. [...] John Moolenaar: Do you find it strange that [...] they seem to be uncovering information [...] and this information appears to be new to you and to the CEO?",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Teter pred výbormi uviedol, že medializácia pomáha odhaľovať skryté väzby a umožňuje firme zlepšovať postupy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Teter: I’m not surprised that investigative reporting is able to identify some pretty deep connections [...] And that’s not a bad thing. That’s a good thing. Because it allows us to get more information, and it allows us to learn and improve and enhance.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia už skôr oznámila vytvorenie špeciálneho výboru pre národnú bezpečnosť a kontrolu vývozu, ktorý má dozerať na dodržianie exportných pravidiel a riadenie globálnych obchodných rizík.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia has announced plans to establish a National Security and Export Control Oversight Committee to provide high-level oversight of Nvidia’s “national security policies, export control compliance, and global trade risk management.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Megaspeed medzičasom zaradila na svoj zoznam firiem, ktorým odmieta predávať produkty, a americké ministerstvo obchodu na firmu uvalilo licenčné embargo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "NVIDIA placed the business on its \"no sell\" list last year [...] Last month, the department blocked US companies from selling sensitive tech to Megaspeed without a license.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyvíjajúcej",
+        "kontext": "adi niekoľko firiem vrátane spoločnosti vyvíjajúcej súčiastky pre čínske raketové a radarov",
+        "navrhy": [
+          "vyvíjajúc ej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "podniky mali podľa vyšetrovateľov slúžiť ako zástierka na nákup serverov pre singapu",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovú",
+        "kontext": "ierka na nákup serverov pre singapurskú cloudovú spoločnosť Megaspeed a ďalších čínskych",
+        "navrhy": [
+          "chodovú",
+          "clonovú",
+          "loďovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taiwanskej",
+        "kontext": "j-cchang Čang, bývalý manažér predaja v taiwanskej pobočke, ktorý je rovnako ako Šao na út",
+        "navrhy": [
+          "talianskej",
+          "tanzánskej",
+          "tatranskej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "a v taiwanskej pobočke, ktorý je rovnako ako Šao na úteku. Celá schéma zahŕňala dodá",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "integrujúce",
+        "kontext": "viedol, že obvinení obstarávali servery integrujúce citlivú technológiu a presmerovávali ic",
+        "navrhy": [
+          "integrujúc",
+          "integrujúci",
+          "integrujúc e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "spravodlivosti na prípade pracovalo viac ako rok v spolupráci s FBI a ministerstvom ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ločnosť Megaspeed, ktorá sa prezentovala ako poskytovateľ bežných cloudových služieb",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "a prezentovala ako poskytovateľ bežných cloudových služieb. Po tom, ako v nej v roku 2023 ",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "nakúpila čipy a vybavenie Nvidia za viac ako štyri miliardy dolárov. Huangovú americ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "-ťiang",
+        "kontext": "vených v dátovom centre na rieke Jang-c’-ťiang – museli opakovane upozorniť investigat",
+        "navrhy": [
+          "Tang",
+          "táng",
+          "Sting"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dodržianie",
+        "kontext": " a kontrolu vývozu, ktorý má dozerať na dodržianie exportných pravidiel a riadenie globáln",
+        "navrhy": [
+          "dodržanie",
+          "dodržia nie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nvidia-GPU_and_passive_cooled_VRAM.jpg/1280px-Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=110",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Russell Brandom",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/doj-charges-exec-who-worked-with-megaspeed-over-allegedly-redirecting-nvidia-chips-to-china/l-intro-1796757654.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/doj-charges-exec-who-worked-with-megaspeed-over-allegedly-redirecting-nvidia-chips-to-china/intro-1796757654.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Ff8qW7gTwUZFZmPvceeLFd-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Google Preferred Source",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "The logo of data center company Megaspeed International is pictured at its office in the Ocean Financial Centre in Singapore on November 10, 2026. The woman accused of spying for China during an affair with Jensen Huang, head of US artificial intelligence chip titan Nvidia, has been named in media reports as tech executive Alice Huang, who has reportedly been a top figure at Singapore-based data centre company Megaspeed International. (Photo by Taryn NG / AFP via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/YAxQQsbvwDfFaHJ7zGMocj-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia GPU",
+      "server rack",
+      "shipping container"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nvidia-GPU_and_passive_cooled_VRAM.jpg/1280px-Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nvidia-GPU_and_passive_cooled_VRAM.jpg/1280px-Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+        "nazov": "Nvidia-GPU and passive cooled VRAM.jpg",
+        "autor": "Brett Samuel",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg/1280px-Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg/1280px-Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg",
+        "nazov": "Line3174 - Shipping Containers at the terminal at Port Elizabeth, New Jersey - NOAA.jpg",
+        "autor": "Captain Albert E. Theberge, NOAA Corps (ret.)",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth,_New_Jersey_-_NOAA.jpg",
+        "povod": "wikimedia",
+        "dopyt": "shipping container"
+      },
+      {
+        "url": "https://live.staticflickr.com/2186/1494590209_bdc1f95585.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d7e0d4ef-8547-4c0d-96eb-7d6b0542cdb8/thumb/",
+        "nazov": "shipping containers",
+        "autor": "photohome_uk",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/14445655@N04/1494590209",
+        "povod": "openverse",
+        "dopyt": "shipping container"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/NVIDIA_G80_GPU_Core.jpg/1280px-NVIDIA_G80_GPU_Core.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/NVIDIA_G80_GPU_Core.jpg/1280px-NVIDIA_G80_GPU_Core.jpg",
+        "nazov": "NVIDIA G80 GPU Core.jpg",
+        "autor": "Hyins",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_G80_GPU_Core.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NVIDIA_GPU_Accelerator_Block_Diagram.png",
+        "nahlad": "https://api.openverse.org/v1/images/9393f53a-fc85-4b05-9aca-c2fd27462d59/thumb/",
+        "nazov": "NVIDIA GPU Accelerator Block Diagram",
+        "autor": "Mmanss",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=30034444",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic image representing advanced computer chips and trade restrictions, digital art style."
+  },
+  "prompt_ilustracie": "Symbolic image representing advanced computer chips and trade restrictions, digital art style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/47eb60ae873167f11cd8dff80aa4f0ea",
+  "text_agentov": {
+    "titulok": "Americké úrady obžalovali čínskeho manažéra z pašovania čipov Nvidia",
+    "perex": "Ministerstvo spravodlivosti USA vznieslo obvinenia proti riaditeľovi čínskej firmy, ktorý mal pomáhať obchádzať exportné obmedzenia a dodávať pokročilé servery do Číny.",
+    "telo": "Americké ministerstvo spravodlivosti zverejnilo obžalobu proti čínskemu manažérovi Šu-wej „Samovi“ Šaovi. Viní ho zo zosnovania schémy, ktorej cieľom bolo obchádzať americké exportné reštrikcie a nelegálne presmerovať servery s pokročilými čipmi od spoločnosti Nvidia do Číny. Podľa agentúry Associated Press ide o vôbec prvé známe trestné stíhanie priamo spojené s nelegálnym presmerovaním hardvéru tejto značky na čínsky trh.\n\nŠao, ktorý zostáva na úteku, vlastní a riadi niekoľko firiem vrátane spoločnosti vyvíjajúcej súčiastky pre čínske raketové a radarové systémy. Tieto podniky mali podľa vyšetrovateľov slúžiť ako zástierka na nákup serverov pre singapurskú cloudovú spoločnosť Megaspeed a ďalších čínskych odberateľov. Jedna z firiem, ktorej dodávky sprostredkoval, je priamo prepojená s čínskou armádou.\n\n## Sieť sprostredkovateľov a obvinenia\n\nŠao čelí obvineniam zo sprisahania s cieľom porušiť zákon o kontrole vývozu, kde hrozí trest až do dvadsať rokov väzenia, a z dvoch ďalších bodov týkajúcich sa pašovania tovaru a podvodu voči USA. Spolu s ním čelia obvineniam ďalšie dve osoby spojené so spoločnosťou Super Micro Computer. I-sien Liaw, spoluzakladateľ tejto firmy a občan USA, bol obvinený už v marci. Spolu s ním bol obvinený aj Žuej-cchang Čang, bývalý manažér predaja v taiwanskej pobočke, ktorý je rovnako ako Šao na úteku. Celá schéma zahŕňala dodávky technológií Nvidia v hodnote 2,5 miliardy dolárov.\n\nAmerický federálny prokurátor Jamie McDonald uviedol, že obvinení obstarávali servery integrujúce citlivú technológiu a presmerovávali ich do Číny v prospech firmy Megaspeed a zákazníkov s väzbami na armádu. Americké ministerstvo spravodlivosti na prípade pracovalo viac ako rok v spolupráci s FBI a ministerstvom obchodu.\n\n## Prepojenie na kauzu okolo vedenia Nvidie\n\nPrípad vrhá nové svetlo na singapurskú spoločnosť Megaspeed, ktorá sa prezentovala ako poskytovateľ bežných cloudových služieb. Po tom, ako v nej v roku 2023 získala kontrolný podiel Alice Huangová, firma nakúpila čipy a vybavenie Nvidia za viac ako štyri miliardy dolárov. Huangovú americké úrady podozrievajú z pôsobenia v prospech čínskej rozviedky. Denník The New York Times uviedol, že kontakty s čínskym ministerstvom štátnej bezpečnosti udržiavali aj ďalší manažéri Megaspeedu.\n\nŠkandál v novembri zasiahol aj samotnú Nvidiu, keď jej výkonný riaditeľ Jensen Huang dočasne odstúpil po odhalení osobných pomerov s Alice Huangovou. Do funkcie sa vrátil po jedenástich dňoch s podporou prezidenta Donalda Trumpa a po ubezpečeniach, že nepredstavuje bezpečnostné riziko. Minulý týždeň však Huang čelil ostrému vypočúvaniu v americkom Kongrese, kde priznal, že podozrivá žena mala v Šanghaji bez dozoru prístup k jeho telefónu a počítaču s neverejnými obchodnými údajmi.\n\n## Reakcia Nvidie a výhrady zákonodarcov\n\nAmerickí zákonodarcovia podrobili kritike aj právneho zástupcu Nvidie Tima Tetera. Pýtali sa, prečo na nelegálne presmerovanie čipov – vrátane procesorov Blackwell objavených v dátovom centre na rieke Jang-c’-ťiang – museli opakovane upozorniť investigatívni novinári a nie interné kontrolné mechanizmy spoločnosti.\n\nTeter pred výbormi uviedol, že medializácia pomáha odhaľovať skryté väzby a umožňuje firme zlepšovať postupy. Nvidia už skôr oznámila vytvorenie špeciálneho výboru pre národnú bezpečnosť a kontrolu vývozu, ktorý má dozerať na dodržianie exportných pravidiel a riadenie globálnych obchodných rizík. Megaspeed medzičasom zaradila na svoj zoznam firiem, ktorým odmieta predávať produkty, a americké ministerstvo obchodu na firmu uvalilo licenčné embargo."
+  }
+}
