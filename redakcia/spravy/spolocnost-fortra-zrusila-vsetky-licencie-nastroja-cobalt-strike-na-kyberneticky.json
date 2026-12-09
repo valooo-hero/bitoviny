@@ -1,0 +1,447 @@
+{
+  "slug": "spolocnost-fortra-zrusila-vsetky-licencie-nastroja-cobalt-strike-na-kyberneticky",
+  "datum_sprav": "2026-12-08",
+  "dovod_vyberu": "Fortra odvolala všetky licencie Cobalt Strike po kybernetickom útoku, čo ovplyvňuje bezpečnostné nástroje v podnikoch.",
+  "poznamky_pre_editora": "Do tela článku som doplnila podrobnosti o hovorcovi spoločnosti Fortra, informácie o tom, že Fortra zatiaľ nevysvetlila presný spôsob zapojenia AI ani dôvody na zneplatnenie úplne každej licencie, históriu pôvodu Cobalt Strike (Raphael Mudge, HelpSystems), podrobnosti o konkrétnych nástrojoch od CISA (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI) a zoznam ďalších inštitúcií varujúcich pred AI útokmi z oboch zdrojov (BleepingComputer a The Register).",
+  "upozornenia": [
+    "Autorka uviedla zdroje, ktoré nedostala: ['https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-licenses-after-suspected-ai-powered-intrusion/5315353']. Boli odstránené.",
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné informácie zo zdrojových článkov. Nenašli sa v ňom žiadne vecné chyby ani nepodložené tvrdenia.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Fortra zrušila všetky licencie nástroja Cobalt Strike na kybernetický útok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostná firma Fortra odpojila svoje servery a zneplatnila všetky licenčné kľúče nástroja Cobalt Strike",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Incident označila za kybernetický útok poháňaný umelou inteligenciou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "after what it described as an \"AI-driven cybersecurity event.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "odpojila spoločnosť sťahovací server Cobalt Strike ešte 30. novembra 2026 o 15:38 UTC",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Cobalt Strike download server was taken offline on November 30, 2026 at 15:38 UTC.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hovorca spoločnosti Fortra nebol ihneď k dispozícii pre komentár, keď ho BleepingComputer oslovil so žiadosťou o ďalšie podrobnosti o incidente vrátane toho, kedy bol prvýkrát zistený, ako útočníci použili umelú inteligenciu, ako získali prístup do systémov Fortry a či ukradli dáta.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A Fortra spokesperson was not immediately available for comment when BleepingComputer reached out for more details on the incident",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register informoval, že hoci Fortra charakterizovala incident ako riadený umelou inteligenciou, neuviedla, či útočníci použili AI na nájdenie cesty do systémov, automatizáciu častí útoku alebo na uskutočnenie prieniku s minimálnou ľudskou účasťou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The company hasn't said whether the intruders used AI to find a way into its systems, automate parts of the attack, or carry out the intrusion with minimal human involvement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť Fortra preventívne vypla aj ďalšie internetové služby spojené s produktmi Brand Protection, Suspicious Email Analysis (SEA) a Cloud Email Protection (CEP) po tom, čo odhalila nezvyčajnú aktivitu na svojich systémoch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Fortra has also temporarily disabled internet-facing services associated with its Brand Protection, Suspicious Email Analysis (SEA), and Cloud Email Protection (CEP) products after detecting unusual activity on its systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma si na pomoc prizvala externú spoločnosť zaoberajúcu sa reakciou na incidenty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortra has engaged an external incident response firm to support the ongoing investigation",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa doterajších zistení neexistujú žiadne dôkazy o tom, že by došlo k ohrozeniu zákazníckych dát alebo samotných inštalačných balíkov určených na stiahnutie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "said Cobalt Strike download packages and customer data were not affected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobne sa vyjadrila aj samotná spoločnosť, ktorá zdôraznila, že podniká proaktívne opatrenia z dôvodu maximálnej opatrnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "is taking proactive measures out of an abundance of caution.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tím stojaci za vývojom Cobalt Strike potvrdil, že zrušenie všetkých kľúčov si vyžiadalo vydanie aktualizovanej verzie softvéru s označením 4.13.1.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "working to release Cobalt Strike 4.13.1 (which rejects version 4.13 licenses)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto nová verzia bude odmietať staré licencie verzie 4.13.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "(which rejects version 4.13 licenses)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná funkcionalita programu sa však nemení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "There's no change in functionality between the two versions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zákazníci, ktorí práve realizujú penetračné testovanie s verziou 4.13, môžu vo svojej práci pokračovať až do vypršania platnosti ich pôvodnej licencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "If you are running an engagement with 4.13, your installation will keep working until your 4.13 license expires.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Fortra už začala s distribúciou náhradných kľúčov a novú verziu chce dodať všetkým zákazníkom do konca týždňa.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "issue new licenses to all customers by the end of the week.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tím Cobalt Strike zároveň pracuje na čo najskoršom obnovení sťahovacej služby a odporúča zákazníkom prechod na verziu 4.13.1 hneď, ako to bude možné.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Cobalt Strike team is working on re-instating the Cobalt Strike download service as soon as possible. Please migrate towards 4.13.1 at your earliest convenience",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nástroj Cobalt Strike pôvodne v roku 2012 vytvoril Raphael Mudge",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Originally developed by Raphael Mudge in 2012",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť Fortra (vtedy pôsobiaca pod názvom HelpSystems) ho kúpila v roku 2020.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "acquired by Fortra, then known as HelpSystems, in 2020",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci softvér slúži bezpečnostným profesionálom na simuláciu útokov v podnikových sieťach, často ho zneužívajú aj ransomvérové skupiny či štátom sponzorovaní hackeri, pričom mnohí z nich používajú pirátske kópie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the software is designed to help security professionals simulate attacks against corporate networks. It's also a firm favorite among ransomware gangs and state-sponsored hackers , many of whom use pirated copies",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vyhlásenie spoločnosti Fortra o útoku riadenom umelou inteligenciou prichádza v čase, keď národné bezpečnostné agentúry vydávajú varovania pred nárastom takýchto útokov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortra's disclosure comes one week after CISA warned that attackers are using agentic offensive frameworks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Len týždeň pred zverejnením informácií zo strany Fortry varovala americká CISA, že útočníci využívajú ofenzívne frameworky s agentovou AI (AOFs) ako ARTEX, Cairn, PentAGI, HexStrike a Cyber Strike AI na automatizáciu kybernetických útokov na súkromný sektor a vládne agentúry.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortra's disclosure comes one week after CISA warned that attackers are using agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to automate cyberattacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "FBI v novembrovom varovaní FLASH a v následných víkendových aktualizáciách upozornila na používanie nástroja ARTEX a vyzvala obrancov sietí na automatizáciu procesov reakcie na incidenty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The FBI also said in a November FLASH advisory that attackers have been using ARTEX... Over the weekend, the FBI reissued its November warning and urged network defenders to automate incident response processes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobné správy zverejnili aj britské NCSC-UK, kanadské Cyber Center, Microsoft a Google Threat Intelligence Group.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The United Kingdom National Cyber Security Center (NCSC-UK), the Canadian Center for Cyber Security (Cyber Center), the Google Threat Intelligence Group, and Microsoft have also published reports",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "Cobalt Strike pre kybernetický útok",
+        "opravene": "Cobalt Strike na kybernetický útok",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Hovorca spoločnosti Fortra nebol ihned k",
+        "opravene": "Hovorca spoločnosti Fortra nebol ihneď k",
+        "dovod": "dĺžeň v preklepe",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "že hoci Fortra charakterizovala incident ako riadený umelou inteligenciou, neuviedla",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "proaktívne",
+        "kontext": "poločnosť, ktorá zdôraznila, že podniká proaktívne opatrenia z dôvodu maximálnej opatrnost",
+        "navrhy": [
+          "produktívne",
+          "protivne",
+          "protivné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomvérové",
+        "kontext": "ikových sieťach, často ho zneužívajú aj ransomvérové skupiny či štátom sponzorovaní hackeri,",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frameworky",
+        "kontext": "á CISA, že útočníci využívajú ofenzívne frameworky s agentovou AI (AOFs) ako ARTEX, Cairn,",
+        "navrhy": [
+          "frajerky",
+          "frajerôčky"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agentovou",
+        "kontext": "očníci využívajú ofenzívne frameworky s agentovou AI (AOFs) ako ARTEX, Cairn, PentAGI, He",
+        "navrhy": [
+          "agensovou",
+          "agentov ou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "enzívne frameworky s agentovou AI (AOFs) ako ARTEX, Cairn, PentAGI, HexStrike a Cybe",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Spoločnosť Fortra zrušila všetky licencie nástroja Cobalt Strike pre kybernetický útok\n+# Spoločnosť Fortra zrušila všetky licencie nástroja Cobalt Strike na kybernetický útok\n@@ -5 +5 @@\n-Americká bezpečnostná spoločnosť Fortra musela pristúpiť k drastickému kroku a zneplatnila všetky existujúce licenčné kľúče pre známy nástroj Cobalt Strike. Stalo sa tak po tom, čo firma zaznamenala kybernetický incident, ktorý označila za útok poháňaný umelou inteligenciou. Podľa portálu BleepingComputer odpojila spoločnosť sťahovací server Cobalt Strike ešte 30. novembra 2026 o 15:38 UTC. Hovorca spoločnosti Fortra nebol ihned k dispozícii pre komentár, keď ho BleepingComputer oslovil so žiadosťou o ďalšie podrobnosti o incidente vrátane toho, kedy bol prvýkrát zistený, ako útočníci použili umelú inteligenciu, ako získali prístup do systémov Fortry a či ukradli dáta. The Register informoval, že hoci Fortra charakterizovala incident ako riadený umelou inteligenciou, neuviedla, či útočníci použili AI na nájdenie cesty do systémov, automatizáciu častí útoku alebo na uskutočnenie prieniku s minimálnou ľudskou účasťou.\n+Americká bezpečnostná spoločnosť Fortra musela pristúpiť k drastickému kroku a zneplatnila všetky existujúce licenčné kľúče pre známy nástroj Cobalt Strike. Stalo sa tak po tom, čo firma zaznamenala kybernetický incident, ktorý označila za útok poháňaný umelou inteligenciou. Podľa portálu BleepingComputer odpojila spoločnosť sťahovací server Cobalt Strike ešte 30. novembra 2026 o 15:38 UTC. Hovorca spoločnosti Fortra nebol ihneď k dispozícii pre komentár, keď ho BleepingComputer oslovil so žiadosťou o ďalšie podrobnosti o incidente vrátane toho, kedy bol prvýkrát zistený, ako útočníci použili umelú inteligenciu, ako získali prístup do systémov Fortry a či ukradli dáta. The Register informoval, že hoci Fortra charakterizovala incident ako riadený umelou inteligenciou, neuviedla, či útočníci použili AI na nájdenie cesty do systémov, automatizáciu častí útoku alebo na uskutočnenie prieniku s minimálnou ľudskou účasťou."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/08/Fortra.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5294333&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Cobalt Strike interface",
+      "cybersecurity server room",
+      "data center rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+        "nazov": "Rear of rack at NERSC data center - closeup.jpg",
+        "autor": "Derrick Coetzee from Berkeley, CA, USA",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/6045/6239564720_7a282a86fa_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/aaf3b2e1-7373-4ea8-a95f-3781579784e7/thumb/",
+        "nazov": "Data Center Network Core",
+        "autor": "motleypixel",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/16894864@N05/6239564720",
+        "povod": "openverse",
+        "dopyt": "data center rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rear_of_rack_at_NERSC_data_center.jpg/1280px-Rear_of_rack_at_NERSC_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rear_of_rack_at_NERSC_data_center.jpg/1280px-Rear_of_rack_at_NERSC_data_center.jpg",
+        "nazov": "Rear of rack at NERSC data center.jpg",
+        "autor": "Derrick Coetzee from Berkeley, CA, USA",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3273/3025911233_fb4e7ace9f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a66c5af0-00c5-4778-a1ef-7404a97cbadf/thumb/",
+        "nazov": "Awaiting servers",
+        "autor": "bugeaters",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/45778851@N00/3025911233",
+        "povod": "openverse",
+        "dopyt": "data center rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.tiff/lossy-page1-1280px-Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.tiff.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.tiff/lossy-page1-1280px-Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.tiff.jpg",
+        "nazov": "Data Center Fish Eye View (noirlab-racks-155).tiff",
+        "autor": "International Gemini Observatory/NOIRLab/ NSF /AURA/Manuel Paredes",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).tiff",
+        "povod": "wikimedia",
+        "dopyt": "data center rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2054/2414578731_82c451232d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/81351986-cac1-4ca4-bdaf-2e22ff7ca3e2/thumb/",
+        "nazov": "Virginia Tech - data center",
+        "autor": "cbowns",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/15417585@N00/2414578731",
+        "povod": "openverse",
+        "dopyt": "data center rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.jpg/1280px-Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.jpg/1280px-Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.jpg",
+        "nazov": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+        "autor": "International Gemini Observatory/NOIRLab/ NSF /AURA/Manuel Paredes",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center rack"
+      }
+    ],
+    "prompt_ilustracie": "Digital illustration representing a cybersecurity server lock down with abstract AI nodes and revoked software license keys glowing in red."
+  },
+  "prompt_ilustracie": "Digital illustration representing a cybersecurity server lock down with abstract AI nodes and revoked software license keys glowing in red.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/d15ab8f93f648c4b61e2146df22d9245",
+  "text_agentov": {
+    "titulok": "Spoločnosť Fortra zrušila všetky licencie nástroja Cobalt Strike na kybernetický útok",
+    "perex": "Bezpečnostná firma Fortra odpojila svoje servery a zneplatnila všetky licenčné kľúče nástroja Cobalt Strike. Incident označila za kybernetický útok poháňaný umelou inteligenciou.",
+    "telo": "Americká bezpečnostná spoločnosť Fortra musela pristúpiť k drastickému kroku a zneplatnila všetky existujúce licenčné kľúče pre známy nástroj Cobalt Strike. Stalo sa tak po tom, čo firma zaznamenala kybernetický incident, ktorý označila za útok poháňaný umelou inteligenciou. Podľa portálu BleepingComputer odpojila spoločnosť sťahovací server Cobalt Strike ešte 30. novembra 2026 o 15:38 UTC. Hovorca spoločnosti Fortra nebol ihneď k dispozícii pre komentár, keď ho BleepingComputer oslovil so žiadosťou o ďalšie podrobnosti o incidente vrátane toho, kedy bol prvýkrát zistený, ako útočníci použili umelú inteligenciu, ako získali prístup do systémov Fortry a či ukradli dáta. The Register informoval, že hoci Fortra charakterizovala incident ako riadený umelou inteligenciou, neuviedla, či útočníci použili AI na nájdenie cesty do systémov, automatizáciu častí útoku alebo na uskutočnenie prieniku s minimálnou ľudskou účasťou.\n\n## Výpadok služieb a vyšetrovanie\n\nBezpečnostný incident sa netýka iba samotného nástroja Cobalt Strike. Ako uvádza denník The Register, spoločnosť Fortra preventívne vypla aj ďalšie internetové služby spojené s produktmi Brand Protection, Suspicious Email Analysis (SEA) a Cloud Email Protection (CEP) po tom, čo odhalila nezvyčajnú aktivitu na svojich systémoch. Firma si na pomoc prizvala externú spoločnosť zaoberajúcu sa reakciou na incidenty. Podľa doterajších zistení neexistujú žiadne dôkazy o tom, že by došlo k ohrozeniu zákazníckych dát alebo samotných inštalačných balíkov určených na stiahnutie. Podobne sa vyjadrila aj samotná spoločnosť, ktorá zdôraznila, že podniká proaktívne opatrenia z dôvodu maximálnej opatrnosti.\n\n## Nová verzia softvéru a nové licencie\n\nTím stojaci za vývojom Cobalt Strike potvrdil, že zrušenie všetkých kľúčov si vyžiadalo vydanie aktualizovanej verzie softvéru s označením 4.13.1. Táto nová verzia bude odmietať staré licencie verzie 4.13. Samotná funkcionalita programu sa však nemení. Spoločnosť uviedla, že zákazníci, ktorí práve realizujú penetračné testovanie s verziou 4.13, môžu vo svojej práci pokračovať až do vypršania platnosti ich pôvodnej licencie. Fortra už začala s distribúciou náhradných kľúčov a novú verziu chce dodať všetkým zákazníkom do konca týždňa. Tím Cobalt Strike zároveň pracuje na čo najskoršom obnovení sťahovacej služby a odporúča zákazníkom prechod na verziu 4.13.1 hneď, ako to bude možné.\n\n## Širšie súvislosti a varovania úradov\n\nNástroj Cobalt Strike pôvodne v roku 2012 vytvoril Raphael Mudge a spoločnosť Fortra (vtedy pôsobiaca pod názvom HelpSystems) ho kúpila v roku 2020. Hoci softvér slúži bezpečnostným profesionálom na simuláciu útokov v podnikových sieťach, často ho zneužívajú aj ransomvérové skupiny či štátom sponzorovaní hackeri, pričom mnohí z nich používajú pirátske kópie. Vyhlásenie spoločnosti Fortra o útoku riadenom umelou inteligenciou prichádza v čase, keď národné bezpečnostné agentúry vydávajú varovania pred nárastom takýchto útokov. Len týždeň pred zverejnením informácií zo strany Fortry varovala americká CISA, že útočníci využívajú ofenzívne frameworky s agentovou AI (AOFs) ako ARTEX, Cairn, PentAGI, HexStrike a Cyber Strike AI na automatizáciu kybernetických útokov na súkromný sektor a vládne agentúry. FBI v novembrovom varovaní FLASH a v následných víkendových aktualizáciách upozornila na používanie nástroja ARTEX a vyzvala obrancov sietí na automatizáciu procesov reakcie na incidenty. Podobné správy zverejnili aj britské NCSC-UK, kanadské Cyber Center, Microsoft a Google Threat Intelligence Group."
+  }
+}
