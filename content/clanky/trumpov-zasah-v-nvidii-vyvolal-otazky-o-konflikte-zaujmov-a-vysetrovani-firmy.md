@@ -7,7 +7,7 @@ tagy:
   - Donald Trump
   - Jensen Huang
   - biznis
-publikovane: 2026-12-10T04:33:43+00:00
+publikovane: 2026-12-10T09:13:16Z
 obrazok:
   src: /obrazky/trumpov-zasah-v-nvidii-vyvolal-otazky-o-konflikte-zaujmov-a-vysetrovani-firmy.webp
   alt: "Ilustrácia k článku: Trumpov zásah v Nvidii vyvolal otázky o konflikte záujmov a vyšetrovaní firmy"
@@ -19,6 +19,7 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
   - nazov: "The Verge: Just how shady is Trump’s Nvidia stock?"
     url: https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia
