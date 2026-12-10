@@ -1,0 +1,462 @@
+{
+  "slug": "spolocnost-anthropic-prichadza-s-funkciou-explore-na-zdielanie-nastrojov",
+  "datum_sprav": "2026-12-09",
+  "dovod_vyberu": "Anthropic spúšťa funkciu Explore pre zdieľanie tvorby Claude, čo podporuje kolaboráciu a inovácie v AI komunite.",
+  "poznamky_pre_editora": "Opravené podľa pripomienky factcheckera: zmienka o príklade Claude Code bola v texte chybne pripísaná portálu TechCrunch, opravené na portál 9to5Mac, ktorý túto informáciu pôvodne priniesol.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom uvedené sú plne podložené zdrojovými článkami. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 21,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 2
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Anthropic prichádza s funkciou Explore na zdieľanie nástrojov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová stránka Explore umožní používateľom vyhľadávať a upravovať výtvory a aplikácie, ktoré vytvorili ich kolegovia v službe Claude.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "lets users discover artifacts made by their colleagues and adapt them to their own work",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Anthropic uviedla na trh novú stránku s názvom Explore.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic is releasing a new Claude Explore page today",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto funkcia slúži na objavovanie takzvaných artefaktov, ktoré vytvorili iní používatelia pomocou umelej inteligencie Claude.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "lets users discover artifacts made by their colleagues",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi tieto výtvory patria rôzne dokumenty, tabule, malé aplikácie, kalkulačky či nástroje na sledovanie úloh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "reuse useful dashboards, calculators, and task trackers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom novinky je pomôcť rôznym tímom vo firmách vyhnúť sa duplicite práce a umožniť im opätovné využitie už hotových riešení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The idea is to help people across different teams avoid duplicating work by reusing artifacts",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Koncept vychádza zo skutočnosti, že interné tímy v Anthropic takýmto spôsobom bežne zdieľajú svoju prácu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Anthropic says the approach reflects how its own teams share work.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako príklad uvádza portál 9to5Mac nástroj Claude Code, ktorý vznikol ako krátka ukážka pre kolegov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Claude Code, for example, started as a short demo an engineer posted for coworkers to try.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Funkcia nadväzuje na skoršie aktualizácie vrátane nedávnej podpory pre počítače Mac či aplikácie pre hodinky Apple Watch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The launch follows last month’s update that lets Claude artifacts become standalone Mac apps and the recent Apple Watch app release.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firemné verzie stránky Explore sú určené pre zákazníkov s platenými programami Team a Enterprise.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "company pages are limited to customers on Claude’s Team and Enterprise business plans.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa oficiálnych pomocných stránok spoločnosti Anthropic je táto funkcia pri programoch typu Team zapnutá automaticky, zatiaľ čo správcovia firemných účtov Enterprise ju musia manuálne aktivovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The feature is on by default for Team plans, but owners of Enterprise accounts have to switch it on.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka zatiaľ nie je dostupná pre organizácie, ktoré spĺňajú požiadavky štandardu HIPAA na ochranu zdravotných záznamov, ani v mobilnej aplikácii služby Claude.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "It isn’t available in Claude’s mobile app or to HIPAA-ready organizations",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správcovia firemných účtov môžu navyše vybrané užitočné nástroje zvýrazniť na vrchole stránky, aby boli pre zamestnancov jednoduchšie dostupné.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "company administrators can feature certain artifacts on the page, making popular ones easier to find.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keď zamestnanec publikuje určitý artefakt, môže zaškrtnúť možnosť zobrazenia na stránke Explore, čím ho sprístupní ostatným kolegom v organizácii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Users can check the “Show on Explore” option while publishing an artifact to make it discoverable to others within their organization.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia si môžu vziať existujúci zdieľaný artefakt a prispôsobiť si ho podľa vlastných potrieb alebo potrieb svojho tímu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "People can take an existing shared artifact and give it their own spin based on their own or their team’s needs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál 9to5Mac dopĺňa, že predplatitelia verzie Ultra si môžu v rámci funkcie Explore zabezpečiť vlastné používateľské meno, čo predstavuje nový benefit platenej verzie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Ultra subscribers can even secure a username for the Explore feature, adding a paid membership perk.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Stránka Explore je momentálne v štádiu beta verzie pre webové prehliadače a desktopové aplikácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The new Explore page is in beta on the web and desktop",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem firemného prostredia sprístupnila spoločnosť Anthropic aj verejnú stránku Explore.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The company is also releasing a public page",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tá ponúka rôzne druhy prác vytvorených zamestnancami spoločnosti Anthropic a pozvanými tvorcami, pričom ide napríklad o skupinové karty či takzvanú záhradu ocenení na vyjadrenie uznania kolegom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "different kinds of work created with Claude by people at Anthropic and other creators... a group card that teammates can sign and a “kudos garden”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prehliadanie tejto verejnej stránky je možné aj bez prihlásenia, hoci vytvorenie vlastnej osobnej verzie vyžaduje aktívny účet v službe Claude.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Anyone can browse without signing in, although making a personal version requires a Claude account.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Verejná verzia stránky však nie je dostupná pre obyvateľov Európskej únie a Spojeného kráľovstva.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "available worldwide except in the EU and the U.K.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobnú myšlienku s vlastnými upravenými modelmi priniesol pred niekoľkými rokmi OpenAI pod názvom custom GPTs, pričom používatelia do januára 2024 vytvorili milióny takýchto verzií.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The concept is similar to the one OpenAI launched a few years ago with custom GPTs... by the time OpenAI opened a marketplace for them in January 2024, users had already created more than 3 million.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento projekt však nezaznamenal očakávaný úspech a spoločnosť OpenAI ho postupne ukončuje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "custom GPTs, which failed to take off... The company is now pulling the plug on them",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým verejné trhoviská obsahujú tisíce podobných aplikácií, v rámci prístupu Anthropic majú firmy vytvorené vlastné uzavreté zbierky miniaplikácií, v ktorých sa zamestnanci vedia jednoduchšie orientovať bez nutnosti prechádzania obrovského verejného katalógu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "companies have their own collections of mini-apps, so employees don’t have to sift through thousands of similar ones in a larger, public marketplace.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "o5Mac nástroj Claude Code, ktorý vznikol ako krátka ukážka pre kolegov. Funkcia nadv",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "jednoduchšie",
+        "kontext": "hole stránky, aby boli pre zamestnancov jednoduchšie dostupné.\n\nKeď zamestnanec publikuje ur",
+        "navrhy": [
+          "jednoduché"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (jednoduchšie) \"jednoduché\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "benefit",
+        "kontext": "používateľské meno, čo predstavuje nový benefit platenej verzie. Stránka Explore je mom",
+        "navrhy": [
+          "bene fit"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "custom",
+        "kontext": "pred niekoľkými rokmi OpenAI pod názvom custom GPTs, pričom používatelia do januára 20",
+        "navrhy": [
+          "Justom",
+          "cestom",
+          "cystóm"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "miniaplikácií",
+        "kontext": "irmy vytvorené vlastné uzavreté zbierky miniaplikácií, v ktorých sa zamestnanci vedia jednodu",
+        "navrhy": [
+          "mini aplikácií"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/V20230504LJ-0199-2.jpg/1280px-V20230504LJ-0199-2.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Ivan Mehta",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Anthropic office",
+      "server rack",
+      "computer workstation"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/V20230504LJ-0199-2.jpg/1280px-V20230504LJ-0199-2.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/V20230504LJ-0199-2.jpg/1280px-V20230504LJ-0199-2.jpg",
+        "nazov": "V20230504LJ-0199-2.jpg",
+        "autor": "The White House",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:V20230504LJ-0199-2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic office"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Contocracy_flowchart_-_when_the_ruler_dies.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/dcbe18b1-bfb0-4ecd-8597-93bfbd5e7cf2/thumb/",
+        "nazov": "Contocracy flowchart - when the ruler dies",
+        "autor": "Contocrat Fan",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=200933926",
+        "povod": "openverse",
+        "dopyt": "Anthropic office"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NVIDIA_GPU_workstation_2.webp/1280px-NVIDIA_GPU_workstation_2.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NVIDIA_GPU_workstation_2.webp/1280px-NVIDIA_GPU_workstation_2.webp",
+        "nazov": "NVIDIA GPU workstation 2.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_workstation_2.webp",
+        "povod": "wikimedia",
+        "dopyt": "computer workstation"
+      },
+      {
+        "url": "https://live.staticflickr.com/2320/2215657406_e3a70cbd29_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f0aa27b7-1828-4904-b2ec-42f2db30af15/thumb/",
+        "nazov": "Home Computer Workstation",
+        "autor": "Mrs. Gemstone",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/21893264@N00/2215657406",
+        "povod": "openverse",
+        "dopyt": "computer workstation"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Contocracy_flowchart_-_when_the_ruler_dies.png/1280px-Contocracy_flowchart_-_when_the_ruler_dies.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Contocracy_flowchart_-_when_the_ruler_dies.png/1280px-Contocracy_flowchart_-_when_the_ruler_dies.png",
+        "nazov": "Contocracy flowchart - when the ruler dies.png",
+        "autor": "Contocrat Fan",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Contocracy_flowchart_-_when_the_ruler_dies.png",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic office"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/48518132747_bf1ecb7dd6_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e541caef-83f1-4bf3-ac04-dffb50f39a34/thumb/",
+        "nazov": "Untitled",
+        "autor": "skua47",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/64268289@N03/48518132747",
+        "povod": "openverse",
+        "dopyt": "Anthropic office"
+      }
+    ],
+    "prompt_ilustracie": "A clean minimalist digital workspace showing floating modular cards and dashboard components interconnected across a company network, vector art style."
+  },
+  "prompt_ilustracie": "A clean minimalist digital workspace showing floating modular cards and dashboard components interconnected across a company network, vector art style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/7aac03194ee2789e01b6e0742edd7e3c",
+  "text_agentov": {
+    "titulok": "Spoločnosť Anthropic prichádza s funkciou Explore na zdieľanie nástrojov",
+    "perex": "Nová stránka Explore umožní používateľom vyhľadávať a upravovať výtvory a aplikácie, ktoré vytvorili ich kolegovia v službe Claude.",
+    "telo": "Spoločnosť Anthropic uviedla na trh novú stránku s názvom Explore. Táto funkcia slúži na objavovanie takzvaných artefaktov, ktoré vytvorili iní používatelia pomocou umelej inteligencie Claude. Medzi tieto výtvory patria rôzne dokumenty, tabule, malé aplikácie, kalkulačky či nástroje na sledovanie úloh. Cieľom novinky je pomôcť rôznym tímom vo firmách vyhnúť sa duplicite práce a umožniť im opätovné využívanie už hotových riešení. Koncept vychádza zo skutočnosti, že interné tímy v Anthropic takýmto spôsobom bežne zdieľajú svoju prácu. Ako príklad uvádza portál 9to5Mac nástroj Claude Code, ktorý vznikol ako krátka ukážka pre kolegov. Funkcia nadväzuje na skoršie aktualizácie vrátane nedávnej podpory pre počítače Mac či aplikácie pre hodinky Apple Watch.\n\n## Možnosti pre firmy a nastavenia prístupu\n\nFiremné verzie stránky Explore sú určené pre zákazníkov s platenými programami Team a Enterprise. Podľa oficiálnych pomocných stránok spoločnosti Anthropic je táto funkcia pri programoch typu Team zapnutá automaticky, zatiaľ čo správcovia firemných účtov Enterprise ju musia manuálne aktivovať. Novinka zatiaľ nie je dostupná pre organizácie, ktoré spĺňajú požiadavky štandardu HIPAA na ochranu zdravotných záznamov, ani v mobilnej aplikácii služby Claude. Správcovia firemných účtov môžu navyše vybrané užitočné nástroje zvýrazniť na vrchole stránky, aby boli pre zamestnancov jednoduchšie dostupné.\n\nKeď zamestnanec publikuje určitý artefakt, môže zaškrtnúť možnosť zobrazenia na stránke Explore, čím ho sprístupní ostatným kolegom v organizácii. Používatelia si môžu vziať existujúci zdieľaný artefakt a prispôsobiť si ho podľa vlastných potrieb alebo potrieb svojho tímu. Portál 9to5Mac dopĺňa, že predplatitelia verzie Ultra si môžu v rámci funkcie Explore zabezpečiť vlastné používateľské meno, čo predstavuje nový benefit platenej verzie. Stránka Explore je momentálne v štádiu beta verzie pre webové prehliadače a desktopové aplikácie.\n\n## Verejná stránka a porovnanie s konkurenciou\n\nOkrem firemného prostredia sprístupnila spoločnosť Anthropic aj verejnú stránku Explore. Tá ponúka rôzne druhy prác vytvorených zamestnancami spoločnosti Anthropic a pozvanými tvorcami, pričom ide napríklad o skupinové karty či takzvanú záhradu ocenení na vyjadrenie uznania kolegom. Prehliadanie tejto verejnej stránky je možné aj bez prihlásenia, hoci vytvorenie vlastnej osobnej verzie vyžaduje aktívny účet v službe Claude. Verejná verzia stránky však nie je dostupná pre obyvateľov Európskej únie a Spojeného kráľovstva.\n\nTento prístup sa odlišuje od starších riešení konkurencie. Podobnú myšlienku s vlastnými upravenými modelmi priniesol pred niekoľkými rokmi OpenAI pod názvom custom GPTs, pričom používatelia do januára 2024 vytvorili milióny takýchto verzií. Tento projekt však nezaznamenal očakávaný úspech a spoločnosť OpenAI ho postupne ukončuje. Kým verejné trhoviská obsahujú tisíce podobných aplikácií, v rámci prístupu Anthropic majú firmy vytvorené vlastné uzavreté zbierky miniaplikácií, v ktorých sa zamestnanci vedia jednoduchšie orientovať bez nutnosti prechádzania obrovského verejného katalógu."
+  }
+}
