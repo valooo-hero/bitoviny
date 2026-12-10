@@ -3,14 +3,14 @@ title: Trumpov zásah v Nvidii vyvolal otázky o konflikte záujmov a vyšetrova
 perex: Návrat Jensena Huanga na čelo Nvidie odvrátil prepad akcií, no priniesol vyšetrovanie úradov, zníženie platu šéfa na jeden dolár a kritiku obchodovania z prostredia Bieleho domu.
 sekcia: biznis
 tagy:
-- Nvidia
-- Donald Trump
-- Jensen Huang
-- biznis
-publikovane: '2026-12-10T04:33:43+00:00'
+  - Nvidia
+  - Donald Trump
+  - Jensen Huang
+  - biznis
+publikovane: 2026-12-10T04:33:43+00:00
 obrazok:
   src: /obrazky/trumpov-zasah-v-nvidii-vyvolal-otazky-o-konflikte-zaujmov-a-vysetrovani-firmy.webp
-  alt: 'Ilustrácia k článku: Trumpov zásah v Nvidii vyvolal otázky o konflikte záujmov a vyšetrovaní firmy'
+  alt: "Ilustrácia k článku: Trumpov zásah v Nvidii vyvolal otázky o konflikte záujmov a vyšetrovaní firmy"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,12 +20,12 @@ redaktori:
   factcheck: tomas
   korektura: ciarka
 zdroje:
-- nazov: 'The Verge: Just how shady is Trump’s Nvidia stock?'
-  url: https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia
-- nazov: 'Wired: Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal'
-  url: https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/
-- nazov: 'TechCrunch: Nvidia has reduced CEO Jensen Huang’s salary to $1'
-  url: https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
+  - nazov: "The Verge: Just how shady is Trump’s Nvidia stock?"
+    url: https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia
+  - nazov: "Wired: Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal"
+    url: https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/
+  - nazov: "TechCrunch: Nvidia has reduced CEO Jensen Huang’s salary to $1"
+    url: https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
 ---
 
 Koncom novembra sa na čelo spoločnosti Nvidia vrátil jej spoluzakladateľ Jensen Huang. K jeho návratu výrazne prispel nátlak amerického prezidenta Donalda Trumpa, ktorý tento krok označil za záchranu hospodárstva Spojených štátov. Celá situácia však vyvolala vlnu pochybností. Trumpovo portfólio totiž po Huangovom náhlom odchode čelilo odhadovaným stratám až do výšky 104 miliónov dolárov, pričom prezident mal pred verejnosťou náskok v informáciách o jeho opätovnom vymenovaní.
