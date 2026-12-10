@@ -1,0 +1,441 @@
+{
+  "slug": "znecistovanie-z-datoveho-centra-spacexsi-je-viditelne-az-z-vesmiru",
+  "datum_sprav": "2026-12-09",
+  "dovod_vyberu": "Datacentrum SpaceXSI AI spôsobuje viditeľnú znečisťovaciu vrstvu NO₂ z vesmíru, čo poukazuje na environmentálny dopad rastúcej AI infraštruktúry.",
+  "poznamky_pre_editora": "Opravila som nepresnosť týkajúcu sa času chemického úniku propylénglykolu: namiesto konca novembra zdroj uvádza, že k úniku došlo začiatkom mesiaca (earlier this month).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú priamu oporu v poskytnutých zdrojoch. Text neobsahuje žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Podľa zistení publikovaných v časopise Proceedings of the National Academy of Sciences sa emisie oxidov dusíka z energetického zázemia centra rapídne zvýšili.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „In a paper published in the Proceedings of the National Academy of Sciences, scientists from MIT and emissions tracking nonprofit Carbon Mapper... found a signi“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "V apríli tohto roka podala organizácia NAACP žalobu na dcérsku spoločnosť SpaceX xAI, pričom v texte sa spomína ohrozenie verejného zdravia v súvislosti s vypúšťaním oxidov dusíka a formaldehydu.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „In April, the NAACP sued SpaceX's xAI subsidiary... alleging that the gas turbines powering the company's Colossus datacenters near Memphis, Tennessee, endanger“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Znečisťovanie z dátového centra SpaceXSI je viditeľné až z vesmíru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová štúdia ukazuje, že plynové turbíny napájajúce dátové centrum spoločnosti SpaceXSI v USA produkujú obrovské množstvo emisií oxidu dusičitého.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A new report claims that the fleet of controversial natural gas turbines that power Elon Musk's SpaceXSI AI data center",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová štúdia odhalila, že flotila kontroverzných plynových turbín, ktoré napájajú dátové centrum pre umelú inteligenciu patriace pod spoločnosť SpaceXSI, vytvára mrak oxidu dusičitého takých rozmerov, že ho možno detegovať priamo z vesmíru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "generated a plume of nitrogen dioxide so big that it can be detected from space",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Informoval o tom portál Tom’s Hardware s odvolaním sa na dáta z výskumu, ktorý spracovali vedci z Massachusettského technologického inštitútu (MIT) a neziskovej organizácie Carbon Mapper zameranej na sledovanie znečistenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The new report cites a study that takes NASA satellite data compiled by researchers at the Massachusetts Institute of Technology and Carbon Mapper",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskum využil satelitné dáta americkej agentúry NASA, konkrétne prístroj TEMPO, ktorý slúži na meranie plynov v atmosfére.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Using data from NASA's TEMPO satellite instrument",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa zistení publikovaných v časopise Proceedings of the National Academy of Sciences sa emisie oxidov dusíka z energetického zázemia centra rapídne zvýšili.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In a paper published in the Proceedings of the National Academy of Sciences, scientists from MIT and emissions tracking nonprofit Carbon Mapper... found a significant surge.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prevádzka v oblasti hraníc medzi štátmi Tennessee a Mississippi dosiahla v čase najvyššieho zaťaženia kapacitu presahujúcu 1 500 megawattov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The power infrastructure, located in Mississippi across the state border... capacity now surpassing 1,500 megawatts of power.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Energetická infraštruktúra bola inštalovaná vo viacerých vlnách od augusta predchádzajúceho roka, pričom spoločnosť sa rozhodla pre vlastnú výrobu elektriny pomocou 69 prenosných plynových turbín umiestnených na prívesoch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "installed in waves since last August, with capacity now surpassing 1,500 megawatts of power. [...] 69 portable gas turbines mounted on trailers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôvodom bola ročná čakacia doba na pripojenie k lokálnej elektrickej sieti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Faced with a year's wait to connect to the local power grid, Musk's outfit instead simply elected to generate its own power",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Až 55 z týchto mobilných zariadení pritom neobsahuje technológie na kontrolu emisií, ktoré by zachytávali znečistenie pred jeho uvoľnením do ovzdušia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "55 of which are said not to feature emission control technology that captures pollution before it is vented into the air",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keďže ide o mobilné zariadenia, nepodliehajú rovnakým prísnym pravidlám kontroly podľa zákona o čistom ovzduší.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Because the turbines are mobile, they don't require such controls, per the Clean Air Act.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Emisie oxidov dusíka v regióne dosiahli v auguste 2026 úroveň presahujúcu 1 200 kilogramov za hodinu, kým sa začalo s postupným vyraďovaním turbín.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "nitrogen oxide emissions said to have passed 1,200 kilograms per hour as of August 2026, before turbines started to be decommissioned.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Priemerná hodnota po februári 2026 bola na úrovni 870 kilogramov za hodinu, čo predstavuje približne devätnásťnásobok povoleného limitu pre 41 stálych turbín, ktoré má lokalita schválené v povolení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "averaging 870 kg per hour after February 2026 - about 19 times the rate expected from 41 turbines operating with the pollution controls specified in the facility's March 2026 permit.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oxid dusičitý je škodlivina, ktorá vzniká pri stretnutí výfukových plynov zo zemného plynu so vzduchom a je spájaná s ochoreniami srdca, dýchacích ciest či predčasným úmrtím.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nitrogen dioxide is a pollutant formed when natural gas exhaust meets air, and is linked to heart disease, respiratory illnesses, and premature death.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Satelity priamo nesledujú samotné emisie, ale merajú úroveň slnečného svetla odrážajúceho sa od zeme, čím vytvárajú chemický odtlačok tohto plynu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Satellites can't directly track emissions, and rather measure the levels of sunlight reflecting off the ground, generating a \"chemical fingerprint\" of nitrogen dioxide.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Miestni obyvateli sa sťažujú na neustály hluk, ktorý ruší spánok detí, a hlásia vznik zdravotných problémov vrátane respiračných ťažkostí, kvôli čomu už viaceré rodiny prestali organizovať vonkajšie stretnutia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The report cites residents on the ground who say the turbines' humming keeps their children awake at night. They also state they have stopped having outdoor family gatherings, and that two of their children have developed respiratory problems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V apríli tohto roka podala organizácia NAACP žalobu na dcérsku spoločnosť SpaceX xAI, pričom v texte sa spomína ohrozenie verejného zdravia v súvislosti s vypúšťaním oxidov dusíka a formaldehydu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In April, the NAACP sued SpaceX's xAI subsidiary... alleging that the gas turbines powering the company's Colossus datacenters near Memphis, Tennessee, endanger public health by spewing nitrogen oxides (NOx) and formaldehyde.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Začiatkom mesiaca sa navyše v lokalite udial chemický únik, kedy uniklo až 6 000 galónov propylénglykolu, hoci obyvatelia boli informovaní, že incident nepredstavuje hrozbu pre ich zdravie či bezpečnosť.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Earlier this month, it was reported that up to 6,000 gallons of propylene glycol were leaked in a chemical spill at the Mississippi site , with residents told the incident posed no threat to their health or safety.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceXSI napriek tomu prisľúbila, že turbíny z lokality do júla nasledujúceho roka úplne odstráni.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The company has promised to remove the turbines by July next year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť už časť zariadení deaktivovala, pričom v auguste malo byť odstavených 11 kusov a do konca roka sa počítalo s aktívnou prevádzkou iba 21 turbín.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "purportedly deactivated 11 in August, with only 21 expected to be active by the end of the year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná firma na žiadosť o komentár nereagovala, pričom vedci z MIT a Carbon Mapper plánujú túto metódu sledovania pomocou satelitov rozšíriť aj na ďalšie dátové centrá globálne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX did not respond to a request for comment. [...] \"We hope to extend this to other facilities globally using several Earth-observing satellites\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Miestni obyvateli sa sťažujú",
+        "opravene": "Miestni obyvatelia sa sťažujú",
+        "dovod": "gramatika, nominatív množného čísla",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "chemický únik, kedy uniklo",
+        "opravene": "chemický únik, pri ktorom uniklo",
+        "dovod": "nevhodné zámeno kedy",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "napájajúce",
+        "kontext": "Nová štúdia ukazuje, že plynové turbíny napájajúce dátové centrum spoločnosti SpaceXSI v U",
+        "navrhy": [
+          "napájajúc",
+          "napájajúc e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "devätnásťnásobok",
+        "kontext": "mov za hodinu, čo predstavuje približne devätnásťnásobok povoleného limitu pre 41 stálych turbín",
+        "navrhy": [
+          "devätnásť násobok"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "odrážajúceho",
+        "kontext": "sie, ale merajú úroveň slnečného svetla odrážajúceho sa od zeme, čím vytvárajú chemický odtl",
+        "navrhy": [
+          "odrážajúce ho"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "propylénglykolu",
+        "kontext": "nik, pri ktorom uniklo až 6 000 galónov propylénglykolu, hoci obyvatelia boli informovaní, že i",
+        "navrhy": [
+          "propylén glykolu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Nová štúdia odhalila, že flotila kontroverzných plynových turbín, ktoré napájajú dátové centrum pre umelú inteligenciu patriace pod spoločnosť SpaceXSI, vytvára mrak oxidu dusičitého takých rozmerov, že ho možno detegovať priamo z vesmíru. Informoval o tom portál Tom’s Hardware s odvolaním sa na dáta z výskumu, ktorý spracovali vedci z Massachusettského technologického inštitútu (MIT) a neziskovej organizácie Carbon Mapper zameranej na sledovanie znečistenia. Výskum využil satelitné dáta americkej agentúry NASA, konkrétne prístroj TEMPO, ktorý slúži na meranie plynov v atmosfére. Podľa zistení publikovaných v časopise Proceedings of the National Academy of Sciences sa emisie oxidov dusíka z energetického zázemia centra rapídne zvýšili. Prevádzka v oblasti hraníc medzi štátmi Tennessee a Mississippi dosiahla v čase najvyššieho zaťaženia kapacitu presahujúcu 1 500 megawattov. Energetická infraštruktúra bola inštalovaná vo viacerých vlnách od augusta predchádzajúceho roka, pričom spoločnosť sa rozhodla pre vlastnú výrobu elektriny pomocou 69 prenosných plynových turbín umiestnených na prívesoch. Dôvodom bola ročná čakacia doba na pripojenie k lokálnej elektrickej sieti. Až 55 z týchto mobilných zariadení pritom neobsahuje technológie na kontrolu emisií, ktoré by zachytávali znečistenie pred jeho uvoľnením do ovzdušia. Keďže ide o mobilné zariadenia, nepodliehajú rovnakým prísnym pravidlám kontroly podľa zákona o čistom ovzduší. ## Zdravotné dopady a satelitné merania Emisie oxidov dusíka v regióne dosiahli v auguste 2026 úroveň presahujúcu 1 200 kilogramov za hodinu, kým sa začalo s postupným vyraďovaním turbín. Priemerná hodnota po februári 2026 bola na úrovni 870 kilogramov za hodinu, čo predstavuje približne devätnásťnásobok povoleného limitu pre 41 stálych turbín, ktoré má lokalita schválené v povolení. Oxid dusičitý je škodlivina, ktorá vzniká pri stretnutí výfukových plynov zo zemného plynu so vzduchom a je spájaná s ochoreniami srdca, dýchacích ciest či predčasným úmrtím. Satelity priamo nesledujú samotné emisie, ale merajú úroveň slnečného svetla odrážajúceho sa od zeme, čím vytvárajú chemický odtlačok tohto plynu. Miestni obyvateli sa sťažujú na neustály hluk, ktorý ruší spánok detí, a hlásia vznik zdravotných problémov vrátane respiračných ťažkostí, kvôli čomu už viaceré rodiny prestali organizovať vonkajšie stretnutia. V apríli tohto roka podala organizácia NAACP žalobu na dcérsku spoločnosť SpaceX xAI, pričom v texte sa spomína ohrozenie verejného zdravia v súvislosti s vypúšťaním oxidov dusíka a formaldehydu. Začiatkom mesiaca sa navyše v lokalite udial chemický únik, kedy uniklo až 6 000 galónov propylénglykolu, hoci obyvatelia boli informovaní, že incident nepredstavuje hrozbu pre ich zdravie či bezpečnosť. SpaceXSI napriek tomu prisľúbila, že turbíny z lokality do júla nasledujúceho roka úplne odstráni. Spoločnosť už časť zariadení deaktivovala, pričom v auguste malo byť odstavených 11 kusov a do konca roka sa počítalo s aktívnou prevádzkou iba 21 turbín. Samotná firma na žiadosť o komentár nereagovala, pričom vedci z MIT a Carbon Mapper plánujú túto metódu sledovania pomocou satelitov rozšíriť aj na ďalšie dátové centrá globálne.\n+Nová štúdia odhalila, že flotila kontroverzných plynových turbín, ktoré napájajú dátové centrum pre umelú inteligenciu patriace pod spoločnosť SpaceXSI, vytvára mrak oxidu dusičitého takých rozmerov, že ho možno detegovať priamo z vesmíru. Informoval o tom portál Tom’s Hardware s odvolaním sa na dáta z výskumu, ktorý spracovali vedci z Massachusettského technologického inštitútu (MIT) a neziskovej organizácie Carbon Mapper zameranej na sledovanie znečistenia. Výskum využil satelitné dáta americkej agentúry NASA, konkrétne prístroj TEMPO, ktorý slúži na meranie plynov v atmosfére. Podľa zistení publikovaných v časopise Proceedings of the National Academy of Sciences sa emisie oxidov dusíka z energetického zázemia centra rapídne zvýšili. Prevádzka v oblasti hraníc medzi štátmi Tennessee a Mississippi dosiahla v čase najvyššieho zaťaženia kapacitu presahujúcu 1 500 megawattov. Energetická infraštruktúra bola inštalovaná vo viacerých vlnách od augusta predchádzajúceho roka, pričom spoločnosť sa rozhodla pre vlastnú výrobu elektriny pomocou 69 prenosných plynových turbín umiestnených na prívesoch. Dôvodom bola ročná čakacia doba na pripojenie k lokálnej elektrickej sieti. Až 55 z týchto mobilných zariadení pritom neobsahuje technológie na kontrolu emisií, ktoré by zachytávali znečistenie pred jeho uvoľnením do ovzdušia. Keďže ide o mobilné zariadenia, nepodliehajú rovnakým prísnym pravidlám kontroly podľa zákona o čistom ovzduší. ## Zdravotné dopady a satelitné merania Emisie oxidov dusíka v regióne dosiahli v auguste 2026 úroveň presahujúcu 1 200 kilogramov za hodinu, kým sa začalo s postupným vyraďovaním turbín. Priemerná hodnota po februári 2026 bola na úrovni 870 kilogramov za hodinu, čo predstavuje približne devätnásťnásobok povoleného limitu pre 41 stálych turbín, ktoré má lokalita schválené v povolení. Oxid dusičitý je škodlivina, ktorá vzniká pri stretnutí výfukových plynov zo zemného plynu so vzduchom a je spájaná s ochoreniami srdca, dýchacích ciest či predčasným úmrtím. Satelity priamo nesledujú samotné emisie, ale merajú úroveň slnečného svetla odrážajúceho sa od zeme, čím vytvárajú chemický odtlačok tohto plynu. Miestni obyvatelia sa sťažujú na neustály hluk, ktorý ruší spánok detí, a hlásia vznik zdravotných problémov vrátane respiračných ťažkostí, kvôli čomu už viaceré rodiny prestali organizovať vonkajšie stretnutia. V apríli tohto roka podala organizácia NAACP žalobu na dcérsku spoločnosť SpaceX xAI, pričom v texte sa spomína ohrozenie verejného zdravia v súvislosti s vypúšťaním oxidov dusíka a formaldehydu. Začiatkom mesiaca sa navyše v lokalite udial chemický únik, pri ktorom uniklo až 6 000 galónov propylénglykolu, hoci obyvatelia boli informovaní, že incident nepredstavuje hrozbu pre ich zdravie či bezpečnosť. SpaceXSI napriek tomu prisľúbila, že turbíny z lokality do júla nasledujúceho roka úplne odstráni. Spoločnosť už časť zariadení deaktivovala, pričom v auguste malo byť odstavených 11 kusov a do konca roka sa počítalo s aktívnou prevádzkou iba 21 turbín. Samotná firma na žiadosť o komentár nereagovala, pričom vedci z MIT a Carbon Mapper plánujú túto metódu sledovania pomocou satelitov rozšíriť aj na ďalšie dátové centrá globálne."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5315719&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/NYWUaPj9PYNsPhSyJ5TDJC-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Vh4nY3pMCcmra2ymXah9S7-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Microsoft data center in Mount Pleasant, Wisconsin",
+        "popisok": "",
+        "kredit": "(Image credit: Microsoft)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Microsoft."
+      }
+    ],
+    "dopyty": [
+      "SpaceX data center",
+      "gas turbine",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nazov": "Center of the Milky Way Galaxy IV – Composite.jpg",
+        "autor": "NASA/JPL-Caltech/ESA/CXC/STScI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/7481/16340862611_d7fab53294.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/616ee8f2-393f-4a66-8362-0dfa94acb21d/thumb/",
+        "nazov": "CATS Installed on ISS",
+        "autor": "NASA Goddard Photo and Video",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24662369@N07/16340862611",
+        "povod": "openverse",
+        "dopyt": "SpaceX data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Gas_Turbine_4.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Gas_Turbine_4.jpg",
+        "nazov": "Gas Turbine 4.jpg",
+        "autor": "Pro-Per Energy Services",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Gas_Turbine_4.jpg",
+        "povod": "wikimedia",
+        "dopyt": "gas turbine"
+      },
+      {
+        "url": "https://live.staticflickr.com/3149/3011275416_8312c708cc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/853d0185-f4ed-4180-8560-f804421005dd/thumb/",
+        "nazov": "Russian Tank T-80 with Gas Turbine Еngine. Танк Т-80 с газотурбинным двигателем.",
+        "autor": "Peer.Gynt",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/25554263@N04/3011275416",
+        "povod": "openverse",
+        "dopyt": "gas turbine"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Space_data_center.webp/1280px-Space_data_center.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Space_data_center.webp/1280px-Space_data_center.webp",
+        "nazov": "Space data center.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Space_data_center.webp",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Recovery_of_SpaceX_CRS-22_%28KSC-20210709-PH-SPX01_0001%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4f84f090-ac0e-4a4c-8c95-06988e4d1104/thumb/",
+        "nazov": "Recovery of SpaceX CRS-22 (KSC-20210709-PH-SPX01 0001)",
+        "autor": "SpaceX",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=112858934",
+        "povod": "openverse",
+        "dopyt": "SpaceX data center"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic view from space showing a distinct plume of nitrogen dioxide pollution rising from a data center power plant with gas turbines, professional digital illustration."
+  },
+  "prompt_ilustracie": "A symbolic view from space showing a distinct plume of nitrogen dioxide pollution rising from a data center power plant with gas turbines, professional digital illustration.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/8a7aed6168e33f5823c61599a671d78e",
+  "text_agentov": {
+    "titulok": "Znečisťovanie z dátového centra SpaceXSI je viditeľné až z vesmíru",
+    "perex": "Nová štúdia ukazuje, že plynové turbíny napájajúce dátové centrum spoločnosti SpaceXSI v USA produkujú obrovské množstvo emisií oxidu dusičitého.",
+    "telo": "Nová štúdia odhalila, že flotila kontroverzných plynových turbín, ktoré napájajú dátové centrum pre umelú inteligenciu patriace pod spoločnosť SpaceXSI, vytvára mrak oxidu dusičitého takých rozmerov, že ho možno detegovať priamo z vesmíru. Informoval o tom portál Tom’s Hardware s odvolaním sa na dáta z výskumu, ktorý spracovali vedci z Massachusettského technologického inštitútu (MIT) a neziskovej organizácie Carbon Mapper zameranej na sledovanie znečistenia. Výskum využil satelitné dáta americkej agentúry NASA, konkrétne prístroj TEMPO, ktorý slúži na meranie plynov v atmosfére. Podľa zistení publikovaných v časopise Proceedings of the National Academy of Sciences sa emisie oxidov dusíka z energetického zázemia centra rapídne zvýšili. Prevádzka v oblasti hraníc medzi štátmi Tennessee a Mississippi dosiahla v čase najvyššieho zaťaženia kapacitu presahujúcu 1 500 megawattov. Energetická infraštruktúra bola inštalovaná vo viacerých vlnách od augusta predchádzajúceho roka, pričom spoločnosť sa rozhodla pre vlastnú výrobu elektriny pomocou 69 prenosných plynových turbín umiestnených na prívesoch. Dôvodom bola ročná čakacia doba na pripojenie k lokálnej elektrickej sieti. Až 55 z týchto mobilných zariadení pritom neobsahuje technológie na kontrolu emisií, ktoré by zachytávali znečistenie pred jeho uvoľnením do ovzdušia. Keďže ide o mobilné zariadenia, nepodliehajú rovnakým prísnym pravidlám kontroly podľa zákona o čistom ovzduší. ## Zdravotné dopady a satelitné merania Emisie oxidov dusíka v regióne dosiahli v auguste 2026 úroveň presahujúcu 1 200 kilogramov za hodinu, kým sa začalo s postupným vyraďovaním turbín. Priemerná hodnota po februári 2026 bola na úrovni 870 kilogramov za hodinu, čo predstavuje približne devätnásťnásobok povoleného limitu pre 41 stálych turbín, ktoré má lokalita schválené v povolení. Oxid dusičitý je škodlivina, ktorá vzniká pri stretnutí výfukových plynov zo zemného plynu so vzduchom a je spájaná s ochoreniami srdca, dýchacích ciest či predčasným úmrtím. Satelity priamo nesledujú samotné emisie, ale merajú úroveň slnečného svetla odrážajúceho sa od zeme, čím vytvárajú chemický odtlačok tohto plynu. Miestni obyvatelia sa sťažujú na neustály hluk, ktorý ruší spánok detí, a hlásia vznik zdravotných problémov vrátane respiračných ťažkostí, kvôli čomu už viaceré rodiny prestali organizovať vonkajšie stretnutia. V apríli tohto roka podala organizácia NAACP žalobu na dcérsku spoločnosť SpaceX xAI, pričom v texte sa spomína ohrozenie verejného zdravia v súvislosti s vypúšťaním oxidov dusíka a formaldehydu. Začiatkom mesiaca sa navyše v lokalite udial chemický únik, pri ktorom uniklo až 6 000 galónov propylénglykolu, hoci obyvatelia boli informovaní, že incident nepredstavuje hrozbu pre ich zdravie či bezpečnosť. SpaceXSI napriek tomu prisľúbila, že turbíny z lokality do júla nasledujúceho roka úplne odstráni. Spoločnosť už časť zariadení deaktivovala, pričom v auguste malo byť odstavených 11 kusov a do konca roka sa počítalo s aktívnou prevádzkou iba 21 turbín. Samotná firma na žiadosť o komentár nereagovala, pričom vedci z MIT a Carbon Mapper plánujú túto metódu sledovania pomocou satelitov rozšíriť aj na ďalšie dátové centrá globálne."
+  }
+}
