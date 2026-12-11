@@ -3,14 +3,14 @@ title: Cloudflare v Belgicku vypne službu DNS 1.1.1.1. Nechce robiť policajta 
 perex: Poskytovateľ internetovej infraštruktúry Cloudflare od januára 2027 prestane v Belgicku prevádzkovať svoj verejný DNS resolver 1.1.1.1. Reaguje tým na súdny príkaz, ktorý pod hrozbou vysokej pokuty nariaďuje blokovanie pirátskych webov.
 sekcia: slovensko-eu
 tagy:
-- Cloudflare
-- DNS
-- Belgicko
-- autorské práva
-publikovane: '2026-12-11T04:35:58+00:00'
+  - Cloudflare
+  - DNS
+  - Belgicko
+  - autorské práva
+publikovane: 2026-12-11T12:16:09Z
 obrazok:
   src: /obrazky/cloudflare-v-belgicku-vypne-sluzbu-dns-1-1-1-1-nechce-robit-policajta-pre-vysiel.webp
-  alt: 'Ilustrácia k článku: Cloudflare v Belgicku vypne službu DNS 1.1.1.1. Nechce robiť policajta pre vysielateľov'
+  alt: "Ilustrácia k článku: Cloudflare v Belgicku vypne službu DNS 1.1.1.1. Nechce robiť policajta pre vysielateľov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Cloudflare to ditch Belgian DNS service rather than play copyright cop'
-  url: https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913
-- nazov: 'Tom''s Hardware: Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms'
-  url: https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization
+  - nazov: "The Register: Cloudflare to ditch Belgian DNS service rather than play copyright cop"
+    url: https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913
+  - nazov: "Tom's Hardware: Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms"
+    url: https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization
 ---
 
 Spoločnosť Cloudflare oznámila, že od 2. januára 2027 ukončí prevádzku svojho verejného DNS resolvera 1.1.1.1 na území Belgicka. Reaguje tak na rozhodnutie súdu, ktorý jej nariadil filtrovať prístup k webom porušujúcim autorské práva. Prevádzkovateľ infraštruktúry sa síce odvolal, konanie sa však neuskutoční včas, aby zabránilo uloženiu sankcií. Cloudflare preto radšej službu stiahne, než by platil pokutu 100 000 eur za každý deň neuposlúchnutia príkazu.
