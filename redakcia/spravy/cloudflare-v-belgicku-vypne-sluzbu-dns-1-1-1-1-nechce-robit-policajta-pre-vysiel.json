@@ -1,0 +1,455 @@
+{
+  "slug": "cloudflare-v-belgicku-vypne-sluzbu-dns-1-1-1-1-nechce-robit-policajta-pre-vysiel",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Cloudflare odstraňuje DNS službu v Belgicku po tlaku autorských práv, čo má dopad na európsky internetový trh a reguláciu.",
+  "poznamky_pre_editora": "Oprava nálezu č. 1: Zaokrúhlený údaj „vyše 217-tisíc stránok“ bol upravený na presnú hodnotu „217 080 stránok“. V zdroji Tom's Hardware sa informácia nachádza v znení: „sent the firm a list of 217,080 websites to block with only 14 minutes' notice before an important soccer match“.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú priamu oporu v poskytnutých zdrojoch. Žiadne závažné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "„V dlhodobom horizonte vytláčanie spoľahlivých a bezpečných DNS resolverov z trhu poškodzuje používateľov internetu, pričom v boji proti pirátstvu nič podstatné nerieši,“ uviedli viceprezidenti Cloudflare Patrick Nemeroff a Steve Goldsmith",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „\"In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully pre“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Cloudflare od januára 2027 prestane v Belgicku prevádzkovať svoj verejný DNS resolver 1.1.1.1",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Cloudflare says it will stop providing public DNS service in Belgium on January 2, 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Reaguje tým na súdny príkaz, ktorý pod hrozbou vysokej pokuty nariaďuje blokovanie pirátskych webov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "as a result of a court order to block online copyright infringement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Cloudflare oznámila, že od 2. januára 2027 ukončí prevádzku svojho verejného DNS resolvera 1.1.1.1 na území Belgicka",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Cloudflare says it will stop providing public DNS service in Belgium on January 2, 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prevádzkovateľ infraštruktúry sa síce odvolal, konanie sa však neuskutoční včas, aby zabránilo uloženiu sankcií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The company is appealing the order, but its appeal won't be heard before the imposition of substantial fines.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare preto radšej službu stiahne, než by platil pokutu 100 000 eur za každý deň neuposlúchnutia príkazu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "So it has decided to suspend service to avoid being fined €100,000 (about $107,600) per day for non-compliance.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Koreňom sporu je súdny príkaz Obchodného súdu v Bruseli z marca 2025",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "follows from a March 2025 order by the Commercial Court of Brussels",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ten vydal nariadenie na žiadosť držiteľov vysielacích práv na športové prenosy, spoločností DAZN a The 12th Player",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "at the request of sports rightsholders DAZN and The 12th Player",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako upozornil portál Tom's Hardware, rozhodnutie padlo formou takzvaného ex parte konania, kde súd vypočul iba sťažovateľov a rozhodol bez predchádzajúcej konzultácie so žalovanou stranou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "beginning in March 2025 with an ex parte order from a Belgian court on behalf of soccer media companies DAZN and The 12th Player. The Latin term means the court heard only the complaining side and issued a command without consulting the defendant",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vytvorenie špecifických zoznamov blokovaných stránok pre konkrétnu krajinu označil Cloudflare za technicky zložité, nákladné a problematické pre službu, ktorá je od základu navrhnutá ako verejná a nefiltrovaná",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cloudflare was seemingly required to create a country-specific blocklist of individual websites, a task it found \"complex, onerous, and problematic\" to architect for a public, unfiltered-by-default DNS resolver.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vypnutie resolvera 1.1.1.1 sa dotkne každého používateľa, ktorého systém geolokačne zaradí do Belgicka",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "means that users of the service who are geolocated in the country – correctly or incorrectly – will be unable to access websites",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia náhle stratia možnosť prekladať doménové adresy na IP adresy, pričom zariadenia zostanú bez pripojenia k webom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "will be unable to access websites and online services via domain names.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Služba totiž nezaznamenáva používateľské dáta, takže Cloudflare nemá možnosť zákazníkov na výpadok vopred upozorniť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The public 1.1.1.1 service allegedly keeps no user logs, so the firm cannot warn users that their devices' internet connectivity will suddenly stop working.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa interných štatistík Cloudflare túto službu v Belgicku bežne využívajú nielen domáci používatelia všetkých kľúčových operátorov, ale aj nemocnice, univerzity, železnice, energetické podniky, banky a inštitúcie Európskej únie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cloudflare says its Belgium metrics for 1.1.1.1 indicate the service is used \"by home users on every major Internet provider, and on the networks of government bodies, hospitals, universities, rail and energy operators, banks, and EU institutions.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„V dlhodobom horizonte vytláčanie spoľahlivých a bezpečných DNS resolverov z trhu poškodzuje používateľov internetu, pričom v boji proti pirátstvu nič podstatné nerieši,“ uviedli viceprezidenti Cloudflare Patrick Nemeroff a Steve Goldsmith",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "\"In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy,\" said Patrick Nemeroff, VP of legal, and Steve Goldsmith, VP of product management, in a blog post .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Belgický príkaz na blokovanie sa netýka iba Cloudflare. Rovnakej požiadavke čelia aj spoločnosti Google a Cisco",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Google and Cisco are also subject to the blocking order.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google sa rozhodol príkazu podriadiť a sporné domény v rámci služby Google Public DNS blokuje, vďaka čomu zostáva v Belgicku dostupný",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Google Public DNS remains available in Belgium because the company chose to comply with the order to block the infringing domains.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cisco naopak svoju službu OpenDNS z krajiny stiahlo, neskôr ju vrátilo a v septembri súdu naznačilo, že zrejme opäť odíde",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Cisco previously withdrew its OpenDNS service from Belgium, restored it, and as of September reportedly told the court it expected to re-exit.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupcovia organizácie Electronic Frontier Foundation (EFF) označili nútené stiahnutie Cloudflare za nešťastný krok pre používateľov",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Mitch Stoltz, IP litigation director at the EFF, told The Register in an email, \"Cloudflare being forced to pull its DNS resolver service out of Belgium is a disaster for Internet users",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa riaditeľa EFF Mitcha Stoltza snaha premeniť infraštruktúrne služby na „autorskú políciu“ ohrozuje stabilitu a bezpečnosť celej siete",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Mitch Stoltz, IP litigation director at the EFF... trying to force mechanisms of censorship deep into the infrastructure of the internet makes it less secure and reliable for everyone.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Švajčiarska bezplatná služba Quad9 v novembri ukončila prevádzku vo Francúzsku po požiadavkách spoločnosti BeIN, hoci v Nemecku podobný spor na odvolacom súde vyhrala",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In November, Quad9, a free public DNS service based in Switzerland, withdrew from France , citing demands from BeIN... Quad9 faced similar litigation in Germany, but in this instance won on appeal .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Portugalsku OpenDNS skončilo už v roku 2024",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In Portugal, OpenDNS was forced out that same year .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare zároveň bojuje proti talianskemu systému Piracy Shield, ktorý vyžaduje blokovanie do 30 minút",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cloudflare is still embroiled in a legal battle in Italy, where it was asked to block sites on a 30-minute notice .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v Španielsku musel ProtonVPN na žiadosť LaLigy riešiť požiadavku na zablokovanie 217 080 stránok s lehotou iba 14 minút",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "ProtonVPN was targeted by Spanish authorities on behalf of LaLiga, who allegedly sent the firm a list of 217,080 websites to block with only 14 minutes' notice",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "resolver",
+        "kontext": " Belgicku prevádzkovať svoj verejný DNS resolver 1.1.1.1. Reaguje tým na súdny príkaz, k",
+        "navrhy": [
+          "revolver"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resolvera",
+        "kontext": "7 ukončí prevádzku svojho verejného DNS resolvera 1.1.1.1 na území Belgicka. Reaguje tak ",
+        "navrhy": [
+          "revolvera"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "re službu, ktorá je od základu navrhnutá ako verejná a nefiltrovaná.\n\n## Zasiahnuté ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nefiltrovaná",
+        "kontext": "á je od základu navrhnutá ako verejná a nefiltrovaná.\n\n## Zasiahnuté budú aj inštitúcie Euró",
+        "navrhy": [
+          "nefiltrovala",
+          "nefiltrované",
+          "ne filtrovaná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resolvera",
+        "kontext": " aj inštitúcie Európskej únie\n\nVypnutie resolvera 1.1.1.1 sa dotkne každého používateľa, ",
+        "navrhy": [
+          "revolvera"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "geolokačne",
+        "kontext": "kne každého používateľa, ktorého systém geolokačne zaradí do Belgicka. Používatelia náhle ",
+        "navrhy": [
+          "deblokačné",
+          "neblokačné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resolverov",
+        "kontext": "ytláčanie spoľahlivých a bezpečných DNS resolverov z trhu poškodzuje používateľov internet",
+        "navrhy": [
+          "revolverov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/1280px-Cloudflare_office_entrance_area.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5315930&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/bC3yd8njsxBSzx3ztgVmSc-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Cloudflare 1.1.1.1",
+      "server rack",
+      "Belgium data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/1280px-Cloudflare_office_entrance_area.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/1280px-Cloudflare_office_entrance_area.jpg",
+        "nazov": "Cloudflare office entrance area.jpg",
+        "autor": "HaeB",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Cloudflare 1.1.1.1"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Belgium_Population_Density%2C_2000_%285457010423%29.jpg/1280px-Belgium_Population_Density%2C_2000_%285457010423%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Belgium_Population_Density%2C_2000_%285457010423%29.jpg/1280px-Belgium_Population_Density%2C_2000_%285457010423%29.jpg",
+        "nazov": "Belgium Population Density, 2000 (5457010423).jpg",
+        "autor": "SEDACMaps",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Belgium_Population_Density,_2000_(5457010423).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Belgium data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sunspot_Numbers-fr.svg",
+        "nahlad": "https://api.openverse.org/v1/images/15bf8f24-5593-47e5-b645-08b0ee95225b/thumb/",
+        "nazov": "Sunspot Numbers-fr",
+        "autor": "Robert A. Rohde. Translation: Sémhur (talk)",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=7487998",
+        "povod": "openverse",
+        "dopyt": "Belgium data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Human_verification_to_stop_attacks_%28Dutch%29_-_Cloudflare_%282023%29_04.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/51/Human_verification_to_stop_attacks_%28Dutch%29_-_Cloudflare_%282023%29_04.png",
+        "nazov": "Human verification to stop attacks (Dutch) - Cloudflare (2023) 04.png",
+        "autor": "Cloudflare.",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Human_verification_to_stop_attacks_(Dutch)_-_Cloudflare_(2023)_04.png",
+        "povod": "wikimedia",
+        "dopyt": "Cloudflare 1.1.1.1"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A glowing fiber optic network cable disconnecting on a digital map of Europe, with symbolic digital locks, minimalist tech aesthetic."
+  },
+  "prompt_ilustracie": "A glowing fiber optic network cable disconnecting on a digital map of Europe, with symbolic digital locks, minimalist tech aesthetic.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/cb2a30183d60e2b076346a5036581b49",
+  "text_agentov": {
+    "titulok": "Cloudflare v Belgicku vypne službu DNS 1.1.1.1. Nechce robiť policajta pre vysielateľov",
+    "perex": "Poskytovateľ internetovej infraštruktúry Cloudflare od januára 2027 prestane v Belgicku prevádzkovať svoj verejný DNS resolver 1.1.1.1. Reaguje tým na súdny príkaz, ktorý pod hrozbou vysokej pokuty nariaďuje blokovanie pirátskych webov.",
+    "telo": "Spoločnosť Cloudflare oznámila, že od 2. januára 2027 ukončí prevádzku svojho verejného DNS resolvera 1.1.1.1 na území Belgicka. Reaguje tak na rozhodnutie súdu, ktorý jej nariadil filtrovať prístup k webom porušujúcim autorské práva. Prevádzkovateľ infraštruktúry sa síce odvolal, konanie sa však neuskutoční včas, aby zabránilo uloženiu sankcií. Cloudflare preto radšej službu stiahne, než by platil pokutu 100 000 eur za každý deň neuposlúchnutia príkazu.\n\n## Pokuta stotisíc eur denne a jednostranný rozkaz\n\nKoreňom sporu je súdny príkaz Obchodného súdu v Bruseli z marca 2025. Ten vydal nariadenie na žiadosť držiteľov vysielacích práv na športové prenosy, spoločností DAZN a The 12th Player, ktoré sa usilujú obmedziť neoprávnený prístup k svojmu obsahu. Ako upozornil portál Tom's Hardware, rozhodnutie padlo formou takzvaného ex parte konania, kde súd vypočul iba sťažovateľov a rozhodol bez predchádzajúcej konzultácie so žalovanou stranou.\n\nFirma nariadenie napadla, no pred hrozbou likvidačných denných sankcií sa rozhodla pre ústup z belgického trhu. Vytvorenie špecifických zoznamov blokovaných stránok pre konkrétnu krajinu označil Cloudflare za technicky zložité, nákladné a problematické pre službu, ktorá je od základu navrhnutá ako verejná a nefiltrovaná.\n\n## Zasiahnuté budú aj inštitúcie Európskej únie\n\nVypnutie resolvera 1.1.1.1 sa dotkne každého používateľa, ktorého systém geolokačne zaradí do Belgicka. Používatelia náhle stratia možnosť prekladať doménové adresy na IP adresy, pričom zariadenia zostanú bez pripojenia k webom. Služba totiž nezaznamenáva používateľské dáta, takže Cloudflare nemá možnosť zákazníkov na výpadok vopred upozorniť.\n\nPodľa interných štatistík Cloudflare túto službu v Belgicku bežne využívajú nielen domáci používatelia všetkých kľúčových operátorov, ale aj nemocnice, univerzity, železnice, energetické podniky, banky a inštitúcie Európskej únie. „V dlhodobom horizonte vytláčanie spoľahlivých a bezpečných DNS resolverov z trhu poškodzuje používateľov internetu, pričom v boji proti pirátstvu nič podstatné nerieši,“ uviedli viceprezidenti Cloudflare Patrick Nemeroff a Steve Goldsmith.\n\n## Rôzne reakcie veľkých hráčov\n\nBelgický príkaz na blokovanie sa netýka iba Cloudflare. Rovnakej požiadavke čelia aj spoločnosti Google a Cisco. Google sa rozhodol príkazu podriadiť a sporné domény v rámci služby Google Public DNS blokuje, vďaka čomu zostáva v Belgicku dostupný. Cisco naopak svoju službu OpenDNS z krajiny stiahlo, neskôr ju vrátilo a v septembri súdu naznačilo, že zrejme opäť odíde.\n\nZástupcovia organizácie Electronic Frontier Foundation (EFF) označili nútené stiahnutie Cloudflare za nešťastný krok pre používateľov. Podľa riaditeľa EFF Mitcha Stoltza snaha premeniť infraštruktúrne služby na „autorskú políciu“ ohrozuje stabilitu a bezpečnosť celej siete.\n\n## Tlak na internetovú infraštruktúru v celej Európe\n\nPrípad v Belgicku nie je ojedinelý. Tlak športových vysielateľov a držiteľov práv na základné stavebné prvky internetu silnie naprieč celou Európou. Švajčiarska bezplatná služba Quad9 v novembri ukončila prevádzku vo Francúzsku po požiadavkách spoločnosti BeIN, hoci v Nemecku podobný spor na odvolacom súde vyhrala. V Portugalsku OpenDNS skončilo už v roku 2024. Cloudflare zároveň bojuje proti talianskemu systému Piracy Shield, ktorý vyžaduje blokovanie do 30 minút, a v Španielsku musel ProtonVPN na žiadosť LaLigy riešiť požiadavku na zablokovanie 217 080 stránok s lehotou iba 14 minút."
+  }
+}
