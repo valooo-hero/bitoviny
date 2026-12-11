@@ -1,0 +1,461 @@
+{
+  "slug": "apple-spristupnil-aktualizaciu-homeview-27-3-s-podporou-umelej-inteligencie",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Apple HomeView 27.3 prináša AI aplikácie ako ChatGPT a Gemini, čo posúva inteligentné domácnosti na novú úroveň.",
+  "poznamky_pre_editora": "Opravená formulácia v záverečnom odseku na základe nálezu factcheckera: spresnená dostupnosť, kde je jasne rozlíšené, že HomeView 27.3 je už dostupný, kým potrebná aktualizácia iOS 27.3 pre pripojený iPhone zostáva zatiaľ v beta teste a pre verejnosť vyjde na budúci týždeň.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo väčšine svojich tvrdení vysoko spoľahlivý a verne sa drží poskytnutých zdrojov. Jediným problémom je nepresne formulovaná záverečná veta o dostupnosti aktualizácií v beta teste.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Súčasťou balíka sú aj opravy chýb, ktoré zlepšujú spoľahlivosť ovládania práve prehrávaných médií, konzistenciu hlasitosti Siri či odosielanie správ cez funkciu Intercom",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Improves the reliability of controlling currently playing media with Siri - Improves the consistency of Siri speaking volume - Fixes an issue where Intercom mes“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Aktualizácia HomeView 27.3 je už oficiálne dostupná, pričom potrebná verzia iOS 27.3 pre pripojený iPhone je zatiaľ v beta teste a jej vydanie pre širokú verejnosť sa očakáva na budúci týždeň",
+        "komentar": "[nepresne] Koncept zamieňa informáciu o tom, že v beta teste a očakávaná budúci týždeň bola podpora pre tretie strany (resp. iOS 27.3), pričom samotná aktualizácia HomeView 27.3 už vyšla.",
+        "navrh_opravy": "Aktualizácia HomeView 27.3 je už oficiálne dostupná, pričom vydanie súvisiacej verzie iOS pre širokú verejnosť sa očakáva na budúci týždeň."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Apple sprístupnil aktualizáciu HomeView 27.3",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Apple today released HomeView Software 27.3.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o prvú veľkú aktualizáciu tohto zariadenia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "launched today as the first major software update for the recently-released smart display",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "predchádzajúce verzie 27.2.1 a 27.2.2 sa zameriavali predovšetkým na menšie opravy chýb a konektivitu domáceho centra",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "HomeView Software 27.2.1 offered bug fixes for Photos and home hub connectivity, while HomeView Software 27.2.2 brought more general bug fixes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia si môžu novú verziu nainštalovať priamo cez nastavenia zariadenia alebo prostredníctvom aplikácie Domácnosť na svojom iPhone",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "You can update your HomeView to version 27.3 from the Settings app on the HomeView itself or from the Home app on your iPhone.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zariadenie doteraz podporovalo len aplikácie, ktoré fungovali v rámci systému CarPlay pre kategórie audio alebo video",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Rather than offering its own App Store, the HomeView can automatically add supported apps from your iPhone—but they have to belong to certain CarPlay categories. Essentially, if an iPhone app supports CarPlay and is classified as an audio or video app, the HomeView gets it automatically.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S príchodom verzie 27.3 sa tento zoznam rozširuje o konverzačné aplikácie",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "But now with HomeView 27.3, “conversational apps” are available too",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "medzi ktoré patrí ChatGPT, Claude či Gemini",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "which includes ChatGPT, Gemini, Claude, and more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Apple pridal novú aplikáciu s názvom Soundscapes, ktorá slúži na prehrávanie upokojujúcich okolitých zvukov a zobrazenie abstraktných vizuálov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The new update additionally includes a new Soundscapes app that “plays soothing ambient sounds and visuals to help you focus or relax.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aplikácia ponúka sedem rôznych možností vrátane zvukov lesa, ohňa, oceánu či dažďa",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "When you open Soundscapes, you’re presented with seven options to choose from: - Fireplace - Forest - Night - Ocean - Rain - Stream - Soft Noise",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na domovskej obrazovke pribudla špeciálna ikona Siri, ktorá umožňuje spustiť požiadavku jediným ťuknutím",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Siri icon on the Home Screen lets you start a request with just a tap",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu teraz pomocou hlasu ovládať aj zabezpečené prvky inteligentnej domácnosti, ako sú inteligentné zámky či otvárače garážových brán",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "You can now use Siri to control your smart locks and smart garage door openers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál The Verge pripomenul, že práve neschopnosť otvárať zabezpečené doplnky bola predtým terčom kritiky v recenziách",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Apple also fixed an issue that prevented Siri from not opening or unlocking secure smart home accessories like garage doors — which was a problem Joanna Stern flagged in her review.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Siri navyše získava schopnosť ovládať viaceré doplnky a scény naraz",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Ability to control multiple smart home accessories and scenes in a single request",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "obmedzenia obsahu pre umelú inteligenciu sa teraz automaticky prispôsobujú veku detských účtov v skupine Rodinného zdieľania prostredníctvom funkcie Čas pred obrazovkou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Siri AI content restrictions are automatically updated based on the age of the child accounts in your iCloud Family Sharing group and can be customized via Screen Time",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasťou balíka sú aj opravy chýb, ktoré zlepšujú spoľahlivosť ovládania práve prehrávaných médií, konzistenciu hlasitosti Siri či odosielanie správ cez funkciu Intercom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Improves the reliability of controlling currently playing media with Siri - Improves the consistency of Siri speaking volume - Fixes an issue where Intercom messages may fail to send",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aktualizácia HomeView 27.3 je už oficiálne dostupná, pričom potrebná verzia iOS 27.3 pre pripojený iPhone je zatiaľ v beta teste a jej vydanie pre širokú verejnosť sa očakáva na budúci týždeň",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "9to5Mac",
+        "dokaz": "It’s currently available to beta testers and is expected to be released to everyone next week.",
+        "komentar": "Koncept zamieňa informáciu o tom, že v beta teste a očakávaná budúci týždeň bola podpora pre tretie strany (resp. iOS 27.3), pričom samotná aktualizácia HomeView 27.3 už vyšla.",
+        "navrh_opravy": "Aktualizácia HomeView 27.3 je už oficiálne dostupná, pričom vydanie súvisiacej verzie iOS pre širokú verejnosť sa očakáva na budúci týždeň."
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "medzi ktoré patrí",
+        "opravene": "medzi, ktoré patrí",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "chatboty",
+        "kontext": "ný displej HomeView prináša podporu pre chatboty tretích strán, aplikáciu Soundscapes a ",
+        "navrhy": [
+          "chatový",
+          "choboty"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "konektivitu",
+        "kontext": "li predovšetkým na menšie opravy chýb a konektivitu domáceho centra. Používatelia si môžu n",
+        "navrhy": [
+          "kolektivistu",
+          "kolektivita"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPhonom",
+        "kontext": "teligentnom displeji tak po prepojení s iPhonom s nainštalovaným systémom iOS 27.3 auto",
+        "navrhy": [
+          "Iónom",
+          "honom",
+          "iónom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatboty",
+        "kontext": "S 27.3 automaticky pribudnú podporované chatboty tretích strán, medzi ktoré patrí ChatGP",
+        "navrhy": [
+          "chatový",
+          "choboty"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vizuálov",
+        "kontext": "litých zvukov a zobrazenie abstraktných vizuálov. Aplikácia ponúka sedem rôznych možnost",
+        "navrhy": [
+          "rituálov",
+          "vazalov",
+          "vizuálna"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prehrávaných",
+        "kontext": "é zlepšujú spoľahlivosť ovládania práve prehrávaných médií, konzistenciu hlasitosti Siri či ",
+        "navrhy": [
+          "prehráva ných",
+          "prehrávaný ch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "oficiálne",
+        "kontext": "xácii. Aktualizácia HomeView 27.3 je už oficiálne dostupná, pričom potrebná verzia iOS 27",
+        "navrhy": [
+          "oficiálna"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (oficiálne) \"oficiálna\""
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Na inteligentnom displeji tak po prepojení s iPhonom s nainštalovaným systémom iOS 27.3 automaticky pribudnú podporované chatboty tretích strán, medzi ktoré patrí ChatGPT, Claude či Gemini. Tieto aplikácie sú prispôsobené pre rozhranie zariadenia. Okrem toho Apple pridal novú aplikáciu s názvom Soundscapes, ktorá slúži na prehrávanie upokojujúcich okolitých zvukov a zobrazenie abstraktných vizuálov. Aplikácia ponúka sedem rôznych možností vrátane zvukov lesa, ohňa, oceánu či dažďa.\n+Na inteligentnom displeji tak po prepojení s iPhonom s nainštalovaným systémom iOS 27.3 automaticky pribudnú podporované chatboty tretích strán, medzi, ktoré patrí ChatGPT, Claude či Gemini. Tieto aplikácie sú prispôsobené pre rozhranie zariadenia. Okrem toho Apple pridal novú aplikáciu s názvom Soundscapes, ktorá slúži na prehrávanie upokojujúcich okolitých zvukov a zobrazenie abstraktných vizuálov. Aplikácia ponúka sedem rôznych možností vrátane zvukov lesa, ohňa, oceánu či dažďa."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg/1280px-Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-11.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/57682250b4cca117adc866947cd168039296d63a504baa8880c2572e95a78ca7?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Chance Miller",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/bff64efa105c91e6f9c64ea73476006e59b7e460b60496788eec4ade77e58f72?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Ryan Christoffel",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,15.095986038394,100,69.808027923211",
+        "zdroj_clanku": "The Verge",
+        "alt": "A photo of a HomeView with AI assistant apps installed.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Apple smart display",
+      "smart home device",
+      "digital assistant screen"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg/1280px-Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg/1280px-Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg",
+        "nazov": "Metra Touch Display 4 Metra RFID NFC Reader.jpg",
+        "autor": "Vinko999",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Metra_Touch_Display_4_Metra_RFID_NFC_Reader.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Apple smart display"
+      },
+      {
+        "url": "https://live.staticflickr.com/4062/4657446976_38b7f61984.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/742e18e2-b1aa-4e53-9f7a-468062557173/thumb/",
+        "nazov": "cracked iphone screen - Day 2",
+        "autor": "Patrick Hoesly",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/60057912@N00/4657446976",
+        "povod": "openverse",
+        "dopyt": "Apple smart display"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Speedport_Smart_4_Typ_A_-_board_-_Broadcom_BCM63158B1VKFSBG-0667.jpg/1280px-Speedport_Smart_4_Typ_A_-_board_-_Broadcom_BCM63158B1VKFSBG-0667.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Speedport_Smart_4_Typ_A_-_board_-_Broadcom_BCM63158B1VKFSBG-0667.jpg/1280px-Speedport_Smart_4_Typ_A_-_board_-_Broadcom_BCM63158B1VKFSBG-0667.jpg",
+        "nazov": "Speedport Smart 4 Typ A - board - Broadcom BCM63158B1VKFSBG-0667.jpg",
+        "autor": "Raimond Spekking",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Speedport_Smart_4_Typ_A_-_board_-_Broadcom_BCM63158B1VKFSBG-0667.jpg",
+        "povod": "wikimedia",
+        "dopyt": "smart home device"
+      },
+      {
+        "url": "https://live.staticflickr.com/920/40914579994_db8088532b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d0bdeecb-5de7-47b0-91a2-27969ed76aed/thumb/",
+        "nazov": "These @hivehome_us smart home devices can help you save energy, something that is critical on this #EarthDay and every day. And with #OhmConnect coupled with Hive smart home products, you can automate energy savings while getting rewards beyond saving the",
+        "autor": "HighTechDad",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/22473198@N00/40914579994",
+        "povod": "openverse",
+        "dopyt": "smart home device"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/LCDR_Thomas_McDowell%2C_assistant_combat_officer%2C_monitors_a_combat_information_center_screen_onboard_USS_GEORGE_WASHINGTON_%28CVN-73%29_while_underway_in_the_Arabian_Sea_as_part_of_the_S_-_DPLA_-_e8a1b6fbf8fcefbc7d4057bfa07d67bc.jpeg/1280px-thumbnail.jpeg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/LCDR_Thomas_McDowell%2C_assistant_combat_officer%2C_monitors_a_combat_information_center_screen_onboard_USS_GEORGE_WASHINGTON_%28CVN-73%29_while_underway_in_the_Arabian_Sea_as_part_of_the_S_-_DPLA_-_e8a1b6fbf8fcefbc7d4057bfa07d67bc.jpeg/1280px-thumbnail.jpeg",
+        "nazov": "LCDR Thomas McDowell, assistant combat officer, monitors a combat information center screen onboard USS GEORGE WASHINGTON (CVN-73) while underway in the Arabian Sea as part of the S - DPLA - e8a1b6fbf8fcefbc7d4057bfa07d67bc.jpeg",
+        "autor": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:LCDR_Thomas_McDowell,_assistant_combat_officer,_monitors_a_combat_information_center_screen_onboard_USS_GEORGE_WASHINGTON_(CVN-73)_while_underway_in_the_Arabian_Sea_as_part_of_the_S_-_DPLA_-_e8a1b6fbf8fcefbc7d4057bfa07d67bc.jpeg",
+        "povod": "wikimedia",
+        "dopyt": "digital assistant screen"
+      },
+      {
+        "url": "https://live.staticflickr.com/8175/8035470274_030b306836_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/681ba976-e2a2-414c-9170-941ddb5fc204/thumb/",
+        "nazov": "BOND in MOTION: 50 Vehicles. 50 Years",
+        "autor": "Karen Roe",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/28752865@N08/8035470274",
+        "povod": "openverse",
+        "dopyt": "digital assistant screen"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Toronto_%2838229335776%29.jpg/1280px-Toronto_%2838229335776%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Toronto_%2838229335776%29.jpg/1280px-Toronto_%2838229335776%29.jpg",
+        "nazov": "Toronto (38229335776).jpg",
+        "autor": "bryan...",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Toronto_(38229335776).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Apple smart display"
+      },
+      {
+        "url": "https://live.staticflickr.com/124/365607662_c1b2ed6e01.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1f4640d3-4f88-49a9-90df-00940ed89067/thumb/",
+        "nazov": "iphone splash screen, sunlight",
+        "autor": "oskay",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/17425845@N00/365607662",
+        "povod": "openverse",
+        "dopyt": "Apple smart display"
+      }
+    ],
+    "prompt_ilustracie": "A sleek modern smart home display on a minimalist wooden table showing abstract ambient sound waves, with subtle digital representations of AI chat icons glowing nearby."
+  },
+  "prompt_ilustracie": "A sleek modern smart home display on a minimalist wooden table showing abstract ambient sound waves, with subtle digital representations of AI chat icons glowing nearby.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e349e834d94d7ecace52939dab6d37b6",
+  "text_agentov": {
+    "titulok": "Apple sprístupnil aktualizáciu HomeView 27.3 s podporou umelej inteligencie",
+    "perex": "Nová softvérová aktualizácia pre inteligentný displej HomeView prináša podporu pre chatboty tretích strán, aplikáciu Soundscapes a vylepšenia pre asistenta Siri.",
+    "telo": "Spoločnosť Apple vydala novú softvérovú aktualizáciu s označením HomeView 27.3, ktorá prináša viacero dôležitých noviniek pre jej nedávno uvedený inteligentný displej. Ide o prvú veľkú aktualizáciu tohto zariadenia, pričom predchádzajúce verzie 27.2.1 a 27.2.2 sa zameriavali predovšetkým na menšie opravy chýb a konektivitu domáceho centra. Používatelia si môžu novú verziu nainštalovať priamo cez nastavenia zariadenia alebo prostredníctvom aplikácie Domácnosť na svojom iPhone.\n\n## Podpora pre externých asistentov a nové aplikácie\n\nJednou z najvýraznejších zmien je rozšírenie podpory pre aplikácie s umelou inteligenciou. Ako informoval portál 9to5Mac, zariadenie doteraz podporovalo len aplikácie, ktoré fungovali v rámci systému CarPlay pre kategórie audio alebo video. S príchodom verzie 27.3 sa tento zoznam rozširuje o konverzačné aplikácie.\n\nNa inteligentnom displeji tak po prepojení s iPhonom s nainštalovaným systémom iOS 27.3 automaticky pribudnú podporované chatboty tretích strán, medzi, ktoré patrí ChatGPT, Claude či Gemini. Tieto aplikácie sú prispôsobené pre rozhranie zariadenia. Okrem toho Apple pridal novú aplikáciu s názvom Soundscapes, ktorá slúži na prehrávanie upokojujúcich okolitých zvukov a zobrazenie abstraktných vizuálov. Aplikácia ponúka sedem rôznych možností vrátane zvukov lesa, ohňa, oceánu či dažďa.\n\n## Vylepšenia pre hlasového asistenta Siri\n\nAktualizácia prináša aj celkový rad vylepšení pre natívneho asistenta Siri. Na domovskej obrazovke pribudla špeciálna ikona Siri, ktorá umožňuje spustiť požiadavku jediným ťuknutím. Používatelia môžu teraz pomocou hlasu ovládať aj zabezpečené prvky inteligentnej domácnosti, ako sú inteligentné zámky či otvárače garážových brán. Portál The Verge pripomenul, že práve neschopnosť otvárať zabezpečené doplnky bola predtým terčom kritiky v recenziách.\n\nSiri navyše získava schopnosť ovládať viaceré doplnky a scény naraz, pričom obmedzenia obsahu pre umelú inteligenciu sa teraz automaticky prispôsobujú veku detských účtov v skupine Rodinného zdieľania prostredníctvom funkcie Čas pred obrazovkou. Súčasťou balíka sú aj opravy chýb, ktoré zlepšujú spoľahlivosť ovládania práve prehrávaných médií, konzistenciu hlasitosti Siri či odosielanie správ cez funkciu Intercom.\n\n## Čo to znamená pre používateľov\n\nNová verzia softvéru posúva možnosti zariadenia výrazne vpred, najmä v oblasti prepojenia s pokročilými modelmi umelej inteligencie a pohodlnejšej správy domácnosti. Hoci funkcie tretích strán vyžadujú kompatibilný iPhone, majitelia inteligentného displeja získavajú širšiu flexibilitu pri každodennom používaní a relaxácii. Aktualizácia HomeView 27.3 je už oficiálne dostupná, pričom potrebná verzia iOS 27.3 pre pripojený iPhone je zatiaľ v beta teste a jej vydanie pre širokú verejnosť sa očakáva na budúci týždeň."
+  }
+}
