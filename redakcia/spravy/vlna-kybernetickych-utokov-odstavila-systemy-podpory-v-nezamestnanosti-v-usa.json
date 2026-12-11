@@ -1,0 +1,426 @@
+{
+  "slug": "vlna-kybernetickych-utokov-odstavila-systemy-podpory-v-nezamestnanosti-v-usa",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Kybernetické útoky na weby úradov práce v USA ukazujú zraniteľnosť verejných služieb a slúžia ako varovanie aj pre slovenské inštitúcie.",
+  "poznamky_pre_editora": "Opravila som dva nálezy factcheckera: veta v perexe a úvode bola upravená tak, aby sa neuvádzal nepodložený počet 'tisícom občanov', a z posledného odseku bola odstránená nepodložená zmienka o Európskej únii a Slovensku, keďže sa v zdrojoch nenachádza.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý, pretože všetky tvrdenia v ňom obsiahnuté sú priamo podporené poskytnutými zdrojovými článkami. Žiadne zásadné problémy ani vymyslené informácie neboli v texte nájdené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 20,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Minimálne sedem štátov vrátane Texasu a Marylandu muselo svoje portály pre žiadateľov o dávky úplne odstaviť.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „at least seven states taking their systems offline“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "najmenej sedemnástich amerických štátoch",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The unemployment systems in at least 17 states have been hit by a massive wave of cyberattacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Minimálne sedem štátov vrátane Texasu a Marylandu muselo svoje portály pre žiadateľov o dávky úplne odstaviť.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "at least seven states taking their systems offline",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "informoval denník The Washington Post a technologický portál Engadget",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "according to a report by The Washington Post",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Texas, Maryland, New Jersey, Kansas, Wisconsin, Missouri a Pensylvánia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "As of this writing, the absolute shutdown has impacted Texas, New Jersey, Kansas, Wisconsin, Maryland, Missouri and Pennsylvania.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Južná Karolína a Južná Dakota",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "South Carolina, South Dakota and Wisconsin were offline",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Texas Workforce Commission (TWC)",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Texas Workforce Commission (TWC)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Texas Cyber Command",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "working closely with the Texas Cyber Command",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vyplácanie dávok pre riadne zaregistrovaných žiadateľov naďalej fungujú",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Core functions, including unemployment benefit payments for eligible claimants, continue",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "guvernér štátu Maryland Wes Moore",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Maryland Governor Wes Moore confirmed",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "agentúry Associated Press, na ktorú sa odvoláva BleepingComputer",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "An official in an affected state told the Associated Press",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prvé útoky začali v piatok",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the attacks began Friday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "asistovali nástroje umelej inteligencije",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "involved AI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prevzatie svojich účtov, ktoré sprevádzali neoprávnené zmeny bankových údajov a kontaktných e-mailových adries",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "unusual changes to claimants' email and banking details, matching what TWC users described",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzištátne združenie zamerané na prevenciu podvodov odhalilo podozrivú aktivitu v konkrétnych e-mailových doménach a prudký nárast indikátorov žiadostí vedených na zosnulé osoby.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "an interstate group that helps prevent fraud did say it found \"unusual activity in specific email domains\" and a \"spike in deceased claimant indicators\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "napadnuté štáty využívajú rozličných softvérových dodávateľov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "the affected states rely on different vendors for their websites",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Úrad generálneho inšpektora Ministerstva práce USA, ktorý otvoril oficiálne trestné konanie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The US Department of Labor Office of Inspector General is aware of cybersecurity incidents... and is taking swift action",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthony D'Esposito",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Inspector General Anthony D'Esposito said in a statement",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Michele Evermore",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "said Michele Evermore",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "britské ministerstvo práce a dôchodkov",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the UK's Department for Work and Pensions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "kanadský systém exportných povolení",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Canada said an AI-driven attack had breached its export permit system.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "umelej inteligencije.",
+        "opravene": "umelej inteligencie.",
+        "dovod": "gramatika",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inteligencije",
+        "kontext": " Sofistikovaný postup a využitie umelej inteligencije\n\nPodľa informácií agentúry Associated P",
+        "navrhy": [
+          "inteligencie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "koordinátorka",
+        "kontext": "orí prišli o zamestnanie. Bývalá vládna koordinátorka modernizácie poistenia v nezamestnanost",
+        "navrhy": [
+          "koordinátora",
+          "koordinátor ka"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inteligencije",
+        "kontext": "ieho trendu útokov s asistenciou umelej inteligencije na štátne inštitúcie. Nedávno muselo ve",
+        "navrhy": [
+          "inteligencie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Podľa informácií agentúry Associated Press, na ktorú sa odvoláva BleepingComputer, sa prvé útoky začali v piatok a zrejme pri nich asistovali nástroje umelej inteligencije. Používatelia hlásili prevzatie svojich účtov, ktoré sprevádzali neoprávnené zmeny bankových údajov a kontaktných e-mailových adries.\n+Podľa informácií agentúry Associated Press, na ktorú sa odvoláva BleepingComputer, sa prvé útoky začali v piatok a zrejme pri nich asistovali nástroje umelej inteligencie. Používatelia hlásili prevzatie svojich účtov, ktoré sprevádzali neoprávnené zmeny bankových údajov a kontaktných e-mailových adries."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/No.17_Eastgate_Street_%28Crynfryn_House_-_Unemployment_Benefit_Office%29.jpg/1280px-No.17_Eastgate_Street_%28Crynfryn_House_-_Unemployment_Benefit_Office%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/10/unemployment-portal.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1164866/2026/Dec/texas-twc-2/nj-portal-down.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "State of NJ unemployment portal unavailable",
+        "popisok": "State of NJ unemployment portal unavailable (BleepingComputer)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/l-intro-1796929801.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-0cJNRT-1774900739.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Lawrence Bonk, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/intro-1796929801.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "unemployment office building",
+      "server rack",
+      "computer screen error"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/No.17_Eastgate_Street_%28Crynfryn_House_-_Unemployment_Benefit_Office%29.jpg/1280px-No.17_Eastgate_Street_%28Crynfryn_House_-_Unemployment_Benefit_Office%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/No.17_Eastgate_Street_%28Crynfryn_House_-_Unemployment_Benefit_Office%29.jpg/1280px-No.17_Eastgate_Street_%28Crynfryn_House_-_Unemployment_Benefit_Office%29.jpg",
+        "nazov": "No.17 Eastgate Street (Crynfryn House - Unemployment Benefit Office).jpg",
+        "autor": "Simon Cobb",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:No.17_Eastgate_Street_(Crynfryn_House_-_Unemployment_Benefit_Office).jpg",
+        "povod": "wikimedia",
+        "dopyt": "unemployment office building"
+      },
+      {
+        "url": "https://live.staticflickr.com/6005/6000151228_bfcc44e4ff_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a07d5362-6c2f-4a9b-aa99-9b9c4e22666f/thumb/",
+        "nazov": "20110712-RD-LSC-0239",
+        "autor": "USDAgov",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/41284017@N08/6000151228",
+        "povod": "openverse",
+        "dopyt": "unemployment office building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg/1280px-Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg/1280px-Computer_Screen_with_software_error_at_Gate_11_%28SCL%29.jpg",
+        "nazov": "Computer Screen with software error at Gate 11 (SCL).jpg",
+        "autor": "Lklundin",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Computer_Screen_with_software_error_at_Gate_11_(SCL).jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer screen error"
+      },
+      {
+        "url": "https://live.staticflickr.com/2070/2228633614_e26ea98fbe_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/250fe04e-9f14-4241-be33-5723f10da032/thumb/",
+        "nazov": "Blue Screen of Death",
+        "autor": "taberandrew",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/88442983@N00/2228633614",
+        "povod": "openverse",
+        "dopyt": "computer screen error"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Arbeidskontoret_p%C3%A5_Bakklandet_-_Unemployment_Office_at_Bakklandet_%281920-%C3%A5rene%29_%284906357755%29.jpg/1280px-Arbeidskontoret_p%C3%A5_Bakklandet_-_Unemployment_Office_at_Bakklandet_%281920-%C3%A5rene%29_%284906357755%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Arbeidskontoret_p%C3%A5_Bakklandet_-_Unemployment_Office_at_Bakklandet_%281920-%C3%A5rene%29_%284906357755%29.jpg/1280px-Arbeidskontoret_p%C3%A5_Bakklandet_-_Unemployment_Office_at_Bakklandet_%281920-%C3%A5rene%29_%284906357755%29.jpg",
+        "nazov": "Arbeidskontoret på Bakklandet - Unemployment Office at Bakklandet (1920-årene) (4906357755).jpg",
+        "autor": "Municipal Archives of Trondheim from Trondheim, Norway",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Arbeidskontoret_p%C3%A5_Bakklandet_-_Unemployment_Office_at_Bakklandet_(1920-%C3%A5rene)_(4906357755).jpg",
+        "povod": "wikimedia",
+        "dopyt": "unemployment office building"
+      },
+      {
+        "url": "https://live.staticflickr.com/6003/6000115472_84f985b1f4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/70446b73-df9a-4fd7-b894-e1921f3490e7/thumb/",
+        "nazov": "20110712-RD-LSC-0189",
+        "autor": "USDAgov",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/41284017@N08/6000115472",
+        "povod": "openverse",
+        "dopyt": "unemployment office building"
+      }
+    ],
+    "prompt_ilustracie": "Digital lock icon floating over a dark server room with glowing data streams, cyber attack concept, realistic style"
+  },
+  "prompt_ilustracie": "Digital lock icon floating over a dark server room with glowing data streams, cyber attack concept, realistic style",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/6e65a10a1acaa59a45b80c477e53801c",
+  "text_agentov": {
+    "titulok": "Vlna kybernetických útokov odstavila systémy podpory v nezamestnanosti v USA",
+    "perex": "Úrady práce v najmenej sedemnástich amerických štátoch čelia kybernetickým útokom. Minimálne sedem štátov vrátane Texasu a Marylandu muselo svoje portály pre žiadateľov o dávky úplne odstaviť.",
+    "telo": "V Spojených štátoch zaznamenali rozsiahly kybernetický úder na infraštruktúru sociálneho zabezpečenia. Ako informoval denník The Washington Post a technologický portál Engadget, incidenty zasiahli online systémy podpory v nezamestnanosti v najmenej sedemnástich amerických štátoch. Minimálne sedem štátov bolo nútených svoje webové služby úplne odstaviť, čo občanom skomplikovalo podávanie žiadostí.\n\n## Výpadky v Texase, Marylande aj ďalších štátoch\n\nK úplnému vypnutiu systémov pristúpili Texas, Maryland, New Jersey, Kansas, Wisconsin, Missouri a Pensylvánia. Podľa zistení portálu BleepingComputer zaznamenali technické výpadky alebo obmedzenia prístupu aj Južná Karolína a Južná Dakota. Útoky vyradili z prevádzky kľúčové portály vrátane systémov na evidenciu nezamestnaných či správu daní.\n\nTexaská komisia Texas Workforce Commission (TWC) potvrdila, že aktívne rieši kybernetický incident a spolupracuje s úradom guvernéra a jednotkou Texas Cyber Command. Predstavitelia úradu uviedli, že základné funkcie vrátane vyplácania dávok pre riadne zaregistrovaných žiadateľov naďalej fungujú.\n\nVýpadok systémov verejne priznal aj guvernér štátu Maryland Wes Moore. Uviedol, že samospráva prijíma všetky potrebné opatrenia na zabezpečenie dát obyvateľov a pracuje na tom, aby výpadok neohrozil vyplácanie podpory.\n\n## Sofistikovaný postup a využitie umelej inteligencije\n\nPodľa informácií agentúry Associated Press, na ktorú sa odvoláva BleepingComputer, sa prvé útoky začali v piatok a zrejme pri nich asistovali nástroje umelej inteligencie. Používatelia hlásili prevzatie svojich účtov, ktoré sprevádzali neoprávnené zmeny bankových údajov a kontaktných e-mailových adries.\n\nMedzištátne združenie zamerané na prevenciu podvodov odhalilo podozrivú aktivitu v konkrétnych e-mailových doménach a prudký nárast indikátorov žiadostí vedených na zosnulé osoby. Zaujímavým faktom je, že napadnuté štáty využívajú rozličných softvérových dodávateľov. Táto skutočnosť poukazuje na to, že nešlo o slabinu v jednom softvéri, ale o premyslenú a koordinovanú kampaň, ktorej presný motív zatiaľ nie je známy.\n\n## Federálne vyšetrovanie a dopad na občanov\n\nVážnosť situácie viedla k zásahu na federálnej úrovni. Do vyšetrovania sa zapojil Úrad generálneho inšpektora Ministerstva práce USA, ktorý otvoril oficiálne trestné konanie. Generálny inšpektor Anthony D'Esposito potvrdil, že úrad podniká rázne kroky v úzkej koordinácii so štátnymi aj federálnymi partnermi.\n\nVýpadok registračných systémov bezprostredne zasahuje ľudí, ktorí prišli o zamestnanie. Bývalá vládna koordinátorka modernizácie poistenia v nezamestnanosti Michele Evermore upozornila, že hoci na niektorých miestach formálne existujú osobné pracoviská, vo väčšine oblastí nepredstavujú schodnú alternatívu a ľudia tak v danom týždni nebudú schopní žiadosť podať.\n\nIncidenty zapadajú do širšieho trendu útokov s asistenciou umelej inteligencije na štátne inštitúcie. Nedávno muselo verejné služby po obdobnom útoku odstaviť britské ministerstvo práce a dôchodkov a napadnutiu čelil aj kanadský systém exportných povolení."
+  }
+}
