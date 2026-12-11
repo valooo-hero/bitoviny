@@ -3,15 +3,15 @@ title: Chyby v imigračných systémoch šiestich krajín odhalili pasy svetový
 perex: Bezpečnostný výskumník odhalil zraniteľnosti v hraničných portáloch šiestich štátov. Nechránené systémy vystavili na internete pasy politikov, kráľovských rodín aj technologických riaditeľov.
 sekcia: bezpecnost
 tagy:
-- kyberbezpecnost
-- unik dat
-- pasy
-- viza
-- vladne systemy
-publikovane: '2026-12-11T04:24:55+00:00'
+  - kyberbezpecnost
+  - unik dat
+  - pasy
+  - viza
+  - vladne systemy
+publikovane: 2026-12-11T12:14:40Z
 obrazok:
   src: /obrazky/chyby-v-imigracnych-systemoch-siestich-krajin-odhalili-pasy-svetovych-lidrov.webp
-  alt: 'Ilustrácia k článku: Chyby v imigračných systémoch šiestich krajín odhalili pasy svetových lídrov'
+  alt: "Ilustrácia k článku: Chyby v imigračných systémoch šiestich krajín odhalili pasy svetových lídrov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Wired: The Passport Data of World Leaders Was Exposed by Flaws in Border Systems'
-  url: https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/
-- nazov: 'TechCrunch: Government immigration systems around the world exposed millions of people’s passports and travel data'
-  url: https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
+  - nazov: "Wired: The Passport Data of World Leaders Was Exposed by Flaws in Border Systems"
+    url: https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/
+  - nazov: "TechCrunch: Government immigration systems around the world exposed millions of people’s passports and travel data"
+    url: https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
 ---
 
 Bezpečnostný výskumník Eaton Zveare na konferencii Black Hat Europe v Londýne zverejnil zistenia o rozsiahlych zraniteľnostiach v pasových, vízových a imigračných systémoch šiestich krajín. Chyby sa týkali vládnych portálov v Etiópii, na Fidži, v Ghane, Nigérii, na Srí Lanke a v Zambii. Útočníci mohli cez voľne dostupný internet získať prístup k citlivým informáciám miliónov cestujúcich z celého sveta vrátane štátnikov, kráľovských rodín či popredných manažérov.
