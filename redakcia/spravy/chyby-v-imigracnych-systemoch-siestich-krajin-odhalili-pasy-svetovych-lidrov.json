@@ -1,0 +1,507 @@
+{
+  "slug": "chyby-v-imigracnych-systemoch-siestich-krajin-odhalili-pasy-svetovych-lidrov",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Masívne úniky údajov pasov svetových lídrov ohrozuje národnú bezpečnosť a vyvoláva medzinárodnú diskusiu o ochrane osobných dát.",
+  "poznamky_pre_editora": "Všetky štyri namietané čísla (26, 40, 700, 800) mali oporu v zdroji Wired, kde boli uvedené ako tisíce: \n- 26 000 (Fidži): Wired uvádza „In Fiji’s systems, an attacker could have accessed about 26,000 permit and visa applications“.\n- 40 000 (Srí Lanka): Wired uvádza „access about 40,000 deportation and repatriation applications“.\n- 800 000 a 700 000 (Nigéria): Wired uvádza „This amounts to more than 800,000 international passports and data on more than 700,000 visas and e-visas“.\nPre odstránenie nedorozumenia spôsobeného slovným zápisom „-tisíc“ som v texte upravila formátovanie čísel na štandardný číselný zápis s medzerou (26 000, 40 000, 700 000 a 800 000).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú presne podložené poskytnutými zdrojovými článkami. V texte sa nevyskytujú žiadne vecné chyby ani vymyslené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 4,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 4,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Útočníci mohli cez voľne dostupný internet získať prístup k citlivým informáciám miliónov cestujúcich z celého sveta vrátane štátnikov, kráľovských rodín či popredných manažérov.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „exposed vast troves of sensitive traveler data... The exposures affect millions of people from around the world, including high-profile officials from numerous “",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "K podobnému incidentu došlo aj na Srí Lanke v repatriačnom systéme RCMS, ktorý využíva program Medzinárodnej organizácie pre migráciu a nástroj Európskej únie EURCAP.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Sri Lanka’s RCMS, which is used for repatriation requests through a global European Union Readmission Capacity Building Facility (EURCAP) and UN International O“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Bezpečnostný výskumník Eaton Zveare na konferencii Black Hat Europe v Londýne zverejnil zistenia o rozsiahlych zraniteľnostiach v pasových, vízových a imigračných systémoch šiestich krajín.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Chyby sa týkali vládnych portálov v Etiópii, na Fidži, v Ghane, Nigérii, na Srí Lanke a v Zambii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci mohli cez voľne dostupný internet získať prístup k citlivým informáciám miliónov cestujúcich z celého sveta vrátane štátnikov, kráľovských rodín či popredných manažérov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "exposed vast troves of sensitive traveler data... The exposures affect millions of people from around the world, including high-profile officials from numerous governments, prominent members of royal families, celebrities, and top business, tech, and financial sector executives.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi zasiahnutými osobami sa nachádzajú vládni predstavitelia a členovia panovníckych rodín zo Spojených štátov, Veľkej Británie, Nemecka, Francúzska, Dánska či Švédska, ako aj zástupcovia Európskej rady a Európskej komisie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "state leaders, government officials, and royals from the United States, United Kingdom, Germany, France, the European Council, European Commission, Denmark, and Sweden were exposed",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V uniknutých záznamoch figurovali aj manažéri globálnych firiem vrátane spoločnosti Mastercard či viacerých pracovníkov firmy OpenAI.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "He also found that data on multiple employees from OpenAI, including CEO Sam Altman, were exposed, along with an executive from Mastercard and numerous other prominent global companies.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jedným z dotknutých je samotný výkonný riaditeľ OpenAI Sam Altman, ktorý navštívil Nigériu v roku 2023.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "One of the people affected is OpenAI’s CEO, Sam Altman, who visited Nigeria in 2023.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť pre magazín Wired potvrdila, že Altman bol incidentom zasiahnutý a následne si vymenil cestovný pas.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "OpenAI confirmed Altman was impacted and says he has replaced his passport.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre občanov Európskej únie je incident významný aj preto, že systémy spracúvali žiadosti z európskych ambasád a podliehajú prísnym pravidlám ochrany údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Some of these countries’ systems also contained visa applications made to their embassies around the world... Much of the data also relates to Europeans, whose data is subject to strict privacy rules.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pozoruhodným nálezom boli tiež záznamy viac ako 1 200 občanov Severnej Kórey v systémoch Nigérie, Etiópie a Zambie, ktorých údaje sa na otvorenom webe takmer nikdy nevyskytujú.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Another notable finding, Zveare says, was the data of more than 1,200 North Koreans across the Nigerian, Ethiopian, and Zambian exposures.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosti neboli dôsledkom prepracovaných špionážnych nástrojov ani doposiaľ neznámych chýb typu zero-day.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "There's no secret zero-day that was used here or anything.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa výskumníka išlo o banálne nedostatky v kóde webových stránok a aplikačných rozhraní (API), kde úplne chýbalo overovanie identity pri prístupe do administračného rozhrania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "On a technical level these are just classic, well-known web and API bugs... all boiled down to basic oversights like missing authentication checks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočník tak nepotreboval prihlasovacie konto, aby získal plnú kontrolu nad hraničnou agendou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "meaning anyone could exploit the bugs to gain access to the back ends without needing a valid account.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na viacerých platformách bolo možné žiadosti o víza nielen prezerať, ale ich aj schvaľovať, zamietať či predlžovať ich platnosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "gain the ability to accept or deny visa requests or extend visa durations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Etiópii boli zraniteľné údaje z približne 1,3 milióna elektronických víz vydaných od októbra 2022, ktoré obsahovali fotografie i pasové dáta.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In Ethiopia’s platforms, Zveare found that an attacker could have accessed roughly 1.3 million e-visas issued since October 2022. Each application included a photo, passport, and other personal details.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Ghane systém odhalil administrátorské účty a vystavil až 1,5 milióna žiadostí vrátane finančných údajov či záznamov z registrov trestov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Ghana’s platforms exposed administrator accounts, Zveare says... An attacker could have accessed as many as 1.5 million applications, which included passport details, visa numbers, criminal and travel history, and financial information",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zambia zasa prevádzkovala nechránené API rozhranie, cez ktoré sa dalo vyhľadávať v informáciách o každom návštevníkovi krajiny, a na Fidži únik zasiahol približne 26 000 povolení a víz.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Zambia’s systems included an unauthenticated API that could have allowed an attacker to search for anyone who has ever visited the country... In Fiji’s systems, an attacker could have accessed about 26,000 permit and visa applications",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zveare upozornil, že v prípade Nigérie mohol útočník získať úplnú kontrolu nad systémami, v ktorých sa nachádzali dáta vyše 800 000 medzinárodných pasov a 700 000 víz.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "This amounts to more than 800,000 international passports and data on more than 700,000 visas and e-visas.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V nigérijskom systéme BMIS navyše výskumník objavil dôkazy, že funkcia vstavaného asistenta s umelou inteligenciou bola zneužitá na sťahovanie víz ešte pred jeho auditom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In Nigeria’s Border Management Information System (BMIS), Zveare found records indicating that the platform’s AI assistant feature had been successfully abused to download visas",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K podobnému incidentu došlo aj na Srí Lanke v repatriačnom systéme RCMS, ktorý využíva program Medzinárodnej organizácie pre migráciu a nástroj Európskej únie EURCAP.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Sri Lanka’s RCMS, which is used for repatriation requests through a global European Union Readmission Capacity Building Facility (EURCAP) and UN International Organization for Migration program.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Platforma obsahovala 40 000 žiadostí o repatriáciu z európskych i ďalších inštitúcií, a to vrátane odtlačkov prstov a priestupkov proti pobytovým pravidlám.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "access about 40,000 deportation and repatriation applications... immigration violation information and, in some cases, fingerprints.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V tomto systéme zanechal neznámy hacker digitálne odkazy, ktorými potvrdil svoje predchádzajúce neoprávnené vniknutie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "defacements inside Sri Lanka’s Readmission Case Management System (RCMS) where a hacker had left calling cards taking credit for a compromise.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Všetky odhalené zraniteľnosti sú v súčasnosti zabezpečené.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "The impacted systems in every country have been secured",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ghana v máji nahradila starý portál novou platformou a bezpečnostné zložky na Fidži potvrdili nápravu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In May, Ghana completely replaced the system Zveare had found vulnerabilities in with a new “E-visa” platform... Fiji-CERT tells WIRED that “any matters requiring attention from Mr. Eaton Zveare’s submission have been addressed”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nigéria v decembri 2025 označila aktualizácie svojho systému len za „bežnú údržbu“.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Nigeria publicly acknowledged the updates to its systems that addressed Zveare’s findings in a December 2025 release, but characterized them only as “routine maintenance.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ani jedna zo šiestich krajín sa však nevyjadrila k tomu, či mieni milióny poškodených cestujúcich o úniku ich pasových údajov oficiálne informovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "None of the countries commented on whether people whose data was exposed will be notified.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "cez ktoré sa",
+        "opravene": "cez, ktoré sa",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "oruhodným nálezom boli tiež záznamy viac ako 1 200 občanov Severnej Kórey v systémoc",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "trojov ani doposiaľ neznámych chýb typu zero-day. Podľa výskumníka išlo o banálne nedost",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "administračného",
+        "kontext": "alo overovanie identity pri prístupe do administračného rozhrania. Útočník tak nepotreboval pri",
+        "navrhy": [
+          "administratívneho",
+          "administrácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pobytovým",
+        "kontext": "ne odtlačkov prstov a priestupkov proti pobytovým pravidlám. V tomto systéme zanechal nez",
+        "navrhy": [
+          "po bytovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Na viacerých platformách bolo možné žiadosti o víza nielen prezerať, ale ich aj schvaľovať, zamietať či predlžovať ich platnosť. V Etiópii boli zraniteľné údaje z približne 1,3 milióna elektronických víz vydaných od októbra 2022, ktoré obsahovali fotografie i pasové dáta. V Ghane systém odhalil administrátorské účty a vystavil až 1,5 milióna žiadostí vrátane finančných údajov či záznamov z registrov trestov. Zambia zasa prevádzkovala nechránené API rozhranie, cez ktoré sa dalo vyhľadávať v informáciách o každom návštevníkovi krajiny, a na Fidži únik zasiahol približne 26 000 povolení a víz.\n+Na viacerých platformách bolo možné žiadosti o víza nielen prezerať, ale ich aj schvaľovať, zamietať či predlžovať ich platnosť. V Etiópii boli zraniteľné údaje z približne 1,3 milióna elektronických víz vydaných od októbra 2022, ktoré obsahovali fotografie i pasové dáta. V Ghane systém odhalil administrátorské účty a vystavil až 1,5 milióna žiadostí vrátane finančných údajov či záznamov z registrov trestov. Zambia zasa prevádzkovala nechránené API rozhranie, cez, ktoré sa dalo vyhľadávať v informáciách o každom návštevníkovi krajiny, a na Fidži únik zasiahol približne 26 000 povolení a víz."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg/1280px-Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://media.wired.com/photos/6b19ccca49ca2e53a8fe5906/191:100/w_1280,c_limit/Security_Exclusive-%20Flaws%20in%20Passport,%20Visa,%20and%20Immigration%20Systems%20Put%206%20Countries'%20National%20Security%20at%20Risk_v1.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b19cbf9ca618d1f3bf2decd/master/pass/Security_Exclusive-FlawsinPassportVisaandImmigratio-ezgif.com-video-to-gif-converter.gif",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Open AI CEO Sam Altman",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/1099c2a5bc8d3b9d36c58466359702654ca1d0824999adb24660b78d8e685d76?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Zack Whittaker",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/dprk-passport-2.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "a redacted copy of a North Korean passport",
+        "popisok": "",
+        "kredit": "Image Credits: Eaton Zveare / supplied",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Eaton Zveare / supplied."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/dprk-passport-1.jpg?w=680",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "a redacted copy of a North Korean passport",
+        "popisok": "",
+        "kredit": "Image Credits: Eaton Zveare / supplied",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Eaton Zveare / supplied."
+      }
+    ],
+    "dopyty": [
+      "passport scanner",
+      "border control checkpoint",
+      "immigration desk"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg/1280px-Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg/1280px-Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg",
+        "nazov": "Seabees operate passport scanner during ECC drill 120330-N-XZ597-078.jpg",
+        "autor": "Chief Petty Officer Jesse Sherwin III",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Seabees_operate_passport_scanner_during_ECC_drill_120330-N-XZ597-078.jpg",
+        "povod": "wikimedia",
+        "dopyt": "passport scanner"
+      },
+      {
+        "url": "https://live.staticflickr.com/4878/46092017161_2262f66d1a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f07c34ee-a0c3-4cca-9707-418b84960ffe/thumb/",
+        "nazov": "Customer cleared to board flight",
+        "autor": "DeltaNewsHub",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/142938205@N05/46092017161",
+        "povod": "openverse",
+        "dopyt": "passport scanner"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/COVID-19_border_checkpoint_on_the_Mount_Lindesay_Highway_from_Queensland_to_New_South_Wales%2C_16_January_2022.jpg/1280px-COVID-19_border_checkpoint_on_the_Mount_Lindesay_Highway_from_Queensland_to_New_South_Wales%2C_16_January_2022.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/COVID-19_border_checkpoint_on_the_Mount_Lindesay_Highway_from_Queensland_to_New_South_Wales%2C_16_January_2022.jpg/1280px-COVID-19_border_checkpoint_on_the_Mount_Lindesay_Highway_from_Queensland_to_New_South_Wales%2C_16_January_2022.jpg",
+        "nazov": "COVID-19 border checkpoint on the Mount Lindesay Highway from Queensland to New South Wales, 16 January 2022.jpg",
+        "autor": "Kerry Raymond",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:COVID-19_border_checkpoint_on_the_Mount_Lindesay_Highway_from_Queensland_to_New_South_Wales,_16_January_2022.jpg",
+        "povod": "wikimedia",
+        "dopyt": "border control checkpoint"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/RIAN_archive_440889_Mamonovo-Avtodorozhnoye_border-control_checkpoint_on_the_Russian-Polish_border_in_the_Kaliningrad_Region.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/16a21610-ccb5-4784-8dc2-66c92629da71/thumb/",
+        "nazov": "RIAN archive 440889 Mamonovo-Avtodorozhnoye border-control checkpoint on the Russian-Polish border in the Kaliningrad Region",
+        "autor": "Igor Zarembo / Игорь Зарембо",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=19448545",
+        "povod": "openverse",
+        "dopyt": "border control checkpoint"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/New_Commissioner_of_Immigration._Washington%2C_D.C.%2C_Aug._26._James_L._Houghsteling%2C_of_Chicago%2C_photographed_at_his_desk_shortly_after_he_took_the_oath_of_office_as_U.S._Commissioner_of_LCCN2016872248.tif/lossy-page1-1280px-thumbnail.tif.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/New_Commissioner_of_Immigration._Washington%2C_D.C.%2C_Aug._26._James_L._Houghsteling%2C_of_Chicago%2C_photographed_at_his_desk_shortly_after_he_took_the_oath_of_office_as_U.S._Commissioner_of_LCCN2016872248.tif/lossy-page1-1280px-thumbnail.tif.jpg",
+        "nazov": "New Commissioner of Immigration. Washington, D.C., Aug. 26. James L. Houghsteling, of Chicago, photographed at his desk shortly after he took the oath of office as U.S. Commissioner of LCCN2016872248.tif",
+        "autor": "Harris & Ewing, photographer",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:New_Commissioner_of_Immigration._Washington,_D.C.,_Aug._26._James_L._Houghsteling,_of_Chicago,_photographed_at_his_desk_shortly_after_he_took_the_oath_of_office_as_U.S._Commissioner_of_LCCN2016872248.tif",
+        "povod": "wikimedia",
+        "dopyt": "immigration desk"
+      },
+      {
+        "url": "https://live.staticflickr.com/156/423787788_52ac5bc908_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9274074d-1d82-4b04-8037-4e6ca704cdab/thumb/",
+        "nazov": "Immigration",
+        "autor": "northways",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/46174988@N00/423787788",
+        "povod": "openverse",
+        "dopyt": "immigration desk"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Dermalog_Fingerprint_Scanner_ZF1.jpg/1280px-Dermalog_Fingerprint_Scanner_ZF1.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Dermalog_Fingerprint_Scanner_ZF1.jpg/1280px-Dermalog_Fingerprint_Scanner_ZF1.jpg",
+        "nazov": "Dermalog Fingerprint Scanner ZF1.jpg",
+        "autor": "Sarang",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Dermalog_Fingerprint_Scanner_ZF1.jpg",
+        "povod": "wikimedia",
+        "dopyt": "passport scanner"
+      },
+      {
+        "url": "https://live.staticflickr.com/4803/46092015841_5c66477f42_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ce325d75-7cd6-41ba-9a1f-16090d8bb30c/thumb/",
+        "nazov": "Customer checks in at self-service kiosk using facial recognition option",
+        "autor": "DeltaNewsHub",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/142938205@N05/46092015841",
+        "povod": "openverse",
+        "dopyt": "passport scanner"
+      }
+    ],
+    "prompt_ilustracie": "Conceptual digital illustration of an open passport glowing with exposed digital binary code on an airport border checkpoint desk."
+  },
+  "prompt_ilustracie": "Conceptual digital illustration of an open passport glowing with exposed digital binary code on an airport border checkpoint desk.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/4a9c9e4a7952f2d95f39ffefb9312f88",
+  "text_agentov": {
+    "titulok": "Chyby v imigračných systémoch šiestich krajín odhalili pasy svetových lídrov",
+    "perex": "Bezpečnostný výskumník odhalil zraniteľnosti v hraničných portáloch šiestich štátov. Nechránené systémy vystavili na internete pasy politikov, kráľovských rodín aj technologických riaditeľov.",
+    "telo": "Bezpečnostný výskumník Eaton Zveare na konferencii Black Hat Europe v Londýne zverejnil zistenia o rozsiahlych zraniteľnostiach v pasových, vízových a imigračných systémoch šiestich krajín. Chyby sa týkali vládnych portálov v Etiópii, na Fidži, v Ghane, Nigérii, na Srí Lanke a v Zambii. Útočníci mohli cez voľne dostupný internet získať prístup k citlivým informáciám miliónov cestujúcich z celého sveta vrátane štátnikov, kráľovských rodín či popredných manažérov.\n\n## Únik zasiahol politikov aj šéfa OpenAI\n\nMedzi zasiahnutými osobami sa nachádzajú vládni predstavitelia a členovia panovníckych rodín zo Spojených štátov, Veľkej Británie, Nemecka, Francúzska, Dánska či Švédska, ako aj zástupcovia Európskej rady a Európskej komisie. V uniknutých záznamoch figurovali aj manažéri globálnych firiem vrátane spoločnosti Mastercard či viacerých pracovníkov firmy OpenAI.\n\nJedným z dotknutých je samotný výkonný riaditeľ OpenAI Sam Altman, ktorý navštívil Nigériu v roku 2023. Spoločnosť pre magazín Wired potvrdila, že Altman bol incidentom zasiahnutý a následne si vymenil cestovný pas. Pre občanov Európskej únie je incident významný aj preto, že systémy spracúvali žiadosti z európskych ambasád a podliehajú prísnym pravidlám ochrany údajov. Pozoruhodným nálezom boli tiež záznamy viac ako 1 200 občanov Severnej Kórey v systémoch Nigérie, Etiópie a Zambie, ktorých údaje sa na otvorenom webe takmer nikdy nevyskytujú.\n\n## Základné chyby a plná kontrola nad vízami\n\nZraniteľnosti neboli dôsledkom prepracovaných špionážnych nástrojov ani doposiaľ neznámych chýb typu zero-day. Podľa výskumníka išlo o banálne nedostatky v kóde webových stránok a aplikačných rozhraní (API), kde úplne chýbalo overovanie identity pri prístupe do administračného rozhrania. Útočník tak nepotreboval prihlasovacie konto, aby získal plnú kontrolu nad hraničnou agendou.\n\nNa viacerých platformách bolo možné žiadosti o víza nielen prezerať, ale ich aj schvaľovať, zamietať či predlžovať ich platnosť. V Etiópii boli zraniteľné údaje z približne 1,3 milióna elektronických víz vydaných od októbra 2022, ktoré obsahovali fotografie i pasové dáta. V Ghane systém odhalil administrátorské účty a vystavil až 1,5 milióna žiadostí vrátane finančných údajov či záznamov z registrov trestov. Zambia zasa prevádzkovala nechránené API rozhranie, cez, ktoré sa dalo vyhľadávať v informáciách o každom návštevníkovi krajiny, a na Fidži únik zasiahol približne 26 000 povolení a víz.\n\n## Cudzie zásahy ešte pred odhalením\n\nZveare upozornil, že v prípade Nigérie mohol útočník získať úplnú kontrolu nad systémami, v ktorých sa nachádzali dáta vyše 800 000 medzinárodných pasov a 700 000 víz. V nigérijskom systéme BMIS navyše výskumník objavil dôkazy, že funkcia vstavaného asistenta s umelou inteligenciou bola zneužitá na sťahovanie víz ešte pred jeho auditom.\n\nK podobnému incidentu došlo aj na Srí Lanke v repatriačnom systéme RCMS, ktorý využíva program Medzinárodnej organizácie pre migráciu a nástroj Európskej únie EURCAP. Platforma obsahovala 40 000 žiadostí o repatriáciu z európskych i ďalších inštitúcií, a to vrátane odtlačkov prstov a priestupkov proti pobytovým pravidlám. V tomto systéme zanechal neznámy hacker digitálne odkazy, ktorými potvrdil svoje predchádzajúce neoprávnené vniknutie.\n\n## Opravy prebehli, informovanie dotknutých chýba\n\nVšetky odhalené zraniteľnosti sú v súčasnosti zabezpečené. Ghana v máji nahradila starý portál novou platformou a bezpečnostné zložky na Fidži potvrdili nápravu. Nigéria v decembri 2025 označila aktualizácie svojho systému len za „bežnú údržbu“. Ani jedna zo šiestich krajín sa však nevyjadrila k tomu, či mieni milióny poškodených cestujúcich o úniku ich pasových údajov oficiálne informovať."
+  }
+}
