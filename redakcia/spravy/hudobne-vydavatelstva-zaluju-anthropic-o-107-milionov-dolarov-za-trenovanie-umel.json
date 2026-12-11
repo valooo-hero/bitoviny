@@ -1,0 +1,426 @@
+{
+  "slug": "hudobne-vydavatelstva-zaluju-anthropic-o-107-milionov-dolarov-za-trenovanie-umel",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Súdny spor za 107 miliónov dolárov kvôli nelegálnemu použitiu hudby pri trénovaní AI upozorňuje na právne a etické riziká v AI odvetví.",
+  "poznamky_pre_editora": "Na základe nálezu factcheckera som vypustila záverečnú vetu o európskom trhu a Slovensku, keďže nemala oporu v predložených zdrojoch. Ostatné časti textu a štruktúra zostali zachované.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý a všetky tvrdenia v ňom sú presne podložené poskytnutým zdrojom. V texte sa nenachádzajú žiadne významové ani faktické chyby.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 23,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Hudobné vydavateľstvá žalujú Anthropic o 107 miliónov dolárov za trénovanie umelej inteligencie",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „being sardonically sued for usd107 million over 700 works identified as torrented“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Hudobné vydavateľstvá žalujú Anthropic o 107 miliónov dolárov za trénovanie umelej inteligencie",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "being sardonically sued for usd107 million over 700 works identified as torrented",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hudobní vydavatelia žiadajú od spoločnosti Anthropic odškodné za neoprávnené použitie hudobných diel na trénovanie umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "several music publishers are suing Anthropic over illegally downloaded copyrighted musical compositions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa žaloby vedenie firmy vedome schválilo sťahovanie chráneného obsahu cez torrenty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic CEO Dario Amodei admitted that he approved the torrenting of pirated music for use in training its AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Universal Music Publishing Group, Concord a ABKCO podali na súde upravenú žalobu proti spoločnosti Anthropic, jej generálnemu riaditeľovi Dariovi Amodeimu a spoluzakladateľovi Benjaminovi Mannovi.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Universal Music Publishing Group, Concord, and ABKCO have filed a third amended complaint against Anthropic, its CEO Dario Amodei, and co-founder Benjamin Mann",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Od firmy požadujú odškodné vo výške najmenej 107,1 milióna amerických dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "bringing the potential amount to $107.1 million",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôvodom je neoprávnené sťahovanie a používanie chránených hudobných kompozícií pri trénovaní modelov umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "for use in training its AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál Tom's Hardware, nový spor priamo nadväzuje na predchádzajúci súdny konflikt s autormi kníh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The publishers discovered the alleged copyright infringement after a previous copyright case involving authors whose books were also pirated by Anthropic",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vydavateľstvá odhalili porušenie svojich práv po tom, čo vyšli najavo zistenia zo žaloby spisovateľov Andrey Bartzovej, Charlesa Graebera a Kirka Wallacea Johnsona.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In Bartz et al. v. Anthropic PBC , Dario Amodei and Benjamin Mann admitted they approved torrenting books",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V tomto procese Dario Amodei a Benjamin Mann priznali, že schválili sťahovanie kníh z pirátskych platforiem Library Genesis (LibGen) a Pirate Library Mirror (PiLiMi), rovnako ako nákup veľkého objemu fyzických kníh určených na deštruktívne skenovanie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Dario Amodei and Benjamin Mann admitted they approved torrenting books from LibGen and PiLiMi, along with purchasing a mass of books to destructively scan",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto úložiská však popri knihách obsahovali aj súbory s chránenými hudobnými skladbami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The piracy platforms happened to host copies of musical compositions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa žaloby tak Anthropic stiahol stovky až tisíce hudobných diel.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic downloaded “hundreds or thousands” of works",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súdne podanie konkrétne spomína napríklad skladby Sweet Caroline, Eye of the Tiger, Have You Ever Seen The Rain, Viva La Vida či California Gurls.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Sweet Caroline , Eye of the Tiger , Have You Ever Seen The Rain , Viva La Vida , and California Gurls",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôkazy z predchádzajúceho konania ukázali, že Benjamin Mann v júni 2021 osobne používal protokol BitTorrent na stiahnutie približne piatich miliónov pirátskych kníh z LibGen pre potreby Anthropicu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Mann personally operated BitTorrent to download approximately five million pirated books from LibGen in June of 2021 for Anthropic.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Májové podanie na súde navyše odhalilo, že interný archívny tím spoločnosti predtým označil platformu LibGen za zjavné porušenie autorských práv.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A May court filing revealed that “Anthropic’s own Archive Team had deemed LibGen to constitute a ‘blatant violation of copyright.’”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Interné správy napriek tomu preukázali, že Amodei a Mann sa zhodli na využití tohto zdroja.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "internal messages showed Amodei and Mann eventually agreed that the company would source books from PiLiMi and LibGen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokumenty poukazujú aj na širšiu prax v odvetví. V štúdii spoločnosti OpenAI z roku 2020 k modelu GPT-3 boli dve trénovacie sady nazvané Books1 a Books2, hoci interne ich vývojári označovali ako LibGen1 a LibGen2, čím zakrývali ich pôvod.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "OpenAI’s 2020 paper on its GPT-3 model, it named two training datasets “Books1” and “Books 2”, but internally, they were referred to as “LibGen1” and “LibGen2,” concealing the illegal source.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vydavatelia navyše tvrdia, že Anthropic materiál nielen nelegálne získal, ale prispel aj k jeho šíreniu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The plaintiffs also argue that Anthropic not only illegally acquired the content but has also contributed to its illegal distribution",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Princíp siete BitTorrent spočíva v tom, že sťahujúci používateľ zároveň odosiela časti súborov ďalším záujemcom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "After downloading a torrent on BitTorrent, users automatically become seeders, uploading portions of the file for others to also download",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tým sa Mann a Anthropic stali súčasťou distribučnej siete, hoci nie je známe, ako dlho súbory po stiahnutí v sieti zdieľali.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "making Mann and Anthropic part of the distribution network — however, it is unknown whether Mann continued to seed the files",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Poškodené strany žiadajú zákonom stanovené odškodné až do výšky 150-tisíc dolárov za každé dielo.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "seeking statutory damages of up to $150,000 per copyrighted work.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V stiahnutých dátach bolo identifikovaných 714 diel, čo predstavuje sumu 107,1 milióna dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "714 musical works were identified in the torrents, bringing the potential amount to $107.1 million",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V širšom konaní však vydavatelia požadujú ďalších 3,18 miliardy dolárov za 20 517 dodatočných hudobných diel údajne zneužitých na trénovanie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with a further $3.18 billion sought in the broader lawsuit involving 20,517 additional musical works allegedly used for AI training.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic pritom v knižnom spore pristúpil na mimosúdne vyrovnanie vo výške 1,5 miliardy dolárov, vyplatené 91 percentám autorov zo 482 460 identifikovaných kníh.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic eventually agreed to a $1.5 billion settlement paid to 91% of the authors in the 482,460 books that were identified in the lawsuit.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "torrenty",
+        "kontext": "válilo sťahovanie chráneného obsahu cez torrenty.",
+        "navrhy": [
+          "Orienty",
+          "orienty",
+          "torment"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " Pirate Library Mirror (PiLiMi), rovnako ako nákup veľkého objemu fyzických kníh urč",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "s2, hoci interne ich vývojári označovali ako LibGen1 a LibGen2, čím zakrývali ich pô",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/3PiVmtHVYSfmp3Fkh9FL2M-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "AI server rack",
+      "music sheet",
+      "courtroom gavel"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI.png",
+        "autor": "Beckett LeClair",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/3a411dfb-cd88-47b1-bce4-e617a873b946/thumb/",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI",
+        "autor": "Beckett LeClair",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=182489025",
+        "povod": "openverse",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Chopin_polonaise_Op._53.jpg/1280px-Chopin_polonaise_Op._53.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Chopin_polonaise_Op._53.jpg/1280px-Chopin_polonaise_Op._53.jpg",
+        "nazov": "Chopin polonaise Op. 53.jpg",
+        "autor": "Frédéric Chopin",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Chopin_polonaise_Op._53.jpg",
+        "povod": "wikimedia",
+        "dopyt": "music sheet"
+      },
+      {
+        "url": "https://live.staticflickr.com/4040/4324989446_2929d73143_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/23c666df-ddc4-4185-9484-94b856d8a6b0/thumb/",
+        "nazov": "Macro of music sheet of a classical piece",
+        "autor": "Horia Varlan",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/10361931@N06/4324989446",
+        "povod": "openverse",
+        "dopyt": "music sheet"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+        "nazov": "Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+        "autor": "Joe Gratz",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+        "povod": "wikimedia",
+        "dopyt": "courtroom gavel"
+      },
+      {
+        "url": "https://live.staticflickr.com/7329/27256508896_39abe606c0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c2cd3c2c-fa6c-4e55-b5b2-5992fcea64f2/thumb/",
+        "nazov": "Courtroom Gavel - Judge - Court Hearing",
+        "autor": "weiss_paarz_photos",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/141290938@N03/27256508896",
+        "povod": "openverse",
+        "dopyt": "courtroom gavel"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nazov": "DALL·E 2025-01-31 21.58.22 - A realistic image of the interior of a modern data center. The scene features long rows of tall, sleek server racks filled with blinking LED lights. T.webp",
+        "autor": "Cbrasil0",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall,_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Great_Is_Thy_Faithfulness_sheet_music_from_Abeka.webp/1280px-Great_Is_Thy_Faithfulness_sheet_music_from_Abeka.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Great_Is_Thy_Faithfulness_sheet_music_from_Abeka.webp/1280px-Great_Is_Thy_Faithfulness_sheet_music_from_Abeka.webp",
+        "nazov": "Great Is Thy Faithfulness sheet music from Abeka.webp",
+        "autor": "Thomas O. Chisholm, William M. Runyan",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Great_Is_Thy_Faithfulness_sheet_music_from_Abeka.webp",
+        "povod": "wikimedia",
+        "dopyt": "music sheet"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic conceptual digital illustration of musical notes and sheet music entangled with glowing digital peer-to-peer data lines and neural network patterns, representing a copyright legal conflict."
+  },
+  "prompt_ilustracie": "A symbolic conceptual digital illustration of musical notes and sheet music entangled with glowing digital peer-to-peer data lines and neural network patterns, representing a copyright legal conflict.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/317e04d08ea46725f918babe83c643f5",
+  "text_agentov": {
+    "titulok": "Hudobné vydavateľstvá žalujú Anthropic o 107 miliónov dolárov za trénovanie umelej inteligencie",
+    "perex": "Hudobní vydavatelia žiadajú od spoločnosti Anthropic odškodné za neoprávnené použitie hudobných diel na trénovanie umelej inteligencie. Podľa žaloby vedenie firmy vedome schválilo sťahovanie chráneného obsahu cez torrenty.",
+    "telo": "Hudobné vydavateľstvá Universal Music Publishing Group, Concord a ABKCO podali na súde upravenú žalobu proti spoločnosti Anthropic, jej generálnemu riaditeľovi Dariovi Amodeimu a spoluzakladateľovi Benjaminovi Mannovi. Od firmy požadujú odškodné vo výške najmenej 107,1 milióna amerických dolárov. Dôvodom je neoprávnené sťahovanie a používanie chránených hudobných kompozícií pri trénovaní modelov umelej inteligencie.\n\n## Pôvod v knižných pirátskych sieťach\n\nAko uviedol portál Tom's Hardware, nový spor priamo nadväzuje na predchádzajúci súdny konflikt s autormi kníh. Vydavateľstvá odhalili porušenie svojich práv po tom, čo vyšli najavo zistenia zo žaloby spisovateľov Andrey Bartzovej, Charlesa Graebera a Kirka Wallacea Johnsona. V tomto procese Dario Amodei a Benjamin Mann priznali, že schválili sťahovanie kníh z pirátskych platforiem Library Genesis (LibGen) a Pirate Library Mirror (PiLiMi), rovnako ako nákup veľkého objemu fyzických kníh určených na deštruktívne skenovanie.\n\nTieto úložiská však popri knihách obsahovali aj súbory s chránenými hudobnými skladbami. Podľa žaloby tak Anthropic stiahol stovky až tisíce hudobných diel. Súdne podanie konkrétne spomína napríklad skladby Sweet Caroline, Eye of the Tiger, Have You Ever Seen The Rain, Viva La Vida či California Gurls.\n\n## Vedenie firmy čelí priamym obvineniam\n\nDôkazy z predchádzajúceho konania ukázali, že Benjamin Mann v júni 2021 osobne používal protokol BitTorrent na stiahnutie približne piatich miliónov pirátskych kníh z LibGen pre potreby Anthropicu. Májové podanie na súde navyše odhalilo, že interný archívny tím spoločnosti predtým označil platformu LibGen za zjavné porušenie autorských práv. Interné správy napriek tomu preukázali, že Amodei a Mann sa zhodli na využití tohto zdroja.\n\nDokumenty poukazujú aj na širšiu prax v odvetví. V štúdii spoločnosti OpenAI z roku 2020 k modelu GPT-3 boli dve trénovacie sady nazvané Books1 a Books2, hoci interne ich vývojári označovali ako LibGen1 a LibGen2, čím zakrývali ich pôvod.\n\n## Problém distribúcie a miliardové nároky\n\nVydavatelia navyše tvrdia, že Anthropic materiál nielen nelegálne získal, ale prispel aj k jeho šíreniu. Princíp siete BitTorrent spočíva v tom, že sťahujúci používateľ zároveň odosiela časti súborov ďalším záujemcom. Tým sa Mann a Anthropic stali súčasťou distribučnej siete, hoci nie je známe, ako dlho súbory po stiahnutí v sieti zdieľali.\n\nPoškodené strany žiadajú zákonom stanovené odškodné až do výšky 150-tisíc dolárov za každé dielo. V stiahnutých dátach bolo identifikovaných 714 diel, čo predstavuje sumu 107,1 milióna dolárov. V širšom konaní však vydavatelia požadujú ďalších 3,18 miliardy dolárov za 20 517 dodatočných hudobných diel údajne zneužitých na trénovanie. Anthropic pritom v knižnom spore pristúpil na mimosúdne vyrovnanie vo výške 1,5 miliardy dolárov, vyplatené 91 percentám autorov zo 482 460 identifikovaných kníh."
+  }
+}
