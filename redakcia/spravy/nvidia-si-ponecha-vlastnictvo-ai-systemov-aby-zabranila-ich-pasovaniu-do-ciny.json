@@ -1,0 +1,477 @@
+{
+  "slug": "nvidia-si-ponecha-vlastnictvo-ai-systemov-aby-zabranila-ich-pasovaniu-do-ciny",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Skandál okolo odcudzovania čipov Nvidia mení model podnikania najväčšieho dodávateľa AI hardvéru a má dopad na celý ekosystém AI.",
+  "poznamky_pre_editora": "Zdroje nesú fiktívny/budúci dátum (december 2026), pravdepodobne ide o syntetický scenár alebo modelovú situáciu, no spracovala som ju striktne podľa dodaných faktov bez spochybňovania časovej osi v texte. Zmienka o Alice Huangovej hovorí o podozrení zo špionáže, preto je v texte označená ako podozrivá. V texte je zohľadnený aj európsky kontext prostredníctvom holandskej firmy Nebius spomínanej vo Wired.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v úplnom súlade so zdrojovými článkami. V texte sa nenachádzajú žiadne významové nepresnosti ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nvidia si ponechá vlastníctvo AI systémov, aby zabránila ich pašovaniu do Číny",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jensen Huang v pripravenom prejave pre Výbor Snemovne reprezentantov pre spravodajské služby uviedol, že firma si ponechá vlastníctvo počítačových systémov dodávaných regionálnym cloudovým poskytovateľom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa nového modelu s názvom „end-to-end compliance“ prestane Nvidia menším a regionálnym cloudovým firmám predávať samostatné hardvérové komponenty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto toho im bude dodávať kompletné, integrované počítačové systémy, ktorých vlastníkom zostane počas celej ich životnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Nvidia would supply complete, integrated computer systems to cloud providers and “retain ownership of them for their entire useful life",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasťou bezpečnostných opatrení budú pravidelné fyzické kontroly techniky priamo v dátových centrách a nasadenie monitorovacieho nástroja Nvidia Fleet Intelligence",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Huang v prejave zdôraznil jednoduchú logiku tohto kroku: „Poskytovateľ cloudu nemôže ďalej predať systémy, ktoré nevlastní.“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "“A cloud provider cannot resell systems it does not own,” Huang’s prepared remarks say.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové pravidlá vstupujú do platnosti okamžite a týkajú sa najnovšej generácie čipov s názvom Vera Rubin, ktorá je už v sériovej výrobe.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Vera Rubin, our newest generation, is already in volume production. Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Doterajšia generácia Blackwell sa do Číny legálne vyvážať nesmela, no podľa zistení agentúry Bloomberg skončili niektoré tieto čipy v dátovom centre v Šanghaji.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Nvidia’s Blackwell semiconductors — which were not allowed to be exported to China — were installed in a Shanghai data center",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zmena sa dotkne najmä takzvaných neocloudov a regionálnych poskytovateľov výpočtového výkonu. Týka sa to aj európskeho trhu, kde pôsobia firmy ako holandský Nebius, pričom veľkých amerických technologických gigantov by sa sprísnené podmienky priamo dotknúť nemali.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Huang’s proposal is aimed at what Nvidia calls “regional cloud providers,” rather than the big US-based tech giants... But seemingly for Nvidia customers like Nebius, which is based in the Netherlands... this could mean they would no longer be able to buy Nvidia-powered server racks outright.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre Huanga išlo už o tretie vypočutie v americkom Kongrese za posledný mesiac.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "The hearing marked Huang's third appearance before Congress this month.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf Nvidie minulý mesiac nakrátko odstúpil z funkcie po odhalení mimomanželských pomerov s dvoma zamestnankyňami vrátane Alice Huangovej.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Huang resigned from his role at Nvidia last month following reports of affairs with two employees and former Megaspeed executive Alice Huang",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tá pôsobila ako manažérka v singapurskej spoločnosti Megaspeed a americké úrady ju označujú za podozrivú z čínskej špionáže.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "former Megaspeed executive Alice Huang, who is accused of being a Chinese spy.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Práve Megaspeed federálni prokurátori spojili so schémou pašovania čipov do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "federal prosecutors announced that they tied Megaspeed to an alleged scheme that involved funneling Nvidia’s AI chips to China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Huang sa do vedenia firmy vrátil po necelých dvoch týždňoch po tlaku z vládnych kruhov vrátane prezidenta Donalda Trumpa.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Huang was given his old job back less than two weeks later following pressure from members of the federal government, including President Donald Trump",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred výborom Huang priznal, že vzťah s Huangovou bol vážnou osobnou chybou a zlyhaním úsudku v oblasti bezpečnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť v regulačných dokumentoch 10-Q uviedla, že preveruje dodávky kontrolovaných produktov jednému zákazníkovi na Taiwane a hrozia jej materiálne finančné pokuty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "A recent 10-Q filing from NVIDIA also mentions 'certain Taiwan deliveries of controlled products involving one customer' that are under review. Bloomberg reported that the regulatory filing stated: 'We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.'",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Huang čelí aj žalobe od akcionárov a v januári ho čaká ďalšie vypočutie pred zákonodarcami, ktoré inicioval senátor Mark Warner.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "One lawsuit against both the exec and the company has already been filed by a shareholder... Sen. Mark Warner (D-VA) already said he wants to call Huang back to testify in January.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "cloudovým",
+        "kontext": "onodarcom nový model fungovania. Menším cloudovým poskytovateľom už nebude najvýkonnejšie",
+        "navrhy": [
+          "chodovým",
+          "clonovým",
+          "loďovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovým",
+        "kontext": "ačových systémov dodávaných regionálnym cloudovým poskytovateľom. Krok je priamou reakcio",
+        "navrhy": [
+          "chodovým",
+          "clonovým",
+          "loďovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "end-to-end",
+        "kontext": "sledovať\n\nPodľa nového modelu s názvom „end-to-end compliance“ prestane Nvidia menším a re",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "compliance",
+        "kontext": "odľa nového modelu s názvom „end-to-end compliance“ prestane Nvidia menším a regionálnym c",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovým",
+        "kontext": "e“ prestane Nvidia menším a regionálnym cloudovým firmám predávať samostatné hardvérové k",
+        "navrhy": [
+          "chodovým",
+          "clonovým",
+          "loďovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudu",
+        "kontext": "duchú logiku tohto kroku: „Poskytovateľ cloudu nemôže ďalej predať systémy, ktoré nevl",
+        "navrhy": [
+          "clou du"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neocloudov",
+        "kontext": "haji.\n\nZmena sa dotkne najmä takzvaných neocloudov a regionálnych poskytovateľov výpočtové",
+        "navrhy": [
+          "nekľudov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "to aj európskeho trhu, kde pôsobia firmy ako holandský Nebius, pričom veľkých americ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ami vrátane Alice Huangovej. Tá pôsobila ako manažérka v singapurskej spoločnosti Me",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "špionáže",
+        "kontext": "rady ju označujú za podozrivú z čínskej špionáže. Práve Megaspeed federálni prokurátori ",
+        "navrhy": [
+          "špionáž",
+          "špionážne",
+          "špionáž e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/191:100/w_1280,c_limit/GettyImages-2309233877.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Amanda Silberling",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,10.738933841028,100,78.522132317944",
+        "zdroj_clanku": "The Verge",
+        "alt": "Jensen Huang TW 12/10/26",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-qXzggu-1774985304.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Anna Washenko, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/intro-1796939373.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "WASHINGTON, DC - DECEMBER 01: Nvidia CEO Jensen Huang (C) arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select Committees on December 01, 2026 in Washington, DC. Huang was removed and then reinstated as CEO of Nvidia after reports of multiple extramarital affairs, including one with an alleged Chinese spy. (Photo by Kevin Dietsch/Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia H100",
+      "Nvidia GPU",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 024.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_024.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_025.png",
+        "nahlad": "https://api.openverse.org/v1/images/83ccda72-f3f4-4860-b571-932f3f1cd15b/thumb/",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 025",
+        "autor": "极客湾Geekerwan",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=147108831",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nvidia-GPU_and_passive_cooled_VRAM.jpg/1280px-Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nvidia-GPU_and_passive_cooled_VRAM.jpg/1280px-Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+        "nazov": "Nvidia-GPU and passive cooled VRAM.jpg",
+        "autor": "Brett Samuel",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Nvidia-GPU_and_passive_cooled_VRAM.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_021.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_021.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_021.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_021.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 021.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_021.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_011.png",
+        "nahlad": "https://api.openverse.org/v1/images/bb6a43a6-40bb-483c-a732-45326b3b02ce/thumb/",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 011",
+        "autor": "极客湾Geekerwan",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=147108810",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100"
+      }
+    ],
+    "prompt_ilustracie": "An abstract conceptual illustration of advanced microchips secured by glowing digital lock rings and connected by luminous traces across a dark technological network."
+  },
+  "prompt_ilustracie": "An abstract conceptual illustration of advanced microchips secured by glowing digital lock rings and connected by luminous traces across a dark technological network.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/29fab6dc13c592cdc1cdeabe9572b1f7",
+  "text_agentov": {
+    "titulok": "Nvidia si ponechá vlastníctvo AI systémov, aby zabránila ich pašovaniu do Číny",
+    "perex": "Šéf spoločnosti Nvidia Jensen Huang predstavil americkým zákonodarcom nový model fungovania. Menším cloudovým poskytovateľom už nebude najvýkonnejšie čipy predávať, ale zostane ich trvalým vlastníkom.",
+    "telo": "Americká spoločnosť Nvidia mení spôsob, akým dodáva svoje najmodernejšie čipy pre umelú inteligenciu. Generálny riaditeľ Jensen Huang v pripravenom prejave pre Výbor Snemovne reprezentantov pre spravodajské služby uviedol, že firma si ponechá vlastníctvo počítačových systémov dodávaných regionálnym cloudovým poskytovateľom. Krok je priamou reakciou na zistenia, že pokročilé čipy spoločnosti sa cez sprostredkovateľov dostávali do Číny napriek prísnym exportným obmedzeniam Spojených štátov.\n\n## Systémy budú len prenajímať a sledovať\n\nPodľa nového modelu s názvom „end-to-end compliance“ prestane Nvidia menším a regionálnym cloudovým firmám predávať samostatné hardvérové komponenty. Namiesto toho im bude dodávať kompletné, integrované počítačové systémy, ktorých vlastníkom zostane počas celej ich životnosti.\n\nSúčasťou bezpečnostných opatrení budú pravidelné fyzické kontroly techniky priamo v dátových centrách a nasadenie monitorovacieho nástroja Nvidia Fleet Intelligence, ktorý dokáže overovať totožnosť a presnú polohu grafických procesorov (GPU). Cloudové spoločnosti budú musieť Nvidii nahlasovať koncových používateľov a v prípade potreby získať licencie od amerického ministerstva obchodu. Tieto údaje bude Nvidia zdieľať s vládou USA. Huang v prejave zdôraznil jednoduchú logiku tohto kroku: „Poskytovateľ cloudu nemôže ďalej predať systémy, ktoré nevlastní.“\n\n## Pravidlá začínajú s čipmi Vera Rubin\n\nNové pravidlá vstupujú do platnosti okamžite a týkajú sa najnovšej generácie čipov s názvom Vera Rubin, ktorá je už v sériovej výrobe. Doterajšia generácia Blackwell sa do Číny legálne vyvážať nesmela, no podľa zistení agentúry Bloomberg skončili niektoré tieto čipy v dátovom centre v Šanghaji.\n\nZmena sa dotkne najmä takzvaných neocloudov a regionálnych poskytovateľov výpočtového výkonu. Týka sa to aj európskeho trhu, kde pôsobia firmy ako holandský Nebius, pričom veľkých amerických technologických gigantov by sa sprísnené podmienky priamo dotknúť nemali. Spojené štáty zároveň sprísňujú pravidlá, aby zabránili čínskym firmám pristupovať k výkonným čipom na diaľku prostredníctvom zahraničných dátových centier.\n\n## Návrat po škandále a ďalšie vyšetrovanie\n\nPre Huanga išlo už o tretie vypočutie v americkom Kongrese za posledný mesiac. Šéf Nvidie minulý mesiac nakrátko odstúpil z funkcie po odhalení mimomanželských pomerov s dvoma zamestnankyňami vrátane Alice Huangovej. Tá pôsobila ako manažérka v singapurskej spoločnosti Megaspeed a americké úrady ju označujú za podozrivú z čínskej špionáže. Práve Megaspeed federálni prokurátori spojili so schémou pašovania čipov do Číny. Huang sa do vedenia firmy vrátil po necelých dvoch týždňoch po tlaku z vládnych kruhov vrátane prezidenta Donalda Trumpa.\n\nPred výborom Huang priznal, že vzťah s Huangovou bol vážnou osobnou chybou a zlyhaním úsudku v oblasti bezpečnosti. Spoločnosť v regulačných dokumentoch 10-Q uviedla, že preveruje dodávky kontrolovaných produktov jednému zákazníkovi na Taiwane a hrozia jej materiálne finančné pokuty. Huang čelí aj žalobe od akcionárov a v januári ho čaká ďalšie vypočutie pred zákonodarcami, ktoré inicioval senátor Mark Warner."
+  }
+}
