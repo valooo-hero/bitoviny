@@ -6,6 +6,15 @@ import Base from '../../layouts/Base.astro';
     <nav aria-label="Redakcia"><a href="/admin/">← Redakcia</a> · <a href="/admin/statistiky/">Články a náklady</a></nav>
     <h1>Návštevnosť Bitovín</h1>
     <p>Verejný web, uzavreté dni podľa Bratislavy. Zobrazenia z Cloudflare nemusia zachytiť návštevy s blokovaným meraním.</p>
+    <section aria-labelledby="vlastne-navstevy">
+      <h2 id="vlastne-navstevy">Vlastné návštevy</h2>
+      <label class="vylucenie">
+        <input type="checkbox" id="vylucit-navstevnost" aria-describedby="vylucenie-popis" disabled />
+        <span>Nezapočítavať moje návštevy v tomto prehliadači</span>
+      </label>
+      <p id="vylucenie-popis">Platí pre nové načítania verejných stránok v tomto prehliadači. Už zapísané návštevy sa nemenia. Voľbu zapni zvlášť na každom zariadení.</p>
+      <p id="stav-vylucenia" role="status"></p>
+    </section>
     <p id="stav" role="status">Načítavam návštevnosť…</p>
     <section aria-labelledby="porovnanie">
       <h2 id="porovnanie">Posledných 7 dní</h2>
@@ -40,6 +49,8 @@ import Base from '../../layouts/Base.astro';
 <style>
   .prehliadac { max-width: 62rem; margin-inline: auto; }
   section { border-top: 1px solid color-mix(in srgb,currentColor 24%,transparent); padding-block: 1.15rem; }
+  .vylucenie { display:flex; align-items:baseline; gap:.6rem; padding-block:.4rem; width:fit-content; }
+  .vylucenie input { flex:none; }
   .karty { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: .9rem; }
   article { border:1px solid color-mix(in srgb,currentColor 25%,transparent); border-radius:.6rem; padding:.75rem 1rem; overflow-wrap:anywhere; }
   h3 { margin-top:.3rem; } .karty p { margin-bottom:.3rem; }
@@ -48,6 +59,12 @@ import Base from '../../layouts/Base.astro';
 </style>
 
 <script>
+  import { nastavPrepinacMerania } from '../../lib/meranie.js';
+  nastavPrepinacMerania(
+    document.querySelector<HTMLInputElement>('#vylucit-navstevnost')!,
+    document.querySelector<HTMLElement>('#stav-vylucenia')!,
+  );
+
   const id = (k: string) => document.getElementById(k)!;
   const fmt = new Intl.NumberFormat('sk-SK', {maximumFractionDigits:0});
   const mes = new Intl.DateTimeFormat('sk-SK', {month:'long',year:'numeric',timeZone:'UTC'});
