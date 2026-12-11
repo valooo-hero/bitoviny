@@ -5,3 +5,7 @@
 - Cloudflare súhrny: production secret `CF_WEB_ANALYTICS_READ_TOKEN` pre čítanie account analytics účtu Bitovín. Bez zápisových oprávnení. Nastavuje sa výhradne v Pages ako Secret, nie do GitHubu ani do verejného buildu. Prvé meranie archívu od 10. decembra 2026, prvého celého dňa po spustení. Pozor na rozdiel medzi zobrazeniami, návštevami a unikátnymi ľuďmi.
 - Google: v Google Cloud povoľ Search Console API, vytvor servisný účet bez projektových rolí, v Search Console pridaj jeho e-mail ako používateľa s obmedzeným prístupom k existujúcej URL-prefix property `https://bitoviny.pages.dev/`. JSON kľúč tohto účtu iba ako production secret `GSC_SERVICE_ACCOUNT`, nikdy v repozitári ani chate. OAuth žiada iba `webmasters.readonly`. Search, Google News a Discover sa archivujú zvlášť, po dňoch v časovom pásme Google, len finalizované výsledky. Nepoužíva sa Google tracking skript.
 - Workflow `Archív štatistík` → `navstevnost` obnovuje uzavreté dni; po aktivácii možno použiť Run workflow. Chyba zdroja neprepíše jeho posledné uložené súhrny. Oba zdroje sa môžu nakonfigurovať samostatne.
+
+## Vlastné návštevy
+
+V administrácii návštevnosti prepínač uloží iba príznak do localStorage daného prehliadača. Pred načítaním Cloudflare skriptu ho kontrolujú verejné stránky produkčného webu. Voľba sa neprenáša medzi zariadeniami, nevytvára cookie a nemení historické agregáty. Search Console je samostatný zdroj a táto voľba ho neovplyvní.

@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SEKCIE } from '../data/sekcie';
+import { klucVyluceniaMerania } from '../lib/meranie.js';
 
 interface Props {
   title?: string;
@@ -139,8 +140,12 @@ const ogImage = new URL(image, Astro.site);
         } catch {}
       });
     </script>
-    {!noindex && !/^\/admin(?:\/|$)/.test(Astro.url.pathname) && <script is:inline>
-      if (location.origin === 'https://bitoviny.pages.dev' && !/^\/(?:admin|api|internal)(?:\/|$)/i.test(location.pathname)) {
+    {!noindex && !/^\/admin(?:\/|$)/.test(Astro.url.pathname) && <script define:vars={{ klucVyluceniaMerania }}>
+      let vyluceneMeranie = false;
+      try {
+        vyluceneMeranie = localStorage.getItem(klucVyluceniaMerania) === '1';
+      } catch {}
+      if (!vyluceneMeranie && location.origin === 'https://bitoviny.pages.dev' && !/^\/(?:admin|api|internal)(?:\/|$)/i.test(location.pathname)) {
         const meranie = document.createElement('script');
         meranie.type = 'module';
         meranie.src = 'https://static.cloudflareinsights.com/beacon.min.js';
