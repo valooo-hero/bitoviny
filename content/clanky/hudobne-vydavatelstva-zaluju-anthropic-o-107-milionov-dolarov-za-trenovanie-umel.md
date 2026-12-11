@@ -3,15 +3,15 @@ title: Hudobné vydavateľstvá žalujú Anthropic o 107 miliónov dolárov za t
 perex: Hudobní vydavatelia žiadajú od spoločnosti Anthropic odškodné za neoprávnené použitie hudobných diel na trénovanie umelej inteligencie. Podľa žaloby vedenie firmy vedome schválilo sťahovanie chráneného obsahu cez torrenty.
 sekcia: biznis
 tagy:
-- Anthropic
-- umelá inteligencia
-- autorské práva
-- žaloba
-- hudba
-publikovane: '2026-12-11T04:33:19+00:00'
+  - Anthropic
+  - umelá inteligencia
+  - autorské práva
+  - žaloba
+  - hudba
+publikovane: 2026-12-11T12:15:06Z
 obrazok:
   src: /obrazky/hudobne-vydavatelstva-zaluju-anthropic-o-107-milionov-dolarov-za-trenovanie-umel.webp
-  alt: 'Ilustrácia k článku: Hudobné vydavateľstvá žalujú Anthropic o 107 miliónov dolárov za trénovanie umelej inteligencie'
+  alt: "Ilustrácia k článku: Hudobné vydavateľstvá žalujú Anthropic o 107 miliónov dolárov za trénovanie umelej inteligencie"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: $107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training
+  - nazov: "Tom's Hardware: $107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training
 ---
 
 Hudobné vydavateľstvá Universal Music Publishing Group, Concord a ABKCO podali na súde upravenú žalobu proti spoločnosti Anthropic, jej generálnemu riaditeľovi Dariovi Amodeimu a spoluzakladateľovi Benjaminovi Mannovi. Od firmy požadujú odškodné vo výške najmenej 107,1 milióna amerických dolárov. Dôvodom je neoprávnené sťahovanie a používanie chránených hudobných kompozícií pri trénovaní modelov umelej inteligencie.
