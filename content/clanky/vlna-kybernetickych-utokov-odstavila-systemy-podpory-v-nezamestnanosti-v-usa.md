@@ -3,14 +3,14 @@ title: Vlna kybernetických útokov odstavila systémy podpory v nezamestnanosti
 perex: Úrady práce v najmenej sedemnástich amerických štátoch čelia kybernetickým útokom. Minimálne sedem štátov vrátane Texasu a Marylandu muselo svoje portály pre žiadateľov o dávky úplne odstaviť.
 sekcia: bezpecnost
 tagy:
-- kyberbezpecnost
-- usa
-- nezamestnanost
-- hackeri
-publikovane: '2026-12-11T04:37:29+00:00'
+  - kyberbezpecnost
+  - usa
+  - nezamestnanost
+  - hackeri
+publikovane: 2026-12-11T12:16:37Z
 obrazok:
   src: /obrazky/vlna-kybernetickych-utokov-odstavila-systemy-podpory-v-nezamestnanosti-v-usa.webp
-  alt: 'Ilustrácia k článku: Vlna kybernetických útokov odstavila systémy podpory v nezamestnanosti v USA'
+  alt: "Ilustrácia k článku: Vlna kybernetických útokov odstavila systémy podpory v nezamestnanosti v USA"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: Texas, Maryland confirm cyber incidents as unemployment sites go dark'
-  url: https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/
-- nazov: 'Engadget: Unemployment websites in at least 17 states have been hit by major cyberattacks'
-  url: https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/
+  - nazov: "BleepingComputer: Texas, Maryland confirm cyber incidents as unemployment sites go dark"
+    url: https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/
+  - nazov: "Engadget: Unemployment websites in at least 17 states have been hit by major cyberattacks"
+    url: https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/
 ---
 
 V Spojených štátoch zaznamenali rozsiahly kybernetický úder na infraštruktúru sociálneho zabezpečenia. Ako informoval denník The Washington Post a technologický portál Engadget, incidenty zasiahli online systémy podpory v nezamestnanosti v najmenej sedemnástich amerických štátoch. Minimálne sedem štátov bolo nútených svoje webové služby úplne odstaviť, čo občanom skomplikovalo podávanie žiadostí.
