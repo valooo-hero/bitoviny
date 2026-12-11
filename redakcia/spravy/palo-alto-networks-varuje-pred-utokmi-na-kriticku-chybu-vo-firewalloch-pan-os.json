@@ -1,0 +1,401 @@
+{
+  "slug": "palo-alto-networks-varuje-pred-utokmi-na-kriticku-chybu-vo-firewalloch-pan-os",
+  "datum_sprav": "2026-12-10",
+  "dovod_vyberu": "Kritická zraniteľnosť Windows pod masovým využitím predstavuje okamžitú hrozbu pre milióny používateľov a podniky v EÚ.",
+  "poznamky_pre_editora": "Na základe pripomienky factcheckera som z druhého odseku vypustila nepodloženú zmienku o využívaní systémov firmami na Slovensku a v celej Európskej únii. Ostatné časti textu a štruktúra zostali zachované.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý a všetky tvrdenia v ňom sú dôkladne podložené poskytnutým zdrojom. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 11,
+        "potvrdenych": 11,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Palo Alto Networks varuje pred útokmi na kritickú chybu vo firewalloch PAN-OS",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosť v overovaní cez protokol SAML už aktívne zneužívajú útočníci",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Palo Alto Networks says it is aware of attempts to exploit unpatched PAN-OS devices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Označenie zraniteľnosti je CVE-2026-0342",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The vulnerability is tracked as CVE-2026-0342",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na chybu upozornil interný výskumník Rotem Bar v spolupráci s bezpečnostnou firmou Hadrian a organizáciou OpenAI",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The flaw was discovered internally by researcher Rotem Bar, as well as cybersecurity company Hadrian and OpenAI.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Opakované pokusy o vyvolanie tohto stavu spôsobia reštart firewallu a jeho prepnutie do režimu údržby",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zneužitie nevyžaduje žiadne predchádzajúce prístupové práva ani interakciu používateľa a jeho zložitosť je hodnotená ako nízka",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Exploitation of CVE-2026-0342 requires no privileges or user interaction and is rated as “low complexity.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosť sa týka hardvérových firewallov radu PA-Series, virtuálnych riešení VM-Series a správcovských zariadení Panorama v ich virtuálnej verzii aj v rade M-Series",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The issue impacts PA-Series hardware firewalls, VM-Series virtual firewalls, and Panorama virtual and M-Series appliances",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podmienkou zraniteľnosti je prevádzka dotknutých verzií systémov PAN-OS 10.2, 11.1, 11.2, 12.1 a 12.2",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "running vulnerable versions of PAN-OS 10.2, 11.1, 11.2, 12.1, and 12.2",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Palo Alto Networks už sprístupnila bezpečnostné záplaty v novších verziách PAN-OS 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8 a 10.2.18-h16",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Palo Alto Networks has released fixes in PAN-OS versions 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8, and 10.2.18-h16.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšie opravné balíčky pre staršie udržiavané verzie plánuje výrobca zverejniť 16. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Additional patches for older maintenance releases are scheduled for December 16.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákazníci s predplatným balíka Threat Prevention môžu ako ochranu aktivovať pravidlá Threat ID 510056, 510059 a 510060, ktoré však vyžadujú zapnuté dešifrovanie prevádzky SSL",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Customers with a Threat Prevention subscription can also enable Threat IDs 510056, 510059, and 510060, which require SSL decryption.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "vo firewalSystemoch PAN-OS",
+        "opravene": "vo firewalloch PAN-OS",
+        "dovod": "nesprávny tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "firewalloch",
+        "kontext": "varuje pred útokmi na kritickú chybu vo firewalloch PAN-OS",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firewally",
+        "kontext": " systéme PAN-OS, ktorý poháňa podnikové firewally. Bezpečnostná trhlina dostala označenie",
+        "navrhy": [
+          "ireálny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": "ých aj virtuálnych sieťových prvkov.\n\n## Ako zraniteľnosť funguje a čo hrozí\n\nPodsta",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "autentifikačného",
+        "kontext": "ovanie kryptografického podpisu v rámci autentifikačného mechanizmu SAML (Security Assertion Mar",
+        "navrhy": [
+          "autentifikačné ho"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firewall",
+        "kontext": "oveď SAML. Tým získa schopnosť prinútiť firewall vykonávať neoprávnené požiadavky smeruj",
+        "navrhy": [
+          "FireWire",
+          "Firebase",
+          "GiveWell"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firewallu",
+        "kontext": " vyvolanie tohto stavu spôsobia reštart firewallu a jeho prepnutie do režimu údržby, čím ",
+        "navrhy": [
+          "ireálnu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "oužívateľa a jeho zložitosť je hodnotená ako nízka.\n\n## Zasiahnuté zariadenia a rizi",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firewallov",
+        "kontext": "užby\n\nZraniteľnosť sa týka hardvérových firewallov radu PA-Series, virtuálnych riešení VM-",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezklientskej",
+        "kontext": "ne patria portály GlobalProtect vrátane bezklientskej VPN, brány GlobalProtect, používateľský",
+        "navrhy": [
+          "bez klientskej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firewallov",
+        "kontext": " politík a samotné rozhrania pre správu firewallov a nástroja Panorama.\n\n## Vydané opravy ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "redplatným balíka Threat Prevention môžu ako ochranu aktivovať pravidlá Threat ID 51",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Palo Alto Networks varuje pred útokmi na kritickú chybu vo firewalSystemoch PAN-OS\n+# Palo Alto Networks varuje pred útokmi na kritickú chybu vo firewalloch PAN-OS"
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/4458/37837942786_80aa5548c8_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Palo Alto firewall",
+      "network firewall",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/4458/37837942786_80aa5548c8_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5096adbb-f7b2-4f7a-b89e-f232f97d5881/thumb/",
+        "nazov": "Palo Alto Networks PA-200",
+        "autor": "webernetz",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/144534024@N07/37837942786",
+        "povod": "openverse",
+        "dopyt": "Palo Alto firewall"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Firewall_Rules.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/29/Firewall_Rules.jpg",
+        "nazov": "Firewall Rules.jpg",
+        "autor": "Matthew Franzyshen",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Firewall_Rules.jpg",
+        "povod": "wikimedia",
+        "dopyt": "network firewall"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mobile_Network_Firewall_Cartoon.svg",
+        "nahlad": "https://api.openverse.org/v1/images/03df1777-fb10-42cf-9f1a-d00dcc2b1a4b/thumb/",
+        "nazov": "Mobile Network Firewall Cartoon",
+        "autor": "Free Clip Art",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=72723612",
+        "povod": "openverse",
+        "dopyt": "network firewall"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Firewall-X400.png/1280px-Firewall-X400.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Firewall-X400.png/1280px-Firewall-X400.png",
+        "nazov": "Firewall-X400.png",
+        "autor": "Cuda-mwolfe",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Firewall-X400.png",
+        "povod": "wikimedia",
+        "dopyt": "network firewall"
+      },
+      {
+        "url": "https://live.staticflickr.com/35/66531124_5651a1726c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ced53949-5802-456b-9322-f92b096be251/thumb/",
+        "nazov": "IMG_0668",
+        "autor": "Jemimus",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12967790@N00/66531124",
+        "povod": "openverse",
+        "dopyt": "network firewall"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration of a glowing network firewall shield being probed by cryptographic data streams, dark modern cybersecurity aesthetic."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration of a glowing network firewall shield being probed by cryptographic data streams, dark modern cybersecurity aesthetic.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/32cd4aa8f352976aabe083307870ecbb",
+  "text_agentov": {
+    "titulok": "Palo Alto Networks varuje pred útokmi na kritickú chybu vo firewalloch PAN-OS",
+    "perex": "Zraniteľnosť v overovaní cez protokol SAML už aktívne zneužívajú útočníci. Zariadenia môžu vyradiť z prevádzky alebo ich prinútiť odosielať neoprávnené požiadavky.",
+    "telo": "Spoločnosť Palo Alto Networks vydala bezpečnostné varovanie pred aktívnymi pokusmi o zneužitie vysoko závažnej zraniteľnosti vo svojom operačnom systéme PAN-OS, ktorý poháňa podnikové firewally. Bezpečnostná trhlina dostala označenie CVE-2026-0342 a útočníkom umožňuje vyradiť sieťové zariadenia z prevádzky alebo ich prinútiť komunikovať s internými systémami bez oprávnenia.\n\nPodľa výrobcu už boli zaznamenané pokusy o útoky na neaktualizované zariadenia, ktoré nemali nasadené odporúčané ochranné opatrenia. Problém sa dotýka hardvérových aj virtuálnych sieťových prvkov.\n\n## Ako zraniteľnosť funguje a čo hrozí\n\nPodstatou problému je nesprávne overovanie kryptografického podpisu v rámci autentifikačného mechanizmu SAML (Security Assertion Markup Language). Na chybu upozornil interný výskumník Rotem Bar v spolupráci s bezpečnostnou firmou Hadrian a organizáciou OpenAI.\n\nÚtočník môže bezpečnostnú slabinu zneužiť tak, že na zraniteľné zariadenie odošle špeciálne upravenú odpoveď SAML. Tým získa schopnosť prinútiť firewall vykonávať neoprávnené požiadavky smerujúce na interné služby. Vážnym rizikom je aj odoprenie služby. Ako uvádza priamo Palo Alto Networks vo svojom bezpečnostnom bulletine, opakované pokusy o vyvolanie tohto stavu spôsobia reštart firewallu a jeho prepnutie do režimu údržby, čím sa preruší sieťová prevádzka. Zneužitie nevyžaduje žiadne predchádzajúce prístupové práva ani interakciu používateľa a jeho zložitosť je hodnotená ako nízka.\n\n## Zasiahnuté zariadenia a rizikové služby\n\nZraniteľnosť sa týka hardvérových firewallov radu PA-Series, virtuálnych riešení VM-Series a správcovských zariadení Panorama v ich virtuálnej verzii aj v rade M-Series. Podmienkou zraniteľnosti je prevádzka dotknutých verzií systémov PAN-OS 10.2, 11.1, 11.2, 12.1 a 12.2.\n\nSystém je náchylný na útok vtedy, ak má vytvorený autentifikačný profil SAML, ktorý je aktívne využívaný aspoň jednou z kľúčových sieťových služieb. Medzi ne patria portály GlobalProtect vrátane bezklientskej VPN, brány GlobalProtect, používateľský autentifikačný Captive Portal, pravidlá autentifikačných politík a samotné rozhrania pre správu firewallov a nástroja Panorama.\n\n## Vydané opravy a dočasné riešenia\n\nPalo Alto Networks už sprístupnila bezpečnostné záplaty v novších verziách PAN-OS 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8 a 10.2.18-h16. Ďalšie opravné balíčky pre staršie udržiavané verzie plánuje výrobca zverejniť 16. decembra.\n\nSprávcom sietí, ktorí nemôžu aktualizáciu aplikovať okamžite, výrobca dôrazne odporúča nahradiť autentifikáciu SAML inou metódou overovania na všetkých zasiahnutých službách. Zákazníci s predplatným balíka Threat Prevention môžu ako ochranu aktivovať pravidlá Threat ID 510056, 510059 a 510060, ktoré však vyžadujú zapnuté dešifrovanie prevádzky SSL. Ako čiastočné zmiernenie rizika výrobca odporúča obmedziť prístup ku Captive Portalu a správcovským rozhraniam výhradne na dôveryhodné interné IP adresy."
+  }
+}
