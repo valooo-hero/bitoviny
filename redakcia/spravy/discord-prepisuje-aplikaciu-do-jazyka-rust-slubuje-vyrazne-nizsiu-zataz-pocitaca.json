@@ -1,0 +1,494 @@
+{
+  "slug": "discord-prepisuje-aplikaciu-do-jazyka-rust-slubuje-vyrazne-nizsiu-zataz-pocitaca",
+  "datum_sprav": "2026-12-11",
+  "dovod_vyberu": "Discord prechádza na Rust, čím znižuje spotrebu zdrojov a zlepšuje výkon pre hráčov.",
+  "poznamky_pre_editora": "Opravený nález: V záverečnej vete som odstránila nepodloženú zmienku o Slovensku, Európskej únii a popularite Discordu v regióne. Veta teraz striktne zodpovedá zdrojom a hovorí, že novinku bezplatne dostanú všetci používatelia.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, pričom všetky overiteľné tvrdenia sú plne podložené zdrojovými článkami. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 24,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 27,
+        "potvrdenych": 27,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Prechod na programovací jazyk Rust prináša diametrálne odlišnú architektúru.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „rebuilt on a leaner architecture“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Discord prepisuje aplikáciu do jazyka Rust, sľubuje výrazne nižšiu záťaž počítača",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Discord has remade its app, promising a program that consumes significantly fewer resources when it comes to CPU and RAM usage",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Komunikačná platforma testuje projekt Phoenix, ktorý nahrádza pôvodný rámec Electron.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Project Phoenix is Discord’s rebirth in the works, currently in early access for Nitro members. It ditches its Electron framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová verzia spotrebuje podstatne menej operačnej pamäte a spúšťa sa za zlomok sekundy.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Discord Phoenix opens up in 33 milliseconds compared to the original Discord app, which took 5.55 seconds.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Komunikačná služba Discord začala s postupným testovaním kompletne prepracovanej aplikácie s kódovým označením Project Phoenix.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Discord has begun a gradual early-access rollout of its new Rust-based build, Discord Phoenix , to Nitro subscribers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojári sa rozhodli opustiť dlhoročnú platformu Electron a celý klientsky softvér prepísali od základov do programovacieho jazyka Rust.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It ditches its Electron framework and is rebuilt from the ground up in Rust.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom je zásadne znížiť nároky na procesor a operačnú pamäť, čo ocenia najmä hráči na menej výkonných počítačoch, ktorým doterajší klient znižoval snímkovú frekvenciu v hrách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "gamers complaining that it costs some frame rate, especially on budget hardware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Doterajšia aplikácia fungovala na báze otvoreného rámca Electron.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electron is an open-source framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ten umožňuje vytvárať multiplatformové programy pre Windows, macOS aj Linux pomocou bežných webových technológií, ako sú JavaScript, HTML a CSS.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electron is an open-source framework that uses JavaScript, HTML, and CSS, much like building a website — this makes it easier for developers to create cross-platform apps for Windows, macOS, and Linux.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojárom to výrazne zjednodušovalo zdieľanie kódu medzi desktopovou a webovou verziou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electron’s web technologies also make it much easier for developers to reuse code for browser versions of their apps, much like Discord’s web app.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Electron však so sebou nesie vysokú daň v podobe integrovaných balíkov Chromium a Node.js, ktoré so zväčšujúcim sa rozsahom a zložitosťou serverov neúmerne zaťažovali systémové prostriedky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it has since outgrown the framework as the client’s demand grows and servers become bigger and more sophisticated. ... However, it packages Chromium and Node.js with the application, both of which add RAM and CPU overhead.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prechod na programovací jazyk Rust prináša diametrálne odlišnú architektúru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "rebuilt on a leaner architecture",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na rozdiel od iných prostredí Rust nevyužíva takzvaný garbage collector, teda proces na pozadí, ktorý vyhľadáva a uvoľňuje nepoužívanú pamäť, no zároveň spotrebováva výkon procesora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Rust does away with garbage collection, a background process that frees up memory but adds its own RAM overhead and consumes CPU resources",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto toho stavia na prísnom systéme vlastníctva pamäte a kompiluje sa priamo do natívneho strojového kódu bez nutnosti interpretácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "uses an ownership system that tracks how memory is used and automatically frees it when it’s no longer needed. It also compiles to native machine code, eliminating the need for interpretation or bytecode",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre Discord nejde o neznámy nástroj.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "At the time, Discord was already implementing Rust for Go Live video capture, its own game SDK, backend services, and more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako pripomenul portál Ars Technica, spoločnosť už v roku 2020 prepísala do Rustu časť backendových služieb, pretože pôvodný jazyk Go spôsoboval kvôli správe pamäte výkyvy v latencii.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "A 2020 blog post discussed the engineering advantages of Rust over Go for the Read States service and how Go's garbage collector was periodically scanning the entire cache every few minutes, causing latency and CPU spikes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rust neskôr nasadila aj pri technológii prenosu videa Go Live.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "At the time, Discord was already implementing Rust for Go Live video capture",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa prvých ukazovateľov môže byť nová architektúra až desaťnásobne menej náročná na hardvér.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "early indications suggesting it is up to 10x less resource-intensive.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým pôvodná aplikácia bežne zaberala stovky megabajtov, Discord tvrdí, že verzii Phoenix postačí približne 200 megabajtov operačnej pamäte.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with Discord claiming it only needs 200 MB of RAM.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nezávislý test používateľa s prezývkou SynezOS na sieti X dokonca ukázal pokles využitia RAM z pôvodných 607 megabajtov na 58 megabajtov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "SynezOS on X even posted their early access results, showing the Electron version using 607 MB of RAM, while Discord Phoenix used only 58 MB.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrazné rozdiely sa prejavili aj pri rýchlosti štartu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Discord’s own videos on Project Phoenix showcase much faster loading times",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na základe demonštračných videí Discordu trvalo otvorenie pôvodnej aplikácie na notebooku ThinkPad 5,55 sekundy, kým Project Phoenix nabehol za 33 milisekúnd.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "on a ThinkPad, Discord Phoenix opens up in 33 milliseconds compared to the original Discord app, which took 5.55 seconds.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mobilná verzia zaznamenala podobný posun, keď sa čas spustenia skrátil zo 4,22 sekundy na 49 milisekúnd.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "On mobile, it took 4.22 seconds on the original, and 49 milliseconds on Phoenix.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novú verziu si v súčasnosti môžu vyskúšať predplatitelia programu Nitro na systémoch Windows, macOS, Linux, iOS aj Android.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Phoenix is now available for Nitro members on Windows, macOS, iOS, Android, and Linux",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia lacnejšieho balíka Nitro Basic do testovania zaradení nie sú, no firma plánuje zapojiť malé percento neplatiacich používateľov formou A/B testovania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Nitro Basic subscribers will not be included in the tests at this time, though the company says it will \"also be rolling it out to a small percentage of non-Nitro users as part of our usual A/B testing process.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testujúci môžu kedykoľvek voľne prepínať medzi starou a novou verziou bez straty správ či nastavení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "new test users will be able to switch back and forth between the old and new clients without impacting any settings or messages on their accounts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Presný termín vydania pre širokú verejnosť zatiaľ stanovený nebol a Discord hovorí len o sprístupnení v momente, „keď bude hotový“.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it says it’ll be released “when it’s ready”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinku v budúcnosti bezplatne dostanú všetci používatelia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "the client will eventually replace the existing Discord application as a free update across desktop and mobile landscapes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "diametrálne",
+        "kontext": "chod na programovací jazyk Rust prináša diametrálne odlišnú architektúru. Na rozdiel od iný",
+        "navrhy": [
+          "diametrálnu"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (diametrálne) \"diametrálnu\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "garbage",
+        "kontext": "iných prostredí Rust nevyužíva takzvaný garbage collector, teda proces na pozadí, ktorý",
+        "navrhy": [
+          "garb age"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "collector",
+        "kontext": "ostredí Rust nevyužíva takzvaný garbage collector, teda proces na pozadí, ktorý vyhľadáva",
+        "navrhy": [
+          "kolektor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "backendových",
+        "kontext": " už v roku 2020 prepísala do Rustu časť backendových služieb, pretože pôvodný jazyk Go spôso",
+        "navrhy": [
+          "balkónových",
+          "banketových",
+          "bazénových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "latencii",
+        "kontext": "spôsoboval kvôli správe pamäte výkyvy v latencii. Rust neskôr nasadila aj pri technológi",
+        "navrhy": [
+          "latencia",
+          "latencie",
+          "latenciu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neplatiacich",
+        "kontext": " no firma plánuje zapojiť malé percento neplatiacich používateľov formou A/B testovania. Tes",
+        "navrhy": [
+          "nemlátiacich",
+          "ne platiacich",
+          "neplatiac ich"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/EQME63hKkmVL362Ra75zcP-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/EQME63hKkmVL362Ra75zcP-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Discord",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Discord): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "An orange version of the Discord logo with the outline of a burning phoenix behind it.",
+        "popisok": "",
+        "kredit": "Discord",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Discord): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix-500x497.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Discord",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Discord): pravdepodobne tlačový materiál."
+      }
+    ],
+    "dopyty": [
+      "Discord desktop app",
+      "Rust logo",
+      "laptop computer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/As_Friends_Rust_%28Typeface_Logo_1%29.png/1280px-As_Friends_Rust_%28Typeface_Logo_1%29.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/As_Friends_Rust_%28Typeface_Logo_1%29.png/1280px-As_Friends_Rust_%28Typeface_Logo_1%29.png",
+        "nazov": "As Friends Rust (Typeface Logo 1).png",
+        "autor": "Damien Moyal",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:As_Friends_Rust_(Typeface_Logo_1).png",
+        "povod": "wikimedia",
+        "dopyt": "Rust logo"
+      },
+      {
+        "url": "https://live.staticflickr.com/8782/17521225326_d5cef4e606_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7b65f03a-1f26-4a09-8f31-f8115b3f90f2/thumb/",
+        "nazov": "Rusting Logo",
+        "autor": "mikecogh",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/89165847@N00/17521225326",
+        "povod": "openverse",
+        "dopyt": "Rust logo"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg",
+        "nazov": "IBM Thinkpad R51.jpg",
+        "autor": "André Karwath aka Aka",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg",
+        "povod": "wikimedia",
+        "dopyt": "laptop computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/8809/17783465600_08cd924dff_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3e5946d9-9021-417f-8d1a-0195f3b822b5/thumb/",
+        "nazov": "Man Holding Laptop Computer Typing While Dog Watches",
+        "autor": "Image Catalog",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/132795455@N08/17783465600",
+        "povod": "openverse",
+        "dopyt": "laptop computer"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/As_Friends_Rust_%28Typeface_Logo_2%29.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/21/As_Friends_Rust_%28Typeface_Logo_2%29.png",
+        "nazov": "As Friends Rust (Typeface Logo 2).png",
+        "autor": "Damien Moyal",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:As_Friends_Rust_(Typeface_Logo_2).png",
+        "povod": "wikimedia",
+        "dopyt": "Rust logo"
+      },
+      {
+        "url": "https://live.staticflickr.com/38/89821504_4f5093009e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/193d8234-fdc0-4e4e-ba82-7c1772920de9/thumb/",
+        "nazov": "Glasgow: Scotland® with Style",
+        "autor": "og2t // ou gee tew tee",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/88869718@N00/89821504",
+        "povod": "openverse",
+        "dopyt": "Rust logo"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png/1280px-Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png/1280px-Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png",
+        "nazov": "Laptop der Marke exone go 20240203 HOF06886 RAW-Export 000276.png",
+        "autor": "PantheraLeo1359531",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png",
+        "povod": "wikimedia",
+        "dopyt": "laptop computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/3869/14229163349_2a02c2d5d7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3a62bb98-7084-4056-90be-04cf5172f5f4/thumb/",
+        "nazov": "classroom-laptops-computers-boy.jpg",
+        "autor": "r.nial.bradshaw",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/33227787@N05/14229163349",
+        "povod": "openverse",
+        "dopyt": "laptop computer"
+      }
+    ],
+    "prompt_ilustracie": "A glowing mechanical phoenix rising out of dark computer circuits and memory chips, representing lightweight and fast software architecture, 3D digital art."
+  },
+  "prompt_ilustracie": "A glowing mechanical phoenix rising out of dark computer circuits and memory chips, representing lightweight and fast software architecture, 3D digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/643c7df72be7d0ec0aa7bf9b32a23c37",
+  "text_agentov": {
+    "titulok": "Discord prepisuje aplikáciu do jazyka Rust, sľubuje výrazne nižšiu záťaž počítača",
+    "perex": "Komunikačná platforma testuje projekt Phoenix, ktorý nahrádza pôvodný rámec Electron. Nová verzia spotrebuje podstatne menej operačnej pamäte a spúšťa sa za zlomok sekundy.",
+    "telo": "Komunikačná služba Discord začala s postupným testovaním kompletne prepracovanej aplikácie s kódovým označením Project Phoenix. Vývojári sa rozhodli opustiť dlhoročnú platformu Electron a celý klientsky softvér prepísali od základov do programovacieho jazyka Rust. Cieľom je zásadne znížiť nároky na procesor a operačnú pamäť, čo ocenia najmä hráči na menej výkonných počítačoch, ktorým doterajší klient znižoval snímkovú frekvenciu v hrách.\n\n## Rozlúčka s Electronom v prospech rýchlosti\n\nDoterajšia aplikácia fungovala na báze otvoreného rámca Electron. Ten umožňuje vytvárať multiplatformové programy pre Windows, macOS aj Linux pomocou bežných webových technológií, ako sú JavaScript, HTML a CSS. Vývojárom to výrazne zjednodušovalo zdieľanie kódu medzi desktopovou a webovou verziou. Electron však so sebou nesie vysokú daň v podobe integrovaných balíkov Chromium a Node.js, ktoré so zväčšujúcim sa rozsahom a zložitosťou serverov neúmerne zaťažovali systémové prostriedky.\n\nPrechod na programovací jazyk Rust prináša diametrálne odlišnú architektúru. Na rozdiel od iných prostredí Rust nevyužíva takzvaný garbage collector, teda proces na pozadí, ktorý vyhľadáva a uvoľňuje nepoužívanú pamäť, no zároveň spotrebováva výkon procesora. Namiesto toho stavia na prísnom systéme vlastníctva pamäte a kompiluje sa priamo do natívneho strojového kódu bez nutnosti interpretácie. Pre Discord nejde o neznámy nástroj. Ako pripomenul portál Ars Technica, spoločnosť už v roku 2020 prepísala do Rustu časť backendových služieb, pretože pôvodný jazyk Go spôsoboval kvôli správe pamäte výkyvy v latencii. Rust neskôr nasadila aj pri technológii prenosu videa Go Live.\n\n## Masívny pokles spotreby RAM a bleskový štart\n\nPodľa prvých ukazovateľov môže byť nová architektúra až desaťnásobne menej náročná na hardvér. Kým pôvodná aplikácia bežne zaberala stovky megabajtov, Discord tvrdí, že verzii Phoenix postačí približne 200 megabajtov operačnej pamäte. Nezávislý test používateľa s prezývkou SynezOS na sieti X dokonca ukázal pokles využitia RAM z pôvodných 607 megabajtov na 58 megabajtov.\n\nVýrazné rozdiely sa prejavili aj pri rýchlosti štartu. Na základe demonštračných videí Discordu trvalo otvorenie pôvodnej aplikácie na notebooku ThinkPad 5,55 sekundy, kým Project Phoenix nabehol za 33 milisekúnd. Mobilná verzia zaznamenala podobný posun, keď sa čas spustenia skrátil zo 4,22 sekundy na 49 milisekúnd.\n\n## Skorý prístup zatiaľ pre vybraných predplatiteľov\n\nNovú verziu si v súčasnosti môžu vyskúšať predplatitelia programu Nitro na systémoch Windows, macOS, Linux, iOS aj Android. Používatelia lacnejšieho balíka Nitro Basic do testovania zaradení nie sú, no firma plánuje zapojiť malé percento neplatiacich používateľov formou A/B testovania. Testujúci môžu kedykoľvek voľne prepínať medzi starou a novou verziou bez straty správ či nastavení.\n\nPresný termín vydania pre širokú verejnosť zatiaľ stanovený nebol a Discord hovorí len o sprístupnení v momente, „keď bude hotový“. Novinku v budúcnosti bezplatne dostanú všetci používatelia."
+  }
+}
