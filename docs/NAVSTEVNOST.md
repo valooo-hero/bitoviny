@@ -12,4 +12,4 @@ V administrácii návštevnosti prepínač uloží iba príznak do localStorage 
 
 ## Aktivácia Search Console (12. december 2026)
 - Property `https://bitoviny.pages.dev/` bola vytvorená a vlastníctvo overené HTML súborom `public/google3900a2639be23829.html` (PR #219); súbor neodstraňovať.
-- Servisný účet `bitoviny-gsc@neofolio-tracker.iam.gserviceaccount.com` (projekt `neofolio-tracker`, bez projektových rolí), Search Console API povolené, JSON kľúč uložený ako production secret `GSC_SERVICE_ACCOUNT` v Pages projekte `bitoviny`.
+- Servisný účet `bitoviny-gsc@bitoviny.iam.gserviceaccount.com` (samostatný Google Cloud projekt `bitoviny`, bez projektových rolí), Search Console API povolené, JSON kľúč uložený ako production secret `GSC_SERVICE_ACCOUNT` v Pages projekte `bitoviny`.
