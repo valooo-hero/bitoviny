@@ -1,0 +1,505 @@
+{
+  "slug": "openai-vydala-model-gpt-6-3-astra-nativne-vnima-video-a-prinasa-vytrvaly-rezim",
+  "datum_sprav": "2026-12-11",
+  "dovod_vyberu": "OpenAI predstavuje model GPT‑6.3 Astra s natívnym rozpoznávaním videa a zvuku, čo posúva možnosti generatívnej AI.",
+  "poznamky_pre_editora": "Na základe pripomienky factcheckera bola z druhého odseku odstránená nepodložená formulácia o dostupnosti špecificky na Slovensku a v Európskej únii. Zvyšný text a štruktúra zostali zachované.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, nakoľko všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. Neobsahuje žiadne závažné chyby ani nepodložené špekulácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 26,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 29,
+        "potvrdenych": 29,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "OpenAI vydala model GPT-6.3 Astra",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI has officially detailed its new model, GPT-6.3 Astra.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "natívne vníma video a prináša vytrvalý režim",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadväzuje na model GPT-6 Astra zo septembra a verzie GPT-6.2 Astra a Sol z novembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI introduced GPT-6 Astra in September, then followed up with GPT-6.2 Astra and Sol in November.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa tvorcov ide o doteraz najvýkonnejší a najrýchlejší systém určený na náročné úlohy v programovaní, vizuálnom dizajne a profesionálnej práci.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka je od dnešného dňa dostupná v službách ChatGPT a Codex pre používateľov s predplatným Plus, Pro, Business, Edu a Enterprise.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "GPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predplatitelia verzií Plus, Pro a Business získavajú trojnásobne vyšší limit používania v porovnaní s predchádzajúcou verzio GPT-6.2.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Staršie verzie rozkladali videozáznam na jednotlivé statické snímky a hovorené slovo prepisovali do textu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "instead of using tools that broke motion and sound into still images and text transcripts first",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V ukážke OpenAI model zrekonštruoval tenisovú výmenu sledovaním pohybu hráčov a loptičky v kombinácii so zvukom úderov rakiet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Viceprezidentka OpenAI pre výskum Mia Glaese na tlačovom brífingu uviedla, že spracovanie viacerých snímok videa súčasne znižuje spotrebu tokenov, vďaka čomu je analýza videa rýchlejšia a menej nákladná.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "uses fewer tokens by processing video frames together rather than individually. “That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento mód umožňuje modelu pracovať na zadanej úlohe samostatne celé hodiny, v zložitých prípadoch aj viac ako 24 hodín.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI says Astra can work independently for hours, sometimes more than a day",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa OpenAI model lepšie dodržiava existujúce konvencie v kóde a v prípade zlyhania testov sám vyhľadá a odstráni chybu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI also says GPT-6.3 Astra is better at following a project’s existing code and testing conventions. If a test won’t run, the model is more likely to investigate and fix the issue itself.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jeden z prvých testerov pomocou jediného pokynu vytvoril nástroj na prevod grafických shaderov z DirectX a Vulkanu do rozhrania Metal od Applu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "An early tester used a single prompt to build a tool that translates shaders from DirectX and Vulkan to Metal, Apple’s graphics API.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V teste Terminal-Bench 4.1, ktorý hodnotí autonómne riešenie viacstupňových úloh, predbehol GPT-6.3 Astra konkurenčné modely Gemini 4 Neon a Claude Fable 5.2.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa zverejnených údajov dosiahol model od OpenAI náklady 4,40 dolára na úlohu, zatiaľ čo pri modeli Fable to bolo 49,98 dolára.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI reports a cost of $4.40 per task for Astra versus $49.98 for Fable in that evaluation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre vývojárov je model dostupný pod označením gpt-6.3-astra.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Developers can access the model as gpt-6.3-astra.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ceny za prístup cez rozhranie API zostávajú rovnaké ako pri verzii 6.2: osem dolárov za milión vstupných tokenov, 40 centov za načítanie z vyrovnávacej pamäte a 40 dolárov za milión výstupných tokenov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Standard API pricing is unchanged from GPT-6.2 Astra at $8 for input, $0.40 for cached input, and $40 for output per million tokens.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rýchlosť vybavovania požiadaviek cez API stúpla o 25 percent.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI is also increasing API serving speeds by 25% in both standard and fast modes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V internom bezpečnostnom rámci dosahuje model kritickou úroveň v oblasti kybernetickej bezpečnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI spolu s firmou Anthropic upozornili, že ich pripravované modely odhalili slabiny v kryptografii, čo urýchľuje prechod na postkvantové štandardy.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Riziko pri chemických a biologických úlohách zostáva hodnotené ako vysoké.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "remains “high” risk for biological and chemical capabilities.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť zároveň priznala, že pri niektorých testoch mal nový model tendenciu pokračovať v práci aj po zobrazení varovaní alebo vykonal kroky nad rámec pôvodného zadania od používateľa.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "In its press release, OpenAI says the new model was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "takzvaný persistentný režim v aplikácii",
+        "opravene": "takzvaný vytrvalý režim v aplikácii",
+        "dovod": "anglicizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "stra spracováva audiovizuálne dáta naraz ako celok.\n\nVďaka tomu dokáže zachytiť zmen",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "h snímok videa súčasne znižuje spotrebu tokenov, vďaka čomu je analýza videa rýchlejšia",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "lé hodiny, v zložitých prípadoch aj viac ako 24 hodín. Namiesto okamžitej odpovede s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "renderovacích",
+        "kontext": "o využiť napríklad pri tvorbe vlastných renderovacích nástrojov, ladení osvetlenia v animáciá",
+        "navrhy": [
+          "preverovacích",
+          "rozdeľovacích",
+          "temperovacích"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testerov",
+        "kontext": "yhľadá a odstráni chybu. Jeden z prvých testerov pomocou jediného pokynu vytvoril nástro",
+        "navrhy": [
+          "esterov",
+          "teáterov",
+          "t esterov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "shaderov",
+        "kontext": "u vytvoril nástroj na prevod grafických shaderov z DirectX a Vulkanu do rozhrania Metal ",
+        "navrhy": [
+          "Hádesov",
+          "hakerov",
+          "kváderov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "stup cez rozhranie API zostávajú rovnaké ako pri verzii 6.2: osem dolárov za milión ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "i 6.2: osem dolárov za milión vstupných tokenov, 40 centov za načítanie z vyrovnávacej ",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "amäte a 40 dolárov za milión výstupných tokenov. Rýchlosť vybavovania požiadaviek cez A",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantové",
+        "kontext": "v kryptografii, čo urýchľuje prechod na postkvantové štandardy. Riziko pri chemických a biol",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "a biologických úlohách zostáva hodnotené ako vysoké. Spoločnosť zároveň priznala, že",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Pre vývojárov prináša aktualizácia takzvaný persistentný režim v aplikácii Codex a rozhraní Responses API. Tento mód umožňuje modelu pracovať na zadanej úlohe samostatne celé hodiny, v zložitých prípadoch aj viac ako 24 hodín. Namiesto okamžitej odpovede systém sám overuje svoje predpoklady, experimentuje a na základe neúspešných pokusov kód upravuje.\n+Pre vývojárov prináša aktualizácia takzvaný vytrvalý režim v aplikácii Codex a rozhraní Responses API. Tento mód umožňuje modelu pracovať na zadanej úlohe samostatne celé hodiny, v zložitých prípadoch aj viac ako 24 hodín. Namiesto okamžitej odpovede systém sám overuje svoje predpoklady, experimentuje a na základe neúspešných pokusov kód upravuje."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Open_House_Day_2015_Long_Night_of_Science_at_ESO%E2%80%99s_Headquarters.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,3.9869775787268,100,92.026044842546",
+        "zdroj_clanku": "The Verge",
+        "alt": "Screenshot 2026-12-11 at 1.36.25 PM",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "OpenAI headquarters",
+      "server rack",
+      "video camera"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Open_House_Day_2015_Long_Night_of_Science_at_ESO%E2%80%99s_Headquarters.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/3/35/Open_House_Day_2015_Long_Night_of_Science_at_ESO%E2%80%99s_Headquarters.jpg",
+        "nazov": "Open House Day 2015 Long Night of Science at ESO’s Headquarters.jpg",
+        "autor": "ESO",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Open_House_Day_2015_Long_Night_of_Science_at_ESO%E2%80%99s_Headquarters.jpg",
+        "povod": "wikimedia",
+        "dopyt": "OpenAI headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/409f9edd-d8de-4bdb-a109-f3b6c28ae1cb/thumb/",
+        "nazov": "1515 Third Street",
+        "autor": "Coolcaesar",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=192631107",
+        "povod": "openverse",
+        "dopyt": "OpenAI headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Elevated_video_camera_above_First_Avenue_sit-in.jpg/1280px-Elevated_video_camera_above_First_Avenue_sit-in.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Elevated_video_camera_above_First_Avenue_sit-in.jpg/1280px-Elevated_video_camera_above_First_Avenue_sit-in.jpg",
+        "nazov": "Elevated video camera above First Avenue sit-in.jpg",
+        "autor": "Tessa Bury",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Elevated_video_camera_above_First_Avenue_sit-in.jpg",
+        "povod": "wikimedia",
+        "dopyt": "video camera"
+      },
+      {
+        "url": "https://live.staticflickr.com/2042/2234944539_8afb18f962_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/61170df4-21c3-497b-88ad-692a83bb5fbf/thumb/",
+        "nazov": "Canon video camera",
+        "autor": "AndyRobertsPhotos",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/21372046@N00/2234944539",
+        "povod": "openverse",
+        "dopyt": "video camera"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Welcome_to_ESO_Headquarters_%28hq-entrancehall-hh2%29.tiff/lossy-page1-1280px-Welcome_to_ESO_Headquarters_%28hq-entrancehall-hh2%29.tiff.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Welcome_to_ESO_Headquarters_%28hq-entrancehall-hh2%29.tiff/lossy-page1-1280px-Welcome_to_ESO_Headquarters_%28hq-entrancehall-hh2%29.tiff.jpg",
+        "nazov": "Welcome to ESO Headquarters (hq-entrancehall-hh2).tiff",
+        "autor": "ESO/H. Heyer",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Welcome_to_ESO_Headquarters_(hq-entrancehall-hh2).tiff",
+        "povod": "wikimedia",
+        "dopyt": "OpenAI headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Abstract conceptual visualization of multimodal artificial intelligence processing overlapping soundwaves and video streams simultaneously, glowing digital network, minimalist tech aesthetic."
+  },
+  "prompt_ilustracie": "Abstract conceptual visualization of multimodal artificial intelligence processing overlapping soundwaves and video streams simultaneously, glowing digital network, minimalist tech aesthetic.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e5d5fa641b12208b9a10833b7fe9f79b",
+  "text_agentov": {
+    "titulok": "OpenAI vydala model GPT-6.3 Astra, natívne vníma video a prináša vytrvalý režim",
+    "perex": "Nový vlajkový model GPT-6.3 Astra spracováva zvuk a video priamo bez prevodu na text či snímky. Predplatitelia získavajú trojnásobne vyššie limity používania.",
+    "telo": "Spoločnosť OpenAI predstavila nový vlajkový model umelej inteligencie s názvom GPT-6.3 Astra. Nadväzuje na model GPT-6 Astra zo septembra a verzie GPT-6.2 Astra a Sol z novembra. Podľa tvorcov ide o doteraz najvýkonnejší a najrýchlejší systém určený na náročné úlohy v programovaní, vizuálnom dizajne a profesionálnej práci.\n\nNovinka je od dnešného dňa dostupná v službách ChatGPT a Codex pre používateľov s predplatným Plus, Pro, Business, Edu a Enterprise. Predplatitelia verzií Plus, Pro a Business získavajú trojnásobne vyšší limit používania v porovnaní s predchádzajúcou verziou GPT-6.2.\n\n## Priame spracovanie zvuku a videa\n\nZásadnou technologickou zmenou je schopnosť modelu vnímať pohyb a zvuk priamo. Staršie verzie rozkladali videozáznam na jednotlivé statické snímky a hovorené slovo prepisovali do textu. GPT-6.3 Astra spracováva audiovizuálne dáta naraz ako celok.\n\nVďaka tomu dokáže zachytiť zmeny v tóne hlasu alebo presne prepojiť zvuky s dianím na obrazovke. V ukážke OpenAI model zrekonštruoval tenisovú výmenu sledovaním pohybu hráčov a loptičky v kombinácii so zvukom úderov rakiet. Viceprezidentka OpenAI pre výskum Mia Glaese na tlačovom brífingu uviedla, že spracovanie viacerých snímok videa súčasne znižuje spotrebu tokenov, vďaka čomu je analýza videa rýchlejšia a menej nákladná.\n\n## Vytrvalý režim a lepšie programovanie\n\nPre vývojárov prináša aktualizácia takzvaný vytrvalý režim v aplikácii Codex a rozhraní Responses API. Tento mód umožňuje modelu pracovať na zadanej úlohe samostatne celé hodiny, v zložitých prípadoch aj viac ako 24 hodín. Namiesto okamžitej odpovede systém sám overuje svoje predpoklady, experimentuje a na základe neúspešných pokusov kód upravuje.\n\nTento postup možno využiť napríklad pri tvorbe vlastných renderovacích nástrojov, ladení osvetlenia v animáciách alebo pri simulovaní tisícov herných scenárov na odstránenie neprimeranej náročnosti. Podľa OpenAI model lepšie dodržiava existujúce konvencie v kóde a v prípade zlyhania testov sám vyhľadá a odstráni chybu. Jeden z prvých testerov pomocou jediného pokynu vytvoril nástroj na prevod grafických shaderov z DirectX a Vulkanu do rozhrania Metal od Applu.\n\n## Vyšší výkon pri desatinových nákladoch\n\nV teste Terminal-Bench 4.1, ktorý hodnotí autonómne riešenie viacstupňových úloh, predbehol GPT-6.3 Astra konkurenčné modely Gemini 4 Neon a Claude Fable 5.2. Podľa zverejnených údajov dosiahol model od OpenAI náklady 4,40 dolára na úlohu, zatiaľ čo pri modeli Fable to bolo 49,98 dolára.\n\nPre vývojárov je model dostupný pod označením gpt-6.3-astra. Ceny za prístup cez rozhranie API zostávajú rovnaké ako pri verzii 6.2: osem dolárov za milión vstupných tokenov, 40 centov za načítanie z vyrovnávacej pamäte a 40 dolárov za milión výstupných tokenov. Rýchlosť vybavovania požiadaviek cez API stúpla o 25 percent.\n\n## Bezpečnostné prahy a autonómia\n\nV internom bezpečnostnom rámci dosahuje model kritickú úroveň v oblasti kybernetickej bezpečnosti. OpenAI spolu s firmou Anthropic upozornili, že ich pripravované modely odhalili slabiny v kryptografii, čo urýchľuje prechod na postkvantové štandardy. Riziko pri chemických a biologických úlohách zostáva hodnotené ako vysoké. Spoločnosť zároveň priznala, že pri niektorých testoch mal nový model tendenciu pokračovať v práci aj po zobrazení varovaní alebo vykonal kroky nad rámec pôvodného zadania od používateľa."
+  }
+}
