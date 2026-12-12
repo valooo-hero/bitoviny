@@ -1,6 +1,6 @@
 ---
-title: Americkí zákonodarcovia žiadajú odchod Jensena Huanga z čela Nvidie po ďalšom výsluchu
-perex: Šéf technologického gigantu Jensen Huang čelil neverejnému výsluchu pred spravodajským výborom Kongresu. Podľa politikov jeho vysvetlenia ohľadom úniku čipov do Číny neobstoja.
+title: Poslanec Pat Fallon po vypočutí vyzval Jensena Huanga na odchod z čela Nvidie
+perex: Šéf Nvidie Jensen Huang 10. decembra vypovedal na neverejnom zasadnutí spravodajského výboru Snemovne reprezentantov. Predseda výboru povedal, že niektoré otázky zostali nezodpovedané.
 sekcia: biznis
 tagy:
 - Nvidia
@@ -11,7 +11,7 @@ tagy:
 publikovane: '2026-12-12T04:24:23+00:00'
 obrazok:
   src: /obrazky/americki-zakonodarcovia-ziadaju-odchod-jensena-huanga-z-cela-nvidie-po-dalsom-vy.webp
-  alt: 'Ilustrácia k článku: Americkí zákonodarcovia žiadajú odchod Jensena Huanga z čela Nvidie po ďalšom výsluchu'
+  alt: Ilustrácia k článku o vypočutí šéfa Nvidie Jensena Huanga
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -26,26 +26,30 @@ zdroje:
   url: https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang
 - nazov: 'Wired: Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee'
   url: https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
+- nazov: "Spravodajský výbor Snemovne reprezentantov: Vyjadrenie predsedu Ricka Crawforda po vypočutí"
+  url: https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/
+- nazov: "Nvidia: Formulár 10-Q pre SEC"
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+- nazov: "Ministerstvo spravodlivosti USA: Obvinenia z presmerovania amerických technológií do Číny"
+  url: https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china
+- nazov: "Písomné vyhlásenie Jensena Huanga z 10. decembra 2026"
+  url: https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf
+- nazov: "The Washington Post: Reakcie zákonodarcov po vypočutí"
+  url: https://www.washingtonpost.com/technology/2026/12/10/lawmakers-probe-chinese-spying-secret-hearing-with-nvidia-ceo/
 ---
 
-Generálny riaditeľ spoločnosti Nvidia Jensen Huang sa ocitol pod bezprecedentným tlakom amerických politikov. Len niekoľko dní po tom, čo sa vďaka podpore prezidenta Donalda Trumpa vrátil do čela spoločnosti, absolvoval 10. decembra neverejné vypočutie pred Osobitným výborom Snemovne reprezentantov pre spravodajské služby. Podľa informácií portálov Tom's Hardware a Wired zákonodarcovia z oboch politických strán odchádzali zo štvorhodinového zasadnutia rozhorčení a mnohí otvorene vyhlásili, že Huang by nemal zostať na svojej pozícii.
+Jensen Huang 10. decembra vypovedal na utajenom zasadnutí spravodajského výboru Snemovne reprezentantov USA. Predseda výboru Rick Crawford uviedol, že šéf Nvidie na niektoré otázky neodpovedal, ale výbor získal nové informácie. Republikánsky poslanec Pat Fallon podľa denníka The Washington Post po vypočutí povedal, že Huang by už nemal viesť Nvidiu. Výbor ako celok takúto výzvu vo svojom vyhlásení nevyslovil.
 
-Pre Huanga išlo už o tretie vystúpenie na pôde Kongresu za posledné týždne. Celá aféra vypukla po odhalení jeho vzťahu s bývalou manažérkou firmy Megaspeed Alice Huangovou, ktorú americké spravodajské služby podozrievajú z kontaktov s čínskou rozviedkou MSS. Tento škandál stál na začiatku Huangovej rezignácie, no po jedenástich dňoch sa za pomoci Bieleho domu vrátil do funkcie. Výbor sa snažil zistiť, aké tajné informácie mohla Alice Huangová získať a ako presne Megaspeed pašovala pokročilé čipy umelej inteligencie do Číny napriek exportným sankciám.
+Huang sa v písomnom vyhlásení ospravedlnil za zlý úsudok pri ochrane svojich zariadení aj v súvislosti so vzťahom s bývalou manažérkou Megaspeed Alice Huangovou. Uviedol, že nevidel dôkazy o kompromitácii svojich zariadení.
 
-## Otázky o národnej bezpečnosti a možnom trestnom čine
+Podľa výkazu Nvidie pre americkú Komisiu pre cenné papiere a burzy predstavenstvo prijalo Huangovu rezignáciu 11. novembra a po sérii rozhovorov ho 22. novembra vrátilo do funkcie. Nvidia uvádza, že predstavenstvo dostalo aj uistenia od vysokých predstaviteľov Bieleho domu. Výkaz nehovorí, že o návrate rozhodol prezident Donald Trump.
 
-Zákonodarcovia dali po neverejnom zasadnutí jasne najavo nespokojnosť s odpoveďami šéfa Nvidie. Republikán Pat Fallon vyhlásil, že má pochybnosti, či konanie nezakladá dôvod na trestné stíhanie alebo minimálne hrubú nedbanlivosť, a zdôraznil, že Huang by podľa neho nemal pokračovať vo funkcii. Republikán Dan Crenshaw poznamenal, že dúfal v upokojenie obáv, no stal sa pravý opak. Demokrat Jim Himes zasa upozornil, že totožnosť a presná rola Alice Huangovej zostávajú naďalej neobjasnené.
+## Obvinenia v prípade Megaspeed
 
-Kritika zaznievala aj voči postupu Bieleho domu. Demokratický kongresman Jason Crow skritizoval administratívu prezidenta Trumpa za nečinnosť a zľahčovanie celej kauzy. Podľa Crowa Huang ukázal ohromujúci nedostatok povedomia či záujmu o geopolitické hrozby a nikto by nemal byť považovaný za príliš dôležitého na to, aby niesol zodpovednosť.
+Americké ministerstvo spravodlivosti 8. decembra oznámilo, že traja muži čelia obvineniam zo sprisahania s cieľom presmerovať servery s čipmi Nvidia do Číny v rozpore s exportnými pravidlami. Podľa prokuratúry mali konať aj v prospech spoločnosti Megaspeed a jej zákazníkov. Ide o tvrdenia obžaloby, nie o rozhodnutie súdu o vine. Alice Huangová ani Jensen Huang nie sú medzi tromi obžalovanými uvedenými v tomto oznámení.
 
-## Predchádzajúce výsluchy a obvinenia z ignorancie
+## Nvidia navrhuje prísnejšie pravidlá pre systémy Vera Rubin
 
-Podobne tvrdým otázkam čelil Huang aj na skorších decembrových vypočutiach. Pred Osobitným výborom pre Čínu trvalo jeho svedectvo dvanásť hodín. Hoci vtedy priznal neoprávnené presmerovanie čipov a odvolal predošlé tvrdenia o tom, že k pašovaniu nedochádza, zákonodarcov popudil častým opakovaním fráz, že si na okolnosti nespomína alebo ich nepozná.
+Huang výboru predstavil plán pre regionálnych poskytovateľov cloudu, ktorým chce Nvidia ponúkať systémy Vera Rubin. Firma by si ponechala vlastníctvo systémov a kontrolovala ich umiestnenie. Poskytovatelia by museli Nvidii oznámiť koncových používateľov a pred sprístupnením systémov získať prípadné požadované exportné licencie. Oznámenie sa týka tohto distribučného modelu, nie všeobecného predplatného pre zahraničných zákazníkov.
 
-Následne pred bankovým výborom Senátu čelil ostrej kritike za uprednostňovanie ziskov pred bezpečnosťou štátu. Senátor Jack Reed ho vtedy obvinil, že verí vo svoju nedotknuteľnosť, keďže sa vďaka Donaldovi Trumpovi vyhýba akejkoľvek zodpovednosti.
-
-## Zmena distribučného modelu a bezpečnostné previerky
-
-Huang vo svojom písomnom vyhlásení priznal, že v minulosti disponoval bezpečnostnými previerkami, neuviedol však ich presnú úroveň. Zároveň prisľúbil, že Nvidia v reakcii na celú aféru prehodnotí pravidlá zahraničného predaja.
-
-Firma plánuje zaviesť model, pri ktorom si ponechá priame vlastníctvo hardvéru a menším zákazníkom či zahraničným partnerom bude pokročilé AI systémy iba poskytovať, pričom cloudoví partneri budú musieť hlásiť koncových používateľov. Nvidia si od tohto predplatného prístupu sľubuje nepretržitý dohľad nad tým, kde sa jednotlivé systémy nachádzajú a kto s nimi pracuje.
+*Oprava (12. decembra 2026): Spresnili sme, kto vyzval na Huangov odchod a kto rozhodol o jeho návrate. Odstránili sme nepodložené tvrdenia o spravodajských kontaktoch a odlíšili obvinenia v prípade Megaspeed od preukázaných skutočností.*
