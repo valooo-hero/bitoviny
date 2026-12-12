@@ -1,0 +1,417 @@
+{
+  "slug": "europsky-projekt-gaia-x-celi-tlaku-musi-priniest-hotovy-produkt-a-zjednodusit-in",
+  "datum_sprav": "2026-12-11",
+  "dovod_vyberu": "Diskusia o GAIA‑X poukazuje na potrebu európskej cloudovej infraštruktúry a jej dopad na slovenský trh.",
+  "poznamky_pre_editora": "Opravy podľa nálezov factcheckera: 1. V záverečnej vete bola vypustená nepodložená zmienka o slovenských dodávateľoch, veta bola preformulovaná neutrálne na európske podniky. 2. K nálezu k číslu 250: išlo o slovné spojenie '250-tisíc', ktoré zodpovedá údaju zo zdroja The Register ('250,000 suppliers in the ecosystem'). Zápis bol v texte upravený na presnú číslicu '250 000 dodávateľov'.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú presne podložené poskytnutým zdrojom The Register. V texte sa nenachádzajú žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Európska iniciatíva GAIA-X, ktorú v roku 2019 odštartovali vlády Francúzska a Nemecka",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The European initiative was launched in 2019 by the French and German governments",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "znížiť závislosť od amerických technologických gigantov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "to promote digital sovereignty and reduce reliance on US big tech.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Catena-X, určený pre automobilový priemysel... Od svojho spustenia v roku 2021 doň vstúpili významné automobilky ako BMW, Mercedes-Benz či Renault, no celkovo združuje iba okolo tisíc firiem.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "BMW, Mercedes-Benz, and Renault are among the roughly 1,000 companies on board since the 2021 launch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ekosystému, ktorý zahŕňa približne 250 000 dodávateľov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a small fraction of the 250,000 suppliers in the ecosystem.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nemecká vláda poskytla dotácie vo výške 23 miliónov eur, predovšetkým na podporu malých a stredných podnikov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Adoption only picked up after the German government invested €23 million to bring in more companies, mostly small and medium-sized ones.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ekosystém DECADE-X, na ktorého vzniku sa podieľal Airbus, eviduje 300 dodávateľov, zatiaľ čo samotný Airbus má v dodávateľskom reťazci 10-tisíc firiem.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "DECADE-X, an aerospace and defense ecosystem co-founded by Airbus, has 300 suppliers on its data space, against 10,000 firms in Airbus's supply chain.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výkonná viceprezidentka Airbusu pre digitálne technológie Catherine Jestinová upozorňuje na interoperabilitu – dátové priestory musia podľa nej vznikať podľa jednotných špecifikácií",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Interoperability is another concern. Catherine Jestin, Airbus executive vice president of digital, said data spaces must be built to common specifications",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Končiaci výkonný riaditeľ GAIA-X Ulrich Ahle priznal, že adopciu doteraz ťahali najmä veľkí hráči, pretože integrácia do systému je stále manuálna a zložitá.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Outgoing CEO Ulrich Ahle admitted that larger organizations had driven adoption... Manual integration is still required.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na otázku, či sa dá do dátového priestoru pripojiť tak jednoducho ako k bežnému webu, odpovedal záporne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Can I join a data space as easily as joining the World Wide Web? The clear answer to these questions is no.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technický riaditeľ Christoph Strnadl preto so svojím tímom pripravuje špeciálne konektory na báze umelej inteligencie",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "CTO Christoph Strnadl and his small tech team are tasked with developing AI connectors to automate onboarding.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nástupca na poste riaditeľa Jérôme Léger prisľúbil, že organizácia uvedie na trh takzvaný agent pre prenos dát v roku 2027.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Incoming CEO Jérôme Léger said... It will be the data transfer agent that we will bring to market in 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "GAIA-X hospodári s ročným rozpočtom približne 4 milióny eur, pričom 85 percent z neho hradia členské spoločnosti a zvyšok Európska únia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Member companies provide 85 percent of its €4 million annual income, with the EU supplying the rest",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Španielsky dotačný program na tvorbu dátových priestorov v objeme 500 miliónov eur sa skončil v auguste",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Ahle said Spain spent €500 million on data space creation, but that program ended in August.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nové kolo nemeckej podpory už vyžaduje, aby projekty do 12 mesiacov predložili udržateľný obchodný model. Ak ho komisia neschváli, projekt nedostane ďalšie financie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "requires projects to present a business model for future operations within 12 months... no further funding will be provided.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "udržateľného biznis modelu.",
+        "opravene": "udržateľného obchodného modelu.",
+        "dovod": "cudzí výraz v texte",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "federovanú",
+        "kontext": " donorom.\n\nProjekt mal pôvodne vytvoriť federovanú cloudovú infraštruktúru a suverénne dát",
+        "navrhy": [
+          "generovanú",
+          "moderovanú",
+          "nedarovanú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovú",
+        "kontext": "Projekt mal pôvodne vytvoriť federovanú cloudovú infraštruktúru a suverénne dátové pries",
+        "navrhy": [
+          "chodovú",
+          "clonovú",
+          "loďovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "u 2021 doň vstúpili významné automobilky ako BMW, Mercedes-Benz či Renault, no celko",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "interoperabilitu",
+        "kontext": "atherine Jestinová navyše upozorňuje na interoperabilitu – dátové priestory musia podľa nej vzni",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stále",
+        "kontext": "hráči, pretože integrácia do systému je stále manuálna a zložitá. Na otázku, či sa dá",
+        "navrhy": [
+          "stála"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (stále) \"stála\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "tového priestoru pripojiť tak jednoducho ako k bežnému webu, odpovedal záporne. Podľ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "i. V hre je aj model „dátového priestoru ako služby“ prevádzkovaný európskymi cloudo",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovými",
+        "kontext": "ru ako služby“ prevádzkovaný európskymi cloudovými poskytovateľmi. Takýto krok by si však ",
+        "navrhy": [
+          "chodovými",
+          "clonovými",
+          "loďovými"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "produktový",
+        "kontext": "žiadal zmluvné garancie úrovne služieb, produktový manažment a stálu technickú podporu. Kt",
+        "navrhy": [
+          "produktov",
+          "produktov ý"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Iniciatíva za európsku digitálnu suverenitu GAIA-X musí po rokoch plánovania preukázať praktický prínos. Pre zložité zapájanie a krátenie verejných dotácií čelí tlaku na vytvorenie udržateľného biznis modelu.\n+Iniciatíva za európsku digitálnu suverenitu GAIA-X musí po rokoch plánovania preukázať praktický prínos. Pre zložité zapájanie a krátenie verejných dotácií čelí tlaku na vytvorenie udržateľného obchodného modelu."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/NASA_Missions_Probe_What_May_Be_a_1-In-10%2C000-Year_Gamma-ray_Burst_%28SVS14317_-_Gaia_burst%29.gif",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2019/12/Matthew-Prince-CloudflareDSC00252.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Matthew Prince (Cloudflare CEO)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=110",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Russell Brandom",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5308746&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "GAIA-X data center",
+      "cloud data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/NASA_Missions_Probe_What_May_Be_a_1-In-10%2C000-Year_Gamma-ray_Burst_%28SVS14317_-_Gaia_burst%29.gif",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/8/8d/NASA_Missions_Probe_What_May_Be_a_1-In-10%2C000-Year_Gamma-ray_Burst_%28SVS14317_-_Gaia_burst%29.gif",
+        "nazov": "NASA Missions Probe What May Be a 1-In-10,000-Year Gamma-ray Burst (SVS14317 - Gaia burst).gif",
+        "autor": "NASA's Scientific Visualization Studio - Scott Wiessinger, Francis Reddy, Brad Cenko, Eric Burns",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NASA_Missions_Probe_What_May_Be_a_1-In-10,000-Year_Gamma-ray_Burst_(SVS14317_-_Gaia_burst).gif",
+        "povod": "wikimedia",
+        "dopyt": "GAIA-X data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nazov": "Center of the Milky Way Galaxy IV – Composite.jpg",
+        "autor": "NASA/JPL-Caltech/ESA/CXC/STScI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "povod": "wikimedia",
+        "dopyt": "cloud data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/8686/16810027983_dd3678f66c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/303a64e6-8ad9-464a-8616-b45b0e7a8944/thumb/",
+        "nazov": "Cloudy Earth",
+        "autor": "NASA Goddard Photo and Video",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24662369@N07/16810027983",
+        "povod": "openverse",
+        "dopyt": "cloud data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/STS-130_exhaust_cloud_engulfs_Launch_Pad_39A.jpg/1280px-STS-130_exhaust_cloud_engulfs_Launch_Pad_39A.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/STS-130_exhaust_cloud_engulfs_Launch_Pad_39A.jpg/1280px-STS-130_exhaust_cloud_engulfs_Launch_Pad_39A.jpg",
+        "nazov": "STS-130 exhaust cloud engulfs Launch Pad 39A.jpg",
+        "autor": "NASA/Sandra Joseph and Kevin O'Connell",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:STS-130_exhaust_cloud_engulfs_Launch_Pad_39A.jpg",
+        "povod": "wikimedia",
+        "dopyt": "cloud data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/585/21851446419_744912d27a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/277ecc00-5513-46f3-a3ae-dfa4c3943ad9/thumb/",
+        "nazov": "Space Technology Demo at NASA Wallops",
+        "autor": "NASA Goddard Photo and Video",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24662369@N07/21851446419",
+        "povod": "openverse",
+        "dopyt": "cloud data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A conceptual digital illustration of interconnected geometric cloud nodes and data pathways shaped across a stylized map of Europe, with glowing connection points struggling to link together."
+  },
+  "prompt_ilustracie": "A conceptual digital illustration of interconnected geometric cloud nodes and data pathways shaped across a stylized map of Europe, with glowing connection points struggling to link together.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/278596008fab98208e4ca75f4ba3a8a8",
+  "text_agentov": {
+    "titulok": "Európsky projekt GAIA-X čelí tlaku: musí priniesť hotový produkt a zjednodušiť integráciu",
+    "perex": "Iniciatíva za európsku digitálnu suverenitu GAIA-X musí po rokoch plánovania preukázať praktický prínos. Pre zložité zapájanie a krátenie verejných dotácií čelí tlaku na vytvorenie udržateľného obchodného modelu.",
+    "telo": "Európska iniciatíva GAIA-X, ktorú v roku 2019 odštartovali vlády Francúzska a Nemecka s cieľom posilniť digitálnu suverenitu a znížiť závislosť od amerických technologických gigantov, sa ocitla v zlomovom bode. Po rokoch navrhovania technickej architektúry a pravidiel čelí požiadavkám, aby dodala skutočne použiteľné a komerčne životaschopné produkty. Ako informoval technologický portál The Register, trpezlivosť dochádza členským podnikom aj štátnym donorom.\n\nProjekt mal pôvodne vytvoriť federovanú cloudovú infraštruktúru a suverénne dátové priestory, kde si firmy môžu bezpečne vymieňať informácie podľa jednotných pravidiel. Praktická implementácia však postupuje veľmi pomaly.\n\n## Pomalá adopcia v kľúčových odvetviach\n\nPríkladom pomalého rozbehu je vlajkový projekt Catena-X, určený pre automobilový priemysel. Od svojho spustenia v roku 2021 doň vstúpili významné automobilky ako BMW, Mercedes-Benz či Renault, no celkovo združuje iba okolo tisíc firiem. To predstavuje zanedbateľný zlomok z ekosystému, ktorý zahŕňa približne 250 000 dodávateľov. Väčšie zapájanie sa rozbehlo až po tom, čo nemecká vláda poskytla dotácie vo výške 23 miliónov eur, predovšetkým na podporu malých a stredných podnikov.\n\nPodobná situácia nastala v leteckom a obrannom sektore. Ekosystém DECADE-X, na ktorého vzniku sa podieľal Airbus, eviduje 300 dodávateľov, zatiaľ čo samotný Airbus má v dodávateľskom reťazci 10-tisíc firiem. Výkonná viceprezidentka Airbusu pre digitálne technológie Catherine Jestinová navyše upozorňuje na interoperabilitu – dátové priestory musia podľa nej vznikať podľa jednotných špecifikácií, aby navzájom vôbec dokázali spolupracovať.\n\n## Bariéry pre malé a stredné podniky\n\nKončiaci výkonný riaditeľ GAIA-X Ulrich Ahle priznal, že adopciu doteraz ťahali najmä veľkí hráči, pretože integrácia do systému je stále manuálna a zložitá. Na otázku, či sa dá do dátového priestoru pripojiť tak jednoducho ako k bežnému webu, odpovedal záporne. Podľa neho už nie je dlhodobo udržateľné, aby štát musel firmám za vstup do siete platiť dotácie.\n\nTechnický riaditeľ Christoph Strnadl preto so svojím tímom pripravuje špeciálne konektory na báze umelej inteligencie, ktoré by vstup nových účastníkov zautomatizovali. V hre je aj model „dátového priestoru ako služby“ prevádzkovaný európskymi cloudovými poskytovateľmi. Takýto krok by si však vyžiadal zmluvné garancie úrovne služieb, produktový manažment a stálu technickú podporu. Kto tieto náklady zaplatí, zatiaľ organizácia verejne nespresnila.\n\nNástupca na poste riaditeľa Jérôme Léger prisľúbil, že organizácia uvedie na trh takzvaný agent pre prenos dát v roku 2027. Mal by byť jednoducho inštalovateľný, bezpečný a štandardizovaný pre celý trh.\n\n## Krátenie štátnych peňazí\n\nGAIA-X hospodári s ročným rozpočtom približne 4 milióny eur, pričom 85 percent z neho hradia členské spoločnosti a zvyšok Európska únia. Obe skupiny žiadajú za svoje peniaze hmatateľné výsledky. Verejné financovanie sa navyše sprísňuje. Španielsky dotačný program na tvorbu dátových priestorov v objeme 500 miliónov eur sa skončil v auguste a nové kolo nemeckej podpory už vyžaduje, aby projekty do 12 mesiacov predložili udržateľný obchodný model. Ak ho komisia neschváli, projekt nedostane ďalšie financie.\n\nPre európske podniky to znamená, že spoločné dátové priestory budú reálne použiteľné až vtedy, keď GAIA-X zjednoduší technické požiadavky na integráciu."
+  }
+}
