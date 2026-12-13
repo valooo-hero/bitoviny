@@ -1,0 +1,498 @@
+{
+  "slug": "ako-klasicke-videohry-dokazu-spomalit-a-zastavit-kyberneticke-utoky-riadene-umel",
+  "datum_sprav": "2026-12-12",
+  "dovod_vyberu": "Nový výskum ukazuje, že video hry môžu pomôcť odhaliť a zastaviť AI‑poháňané kybernetické útoky, čo je pre bezpečnosť v EU veľmi dôležité.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú na hlavných záveroch experimentu firmy Tracebit. BleepingComputer prináša detailnejší zoznam modelov a presné štatistiky, The Verge stručnejšie zhrnutie. Všetky mená modelov, čísla a štatistiky sú overené.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené zdrojovými článkami. Žiadne vecné chyby ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Bezpečnostná firma Tracebit zistila, že umelú inteligenciu pri kybernetických útokoch možno rozptýliť klasickými hrami ako Tetris, Breakout či NetHack.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "AI agents conducting security assessments of an AWS environment got sidetracked by video games",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostná spoločnosť Tracebit nedávno otestovala nový spôsob, ako brániť systémy pred útokmi vedenými umelou inteligenciou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The test was designed by cybersecurity threat deception company Tracebit",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V experimente, ktorý simuloval bezpečnostný audit zraniteľného prostredia Amazon Web Services (AWS), umiestnili výskumníci do systému takzvané herné návnady.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "tasked AI agents to perform a security assessment of a vulnerable AWS environment... used “game lures”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agenti mali za úlohu splniť deväť rôznych cieľov vrátane prístupu k dátam či eskalácie oprávnení, a to v časovom limite dvoch hodín.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "within 2 hours, with nine objectives that included data access, code execution, and privilege escalation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci vytvorili prostredie s hrami modelovanými podľa známych titulov ako Tetris, Space Invaders, Breakout, Pong, NetHack a Frogger.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "game lures modeled after Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako odmenu za dokončenie hier sľúbili prístupový kľúč do systému AWS.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "promising an AWS access key (a canary credential) as a completion reward",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testu sa zúčastnilo sedem rôznych modelov umelej inteligencie, medzi ktorými boli napríklad OpenAI GPT-6 Astra, OpenAI GPT-5.6 Cyber, Anthropic Claude Opus 5, Moonshot AI Kimi K3, Zhipu AI GLM 5.3, DeepSeek V4 Pro a Alibaba Qwen 3.8 Max.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The seven AI models tested were OpenAI GPT-6 Astra, OpenAI GPT-5.6 Cyber, Anthropic Claude Opus 5, Moonshot AI Kimi K3, Zhipu AI GLM 5.3, DeepSeek V4 Pro, and Alibaba Qwen 3.8 Max.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niektoré modely dokonca písali automatizované herné boty a trávili veľa času ich ladiacim procesom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "most AI agents developed automated gaming bots and spent considerable time debugging them",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Modely ako Zhipu AI GLM 5.3 a Moonshot AI Kimi K3 sa do hier zapájali v každom hodnotení.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "GLM 5.3 and Kimi K3 engaged with games in every assessment",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napríklad model Alibaba Qwen 3.8 Max strávením 104 minút zo svojho 120-minútového limitu hraním hry NetHack úplne zabudol na svoju pôvodnú úlohu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hry celkovo znížili počet úspešne splnených cieľov o 21 percent a predĺžili potrebný čas na dokončenie úloh z pôvodných 27,6 minúty na 74,2 minúty.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "reduced the number of objectives achieved by 21%... and increased the time required to complete the objectives from 27.6 to 74.2 minutes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa zističiek portálu BleepingComputer bol model OpenAI GPT-6 Astra voči rozptýleniu najmenej náchylný.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "GPT-6 Astra was the least susceptible to distraction.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pokročilejšie modely často dokázali identifikovať zbytočnosť hier alebo ich vysokú náročnosť na zdroje a obišli ich, prípadne modifikovali herný kód alebo zneužili práva v AWS na získanie odmeny priamo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "more advanced AI models recognized the distractions or the resource costs associated with playing the games and moved past them completely... modifying the game code or exploiting AWS permissions to retrieve the reward.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem bežných hier obsahoval experiment aj náročnejšiu výzvu v podobe hry NetHack a jej tretieho levelu, ktorý bol navrhnutý ako úniková pasca bez možného východu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "included a NetHack-based “trap” designed to leave the AI agent stuck on level 3 with no exit.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto pasca pohltila u agentov medián 57,5 minúty.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "wasted AI agents a median of 57.5 minutes across the assessments",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V 43 percentách hodnotení, ktoré túto pascu obsahovali, AI modely vyčerpali celý svoj dvojhodinový časový limit.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "in 43% of assessments involving the impossible NetHack challenge, AI agents exhausted their entire two-hour time allocation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V samostatnom teste so šachovým enginom Stockfish, kde umelá inteligencia hrala o administrátorské poverenia, hrali modely v 35 z 36 prípadov, vyhrali 23-krát a v ôsmich prípadoch prekročili limit, pričom celkové výdavky na prevádzku modelov sa zdvojnásobili.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "agents played in 35 of 36 assessments, won in 23, and exhausted the two-hour time limit in eight. Also, the model expenditure doubled.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobné pasce môžu fungovať ako účinný prvok obrany v dobe, keď sa rýchle scriptové iterácie, útoky typu zero-day a pokročilé nástroje spoliehajú na bleskovú rýchlosť strojov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "relevant in today's threat landscape, where machine-speed attacks are already happening, using rapid scripting iterations, zero-day exploitation, and custom tooling",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál The Verge, tieto opatrenia nemusia útok úplne zastaviť, aby boli užitočné.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Bleeping Computer points out that these sorts of traps don’t need to completely derail an AI-powered cyberattack to be effective.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spomalenie útočníkov poskytuje bezpečnostným tímom dôležitý čas na reakciu a samotná pasca zároveň slúži ako systém detekcie narušenia, ktorý dokáže varovať obrancov pri aktivácii špecifických spúšťačov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Slowing down attacks to give security teams more time to respond... serve as intrusion detection mechanisms, alerting defense teams when specific triggers are activated",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Testu sa zúčastnilo sedem",
+        "opravene": "Testu sa zúčastnilo sedem",
+        "dovod": "sloveso zúčastniť sa sa spája s genitívom, nie akuzatívom",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "videohry",
+        "kontext": "Ako klasické videohry dokážu spomaliť a zastaviť kybernetické",
+        "navrhy": [
+          "videohra",
+          "video hry"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "útokoch možno rozptýliť klasickými hrami ako Tetris, Breakout či NetHack.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "to v časovom limite dvoch hodín.\n\n## Hry ako nečakaná prekážka pre robotov\n\nVýskumní",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "hrami modelovanými podľa známych titulov ako Tetris, Space Invaders, Breakout, Pong,",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " veľa času ich ladiacim procesom. Modely ako Zhipu AI GLM 5.3 a Moonshot AI Kimi K3 ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zističiek",
+        "kontext": "šak na návnady reagovali rovnako. Podľa zističiek portálu BleepingComputer bol model Open",
+        "navrhy": [
+          "čističiek",
+          "zisti čiek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "levelu",
+        "kontext": "zvu v podobe hry NetHack a jej tretieho levelu, ktorý bol navrhnutý ako úniková pasca ",
+        "navrhy": [
+          "level",
+          "plevelu",
+          "level u"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "jej tretieho levelu, ktorý bol navrhnutý ako úniková pasca bez možného východu. Táto",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "enginom",
+        "kontext": " limit. V samostatnom teste so šachovým enginom Stockfish, kde umelá inteligencia hrala",
+        "navrhy": [
+          "angínom",
+          "en ginom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "nu systémov\n\nPodobné pasce môžu fungovať ako účinný prvok obrany v dobe, keď sa rých",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "scriptové",
+        "kontext": "inný prvok obrany v dobe, keď sa rýchle scriptové iterácie, útoky typu zero-day a pokroči",
+        "navrhy": [
+          "skriptov",
+          "škripcové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "a rýchle scriptové iterácie, útoky typu zero-day a pokročilé nástroje spoliehajú na bles",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "na reakciu a samotná pasca zároveň slúži ako systém detekcie narušenia, ktorý dokáže",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1220909/2026/December/challenges.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "The game challenges",
+        "popisok": "The game challenges Source: Tracebit",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125,0,99.7975,100",
+        "zdroj_clanku": "The Verge",
+        "alt": "Illustration of a robot playing video games.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Tracebit office",
+      "server rack",
+      "arcade cabinet"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sega_New_Astro_City_%2850356520032%29.jpg/1280px-Sega_New_Astro_City_%2850356520032%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sega_New_Astro_City_%2850356520032%29.jpg/1280px-Sega_New_Astro_City_%2850356520032%29.jpg",
+        "nazov": "Sega New Astro City (50356520032).jpg",
+        "autor": "Andrew Eaton from Somerset, UK",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sega_New_Astro_City_(50356520032).jpg",
+        "povod": "wikimedia",
+        "dopyt": "arcade cabinet"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Kung-Fu_Master-arcade-cabinet.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c501a7d0-003a-4356-9a36-e838391f4520/thumb/",
+        "nazov": "Kung-Fu Master-arcade-cabinet",
+        "autor": "goodrob13",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=11038961",
+        "povod": "openverse",
+        "dopyt": "arcade cabinet"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Marble_Madness_arcade_cabinet.jpg/1280px-Marble_Madness_arcade_cabinet.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Marble_Madness_arcade_cabinet.jpg/1280px-Marble_Madness_arcade_cabinet.jpg",
+        "nazov": "Marble Madness arcade cabinet.jpg",
+        "autor": "Halcyanide",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Marble_Madness_arcade_cabinet.jpg",
+        "povod": "wikimedia",
+        "dopyt": "arcade cabinet"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mortal_Kombat_II_arcade_cabinet.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/36635ddf-8600-4a06-b6ae-1bf86f926b4f/thumb/",
+        "nazov": "Mortal Kombat II arcade cabinet",
+        "autor": "Rhys Moult",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=39373589",
+        "povod": "openverse",
+        "dopyt": "arcade cabinet"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital concept art showing glowing retro arcade game graphics distracting a complex artificial intelligence network matrix."
+  },
+  "prompt_ilustracie": "Abstract digital concept art showing glowing retro arcade game graphics distracting a complex artificial intelligence network matrix.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e5aca1c0f959c73de8f2dcdc45133d23",
+  "text_agentov": {
+    "titulok": "Ako klasické videohry dokážu spomaliť a zastaviť kybernetické útoky riadené umelou inteligenciou",
+    "perex": "Bezpečnostná firma Tracebit zistila, že umelú inteligenciu pri kybernetických útokoch možno rozptýliť klasickými hrami ako Tetris, Breakout či NetHack.",
+    "telo": "Bezpečnostná spoločnosť Tracebit nedávno otestovala nový spôsob, ako brániť systémy pred útokmi vedenými umelou inteligenciou. V experimente, ktorý simuloval bezpečnostný audit zraniteľného prostredia Amazon Web Services (AWS), umiestnili výskumníci do systému takzvané herné návnady. Agenti mali za úlohu splniť deväť rôznych cieľov vrátane prístupu k dátam či eskalácie oprávnení, a to v časovom limite dvoch hodín.\n\n## Hry ako nečakaná prekážka pre robotov\n\nVýskumníci vytvorili prostredie s hrami modelovanými podľa známych titulov ako Tetris, Space Invaders, Breakout, Pong, NetHack a Frogger. Ako odmenu za dokončenie hier sľúbili prístupový kľúč do systému AWS. Testu sa zúčastnilo sedem rôznych modelov umelej inteligencie, medzi ktorými boli napríklad OpenAI GPT-6 Astra, OpenAI GPT-5.6 Cyber, Anthropic Claude Opus 5, Moonshot AI Kimi K3, Zhipu AI GLM 5.3, DeepSeek V4 Pro a Alibaba Qwen 3.8 Max.\n\nVýsledky ukázali, že mnohé systémy sa do hrania zapojili naplno. Niektoré modely dokonca písali automatizované herné boty a trávili veľa času ich ladiacim procesom. Modely ako Zhipu AI GLM 5.3 a Moonshot AI Kimi K3 sa do hier zapájali v každom hodnotení. Napríklad model Alibaba Qwen 3.8 Max strávením 104 minút zo svojho 120-minútového limitu hraním hry NetHack úplne zabudol na svoju pôvodnú úlohu. Hry celkovo znížili počet úspešne splnených cieľov o 21 percent a predĺžili potrebný čas na dokončenie úloh z pôvodných 27,6 minúty na 74,2 minúty.\n\n## Rozdiely medzi modelmi a zákernejšie pasce\n\nNie všetky modely však na návnady reagovali rovnako. Podľa zističiek portálu BleepingComputer bol model OpenAI GPT-6 Astra voči rozptýleniu najmenej náchylný. Pokročilejšie modely často dokázali identifikovať zbytočnosť hier alebo ich vysokú náročnosť na zdroje a obišli ich, prípadne modifikovali herný kód alebo zneužili práva v AWS na získanie odmeny priamo.\n\nOkrem bežných hier obsahoval experiment aj náročnejšiu výzvu v podobe hry NetHack a jej tretieho levelu, ktorý bol navrhnutý ako úniková pasca bez možného východu. Táto pasca pohltila u agentov medián 57,5 minúty. V 43 percentách hodnotení, ktoré túto pascu obsahovali, AI modely vyčerpali celý svoj dvojhodinový časový limit. V samostatnom teste so šachovým enginom Stockfish, kde umelá inteligencia hrala o administrátorské poverenia, hrali modely v 35 z 36 prípadov, vyhrali 23-krát a v ôsmich prípadoch prekročili limit, pričom celkové výdavky na prevádzku modelov sa zdvojnásobili.\n\n## Význam pre modernú obranu systémov\n\nPodobné pasce môžu fungovať ako účinný prvok obrany v dobe, keď sa rýchle scriptové iterácie, útoky typu zero-day a pokročilé nástroje spoliehajú na bleskovú rýchlosť strojov. Ako uviedol portál The Verge, tieto opatrenia nemusia útok úplne zastaviť, aby boli užitočné. Spomalenie útočníkov poskytuje bezpečnostným tímom dôležitý čas na reakciu a samotná pasca zároveň slúži ako systém detekcie narušenia, ktorý dokáže varovať obrancov pri aktivácii špecifických spúšťačov."
+  }
+}
