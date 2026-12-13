@@ -1,0 +1,490 @@
+{
+  "slug": "ledger-vyzyva-pouzivatelov-taprootu-na-presun-bitcoinov-starsia-verzia-aplikacie",
+  "datum_sprav": "2026-12-12",
+  "dovod_vyberu": "Ledger varuje používateľov Taproot, aby presunuli prostriedky, čo poukazuje na aktuálne riziká v kryptomenovej bezpečnosti.",
+  "poznamky_pre_editora": "Zmenila som časť textu týkajúcu sa finančnej sumy za októbrový útok – v súlade s nálezom factcheckera som odstránila nepodložený prepočet sumy 86 miliónov dolárov na eurá, keďže zdroj uvádza iba dolárovú sumu.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý, pretože všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutom zdrojovom článku. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 11,
+        "potvrdenych": 9,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 10,
+        "potvrdenych": 9,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 12,
+        "potvrdenych": 12,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Ledger vyzýva používateľov Taprootu na presun bitcoinov, staršia verzia aplikácie mala chybu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Ledger tells Taproot users to move funds",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrobca hardvérových kryptomenových peňaženiek Ledger oficiálne potvrdil bezpečnostnú zraniteľnosť v starších verziách svojej aplikácie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prostredníctvom sociálnej siete X zverejnila naliehavé varovanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "In a post on X, the company said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "známych ako Taproot, ktoré sa v peňaženkách dajú jednoducho rozpoznať podľa počiatočných znakov „bc1p“",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "If you use Bitcoin Taproot (bc1p)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "aplikácie Ledger Bitcoin vo verzii staršej než 2.6.0",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "older than 2.6.0",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ledger vo svojom verejnom vyhlásení uviedol: „Považujte celý účet za potenciálne ohrozený a presuňte svoje prostriedky ešte dnes.“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "treat the whole account as potentially at risk and move your funds today.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tajná obnovovacia fráza, známa ako seed, touto chybou nie je ovplyvnená",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Your secret recovery phrase is not affected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na existenciu zraniteľnosti pôvodne upozornila analytická skupina Galaxy Research",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Galaxy Research identified the flaw",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "množiace sa hlásenia samotných používateľov na internetových fórach a sociálnych sieťach, kde sa sťažovali na nečakané a nevysvetliteľné vyprázdnenie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "This followed users reporting online that their accounts had been drained.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "približne 1 200 bitcoinov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "around 1,200 BTC was potentially left vulnerable.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "začiatkom decembra identifikoval 22 adries typu Taproot, ktoré boli úplne vyprázdnené",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "identified 22 Taproot addresses that had been emptied in early December",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v októbri, keď v dôsledku útoku na dodávateľský reťazec prišli jeho zákazníci o kryptomeny v hodnote približne 86 miliónov dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "stolen from customers in a supply chain attack in October. In that incident, hardware wallets sold by a third-party were found to have been tampered with.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "bitcoinov",
+        "kontext": " vyzýva používateľov Taprootu na presun bitcoinov, staršia verzia aplikácie mala chybu",
+        "navrhy": [
+          "Bitcoin"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "bitcoinovej",
+        "kontext": "ečnostnú zraniteľnosť vo svojej staršej bitcoinovej aplikácii. Používatelia adries typu Tap",
+        "navrhy": [
+          "batožinovej",
+          "betónovej",
+          "biatlonovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "kryptomeny",
+        "kontext": "Taproot by mali okamžite presunúť svoje kryptomeny.",
+        "navrhy": [
+          "kryptomérny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomenových",
+        "kontext": "Výrobca hardvérových kryptomenových peňaženiek Ledger oficiálne potvrdil be",
+        "navrhy": [
+          "kryptónových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinových",
+        "kontext": ".\n\nProblém sa týka špecifického formátu bitcoinových adries známych ako Taproot, ktoré sa v ",
+        "navrhy": [
+          "batožinových",
+          "betónových",
+          "biatlonových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "kého formátu bitcoinových adries známych ako Taproot, ktoré sa v peňaženkách dajú je",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinovú",
+        "kontext": "í z takejto adresy v minulosti odoslali bitcoinovú platbu prostredníctvom zastaraného soft",
+        "navrhy": [
+          "Litvínovu",
+          "batožinovú",
+          "betónovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinové",
+        "kontext": "Výstraha platí pre každého, kto používa bitcoinové adresy typu Taproot a v minulosti odosl",
+        "navrhy": [
+          "Litvínove",
+          "Pitcairnove",
+          "batožinové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinovú",
+        "kontext": "resy typu Taproot a v minulosti odoslal bitcoinovú platbu prostredníctvom aplikácie Ledger",
+        "navrhy": [
+          "Litvínovu",
+          "batožinovú",
+          "betónovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vážne",
+        "kontext": " svojmu účtu pristupovať tak, akoby bol vážne kompromitovaný. Ledger vo svojom verejn",
+        "navrhy": [
+          "vážny"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (vážne) \"vážny\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " fakt, že tajná obnovovacia fráza, známa ako seed, touto chybou nie je ovplyvnená an",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "seed",
+        "kontext": ", že tajná obnovovacia fráza, známa ako seed, touto chybou nie je ovplyvnená ani odh",
+        "navrhy": [
+          "Sereď",
+          "sceď",
+          "sed"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinové",
+        "kontext": "využívali zraniteľné verzie aplikácie a bitcoinové adresy formátu Taproot, by mali bez meš",
+        "navrhy": [
+          "Litvínove",
+          "Pitcairnove",
+          "batožinové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomenových",
+        "kontext": " a nevysvetliteľné vyprázdnenie svojich kryptomenových účtov.\n\nAnalytici z Galaxy Research odh",
+        "navrhy": [
+          "kryptónových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinov",
+        "kontext": "ystavila nebezpečenstvu približne 1 200 bitcoinov. Výskumný tím navyše spresnil, že začia",
+        "navrhy": [
+          "Bitcoin"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "relatívne",
+        "kontext": "o ďalší závažný bezpečnostný incident v relatívne krátkom časovom horizonte. Výrobca hard",
+        "navrhy": [
+          "relatívnom"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (relatívne) \"relatívnom\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomeny",
+        "kontext": "ateľský reťazec prišli jeho zákazníci o kryptomeny v hodnote približne 86 miliónov dolárov",
+        "navrhy": [
+          "kryptomérny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "Najnovšia",
+        "kontext": "učením zákazníkom fyzicky manipulované. Najnovšia softvérová chyba v bitcoinovej aplikáci",
+        "navrhy": [
+          "Nová"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (Najnovšia) \"nová\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bitcoinovej",
+        "kontext": "ipulované. Najnovšia softvérová chyba v bitcoinovej aplikácii tak opätovne zasiahla povesť ",
+        "navrhy": [
+          "batožinovej",
+          "betónovej",
+          "biatlonovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "značky Ledger, ktorá je dlhodobo vnímaná ako popredné riešenie pre bezpečnú úschovu ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Carteira-hardware-ledger.jpg/1280px-Carteira-hardware-ledger.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "An illustration showing coins with the Ethereum logo on it",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Ledger Nano X",
+      "hardware cryptocurrency wallet",
+      "crypto hardware wallet"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Carteira-hardware-ledger.jpg/1280px-Carteira-hardware-ledger.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Carteira-hardware-ledger.jpg/1280px-Carteira-hardware-ledger.jpg",
+        "nazov": "Carteira-hardware-ledger.jpg",
+        "autor": "Roderart",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Carteira-hardware-ledger.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Ledger Nano X"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg/1280px-An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg/1280px-An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg",
+        "nazov": "An actual Bitcoin transaction from the Kraken cryptocurrency exchange to a hardware LedgerWallet.jpg",
+        "autor": "FlippyFlink",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg",
+        "povod": "wikimedia",
+        "dopyt": "hardware cryptocurrency wallet"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2e82f5c3-d38f-4250-bcac-54dbe70d4bde/thumb/",
+        "nazov": "Coldcard Hardware Cryptocurrency Wallet - Crypto",
+        "autor": "Tony Webster",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=160014450",
+        "povod": "openverse",
+        "dopyt": "hardware cryptocurrency wallet"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg/1280px-Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg/1280px-Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg",
+        "nazov": "Coldcard Hardware Cryptocurrency Wallet - Crypto.jpg",
+        "autor": "Tony Webster",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg",
+        "povod": "wikimedia",
+        "dopyt": "crypto hardware wallet"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/0c9f0274-1ffc-4163-95c4-5d5f951e6069/thumb/",
+        "nazov": "An actual Bitcoin transaction from the Kraken cryptocurrency exchange to a hardware LedgerWallet",
+        "autor": "FlippyFlink",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=62254359",
+        "povod": "openverse",
+        "dopyt": "hardware cryptocurrency wallet"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Trezor_-_Hard_Wallet-_Cold_Storage_for_Cryptocurrency.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/9/98/Trezor_-_Hard_Wallet-_Cold_Storage_for_Cryptocurrency.jpg",
+        "nazov": "Trezor - Hard Wallet- Cold Storage for Cryptocurrency.jpg",
+        "autor": "Sanjev Rajaram",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Trezor_-_Hard_Wallet-_Cold_Storage_for_Cryptocurrency.jpg",
+        "povod": "wikimedia",
+        "dopyt": "hardware cryptocurrency wallet"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Coinkite_Coldcard_Hardware_Wallet_%2843153914460%29.png",
+        "nahlad": "https://api.openverse.org/v1/images/a88387c6-8252-4e18-ba46-9a7d1eb30999/thumb/",
+        "nazov": "Coinkite Coldcard Hardware Wallet (43153914460)",
+        "autor": "Gareth Halfacree from Bradford, UK",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=97147441",
+        "povod": "openverse",
+        "dopyt": "hardware cryptocurrency wallet"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trezor_Safe_7.jpg/1280px-Trezor_Safe_7.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trezor_Safe_7.jpg/1280px-Trezor_Safe_7.jpg",
+        "nazov": "Trezor Safe 7.jpg",
+        "autor": "FlippyFlink",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Trezor_Safe_7.jpg",
+        "povod": "wikimedia",
+        "dopyt": "hardware cryptocurrency wallet"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic 3D render of a digital cryptocurrency hardware wallet with a glowing warning shield icon and abstract blockchain lines."
+  },
+  "prompt_ilustracie": "Symbolic 3D render of a digital cryptocurrency hardware wallet with a glowing warning shield icon and abstract blockchain lines.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/9bd7927db996fe0e458967a96d80e3ac",
+  "text_agentov": {
+    "titulok": "Ledger vyzýva používateľov Taprootu na presun bitcoinov, staršia verzia aplikácie mala chybu",
+    "perex": "Výrobca hardvérových peňaženiek Ledger potvrdil bezpečnostnú zraniteľnosť vo svojej staršej bitcoinovej aplikácii. Používatelia adries typu Taproot by mali okamžite presunúť svoje kryptomeny.",
+    "telo": "Výrobca hardvérových kryptomenových peňaženiek Ledger oficiálne potvrdil bezpečnostnú zraniteľnosť v starších verziách svojej aplikácie určenej na správu Bitcoinu. Spoločnosť preto prostredníctvom sociálnej siete X zverejnila naliehavé varovanie a vyzvala všetkých dotknutých používateľov, aby bezodkladne presunuli svoje finančné prostriedky na nové adresy.\n\nProblém sa týka špecifického formátu bitcoinových adries známych ako Taproot, ktoré sa v peňaženkách dajú jednoducho rozpoznať podľa počiatočných znakov „bc1p“. Podľa oficiálneho vyjadrenia spoločnosti by mali zbystriť pozornosť všetci tí, ktorí z takejto adresy v minulosti odoslali bitcoinovú platbu prostredníctvom zastaraného softvéru.\n\n## Kto je ohrozený a aké kroky podniknúť\n\nSpoločnosť Ledger detailne vymedzila okruh majiteľov peňaženiek, ktorých sa bezpečnostné riziko bezprostredne dotýka. Výstraha platí pre každého, kto používa bitcoinové adresy typu Taproot a v minulosti odoslal bitcoinovú platbu prostredníctvom aplikácie Ledger Bitcoin vo verzii staršej než 2.6.0.\n\nTíto používatelia by mali k celému svojmu účtu pristupovať tak, akoby bol vážne kompromitovaný. Ledger vo svojom verejnom vyhlásení uviedol: „Považujte celý účet za potenciálne ohrozený a presuňte svoje prostriedky ešte dnes.“ Výrobca zároveň zdôraznil kľúčový fakt, že tajná obnovovacia fráza, známa ako seed, touto chybou nie je ovplyvnená ani odhalená. Riziko sa vzťahuje na odchádzajúce transakcie zo zraniteľných adries.\n\nPoužívatelia, ktorí na zariadení Ledger využívali zraniteľné verzie aplikácie a bitcoinové adresy formátu Taproot, by mali bez meškania overiť verziu svojho softvéru a riadiť sa bezpečnostnými pokynmi výrobcu na ochranu zostatkov.\n\n## Zraniteľnosť odhalila Galaxy Research\n\nNa existenciu zraniteľnosti pôvodne upozornila analytická skupina Galaxy Research. Odbornej analýze predchádzali množiace sa hlásenia samotných používateľov na internetových fórach a sociálnych sieťach, kde sa sťažovali na nečakané a nevysvetliteľné vyprázdnenie svojich kryptomenových účtov.\n\nAnalytici z Galaxy Research odhadli, že chyba potenciálne vystavila nebezpečenstvu približne 1 200 bitcoinov. Výskumný tím navyše spresnil, že začiatkom decembra identifikoval 22 adries typu Taproot, ktoré boli úplne vyprázdnené. Spôsob, akým k odčerpaniu prostriedkov došlo, podľa analytikov presne zodpovedal profilu a technickej povahe odhalenej zraniteľnosti v staršej verzii aplikácie.\n\n## Ďalšia bezpečnostná rana pre Ledger\n\nPre spoločnosť Ledger ide o ďalší závažný bezpečnostný incident v relatívne krátkom časovom horizonte. Výrobca hardvérových peňaženiek čelil obrovským ťažkostiam už v októbri, keď v dôsledku útoku na dodávateľský reťazec prišli jeho zákazníci o kryptomeny v hodnote približne 86 miliónov dolárov.\n\nPočas vyšetrovania októbrového incidentu sa preukázalo, že hardvérové peňaženky predávané treťou stranou boli pred doručením zákazníkom fyzicky manipulované. Najnovšia softvérová chyba v bitcoinovej aplikácii tak opätovne zasiahla povesť značky Ledger, ktorá je dlhodobo vnímaná ako popredné riešenie pre bezpečnú úschovu digitálnych aktív."
+  }
+}
