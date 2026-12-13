@@ -1,0 +1,462 @@
+{
+  "slug": "pocet-staznosti-na-hluk-dorucovacich-dronov-v-usa-prudko-stupol-obyvatelia-ich-s",
+  "datum_sprav": "2026-12-12",
+  "dovod_vyberu": "Nárast sťažností na hluk dronov v USA poukazuje na rastúci problém, ktorý môže ovplyvniť reguláciu a legislatívu v EÚ.",
+  "poznamky_pre_editora": "Opravy na základe fact-checkingu:\n1. V citáte obyvateľa Joshuu Brenta bol upravený údaj o výške na presné znenie zo zdroja („20 stôp“ namiesto pôvodného prepočtu „šesť metrov“).\n2. Vypustený bol celý odsek o európskom rámci U-space a situácii na Slovensku/v EÚ, ktorý nebol podložený zdrojovým článkom.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v úplnom súlade so zdrojovým článkom. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 15,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Systém zachytáva povinný signál Remote ID, vďaka ktorému dokáže rozpoznať konkrétne modely.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „detects drone activity from the aircraft’s mandatory broadcasted Remote ID, which can be used to identify the make and model“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "FAA eviduje trojnásobný nárast sťažností na hlučné doručovacie drony.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the Federal Aviation Administration (FAA) has received almost 300 more noise complaints than last year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "FAA zaznamenal za prvých deväť mesiacov roka 2026 celkovo 449 sťažností.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the FAA saw 449 drone noise complaints in the first nine months of 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V porovnaní s celým rokom 2025, kedy úrad evidoval 165 podnetov, ide takmer o trojnásobný nárast.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "compared to only 165 complaints in 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V štáte Michigan úrad zaznamenal 199 sťažností, v meste Papillion v Nebraske ich bolo 43 a v štáte Louisiana 19.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "showing 199 Michigan complaints, 43 complaints from Papillion, Nebraska, and 19 complaints from Louisiana",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nárast v týchto lokalitách priamo nasledoval po spustení prevádzky donáškových dronov spoločnosti Amazon.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "following Amazon’s drone operation launches in the respective locations — showing a strong correlation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zakladateľ Daniel Taylor potvrdil, že spustenie komerčných letov priamo motivuje susedstvá k budovaniu vlastných prijímačov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Daniel Taylor said to Ars, “Delivery drones starting service in their neighborhood is likely driving the motivation to build a sensor in some communities.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V sieti je aktuálne zapojených 347 monitorovacích uzlov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The firm currently has 347 tracking nodes in its network.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ktokoľvek sa môže pridať pomocou vlastného zariadenia postaveného na minipočítači Raspberry Pi 4.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "how to build your own for $160 with a Raspberry Pi 4",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Návod zverejnený na webe projektu počíta s nákladmi okolo 160 dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "how to build your own for $160 with a Raspberry Pi 4",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Od svojho štartu v máji sieť zaznamenala viac ako 63-tisíc preletov doručovacích dronov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with over 63,000 total delivery drone detections since DroneAware’s launch in May.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Systém zachytáva povinný signál Remote ID, vďaka ktorému dokáže rozpoznať konkrétne modely.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "detects drone activity from the aircraft’s mandatory broadcasted Remote ID, which can be used to identify the make and model",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi nimi figuruje napríklad Prime Air MK30 od Amazonu, Hummingbird od spoločnosti Wing či P2 Zip od prevádzkovateľa Zipline.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Amazon’s Prime Air MK30, Wing’s Hummingbird, and Zipline’s P2 Zip.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dáta DroneAware pripísali Amazonu 7 195 letov, Wingu 6 748 a Zipline 3 211 detekcií.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "DroneAware reportedly detected 7,195 Amazon drones, 6,748 from Wing, and 3,211 from Zipline",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Joshua Brent z mesta Hazel Park v Michigane opísal skúsenosť pre WDIV.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Hazel Park, Michigan, resident Joshua Brent, who lives near an Amazon fulfillment center, described it to WDIV",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zvuk dronov z neďalekého centra Amazonu prirovnal k „lietajúcemu fúkaču lístia a kosačke 20 stôp nad domom, päťdesiatkrát za deň“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“the equivalent of a flying leaf blower lawn mower 20 ft. over my house, 50 times a day.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hluk podľa neho neustále plaší a rozrušuje domáce zvieratá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Further adding that his “dogs lose their mind and get upset.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Amazon oznámil snahu rozložiť letecké trasy rovnomernejšie do širšieho priestoru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Amazon states it’s attempting to distribute the flights more evenly",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf prepravnej spoločnosti Flytrex Amit Regev uviedol, že namiesto pevných vzdušných koridorov plánujú využívať dynamicky generované trasy.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "similar to Flytrex CEO Amit Regev telling Ars they plan to use dynamically generated routes instead of fixed “drone highways”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma Wing zas poukazuje na vlastné technologické úpravy, pri ktorých zmenila tvar vrtúľ a posunula štandardnú letovú hladinu vyššie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Wing also points Ars to a blog post , showcasing its efforts to be less disruptive by flying higher and improving on its propeller design.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "dronov",
+        "kontext": "Počet sťažností na hluk doručovacích dronov v USA prudko stúpol, obyvatelia ich sle",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "drony",
+        "kontext": " nárast sťažností na hlučné doručovacie drony. Nespokojní obyvatelia si preto stavajú",
+        "navrhy": [
+          "Dony",
+          "Hrony",
+          "Rony"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "oručovacích služieb pomocou autonómnych dronov naráža v Spojených štátoch na rastúci o",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpilotnými",
+        "kontext": "celkovo 449 sťažností na hluk spôsobený bezpilotnými lietadlami. V porovnaní s celým rokom 2",
+        "navrhy": [
+          "bez pilotnými"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpilotných",
+        "kontext": "tistiky FAA nerozlišujú jednotlivé typy bezpilotných lietadiel, podrobnejšie dáta na úrovni ",
+        "navrhy": [
+          "bez pilotných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "doval po spustení prevádzky donáškových dronov spoločnosti Amazon.\n\n## Komunitné sledo",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "minipočítači",
+        "kontext": "cou vlastného zariadenia postaveného na minipočítači Raspberry Pi 4. Návod zverejnený na web",
+        "navrhy": [
+          "mini počítači"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ojho štartu v máji sieť zaznamenala viac ako 63-tisíc preletov doručovacích dronov. ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "viac ako 63-tisíc preletov doručovacích dronov. Systém zachytáva povinný signál Remote",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "nt z mesta Hazel Park v Michigane. Zvuk dronov z neďalekého centra Amazonu prirovnal k",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "fúkaču",
+        "kontext": "centra Amazonu prirovnal k „lietajúcemu fúkaču lístia a kosačke 20 stôp nad domom, päť",
+        "navrhy": [
+          "fukocú",
+          "fúkaciu",
+          "fúkaco"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flytrex-Iceland-drone-delivery.png/1280px-Flytrex-Iceland-drone-delivery.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty / Anna Barclay",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "delivery drone",
+      "drone propeller",
+      "sound level meter"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flytrex-Iceland-drone-delivery.png/1280px-Flytrex-Iceland-drone-delivery.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flytrex-Iceland-drone-delivery.png/1280px-Flytrex-Iceland-drone-delivery.png",
+        "nazov": "Flytrex-Iceland-drone-delivery.png",
+        "autor": "HadasBandel",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Flytrex-Iceland-drone-delivery.png",
+        "povod": "wikimedia",
+        "dopyt": "delivery drone"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/51891884556_50134b6545_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/51838ca2-2b79-441a-8565-bc318941e5a4/thumb/",
+        "nazov": "Febrovery 2022: M.A.B.E.L Airtank Delivery Drone",
+        "autor": "Littlepixel™",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/96081007@N00/51891884556",
+        "povod": "openverse",
+        "dopyt": "delivery drone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Propeller_top.JPG/1280px-Propeller_top.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Propeller_top.JPG/1280px-Propeller_top.JPG",
+        "nazov": "Propeller top.JPG",
+        "autor": "Mgraves7452",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Propeller_top.JPG",
+        "povod": "wikimedia",
+        "dopyt": "drone propeller"
+      },
+      {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbnMyMTg5MS1pbWFnZS1rd3Z3bThocC5qcGc.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/712439a2-acec-4179-abed-b7fac13aaeec/thumb/",
+        "nazov": "Free close drone propeller image",
+        "autor": "",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.rawpixel.com/image/5915769/image-public-domain-free-photo",
+        "povod": "openverse",
+        "dopyt": "drone propeller"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sound_level_meter_at_American_football_game.jpg/1280px-Sound_level_meter_at_American_football_game.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sound_level_meter_at_American_football_game.jpg/1280px-Sound_level_meter_at_American_football_game.jpg",
+        "nazov": "Sound level meter at American football game.jpg",
+        "autor": "RandomKatze",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sound_level_meter_at_American_football_game.jpg",
+        "povod": "wikimedia",
+        "dopyt": "sound level meter"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Integrating_Sound_Level_Meter_dB%28A%29_Br%C3%BCel_Kj%C3%A6r_2225.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3d7f6b99-1f4b-4cf7-87e9-5fd9942f9ec4/thumb/",
+        "nazov": "Integrating Sound Level Meter dB(A) Brüel Kjær 2225",
+        "autor": "Alkarex",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=462521",
+        "povod": "openverse",
+        "dopyt": "sound level meter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Zipline_Drone_Launch.jpg/1280px-Zipline_Drone_Launch.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Zipline_Drone_Launch.jpg/1280px-Zipline_Drone_Launch.jpg",
+        "nazov": "Zipline Drone Launch.jpg",
+        "autor": "Roksenhorn",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Zipline_Drone_Launch.jpg",
+        "povod": "wikimedia",
+        "dopyt": "delivery drone"
+      },
+      {
+        "url": "https://live.staticflickr.com/509/18966686171_2ba0508f9c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f7b08b49-b20d-4a26-879c-7c1579dd4f02/thumb/",
+        "nazov": "Delivery Drones Prepare for Liftoff (INFOGRAPHIC)",
+        "autor": "CTSI-Global",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/52706555@N05/18966686171",
+        "povod": "openverse",
+        "dopyt": "delivery drone"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a delivery drone flying above a quiet suburban neighborhood with visible sound waves reaching a small DIY tracking antenna on a house roof, modern minimal graphic style."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a delivery drone flying above a quiet suburban neighborhood with visible sound waves reaching a small DIY tracking antenna on a house roof, modern minimal graphic style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/b2826d819782d81f601cf82f00d837ec",
+  "text_agentov": {
+    "titulok": "Počet sťažností na hluk doručovacích dronov v USA prudko stúpol, obyvatelia ich sledujú sami",
+    "perex": "Americký letecký úrad eviduje trojnásobný nárast sťažností na hlučné doručovacie drony. Nespokojní obyvatelia si preto stavajú vlastné monitorovacie stanice.",
+    "telo": "Expanzia doručovacích služieb pomocou autonómnych dronov naráža v Spojených štátoch na rastúci odpor obyvateľov. Federálny letecký úrad (FAA) zaznamenal za prvých deväť mesiacov roka 2026 celkovo 449 sťažností na hluk spôsobený bezpilotnými lietadlami. V porovnaní s celým rokom 2025, kedy úrad evidoval 165 podnetov, ide takmer o trojnásobný nárast.\n\nHoci oficiálne štatistiky FAA nerozlišujú jednotlivé typy bezpilotných lietadiel, podrobnejšie dáta na úrovni poštových smerovacích čísel ukazujú jasnú súvislosť. Ako informoval technologický magazín Tom's Hardware s odvolaním sa na zistenia webu Ars Technica, najviac podnetov prišlo z oblastí, kde veľkí operátori spustili svoje komerčné lety. Napríklad v štáte Michigan úrad zaznamenal 199 sťažností, v meste Papillion v Nebraske ich bolo 43 a v štáte Louisiana 19. Nárast v týchto lokalitách priamo nasledoval po spustení prevádzky donáškových dronov spoločnosti Amazon.\n\n## Komunitné sledovanie na vlastnú päsť\n\nFrustrácia z neustáleho bzučania viedla k vzniku komunitného projektu DroneAware. Jeho zakladateľ Daniel Taylor potvrdil, že spustenie komerčných letov priamo motivuje susedstvá k budovaniu vlastných prijímačov. V sieti je aktuálne zapojených 347 monitorovacích uzlov.\n\nKtokoľvek sa môže pridať pomocou vlastného zariadenia postaveného na minipočítači Raspberry Pi 4. Návod zverejnený na webe projektu počíta s nákladmi okolo 160 dolárov na zachytávanie bezdrôtového vysielania. Od svojho štartu v máji sieť zaznamenala viac ako 63-tisíc preletov doručovacích dronov. Systém zachytáva povinný signál Remote ID, vďaka ktorému dokáže rozpoznať konkrétne modely. Medzi nimi figuruje napríklad Prime Air MK30 od Amazonu, Hummingbird od spoločnosti Wing či P2 Zip od prevádzkovateľa Zipline. Dáta DroneAware pripísali Amazonu 7 195 letov, Wingu 6 748 a Zipline 3 211 detekcií.\n\n## Hluk prirovnávajú k záhradnej technike\n\nObyvatelia žijúci v blízkosti distribučných uzlov opisujú situáciu veľmi kriticky. Pre lokálnu televíznu stanicu WDIV opísal skúsenosť Joshua Brent z mesta Hazel Park v Michigane. Zvuk dronov z neďalekého centra Amazonu prirovnal k „lietajúcemu fúkaču lístia a kosačke 20 stôp nad domom, päťdesiatkrát za deň“, pričom hluk podľa neho neustále plaší a rozrušuje domáce zvieratá.\n\n## Prevádzkovatelia hľadajú tichšie riešenia\n\nVeľké technologické a donáškové spoločnosti tvrdia, že sa problém snažia riešiť. Amazon oznámil snahu rozložiť letecké trasy rovnomernejšie do širšieho priestoru. Šéf prepravnej spoločnosti Flytrex Amit Regev uviedol, že namiesto pevných vzdušných koridorov, ktoré opakovane zaťažujú tie isté domy, plánujú využívať dynamicky generované trasy. Firma Wing zas poukazuje na vlastné technologické úpravy, pri ktorých zmenila tvar vrtúľ a posunula štandardnú letovú hladinu vyššie, aby sa hluk na zemi zmiernil."
+  }
+}
