@@ -1,0 +1,454 @@
+{
+  "slug": "spravca-uloh-vo-windows-11-nespravne-zobrazuje-takt-procesora-microsoft-chybu-po",
+  "datum_sprav": "2026-12-12",
+  "dovod_vyberu": "Microsoft priznal chybu v Správcovi úloh, ktorá môže spôsobiť nesprávne informácie o výkone procesorov po poslednom Windows update.",
+  "poznamky_pre_editora": "Opravila som formuláciu 'nebezpečnostnej' na 'mimobezpečnostnej preview aktualizácie', aby bolo zrejmé, že ide o 'non-security' aktualizáciu a nie aktualizáciu, ktorá by bola nebezpečná. Žiadne ďalšie zmeny v koncepte neboli vykonané.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné informácie zo zdrojového článku. Žiadne závažné chyby ani nepodložené tvrdenia sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Správca úloh vo Windows 11 nesprávne zobrazuje takt procesora, Microsoft chybu potvrdil",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po inštalácii novembrovej voliteľnej aktualizácie pre Windows 11 môže Správca úloh ukazovať zamrznutú frekvenciu procesora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft ubezpečuje, že reálny výkon počítača neklesá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "you won't experience any actual device performance impact from this bug.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Microsoft oficiálne potvrdila novú chybu v operačnom systéme Windows 11 verzie 26H2.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Windows 11 26H2... on Friday it admitted that the November 2026 non-security preview update (KB5132057) for Windows has distorted Task Manager's CPU speed reporting.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na problém upozornil technologický portál Tom's Hardware s odvolaním sa na oficiálnu dokumentáciu Microsoftu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In the Windows 11 26H2 known issues and notifications section of the Microsoft Learn site",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V sekcii známych problémov na portáli Microsoft Learn spoločnosť vysvetľuje, že chyba sa prejavuje po aplikovaní novembrovej mimobezpečnostnej preview aktualizácie s označením KB5132057.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "November 2026 non-security preview update (KB5132057)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zasiahnuté počítače môžu v Správcovi úloh vykazovať nezvyčajné správanie: frekvencia procesora buď zostáva visieť na základnej hodnote, alebo ukazuje fixnú nízku hodnotu namiesto toho, aby dynamicky odrážala bežné zmeny vyťaženia pri práci.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ostatné nástroje na monitorovanie systému a diagnostiku hardvéru naďalej hlásia zmeny frekvencie procesora úplne správne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Other system monitoring tools might continue to report CPU frequency changes correctly.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft sa snaží používateľov upokojiť a zdôrazňuje dva zásadné faktory.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Microsoft stresses two things about the bug that may make you less concerned.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prvom rade ide čisto o chybu čítania a reportovania štatistických údajov v rámci aplikácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the CPU speed misreporting is merely an error in Task Manager's reading/reporting of this statistic.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Druhým kľúčovým bodom je, že chyba nemá žiadny reálny vplyv na výkon zariadenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Second, you won't experience any actual device performance impact from this bug.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nesprávne vykazovanie taktovacej frekvencie nebolo súčasťou pôvodného vydania Windows 11 verzie 26H2, ktorá mala priniesť vyšší výkon a spoľahlivosť pri bežnej práci.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This CPU clock speed misreporting wasn't in the first release of Windows 26H2 ; it crept into the code with preview update KB5132057.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do systému sa dostalo až prostredníctvom spomínanej preview aktualizácie KB5132057.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it crept into the code with preview update KB5132057.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tá bola pritom pôvodne prezentovaná ako balík prinášajúci vylepšenia v produkčnej kvalite a zahŕňala úpravy vybraných komponentov umelej inteligencie a servisného zásobníka (servicing stack).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "this update was billed as providing \"production-quality improvements.\" But if you see the option to download it, you'll only get an update to some AI components and the servicing stack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft uviedol, že v súčasnosti pracuje na náprave, ktorú plánuje priniesť v niektorej z budúcich aktualizácií systému Windows.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Microsoft's latest bulletin says that it is \"working on a resolution for this issue, which is planned for a future Windows update.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keďže ide o voliteľnú preview aktualizáciu, bežní používatelia sa jej inštalácii môžu bez problémov vyhnúť a počkať až na riadnu a opravenú verziu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "So, perhaps it is best to swerve KB5132057 if you see the chance",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako pripomenul Tom's Hardware, Microsoft začiatkom mesiaca informoval o podstatne závažnejšom probléme s aktualizáciou KB5127936, ktorá sa týkala systémov Windows 11 vo verziách 24H2, 25H2, 26H1 aj 26H2.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Earlier this month, we reported on a far worse Windows bug... Microsoft's Release Health pages informed Windows 11 26H2, 26H1, 25H2, or 24H2 OS users who had installed its KB5127936 update",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tá mohla používateľov úplne odstrihnúť od prístupu k počítaču pre konflikt so staršími ovládačmi optických napaľovacích mechaník, ktoré boli dodávané k softvéru spoločností Adobe, Roxio, Corel a Sonic",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "might get locked out of their PC . This serious inconvenience was caused by a clash with an older optical disc writer driver bundled with Adobe, Roxio, Corel, and Sonic software.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "čo si vyžadovalo manuálnu obnovu cez záchranné prostredie Windows Recovery Environment.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It detailed a Windows Recovery Environment workaround",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "aplikovaní",
+        "kontext": "sť vysvetľuje, že chyba sa prejavuje po aplikovaní novembrovej mimobezpečnostnej preview a",
+        "navrhy": [
+          "aplikovanej"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (aplikovaní) \"aplikovanej\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mimobezpečnostnej",
+        "kontext": " sa prejavuje po aplikovaní novembrovej mimobezpečnostnej preview aktualizácie s označením KB5132",
+        "navrhy": [
+          "mimo bezpečnostnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "preview",
+        "kontext": "plikovaní novembrovej mimobezpečnostnej preview aktualizácie s označením KB5132057. Zas",
+        "navrhy": [
+          "review",
+          "p review"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "throttlingu",
+        "kontext": "omaľoval alebo obmedzoval (nedochádza k throttlingu).\n\nNesprávne vykazovanie taktovacej fre",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taktovacej",
+        "kontext": " k throttlingu).\n\nNesprávne vykazovanie taktovacej frekvencie nebolo súčasťou pôvodného vy",
+        "navrhy": [
+          "lakovacej",
+          "taktované",
+          "taktovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "preview",
+        "kontext": "a dostalo až prostredníctvom spomínanej preview aktualizácie KB5132057. Tá bola pritom ",
+        "navrhy": [
+          "review",
+          "p review"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "057. Tá bola pritom pôvodne prezentovaná ako balík prinášajúci vylepšenia v produkčn",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "servicing",
+        "kontext": "ej inteligencie a servisného zásobníka (servicing stack).\n\n## Oprava je v príprave\n\nMicro",
+        "navrhy": [
+          "pervitín",
+          "servilita",
+          "servilite"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stack",
+        "kontext": "encie a servisného zásobníka (servicing stack).\n\n## Oprava je v príprave\n\nMicrosoft u",
+        "navrhy": [
+          "stač",
+          "stačí",
+          "stách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "preview",
+        "kontext": " systému Windows. Keďže ide o voliteľnú preview aktualizáciu, bežní používatelia sa jej",
+        "navrhy": [
+          "review",
+          "p review"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png/1280px-2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/4anTTNgHFuuWjPHmomjVSE-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tom's Hardware",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Vlastný obrázok vydavateľa (Tom's Hardware)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/j8E7vHGeK4ChfZmzWMe5LE-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Task Manager CPU speed",
+        "popisok": "",
+        "kredit": "(Image credit: Tom's Hardware)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Vlastný obrázok vydavateľa (Tom's Hardware)."
+      }
+    ],
+    "dopyty": [
+      "Windows 11 Task Manager",
+      "CPU usage graph",
+      "desktop computer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png/1280px-2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png/1280px-2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png",
+        "nazov": "2024-05-05 22 28 34–Task-Manager Greenshot crop.png",
+        "autor": "Software: Microsoft Corporation Screenshot: PantheraLeo1359531 😺 ( talk )",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows 11 Task Manager"
+      },
+      {
+        "url": "https://live.staticflickr.com/6207/6080264922_359a798999.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1519a683-38af-4bd5-9a94-eaa9a9e111aa/thumb/",
+        "nazov": "The Agile PM Game (Aug '11)",
+        "autor": "VFS Digital Design",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/58816914@N05/6080264922",
+        "povod": "openverse",
+        "dopyt": "Windows 11 Task Manager"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Captain-K-conky-2024.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/2/27/Captain-K-conky-2024.png",
+        "nazov": "Captain-K-conky-2024.png",
+        "autor": "Kou07kou",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Captain-K-conky-2024.png",
+        "povod": "wikimedia",
+        "dopyt": "CPU usage graph"
+      },
+      {
+        "url": "https://live.staticflickr.com/4131/5411360029_6b0b109871.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/760710fc-4e91-4781-888d-1007becdb3ff/thumb/",
+        "nazov": "CPU usage graph (Annotated)",
+        "autor": "dmuth",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/30647744@N00/5411360029",
+        "povod": "openverse",
+        "dopyt": "CPU usage graph"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "nazov": "Student using desktop computer at CIJEF in 2004.jpg",
+        "autor": "Syced",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "povod": "wikimedia",
+        "dopyt": "desktop computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/2049/2264127312_d2e8fc3d1c.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4cc01d73-371f-4c5b-bae1-e00d0ec45f23/thumb/",
+        "nazov": "My Desktop Computer (2008)",
+        "autor": "johndecember",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/39043411@N00/2264127312",
+        "povod": "openverse",
+        "dopyt": "desktop computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Taskkill_%C3%BCber_Taskleiste_%28Windows_11%29_20240209.png/1280px-Taskkill_%C3%BCber_Taskleiste_%28Windows_11%29_20240209.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Taskkill_%C3%BCber_Taskleiste_%28Windows_11%29_20240209.png/1280px-Taskkill_%C3%BCber_Taskleiste_%28Windows_11%29_20240209.png",
+        "nazov": "Taskkill über Taskleiste (Windows 11) 20240209.png",
+        "autor": "Microsoft Corporation Screenshot by PantheraLeo1359531 😺 ( talk )",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Taskkill_%C3%BCber_Taskleiste_(Windows_11)_20240209.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows 11 Task Manager"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Windows-11-2022-Update-Task-Manager.png",
+        "nahlad": "https://api.openverse.org/v1/images/ebf4e08d-e08e-4cc0-812a-8e85b823743e/thumb/",
+        "nazov": "Windows-11-2022-Update-Task-Manager",
+        "autor": "Microsoft",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=125604332",
+        "povod": "openverse",
+        "dopyt": "Windows 11 Task Manager"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration of a computer processor chip next to a frozen speedometer dial showing a locked clock frequency, clean modern tech aesthetic."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration of a computer processor chip next to a frozen speedometer dial showing a locked clock frequency, clean modern tech aesthetic.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/6ef39827f6b0a407714a94664187dab3",
+  "text_agentov": {
+    "titulok": "Správca úloh vo Windows 11 nesprávne zobrazuje takt procesora, Microsoft chybu potvrdil",
+    "perex": "Po inštalácii novembrovej voliteľnej aktualizácie pre Windows 11 môže Správca úloh ukazovať zamrznutú frekvenciu procesora. Microsoft ubezpečuje, že reálny výkon počítača neklesá.",
+    "telo": "Spoločnosť Microsoft oficiálne potvrdila novú chybu v operačnom systéme Windows 11 verzie 26H2. Týka sa známeho systémového nástroja Správca úloh (Task Manager), ktorý po inštalácii jednej z nedávnych aktualizácií nedokáže správne zaznamenávať a zobrazovať aktuálnu frekvenciu procesora. Na problém upozornil technologický portál Tom's Hardware s odvolaním sa na oficiálnu dokumentáciu Microsoftu.\n\n## Správca úloh ukazuje fixné hodnoty\n\nV sekcii známych problémov na portáli Microsoft Learn spoločnosť vysvetľuje, že chyba sa prejavuje po aplikovaní novembrovej mimobezpečnostnej preview aktualizácie s označením KB5132057. Zasiahnuté počítače môžu v Správcovi úloh vykazovať nezvyčajné správanie: frekvencia procesora buď zostáva visieť na základnej hodnote, alebo ukazuje fixnú nízku hodnotu namiesto toho, aby dynamicky odrážala bežné zmeny vyťaženia pri práci.\n\nPodľa zverejneného hlásenia sa však anomália týka výhradne zabudovaného Správcu úloh. Ostatné nástroje na monitorovanie systému a diagnostiku hardvéru naďalej hlásia zmeny frekvencie procesora úplne správne.\n\n## Výkon hardvéru neutrpel\n\nMicrosoft sa snaží používateľov upokojiť a zdôrazňuje dva zásadné faktory. V prvom rade ide čisto o chybu čítania a reportovania štatistických údajov v rámci aplikácie. Druhým kľúčovým bodom je, že chyba nemá žiadny reálny vplyv na výkon zariadenia. Používatelia sa teda nemusia obávať, že by systém ich procesor spomaľoval alebo obmedzoval (nedochádza k throttlingu).\n\nNesprávne vykazovanie taktovacej frekvencie nebolo súčasťou pôvodného vydania Windows 11 verzie 26H2, ktorá mala priniesť vyšší výkon a spoľahlivosť pri bežnej práci. Do systému sa dostalo až prostredníctvom spomínanej preview aktualizácie KB5132057. Tá bola pritom pôvodne prezentovaná ako balík prinášajúci vylepšenia v produkčnej kvalite a zahŕňala úpravy vybraných komponentov umelej inteligencie a servisného zásobníka (servicing stack).\n\n## Oprava je v príprave\n\nMicrosoft uviedol, že v súčasnosti pracuje na náprave, ktorú plánuje priniesť v niektorej z budúcich aktualizácií systému Windows. Keďže ide o voliteľnú preview aktualizáciu, bežní používatelia sa jej inštalácii môžu bez problémov vyhnúť a počkať až na riadnu a opravenú verziu.\n\nPre používateľov Windows navyše nejde o prvú komplikáciu z posledného obdobia. Ako pripomenul Tom's Hardware, Microsoft začiatkom mesiaca informoval o podstatne závažnejšom probléme s aktualizáciou KB5127936, ktorá sa týkala systémov Windows 11 vo verziách 24H2, 25H2, 26H1 aj 26H2. Tá mohla používateľov úplne odstrihnúť od prístupu k počítaču pre konflikt so staršími ovládačmi optických napaľovacích mechaník, ktoré boli dodávané k softvéru spoločností Adobe, Roxio, Corel a Sonic, čo si vyžadovalo manuálnu obnovu cez záchranné prostredie Windows Recovery Environment."
+  }
+}
