@@ -32,7 +32,8 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from langgraph.graph import END, START, StateGraph
 
 from ..llm import KOREN
-from ..zber.modely import Sprava
+from ..zber.modely import USER_AGENT, Sprava, nacitaj_zdroje
+from ..zber.rss import spravy_z_kanala, stiahni_kanal
 from ..zber.stranka import Stahovac, dopln_zo_stranky
 from .factcheck import Factcheck, cisty_factcheck
 from .graf import (
@@ -260,6 +261,9 @@ class GemmaModel:
             max_tokens=8192,
             timeout=180,
             max_retries=0,
+            # Bez vypnutia thinking Gemma minie celý max_tokens rozpočet na
+            # reasoning a štruktúrovaný výstup nedokončí (overené prvým behom).
+            extra_body={"chat_template_kwargs": {"enable_thinking": False}},
         )
         self.rola = rola
         self.schema = schema
@@ -354,7 +358,32 @@ def metrika_povodneho(frontmatter: dict, sprava: dict) -> dict:
     }
 
 
-def zostav_stav(frontmatter: dict, sprava: dict, stahovac: Stahovac) -> tuple[StavClanku, dict]:
+def dopln_z_rss(zprava: Sprava, klient: httpx.Client) -> None:
+    """Náhrada, keď stránku nemožno stiahnuť: text z RSS kanála zdroja.
+
+    Takto pôvodne vznikol aj koncept z The Register (fetch_page: false),
+    ktorého stránku robots.txt pre nášho bota zakazuje.
+    """
+    def norm(url: str) -> str:
+        return url.strip().lower().rstrip("/")
+
+    for zdroj in nacitaj_zdroje():
+        if zdroj.name != zprava.zdroj_nazov:
+            continue
+        surovy = stiahni_kanal(klient, zdroj)
+        if surovy is None:
+            return
+        for polozka in spravy_z_kanala(zdroj, surovy, None):
+            if norm(polozka.url) == norm(zprava.url) or polozka.titulok == zprava.titulok:
+                if len(polozka.text) > len(zprava.text):
+                    zprava.text = polozka.text
+                    zprava.text_povod = "rss"
+                zprava.zhrnutie = zprava.zhrnutie or polozka.zhrnutie
+                zprava.publikovane = polozka.publikovane
+                return
+
+
+def zostav_stav(frontmatter: dict, sprava: dict, stahovac: Stahovac, klient: httpx.Client) -> tuple[StavClanku, dict]:
     zdroje = frontmatter.get("zdroje") or []
     if len(zdroje) != 1:
         raise ValueError(f"Očakával sa jeden zdroj, našlo sa {len(zdroje)}.")
@@ -371,6 +400,8 @@ def zostav_stav(frontmatter: dict, sprava: dict, stahovac: Stahovac) -> tuple[St
         publikovane=datetime(den.year, den.month, den.day, tzinfo=timezone.utc),
     )
     dopln_zo_stranky(zprava, stahovac)
+    if len(zprava.text) < 500:
+        dopln_z_rss(zprava, klient)
     if len(zprava.text) < 500:
         raise RuntimeError(
             f"Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke "
@@ -498,7 +529,7 @@ def zapis_readme(cesta: Path, suhrn: dict) -> None:
         "znova vygenerované modelom `@cf/google/gemma-4-26b-a4b-it` "
         "z Cloudflare Workers AI.",
         "",
-        "- Klára aj Tomáš: výhradne Gemma 4, bez záloh na iné modely.",
+        "- Klára aj Tomáš: výhradne Gemma 4, bez záloh na iné modely, s vypnutým thinking (`enable_thinking: false`); inak model minie výstupný rozpočet na reasoning a štruktúrovaný výstup nedokončí.",
         "- Korektúra Čiarka: produkčná konfigurácia.",
         "- Zberač, kontrola duplicít a Fotoeditor sa nespúšťali.",
         "- Zdrojové stránky sa stiahli znova z pôvodných URL; pôvodné "
@@ -594,7 +625,7 @@ def main(argv: list[str] | None = None) -> int:
             }
             try:
                 log.info("PR #%s %s", pr, slug)
-                stav, metadata_zdroja = zostav_stav(frontmatter, sprava, stahovac)
+                stav, metadata_zdroja = zostav_stav(frontmatter, sprava, stahovac, klient)
                 vysledok["zdroj"] = metadata_zdroja
                 model_autorky = GemmaModel("autorka", Koncept, 0.6, zaznamy)
                 model_factchecku = GemmaModel("factcheck", Factcheck, 0.0, zaznamy)
