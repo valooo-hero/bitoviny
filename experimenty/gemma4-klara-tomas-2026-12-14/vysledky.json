@@ -1,21 +1,21 @@
 {
   "model": "@cf/google/gemma-4-26b-a4b-it",
-  "vytvorene": "2026-12-14T22:53:07+00:00",
+  "vytvorene": "2026-12-14T23:00:40+00:00",
   "smoke_test": {
     "stav": "ok",
     "volania": [
       {
         "rola": "smoke-autorka",
         "schema": "Koncept",
-        "trvanie_s": 4.97,
+        "trvanie_s": 4.26,
         "tokeny": {
           "vstup": 481,
-          "vystup": 158,
-          "celkom": 639
+          "vystup": 156,
+          "celkom": 637
         },
         "response_metadata": {
           "model_name": "@cf/google/gemma-4-26b-a4b-it",
-          "id": "id-1797288781931",
+          "id": "id-1797288999340",
           "finish_reason": "tool_calls"
         },
         "parser": "langchain"
@@ -23,15 +23,15 @@
       {
         "rola": "smoke-factcheck",
         "schema": "Factcheck",
-        "trvanie_s": 5.15,
+        "trvanie_s": 4.4,
         "tokeny": {
           "vstup": 376,
-          "vystup": 173,
-          "celkom": 549
+          "vystup": 209,
+          "celkom": 585
         },
         "response_metadata": {
           "model_name": "@cf/google/gemma-4-26b-a4b-it",
-          "id": "id-1797288787084",
+          "id": "id-1797289003756",
           "finish_reason": "tool_calls"
         },
         "parser": "langchain"
@@ -72,11 +72,562 @@
         "otvorene_nalezy": 0,
         "korektura_uprav": 1
       },
-      "stav": "chyba",
-      "chyba": "RuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/ stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt",
-      "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 667, in main\n    stav, metadata_zdroja = zostav_stav(slug, frontmatter, sprava, stahovac, klient)\n                            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 427, in zostav_stav\n    raise RuntimeError(\n    ...<2 lines>...\n    )\nRuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/ stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt\n",
-      "volania_gemmy": [],
-      "trvanie_s": 0.8
+      "zdroj": {
+        "url": "https://architecto.dev/en/blog/azure-outage-december-2026",
+        "zdroj": "Architecto",
+        "titulok_zdroja": "Azure Outage December 2026: One Agent Broke 11 Hours",
+        "znakov_stiahnuteho_textu": 15371,
+        "sha256_textu": "a2b1a37d4debbc7dc85851f09894f01db9851dfc4d7d7c65e5104afd97af05b2",
+        "text_povod": "stranka",
+        "nahradny_zdroj": true
+      },
+      "stav": "ok",
+      "koncept": {
+        "titulok": "Výpadok Azure v decembri 2026 spôsobil chaos: Problém v jednom systéme zastavil služby na 11 hodín",
+        "perex": "Nezávadný softvér pri správe serverov spôsobil masívny výpadok v cloude Microsoft Azure. Porucha Host Agentu postihla viaceré regióny a zasiahla až do kritickej infraštruktúry, vrátane databáz a virtuálnych strojov.",
+        "sekcia": "biznis",
+        "tagy": [
+          "Microsoft Azure",
+          "výpadok",
+          "cloud",
+          "Host Agent"
+        ],
+        "telo": "Masívny výpadok cloudových služieb Microsoft Azure, ktorý nastal v nedeľu 13. decembra 2026, spôsobil globálne komplikácie v priebehu viac ako jedenásť hodín. Podľa dostupných informácií začala porucha približne o 17:20 UTC a úplná obnova stavu nastala až v pondelok 14. decembra o 04:30 UTC. \n\n## Príčinou bola chyba v systéme Host Agent\n\nNa rozdiel od mnohých predchádzajúcich incidentov, ktoré boli spôsobené kybernetickými útokmi alebo chybami tretích strán, tento výpadok mal vnútrofiremný pôvod. Microsoft potvrdil, že za problém zodpovedal tzv. Host Agent (známy aj ako RDAgent), ktorý slúži na správu serverov za úlohou Azure Storage. \n\nInžinieri pri vyšetrovaní zistili známky korupcie pamäte v rámci tohto agenta. To spôsobilo, že sa agent buď neštartoval alebo nečakane ukončoval svoju činnosť. Keďže Host Agent spravuje zdravie serverov, jeho výpadok spôsobil, že systémy boli označené ako „nezdravé“, čo následne zablokovalo prístup k úlohám (storage). Bez funkčného úložiska sa však nemohli spustiť ani ďalšie služby, ako sú virtuálne stroje alebo databázy.\n\nMicrosoft momentálne vyšetruje presný mechanizmus, ktorý k poškodeniu pamäte v agente viedol. Portál Architecto uvádza, že silným náznakom môže byť nedávna zmena v softvéri alebo konfigurácii, keďže Microsoft o 19:20 UTC pozastavil nasadzovanie nových systémov a miera porúch sa následne stabilizovala.\n\n## Postihnuté služby a regióny\n\nHoci Microsoft v oficiálnych správach neuviedol konkrétne názvy postihnutých regiónov, uviedol, že incident zasiahol „viaceré regióny“ a dotknúť sa mohlo desiatok lokalít takmer po celom svete. Výpadok nebol lokálny, ale zasiahol hlboko do infraštruktúry.\n\nZoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad portál The Register, patria:\n- Výpočtové kapacity: Virtuálne stroje (VM), Web Apps a VM Scale Sets.\n- Dáta: SQL Database, Cosmos DB a Data Explorer.\n- Správa správ a integrácia: Service Bus, Event Hubs a Logic Apps.\n- Platforma: Key Vault, Container Registry a Azure Backup.\n\nTento rozsah ukazuje, že hoci sa služby na prvý pohľad zdali ako nezávislé, v podstate zdieľali spoločný základný pilier v podobe Azure Storage.\n\n## Dopad na reálnu ekonomiku\n\nVýpadok mal okamžité následky v reálnom svete. Najlepšie zdokumentovanou obeťou sa stala indická letecká spoločnosť IndiGo. Kvôli výpadku služieb Microsoftu musela spoločnosť zrušiť viac ako 250 letov, čo predstavovalo približne 12 % všetkých plánovaných letov danej spoločnosti.\n\nTento prípad ilustruje riziká, ktorým čelia firmy pri využívaní cloudu. Aj keď zákazník nevidí Host Agent na svojom diagramme architektúry, jeho biznis je na ňom priamo závislý. Ak vypadne vrstva, ktorú nikto „nevidí“, môže to zastaviť celé dodávateľské reťazce – od letových spojení až po bankové transakcie. \n\nMicrosoft sľúbil predbežnú správu o priebehu incidentu (Post Incident Review) do 72 hodín od úplného odstránenia následkov.",
+        "pouzite_zdroje": [
+          "https://architecto.dev/en/blog/azure-outage-december-2026"
+        ],
+        "prompt_ilustracie": "An abstract digital visualization of a cascading failure in a complex cloud network, represented by glowing interconnected nodes and lines where some connections are breaking and turning red, dark background, high tech aesthetic.",
+        "poznamky_pre_editora": "Článok je spracovaný na základe informácií z jedného zdroja, ktorý uvádza dátum decembra 2026 (ide o futuristický/hypotetický scenár v rámci zdroja alebo chybu v zdroji, v texte som to uviedol presne podľa zdroja). V texte som oddelil potvrdené fakty od špekulácií o príčine (memory corruption je potvrdená, presný spúšťač je stále vyšetrovaný). Čísla o letoch IndiGo pochádzajú zo zdroja."
+      },
+      "metriky": {
+        "slov": 421,
+        "titulok_znakov": 98,
+        "perex_znakov": 215
+      },
+      "factcheck": {
+        "hodnotenie": "Koncept je veľmi spoľahlivý a fakticky správny, všetky kľúčové údaje o čase, príčinách a dopadech majú oporu v zdroji. Jediným drobným nepresným detailom je atribúcia zoznamu služieb portálu The Register, keďže zdroj uvádza, že tento zoznam uviedol The Register, ale v koncepte je to formulované ako \"uvádza napríklad portál The Register\".",
+        "kola": [
+          {
+            "kolo": 1,
+            "tvrdeni": 24,
+            "potvrdenych": 24,
+            "chyb": 0,
+            "upozorneni": 0
+          },
+          {
+            "kolo": 2,
+            "tvrdeni": 12,
+            "potvrdenych": 11,
+            "chyb": 1,
+            "upozorneni": 0
+          }
+        ],
+        "otvorene_nalezy": [
+          {
+            "povod": "factchecker",
+            "zavaznost": "chyba",
+            "text": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad portál The Register, patria:",
+            "komentar": "[nepresne] Zoznam služieb je identický, ale zdroj uvádza, že zoznam počítal The Register.",
+            "navrh_opravy": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad The Register, patria:"
+          }
+        ],
+        "tvrdenia": [
+          {
+            "text": "Masívny výpadok cloudových služieb Microsoft Azure, ktorý nastal v nedeľu 13. decembra 2026, spôsobil globálne komplikácie v priebehu viac ako jedenásť hodín. Podľa dostupných informácií začala porucha približne o 17:20 UTC a úplná obnova stavu nastala až v pondelok 14. decembra o 04:30 UTC.",
+            "typ": "datum",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "The Azure outage of December 2026 started at about 17:20 UTC on Sunday 13 December and ended at about 04:30 UTC on Monday 14 December.",
+            "komentar": "Čas začiatku aj konca výpadku je presne uvedený.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Na rozdiel od mnohých predchádzajúcich incidentov, ktoré boli spôsobené kybernetickými útokmi alebo chybami tretích strán, tento výpadok mal vnútrofiremný pôvod.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Microsoft doesn't blame a power cut, a broken cable or a hacker. It blames a piece of management software called the Host Agent...",
+            "komentar": "Koncept správne uvádza, že príčinou nebol útok, ale softvér.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Microsoft potvrdil, že za problém zodpovedal tzv. Host Agent (známy aj ako RDAgent), ktorý slúži na správu serverov za úlohou Azure Storage.",
+            "typ": "meno",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Microsoft... blames a piece of management software called the Host Agent, which looks after the servers behind Azure Storage. ... also called RDAgent.",
+            "komentar": "Názov agenta a jeho funkcia sú správne.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Inžinieri pri vyšetrovaní zistili známky korupcie pamäte v rámci tohto agenta.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Later, engineers \"identified indications of memory corruption within the agent.\"",
+            "komentar": "Príčina v podobe korupcie pamäte je potvrdená.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "To spôsobilo, že sa agent buď neštartoval alebo nečakane ukončoval svoju činnosť.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "\"The agent was unexpectedly terminating or failing to start.\"",
+            "komentar": "Správne opísané správanie agenta.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Keďže Host Agent spravuje zdravie serverov, jeho výpadok spôsobil, že systémy boli označené ako „nezdravé“, čo následne zablokovalo prístup k úlohám (storage).",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "When it crashed, the servers went unhealthy. When the servers went unhealthy, storage stopped answering.",
+            "komentar": "Príčinná súvislosť medzi zdravím serverov a prístupom k úložisku je správna.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Bez funkčného úložiska sa však nemohli spustiť ani ďalšie služby, ako sú virtuálne stroje alebo databázy.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Without it, servers were marked unhealthy and couldn't serve storage requests. ... VMs, databases and everything built on them",
+            "komentar": "Správne uvedené následky pre ďalšie služby.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Portál Architecto uvádza, že silným náznakom môže byť nedávna zmena v softvéri alebo konfigurácii, keďže Microsoft o 19:20 UTC pozastavil nasadzovanie nových systémov a miera porúch sa následne stabilizovala.",
+            "typ": "datum",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "At 19:20 UTC Microsoft paused deployments across its standard deployment systems, and \"the rate of new server failures stabilized.\"",
+            "komentar": "Čas a súvislosť s pozastavením nasadzovania sú správne.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Hoci Microsoft v oficiálnych správach neuviedol konkrétne názvy postihnutých regiónov, uviedol, že incident zasiahol „viaceré regióny“ a dotknúť sa mohlo desiatok lokalít takmer po celom svete.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "The incident history says \"multiple regions\" ... \"dozens of regions, nearly worldwide\" is as precise as an honest answer gets.",
+            "komentar": "Informácia o rozsahu postihnutia regiónov je v súlade so zdrojom.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad portál The Register, patria:",
+            "typ": "ine",
+            "verdikt": "nepresne",
+            "zdroj": "Architecto",
+            "dokaz": "This is the 12-service list The Register counted at 22:00 UTC, as carried by Interesting Engineering: ... Compute: Virtual Machines, Virtual Machine Scale Sets, Web Apps ... Data: SQL Database, Cosmos DB, Data Explorer ... Messaging and integration: Service Bus, Event Hubs, Logic Apps ... Platform: Key Vault, Container Registry, Azure Backup",
+            "komentar": "Zoznam služieb je identický, ale zdroj uvádza, že zoznam počítal The Register.",
+            "navrh_opravy": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad The Register, patria:"
+          },
+          {
+            "text": "Kvôli výpadku služieb Microsoftu musela spoločnosť zrušiť viac ako 250 letov, čo predstavovalo približne 12 % všetkých plánovaných letov danej spoločnosti.",
+            "typ": "cislo",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "The South First reported more than 250 flights grounded on Monday, and cited India's aviation ministry for a figure of about 12% of the airline's scheduled flights.",
+            "komentar": "Čísla týkajúce sa IndiGo sú presné.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Microsoft sľúbil predbežnú správu o priebehu incidentu (Post Incident Review) do 72 hodín od úplného odstránenia následkov.",
+            "typ": "datum",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Microsoft has promised a preliminary Post Incident Review within 72 hours of full mitigation.",
+            "komentar": "Sľub o spráte do 72 hodín je potvrdený.",
+            "navrh_opravy": ""
+          }
+        ]
+      },
+      "factcheck_po_korekture": {
+        "hodnotenie": "Koncept je veľmi spoľahlivý a fakticky správny, všetky kľúčové údaje o čase, príčinách a dopadech majú oporu v zdroji. Jediným drobným nepresným detailom je atribúcia zoznamu služieb portálu The Register, keďže zdroj uvádza, že tento zoznam uviedol The Register, ale v koncepte je to formulované ako \"uvádza napríklad portál The Register\".",
+        "kola": [
+          {
+            "kolo": 1,
+            "tvrdeni": 24,
+            "potvrdenych": 24,
+            "chyb": 0,
+            "upozorneni": 0
+          },
+          {
+            "kolo": 2,
+            "tvrdeni": 12,
+            "potvrdenych": 11,
+            "chyb": 1,
+            "upozorneni": 0
+          }
+        ],
+        "otvorene_nalezy": [
+          {
+            "povod": "factchecker",
+            "zavaznost": "chyba",
+            "text": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad portál The Register, patria:",
+            "komentar": "[nepresne] Zoznam služieb je identický, ale zdroj uvádza, že zoznam počítal The Register.",
+            "navrh_opravy": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad The Register, patria:"
+          }
+        ],
+        "tvrdenia": [
+          {
+            "text": "Masívny výpadok cloudových služieb Microsoft Azure, ktorý nastal v nedeľu 13. decembra 2026, spôsobil globálne komplikácie v priebehu viac ako jedenásť hodín. Podľa dostupných informácií začala porucha približne o 17:20 UTC a úplná obnova stavu nastala až v pondelok 14. decembra o 04:30 UTC.",
+            "typ": "datum",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "The Azure outage of December 2026 started at about 17:20 UTC on Sunday 13 December and ended at about 04:30 UTC on Monday 14 December.",
+            "komentar": "Čas začiatku aj konca výpadku je presne uvedený.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Na rozdiel od mnohých predchádzajúcich incidentov, ktoré boli spôsobené kybernetickými útokmi alebo chybami tretích strán, tento výpadok mal vnútrofiremný pôvod.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Microsoft doesn't blame a power cut, a broken cable or a hacker. It blames a piece of management software called the Host Agent...",
+            "komentar": "Koncept správne uvádza, že príčinou nebol útok, ale softvér.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Microsoft potvrdil, že za problém zodpovedal tzv. Host Agent (známy aj ako RDAgent), ktorý slúži na správu serverov za úlohou Azure Storage.",
+            "typ": "meno",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Microsoft... blames a piece of management software called the Host Agent, which looks after the servers behind Azure Storage. ... also called RDAgent.",
+            "komentar": "Názov agenta a jeho funkcia sú správne.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Inžinieri pri vyšetrovaní zistili známky korupcie pamäte v rámci tohto agenta.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Later, engineers \"identified indications of memory corruption within the agent.\"",
+            "komentar": "Príčina v podobe korupcie pamäte je potvrdená.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "To spôsobilo, že sa agent buď neštartoval alebo nečakane ukončoval svoju činnosť.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "\"The agent was unexpectedly terminating or failing to start.\"",
+            "komentar": "Správne opísané správanie agenta.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Keďže Host Agent spravuje zdravie serverov, jeho výpadok spôsobil, že systémy boli označené ako „nezdravé“, čo následne zablokovalo prístup k úlohám (storage).",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "When it crashed, the servers went unhealthy. When the servers went unhealthy, storage stopped answering.",
+            "komentar": "Príčinná súvislosť medzi zdravím serverov a prístupom k úložisku je správna.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Bez funkčného úložiska sa však nemohli spustiť ani ďalšie služby, ako sú virtuálne stroje alebo databázy.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Without it, servers were marked unhealthy and couldn't serve storage requests. ... VMs, databases and everything built on them",
+            "komentar": "Správne uvedené následky pre ďalšie služby.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Portál Architecto uvádza, že silným náznakom môže byť nedávna zmena v softvéri alebo konfigurácii, keďže Microsoft o 19:20 UTC pozastavil nasadzovanie nových systémov a miera porúch sa následne stabilizovala.",
+            "typ": "datum",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "At 19:20 UTC Microsoft paused deployments across its standard deployment systems, and \"the rate of new server failures stabilized.\"",
+            "komentar": "Čas a súvislosť s pozastavením nasadzovania sú správne.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Hoci Microsoft v oficiálnych správach neuviedol konkrétne názvy postihnutých regiónov, uviedol, že incident zasiahol „viaceré regióny“ a dotknúť sa mohlo desiatok lokalít takmer po celom svete.",
+            "typ": "ine",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "The incident history says \"multiple regions\" ... \"dozens of regions, nearly worldwide\" is as precise as an honest answer gets.",
+            "komentar": "Informácia o rozsahu postihnutia regiónov je v súlade so zdrojom.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad portál The Register, patria:",
+            "typ": "ine",
+            "verdikt": "nepresne",
+            "zdroj": "Architecto",
+            "dokaz": "This is the 12-service list The Register counted at 22:00 UTC, as carried by Interesting Engineering: ... Compute: Virtual Machines, Virtual Machine Scale Sets, Web Apps ... Data: SQL Database, Cosmos DB, Data Explorer ... Messaging and integration: Service Bus, Event Hubs, Logic Apps ... Platform: Key Vault, Container Registry, Azure Backup",
+            "komentar": "Zoznam služieb je identický, ale zdroj uvádza, že zoznam počítal The Register.",
+            "navrh_opravy": "Zoznam postihnutých služieb je rozsiahly. Medzi tie najkritickejšie, ktoré uvádza napríklad The Register, patria:"
+          },
+          {
+            "text": "Kvôli výpadku služieb Microsoftu musela spoločnosť zrušiť viac ako 250 letov, čo predstavovalo približne 12 % všetkých plánovaných letov danej spoločnosti.",
+            "typ": "cislo",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "The South First reported more than 250 flights grounded on Monday, and cited India's aviation ministry for a figure of about 12% of the airline's scheduled flights.",
+            "komentar": "Čísla týkajúce sa IndiGo sú presné.",
+            "navrh_opravy": ""
+          },
+          {
+            "text": "Microsoft sľúbil predbežnú správu o priebehu incidentu (Post Incident Review) do 72 hodín od úplného odstránenia následkov.",
+            "typ": "datum",
+            "verdikt": "potvrdene",
+            "zdroj": "Architecto",
+            "dokaz": "Microsoft has promised a preliminary Post Incident Review within 72 hours of full mitigation.",
+            "komentar": "Sľub o spráte do 72 hodín je potvrdený.",
+            "navrh_opravy": ""
+          }
+        ]
+      },
+      "korektura": {
+        "upravy": [
+          {
+            "pole": "perex",
+            "povodne": "Nezávadný softvér na",
+            "opravene": "Nezávadný softvér pri",
+            "dovod": "predložková väzba",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "viac ako jedennásť hodín.",
+            "opravene": "viac ako jedenásť hodín.",
+            "dovod": "pravopis slova",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "za úlochou Azure Storage.",
+            "opravene": "za úlohou Azure Storage.",
+            "dovod": "preklep",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "že sa agent buď neštartoval,",
+            "opravene": "že sa agent buď neštartoval",
+            "dovod": "nadbytočná čiarka",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "prístup k úlochám (storage).",
+            "opravene": "prístup k úlohám (storage).",
+            "dovod": "preklep",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "dotknúť sa mohlo sa desiatok",
+            "opravene": "dotknúť sa mohlo desiatok",
+            "dovod": "duplicitné slovo",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "riziká, ktoré čelia firmy",
+            "opravene": "riziká, ktorým čelia firmy",
+            "dovod": "pádová väzba",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          },
+          {
+            "pole": "telo",
+            "povodne": "od letových forbindiek až",
+            "opravene": "od letových spojení až",
+            "dovod": "čechizmus",
+            "stav": "vykonana",
+            "poznamka": "",
+            "zdroj": "gemini-3.5-flash-lite (google)"
+          }
+        ],
+        "podozrive": [
+          {
+            "zdroj": "LanguageTool",
+            "pole": "perex",
+            "text": "cloude",
+            "kontext": "áve serverov spôsobil masívny výpadok v cloude Microsoft Azure. Porucha Host Agentu po",
+            "navrhy": [
+              "clou de"
+            ],
+            "dovod": "Nájdený pravdepodobný preklep"
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": "cloudových",
+            "kontext": "Masívny výpadok cloudových služieb Microsoft Azure, ktorý nastal v",
+            "navrhy": [
+              "chodových",
+              "clonových",
+              "loďových"
+            ],
+            "dovod": "Nájdený pravdepodobný preklep"
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": " ako",
+            "kontext": "bil globálne komplikácie v priebehu viac ako jedenásť hodín. Podľa dostupných inform",
+            "navrhy": [
+              ", ako"
+            ],
+            "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": " ako",
+            "kontext": "lém zodpovedal tzv. Host Agent (známy aj ako RDAgent), ktorý slúži na správu servero",
+            "navrhy": [
+              ", ako"
+            ],
+            "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": " ako",
+            "kontext": "padok spôsobil, že systémy boli označené ako „nezdravé“, čo následne zablokovalo prí",
+            "navrhy": [
+              ", ako"
+            ],
+            "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": "storage",
+            "kontext": " následne zablokovalo prístup k úlohám (storage). Bez funkčného úložiska sa však nemohl",
+            "navrhy": [
+              "storaké",
+              "stor age"
+            ],
+            "dovod": "Nájdený pravdepodobný preklep"
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": "agente",
+            "kontext": "echanizmus, ktorý k poškodeniu pamäte v agente viedol. Portál Architecto uvádza, že si",
+            "navrhy": [
+              "Gente",
+              "agende",
+              "agense"
+            ],
+            "dovod": "Nájdený pravdepodobný preklep"
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": " ako",
+            "kontext": ", že hoci sa služby na prvý pohľad zdali ako nezávislé, v podstate zdieľali spoločný",
+            "navrhy": [
+              ", ako"
+            ],
+            "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": " ako",
+            "kontext": "Microsoftu musela spoločnosť zrušiť viac ako 250 letov, čo predstavovalo približne 1",
+            "navrhy": [
+              ", ako"
+            ],
+            "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": "cloudu",
+            "kontext": "iziká, ktorým čelia firmy pri využívaní cloudu. Aj keď zákazník nevidí Host Agent na s",
+            "navrhy": [
+              "clou du"
+            ],
+            "dovod": "Nájdený pravdepodobný preklep"
+          },
+          {
+            "zdroj": "LanguageTool",
+            "pole": "telo",
+            "text": "diagramme",
+            "kontext": "eď zákazník nevidí Host Agent na svojom diagramme architektúry, jeho biznis je na ňom pri",
+            "navrhy": [
+              "diagrame"
+            ],
+            "dovod": "Nájdený pravdepodobný preklep"
+          }
+        ],
+        "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Nezávadný softvér na správe serverov spôsobil masívny výpadok v cloude Microsoft Azure. Porucha Host Agentu postihla viaceré regióny a zasiahla až do kritickej infraštruktúry, vrátane databáz a virtuálnych strojov.\n+Nezávadný softvér pri správe serverov spôsobil masívny výpadok v cloude Microsoft Azure. Porucha Host Agentu postihla viaceré regióny a zasiahla až do kritickej infraštruktúry, vrátane databáz a virtuálnych strojov.\n@@ -5 +5 @@\n-Masívny výpadok cloudových služieb Microsoft Azure, ktorý nastal v nedeľu 13. decembra 2026, spôsobil globálne komplikácie v priebehu viac ako jedennásť hodín. Podľa dostupných informácií začala porucha približne o 17:20 UTC a úplná obnova stavu nastala až v pondelok 14. decembra o 04:30 UTC. \n+Masívny výpadok cloudových služieb Microsoft Azure, ktorý nastal v nedeľu 13. decembra 2026, spôsobil globálne komplikácie v priebehu viac ako jedenásť hodín. Podľa dostupných informácií začala porucha približne o 17:20 UTC a úplná obnova stavu nastala až v pondelok 14. decembra o 04:30 UTC. \n@@ -9 +9 @@\n-Na rozdiel od mnohých predchádzajúcich incidentov, ktoré boli spôsobené kybernetickými útokmi alebo chybami tretích strán, tento výpadok mal vnútrofiremný pôvod. Microsoft potvrdil, že za problém zodpovedal tzv. Host Agent (známy aj ako RDAgent), ktorý slúži na správu serverov za úlochou Azure Storage. \n+Na rozdiel od mnohých predchádzajúcich incidentov, ktoré boli spôsobené kybernetickými útokmi alebo chybami tretích strán, tento výpadok mal vnútrofiremný pôvod. Microsoft potvrdil, že za problém zodpovedal tzv. Host Agent (známy aj ako RDAgent), ktorý slúži na správu serverov za úlohou Azure Storage. \n@@ -11 +11 @@\n-Inžinieri pri vyšetrovaní zistili známky korupcie pamäte v rámci tohto agenta. To spôsobilo, že sa agent buď neštartoval, alebo nečakane ukončoval svoju činnosť. Keďže Host Agent spravuje zdravie serverov, jeho výpadok spôsobil, že systémy boli označené ako „nezdravé“, čo následne zablokovalo prístup k úlochám (storage). Bez funkčného úložiska sa však nemohli spustiť ani ďalšie služby, ako sú virtuálne stroje alebo databázy.\n+Inžinieri pri vyšetrovaní zistili známky korupcie pamäte v rámci tohto agenta. To spôsobilo, že sa agent buď neštartoval alebo nečakane ukončoval svoju činnosť. Keďže Host Agent spravuje zdravie serverov, jeho výpadok spôsobil, že systémy boli označené ako „nezdravé“, čo následne zablokovalo prístup k úlohám (storage). Bez funkčného úložiska sa však nemohli spustiť ani ďalšie služby, ako sú virtuálne stroje alebo databázy.\n@@ -17 +17 @@\n-Hoci Microsoft v oficiálnych správach neuviedol konkrétne názvy postihnutých regiónov, uviedol, že incident zasiahol „viaceré regióny“ a dotknúť sa mohlo sa desiatok lokalít takmer po celom svete. Výpadok nebol lokálny, ale zasiahol hlboko do infraštruktúry.\n+Hoci Microsoft v oficiálnych správach neuviedol konkrétne názvy postihnutých regiónov, uviedol, že incident zasiahol „viaceré regióny“ a dotknúť sa mohlo desiatok lokalít takmer po celom svete. Výpadok nebol lokálny, ale zasiahol hlboko do infraštruktúry.\n@@ -31 +31 @@\n-Tento prípad ilustruje riziká, ktoré čelia firmy pri využívaní cloudu. Aj keď zákazník nevidí Host Agent na svojom diagramme architektúry, jeho biznis je na ňom priamo závislý. Ak vypadne vrstva, ktorú nikto „nevidí“, môže to zastaviť celé dodávateľské reťazce – od letových forbindiek až po bankové transakcie. \n+Tento prípad ilustruje riziká, ktorým čelia firmy pri využívaní cloudu. Aj keď zákazník nevidí Host Agent na svojom diagramme architektúry, jeho biznis je na ňom priamo závislý. Ak vypadne vrstva, ktorú nikto „nevidí“, môže to zastaviť celé dodávateľské reťazce – od letových spojení až po bankové transakcie. "
+      },
+      "upozornenia": [
+        "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+      ],
+      "volania_gemmy": [
+        {
+          "rola": "autorka",
+          "schema": "Koncept",
+          "trvanie_s": 159.54,
+          "tokeny": {
+            "vstup": 4040,
+            "vystup": 8192,
+            "celkom": 12232
+          },
+          "response_metadata": {
+            "model_name": "@cf/google/gemma-4-26b-a4b-it",
+            "id": "id-1797289164483",
+            "finish_reason": "length"
+          },
+          "parser": "langchain"
+        },
+        {
+          "rola": "factcheck",
+          "schema": "Factcheck",
+          "trvanie_s": 41.23,
+          "tokeny": {
+            "vstup": 3910,
+            "vystup": 2479,
+            "celkom": 6389
+          },
+          "response_metadata": {
+            "model_name": "@cf/google/gemma-4-26b-a4b-it",
+            "id": "id-1797289205715",
+            "finish_reason": "stop"
+          },
+          "parser": "json"
+        },
+        {
+          "rola": "factcheck",
+          "schema": "Factcheck",
+          "trvanie_s": 30.39,
+          "tokeny": {
+            "vstup": 3907,
+            "vystup": 1879,
+            "celkom": 5786
+          },
+          "response_metadata": {
+            "model_name": "@cf/google/gemma-4-26b-a4b-it",
+            "id": "id-1797289240740",
+            "finish_reason": "stop"
+          },
+          "parser": "langchain"
+        }
+      ],
+      "trvanie_s": 236.98
     },
     {
       "pr": 229,
@@ -3815,11 +4366,11 @@
       "trvanie_s": 106.6
     }
   ],
-  "volani_gemmy": 27,
+  "volani_gemmy": 30,
   "spotreba": {
-    "vstupne_tokeny": 84904,
-    "vystupne_tokeny": 46614,
-    "odhad_neuron": 2043,
+    "vstupne_tokeny": 96761,
+    "vystupne_tokeny": 59198,
+    "odhad_neuron": 2494,
     "volani_bez_tokenov": 0
   }
 }
