@@ -236,6 +236,12 @@ def spusti(
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Jednorazový experiment Gemma 4 spúšťaný existujúcim workflowom Redakcia
+    # na testovacej vetve. Na main ani iných vetvách sa nič nemení.
+    if os.getenv("GITHUB_REF_NAME") == "test/gemma4-klara-tomas-2026-12-14":
+        from .gemma_test import main_a_commit
+
+        return main_a_commit()
     p = argparse.ArgumentParser(description="Redakcia portálu Bitoviny: výber tém a písanie konceptov")
     p.add_argument("--datum", type=date.fromisoformat, default=None, help="deň správ, predvolene včera")
     p.add_argument("--pocet", type=int, default=5, help="počet tém, ktoré má model vybrať")
