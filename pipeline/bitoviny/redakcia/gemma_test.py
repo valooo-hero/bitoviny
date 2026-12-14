@@ -74,9 +74,9 @@ KONCEPTY = [
 # použije sa náhradný zdroj o tej istej udalosti a v správe sa to uvedie.
 NAHRADNE_ZDROJE = {
     "vypadok-azure-storage-vyradil-z-prevadzky-viacero-klucovych-sluzieb-microsoftu": (
-        "Neowin",
-        "Major Microsoft Azure outage takes down services worldwide",
-        "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
+        "Architecto",
+        "Azure Outage December 2026: One Agent Broke 11 Hours",
+        "https://architecto.dev/en/blog/azure-outage-december-2026",
     ),
 }
 
