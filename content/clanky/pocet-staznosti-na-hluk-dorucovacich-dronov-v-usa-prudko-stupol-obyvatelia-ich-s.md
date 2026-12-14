@@ -3,15 +3,15 @@ title: Počet sťažností na hluk doručovacích dronov v USA prudko stúpol, o
 perex: Americký letecký úrad eviduje trojnásobný nárast sťažností na hlučné doručovacie drony. Nespokojní obyvatelia si preto stavajú vlastné monitorovacie stanice.
 sekcia: bezpecnost
 tagy:
-- drony
-- FAA
-- DroneAware
-- Remote ID
-- letectvo
-publikovane: '2026-12-13T04:29:59+00:00'
+  - drony
+  - FAA
+  - DroneAware
+  - Remote ID
+  - letectvo
+publikovane: 2026-12-14T15:32:28Z
 obrazok:
   src: /obrazky/pocet-staznosti-na-hluk-dorucovacich-dronov-v-usa-prudko-stupol-obyvatelia-ich-s.webp
-  alt: 'Ilustrácia k článku: Počet sťažností na hluk doručovacích dronov v USA prudko stúpol, obyvatelia ich sledujú sami'
+  alt: "Ilustrácia k článku: Počet sťažností na hluk doručovacích dronov v USA prudko stúpol, obyvatelia ich sledujú sami"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: FAA drone noise complaints triple as residents build devices to track obnoxious ''flying leaf blower'' delivery drones'
-  url: https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps
+  - nazov: "Tom's Hardware: FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones"
+    url: https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps
 ---
 
 Expanzia doručovacích služieb pomocou autonómnych dronov naráža v Spojených štátoch na rastúci odpor obyvateľov. Federálny letecký úrad (FAA) zaznamenal za prvých deväť mesiacov roka 2026 celkovo 449 sťažností na hluk spôsobený bezpilotnými lietadlami. V porovnaní s celým rokom 2025, kedy úrad evidoval 165 podnetov, ide takmer o trojnásobný nárast.
