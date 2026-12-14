@@ -3,15 +3,15 @@ title: Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, pl�
 perex: Hardvérový nadšenec Dosdude1 oživil vreckový počítač Sony Vaio P vlastným úložiskom. Keďže originálne disky už nezoženie, navrhol novú dosku a plány dal na GitHub.
 sekcia: hardver
 tagy:
-- Sony Vaio
-- SSD
-- retro
-- open-source
-- DIY
-publikovane: '2026-12-14T04:34:28+00:00'
+  - Sony Vaio
+  - SSD
+  - retro
+  - open-source
+  - DIY
+publikovane: 2026-12-14T15:31:39Z
 obrazok:
   src: /obrazky/vyvojar-vyrobil-vlastny-ssd-disk-pre-retro-minipocitac-od-sony-plany-zverejnil-z.webp
-  alt: 'Ilustrácia k článku: Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil zadarmo'
+  alt: "Ilustrácia k článku: Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil zadarmo"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Electronics whiz stranded by proprietary Sony SSD, so they built their own'
-  url: https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
+  - nazov: "Tom's Hardware: Electronics whiz stranded by proprietary Sony SSD, so they built their own"
+    url: https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
 ---
 
 Prevádzka retro hardvéru v súčasnosti naráža na limity starnúcich komponentov, čo sa ukázalo aj pri vreckovom minipočítači Sony Vaio P (UMPC). Známy hardvérový kutil vystupujúci pod prezývkou Dosdude1 narazil na vážny problém, keď v jeho retro zariadení zlyhal pôvodný SSD disk. Ako informoval technologický portál Tom's Hardware, namiesto zháňania ťažko dostupného originálu sa rozhodol navrhnúť a vyrobiť vlastnú plnohodnotnú náhradu.
