@@ -3,15 +3,15 @@ title: Intel chystá odpoveď na procesory Ryzen X3D. Unikli prvé testy čipu s
 perex: V benchmarku Geekbench sa objavili predbežné výsledky procesora Intel Core Ultra 9 4970K BFC z chystanej rodiny Nova Lake. Model prináša 144 megabajtov L3 cache, ktorou chce konkurovať herným čipom od AMD.
 sekcia: hardver
 tagy:
-- Intel
-- AMD
-- Nova Lake
-- procesory
-- Geekbench
-publikovane: '2026-12-13T04:24:56+00:00'
+  - Intel
+  - AMD
+  - Nova Lake
+  - procesory
+  - Geekbench
+publikovane: 2026-12-14T15:33:09Z
 obrazok:
   src: /obrazky/intel-chysta-odpoved-na-procesory-ryzen-x3d-unikli-prve-testy-cipu-s-obriou-medz.webp
-  alt: 'Ilustrácia k článku: Intel chystá odpoveď na procesory Ryzen X3D. Unikli prvé testy čipu s obriou medzipamäťou'
+  alt: "Ilustrácia k článku: Intel chystá odpoveď na procesory Ryzen X3D. Unikli prvé testy čipu s obriou medzipamäťou"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Intel''s first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD''s X3D'
-  url: https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work
+  - nazov: "Tom's Hardware: Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D"
+    url: https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work
 ---
 
 Spoločnosť AMD si v uplynulých rokoch vybudovala silnú pozíciu medzi hráčmi vďaka technológii 3D V-Cache. Prvýkrát ju nasadila pri sérii Ryzen 5000 v modeli Ryzen 7 5800X3D, pričom navrstvenie dodatočnej vyrovnávacej pamäte na procesorové jadrá prinieslo výrazný nárast herného výkonu. V súčasnosti tento prístup využíva vlajkový procesor Ryzen 9 9950X3D2, ktorý disponuje rozšírenou pamäťou na oboch čipoch. Spoločnosť Intel doteraz priamu technologickú odpoveď neponúkala, no podľa uniknutých informácií plánuje zmenu stratégie.
