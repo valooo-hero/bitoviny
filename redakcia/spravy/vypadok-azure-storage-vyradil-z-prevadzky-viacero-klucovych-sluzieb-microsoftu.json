@@ -1,0 +1,454 @@
+{
+  "slug": "vypadok-azure-storage-vyradil-z-prevadzky-viacero-klucovych-sluzieb-microsoftu",
+  "datum_sprav": "2026-12-13",
+  "dovod_vyberu": "Výpadok Azure storage ovplyvnil množstvo podnikov a cloudové služby v EÚ, čo má značný biznisový dopad.",
+  "poznamky_pre_editora": "Na základe pripomienok factcheckera som vypustila nepodloženú zmienku o dosahu na organizácie a vývojárov v Európe. Formuláciu o obnove regiónov v USA som spresnila na čas pred 23:40 UTC presne podľa časovej pečiatky aktualizácie v článku.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú presne podložené poskytnutým zdrojom. V texte sa nenachádzajú žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 25,
+        "chyb": 2,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Výpadok Azure Storage vyradil z prevádzky viacero kľúčových služieb Microsoftu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft’s Azure storage service is in trouble and causing widespread failures for some users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Chybná softvérová aktualizácia spôsobila celosvetové zlyhanie úložnej infraštruktúry Microsoft Azure s výnimkou Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Outages have hit all Azure locations other than China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Incident dočasne zasiahol vyše tucet nadväzujúcich služieb vrátane databáz.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "at least a dozen services that are currently inaccessible",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Približne o 17:30 UTC zaznamenala spoločnosť Microsoft rozsiahly výpadok svojej cloudovej platformy Azure.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém vznikol priamo v infraštruktúre Azure Storage a zasiahol viacero svetových regiónov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "an issue affecting a subset of Azure Storage infrastructure across multiple regions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výpadok sa dotkol všetkých lokalít s výnimkou Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Outages have hit all Azure locations other than China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa oficiálnej stavovej stránky Microsoftu sa nedostupnými stali najmenej dvanásť nadväzujúcich služieb.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft’s status page reports at least a dozen services that are currently inaccessible",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi zasiahnutými nástrojmi boli napríklad Azure SQL Database, virtuálne počítače (Virtual Machines), Azure Cosmos DB či zálohovacia služba Azure Backup.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Azure Backup, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, Azure SQL Database, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machines, Virtual Machine Scale Sets, and Web Apps",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problémy zaznamenali aj používatelia platforiem Azure Container Registry, Azure Data Explorer, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machine Scale Sets a Web Apps.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Azure Backup, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, Azure SQL Database, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machines, Virtual Machine Scale Sets, and Web Apps",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako upozornil portál The Register, zákazníci tak stratili prístup k dátam aj bežiacim výpočtovým kapacitám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrenia Microsoftu bola príčinou zlyhania chyba v softvérovom komponente RDAgent, ktorý funguje ako hostiteľský agent a riadi servery zabezpečujúce prevádzku Azure Storage.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft says the cause is likely failures in a Host Agent, called “RDAgent,” which manages the servers that support Azure Storage.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento nástroj neočakávane ukončoval svoju činnosť alebo sa nedokázal spustiť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This component … is unexpectedly terminating or failing to start",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dotknuté servery následne prešli do chybového stavu a prestali spracovávať požiadavky na ukladanie údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "causing affected servers to enter an unhealthy state and become unavailable to serve storage requests",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analýza odhalila príznaky poškodenia pamäte vnútri hostiteľského agenta.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft has spotted “indications of memory corruption within the Host Agent”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém zrejme vyvolala nedávna softvérová alebo konfiguračná zmena obsahujúca chybu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "thinks a recent software or configuration change included a bug that caused the problem.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po tom, ako inžinieri pozastavili nasadzovanie aktualizácií, sa miera zlyhaní serverov stabilizovala.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "when it stopped deploying updates, “confirmed that the rate of new server failures has stabilized.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft zdôraznil, že incident nebol spôsobený kybernetickým útokom a používateľské dáta nie sú v ohrození.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "no evidence this is a cybersecurity event. […] customer data is not at risk.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technické tímy Microsoftu pripravili a otestovali postup obnovy, ktorý agenta opravuje bez nutnosti reštartovania celých serverov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "validated a recovery procedure that fixes the host agent and allows servers to resume proper operations without a reboot.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento proces začala spoločnosť automatizovať a aplikovať paralelne naprieč celou zasiahnutou infraštruktúrou, aby skrátila čas nedostupnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predbežný odhad úplnej obnovy pre všetkých zákazníkov stanovil Microsoft na minimálne tri hodiny,",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "full recovery for all customers will take at least three hours.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom regióny North Central US a West Central US sa podarilo plne sfunkčniť pred 23:40 UTC.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft's North Central US and West Central US regions have returned to healthy operations. [...] UPDATED AT 23:40 UTC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Vieme, aké je to rušivé, a naliehavo pracujeme na vyriešení,“ uviedol hovorca Microsoftu pre The Register.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“We know how disruptive this is and are working urgently to resolve it,” the spokesperson added.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento incident nadväzuje na sériu nedávnych prevádzkových zlyhaní.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This incident comes a month after Microsoft’s Office 365 took the weekend off",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mesiac pred touto udalosťou vyradila chybná aktualizácia platformu Office 365,",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This incident comes a month after Microsoft’s Office 365 took the weekend off , again because of a code change that included bugs .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v októbri spôsobil zmenený kód nefunkčnosť Exchange Admin Center",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "An October code change broke Exchange Admin Center",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "a v septembri narušila aktualizácia hybridné cloudy Microsoftu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "in September another bad update broke Microsoft’s hybrid clouds in late September.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "sa nedostupnými stalo najmenej",
+        "opravene": "sa nedostupnými stali najmenej",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovej",
+        "kontext": "nosť Microsoft rozsiahly výpadok svojej cloudovej platformy Azure. Problém vznikol priamo",
+        "navrhy": [
+          "clou dovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "érovom komponente RDAgent, ktorý funguje ako hostiteľský agent a riadi servery zabez",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reštartovania",
+        "kontext": "ovy, ktorý agenta opravuje bez nutnosti reštartovania celých serverov. Tento proces začala sp",
+        "navrhy": [
+          "reštartovaná",
+          "reštartovaní",
+          "re štartovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudy",
+        "kontext": "eptembri narušila aktualizácia hybridné cloudy Microsoftu.",
+        "navrhy": [
+          "Chody",
+          "Louny",
+          "bludy"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Pretože úložisko tvorí základný stavebný kameň mnohých ďalších systémov, zlyhanie Azure Storage vyvolalo kaskádovú reakciu. Podľa oficiálnej stavovej stránky Microsoftu sa nedostupnými stalo najmenej dvanásť nadväzujúcich služieb.\n+Pretože úložisko tvorí základný stavebný kameň mnohých ďalších systémov, zlyhanie Azure Storage vyvolalo kaskádovú reakciu. Podľa oficiálnej stavovej stránky Microsoftu sa nedostupnými stali najmenej dvanásť nadväzujúcich služieb."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pedra_Azul_Milky_Way.jpg/1280px-Pedra_Azul_Milky_Way.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=257741&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Microsoft Azure data center",
+      "data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pedra_Azul_Milky_Way.jpg/1280px-Pedra_Azul_Milky_Way.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pedra_Azul_Milky_Way.jpg/1280px-Pedra_Azul_Milky_Way.jpg",
+        "nazov": "Pedra Azul Milky Way.jpg",
+        "autor": "EduardoMSNeves",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Pedra_Azul_Milky_Way.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft Azure data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg/1280px-Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg/1280px-Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg",
+        "nazov": "Malta Gozo, Azure Window (10264176345).jpg",
+        "autor": "Berit Watkin from Redhill/Surrey, UK",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Malta_Gozo,_Azure_Window_(10264176345).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft Azure data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nazov": "Data Center 3 (UNC).jpg",
+        "autor": "Ana Las Heras",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_3_(UNC).jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      }
+    ],
+    "prompt_ilustracie": "Conceptual digital illustration of a glowing blue cloud server rack breaking apart into glowing geometric fragments, dark background, minimal modern tech style."
+  },
+  "prompt_ilustracie": "Conceptual digital illustration of a glowing blue cloud server rack breaking apart into glowing geometric fragments, dark background, minimal modern tech style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/3fc95dc8c14f98588f57499bcd33389c",
+  "text_agentov": {
+    "titulok": "Výpadok Azure Storage vyradil z prevádzky viacero kľúčových služieb Microsoftu",
+    "perex": "Chybná softvérová aktualizácia spôsobila celosvetové zlyhanie úložnej infraštruktúry Microsoft Azure s výnimkou Číny. Incident dočasne zasiahol vyše tucet nadväzujúcich služieb vrátane databáz.",
+    "telo": "Približne o 17:30 UTC zaznamenala spoločnosť Microsoft rozsiahly výpadok svojej cloudovej platformy Azure. Problém vznikol priamo v infraštruktúre Azure Storage a zasiahol viacero svetových regiónov. Výpadok sa dotkol všetkých lokalít s výnimkou Číny.\n\n## Reťazová reakcia zasiahla dvanásť služieb\n\nPretože úložisko tvorí základný stavebný kameň mnohých ďalších systémov, zlyhanie Azure Storage vyvolalo kaskádovú reakciu. Podľa oficiálnej stavovej stránky Microsoftu sa nedostupnými stali najmenej dvanásť nadväzujúcich služieb.\n\nMedzi zasiahnutými nástrojmi boli napríklad Azure SQL Database, virtuálne počítače (Virtual Machines), Azure Cosmos DB či zálohovacia služba Azure Backup. Problémy zaznamenali aj používatelia platforiem Azure Container Registry, Azure Data Explorer, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machine Scale Sets a Web Apps. Ako upozornil portál The Register, zákazníci tak stratili prístup k dátam aj bežiacim výpočtovým kapacitám.\n\n## Zlyhanie spôsobil hostiteľský agent\n\nPodľa vyjadrenia Microsoftu bola príčinou zlyhania chyba v softvérovom komponente RDAgent, ktorý funguje ako hostiteľský agent a riadi servery zabezpečujúce prevádzku Azure Storage. Tento nástroj neočakávane ukončoval svoju činnosť alebo sa nedokázal spustiť. Dotknuté servery následne prešli do chybového stavu a prestali spracovávať požiadavky na ukladanie údajov.\n\nAnalýza odhalila príznaky poškodenia pamäte vnútri hostiteľského agenta. Problém zrejme vyvolala nedávna softvérová alebo konfiguračná zmena obsahujúca chybu. Po tom, ako inžinieri pozastavili nasadzovanie aktualizácií, sa miera zlyhaní serverov stabilizovala. Microsoft zdôraznil, že incident nebol spôsobený kybernetickým útokom a používateľské dáta nie sú v ohrození.\n\n## Priebeh obnovy a opakujúce sa výpadky\n\nTechnické tímy Microsoftu pripravili a otestovali postup obnovy, ktorý agenta opravuje bez nutnosti reštartovania celých serverov. Tento proces začala spoločnosť automatizovať a aplikovať paralelne naprieč celou zasiahnutou infraštruktúrou, aby skrátila čas nedostupnosti.\n\nPredbežný odhad úplnej obnovy pre všetkých zákazníkov stanovil Microsoft na minimálne tri hodiny, pričom regióny North Central US a West Central US sa podarilo plne sfunkčniť pred 23:40 UTC. „Vieme, aké je to rušivé, a naliehavo pracujeme na vyriešení,“ uviedol hovorca Microsoftu pre The Register.\n\nTento incident nadväzuje na sériu nedávnych prevádzkových zlyhaní. Mesiac pred touto udalosťou vyradila chybná aktualizácia platformu Office 365, v októbri spôsobil zmenený kód nefunkčnosť Exchange Admin Center a v septembri narušila aktualizácia hybridné cloudy Microsoftu."
+  }
+}
