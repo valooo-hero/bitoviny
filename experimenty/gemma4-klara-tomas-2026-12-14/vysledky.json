@@ -1,13 +1,13 @@
 {
   "model": "@cf/google/gemma-4-26b-a4b-it",
-  "vytvorene": "2026-12-14T22:49:08+00:00",
+  "vytvorene": "2026-12-14T22:53:07+00:00",
   "smoke_test": {
     "stav": "ok",
     "volania": [
       {
         "rola": "smoke-autorka",
         "schema": "Koncept",
-        "trvanie_s": 3.61,
+        "trvanie_s": 4.97,
         "tokeny": {
           "vstup": 481,
           "vystup": 158,
@@ -15,7 +15,7 @@
         },
         "response_metadata": {
           "model_name": "@cf/google/gemma-4-26b-a4b-it",
-          "id": "id-1797287574401",
+          "id": "id-1797288781931",
           "finish_reason": "tool_calls"
         },
         "parser": "langchain"
@@ -23,16 +23,16 @@
       {
         "rola": "smoke-factcheck",
         "schema": "Factcheck",
-        "trvanie_s": 3.58,
+        "trvanie_s": 5.15,
         "tokeny": {
-          "vstup": 377,
-          "vystup": 153,
-          "celkom": 530
+          "vstup": 376,
+          "vystup": 173,
+          "celkom": 549
         },
         "response_metadata": {
           "model_name": "@cf/google/gemma-4-26b-a4b-it",
-          "id": "id-1797287577982",
-          "finish_reason": "stop"
+          "id": "id-1797288787084",
+          "finish_reason": "tool_calls"
         },
         "parser": "langchain"
       }
@@ -73,10 +73,10 @@
         "korektura_uprav": 1
       },
       "stav": "chyba",
-      "chyba": "RuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267 stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt",
-      "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 628, in main\n    stav, metadata_zdroja = zostav_stav(frontmatter, sprava, stahovac, klient)\n                            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 406, in zostav_stav\n    raise RuntimeError(\n    ...<2 lines>...\n    )\nRuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267 stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt\n",
+      "chyba": "RuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/ stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 667, in main\n    stav, metadata_zdroja = zostav_stav(slug, frontmatter, sprava, stahovac, klient)\n                            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 427, in zostav_stav\n    raise RuntimeError(\n    ...<2 lines>...\n    )\nRuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/ stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt\n",
       "volania_gemmy": [],
-      "trvanie_s": 1.17
+      "trvanie_s": 0.8
     },
     {
       "pr": 229,
@@ -3817,8 +3817,8 @@
   ],
   "volani_gemmy": 27,
   "spotreba": {
-    "vstupne_tokeny": 84905,
-    "vystupne_tokeny": 46594,
+    "vstupne_tokeny": 84904,
+    "vystupne_tokeny": 46614,
     "odhad_neuron": 2043,
     "volani_bez_tokenov": 0
   }
