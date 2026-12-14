@@ -1,0 +1,395 @@
+{
+  "slug": "ukrajinsky-vyvojar-vytvoril-hru-na-obranu-kyjeva-za-25-dni-pomohol-mu-nastroj-cl",
+  "datum_sprav": "2026-12-13",
+  "dovod_vyberu": "Demonštruje rýchle využitie generatívnej AI v obranných simuláciách, čo môže ovplyvniť európsku bezpečnosť.",
+  "poznamky_pre_editora": "Zdroj uvádza dátum vydania ako „koniec roka 2027“ a neskôr v texte špecifikuje „od 31. decembra“ (december 31). Dátum článku v metadátach je december 2026. Meno vývojára Oleksandr Berdyshev je prepísané v slovenskej transkripcii ako Oleksandr Berdyšev. Informácie o zapojení agentúry Reuters a reakciách ľudí pochádzajú priamo z textu Tom's Hardware.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý, pretože všetky uvedené tvrdenia majú priamu a presnú oporu v poskytnutom zdroji. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Ukrajinský vývojár vytvoril hru na obranu Kyjeva za 25 dní.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Claude Code",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "using Claude Code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kyiv 2027",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "City defense game Kyiv 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v mierke jedna k jednej",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "huge 1:1 map",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "200-tisíc riadkov kódu za necelý mesiac",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "200,000 lines of code would have taken eight years to write manually",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oleksandr Berdyšev",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "fiktívneho roku 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Set \"in a fictional 2027,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "dronov Šáhid",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Shahed drones",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tom's Hardware s odvolaním sa na agentúru Reuters",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In Reuters ' report on this topic, it highlights that",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "osem rokov práce",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "would have taken him eight years",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Steam",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Steam page for Kyiv 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "približne 30 ďalších ľudí",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as many as 30 other folks are pitching in",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Missile Command",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Missile Command",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenStreetMap",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "OpenStreetMap data",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Copernicus DEM",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "terrain from Copernicus DEM",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "rieku Dneper",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "and the Dnieper River",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "35 typov systémov protivzdušnej obrany",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "range of 35 air defense types and units",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ilúziu kontroly",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "\"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "31. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "available on Steam from December 31",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": " pred vlnami ruských riadených striel a dronov Šáhid. Pozornosť technologického sveta ",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "okázal základ projektu dokončiť za menej ako 25 dní.\n\nSám autor odhaduje, že napísan",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "generovaného",
+        "kontext": "ližne osem rokov práce. Využitie obsahu generovaného umelou inteligenciou priznáva aj oficiá",
+        "navrhy": [
+          "generovanou"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (generovaného) \"generovanou\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hrateľnosti",
+        "kontext": "desiatky obranných systémov\n\nZ hľadiska hrateľnosti projekt pripomína modernú verziu klasic",
+        "navrhy": [
+          "hra teľnosti"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zložiek",
+        "kontext": "ov, ako sú požiare a zásahy záchranných zložiek. Hráč ovláda celkovo 35 typov systémov ",
+        "navrhy": [
+          "úložiek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "rotivzdušnej obrany a jednotiek. Podobne ako v skutočnej vojne, aj tu je kľúčovým fa",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "dnotlivých sektorov.\n\n## Ilúzia kontroly ako spôsob vyrovnania sa s realitou\n\nTéma h",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Claude_AI_website_screenshot.webp/1280px-Claude_AI_website_screenshot.webp",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Kyiv 2027 on Steam",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Kyiv 2027 on Steam."
+      }
+    ],
+    "dopyty": [
+      "Claude Code",
+      "programming workstation",
+      "computer monitor"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Claude_AI_website_screenshot.webp/1280px-Claude_AI_website_screenshot.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Claude_AI_website_screenshot.webp/1280px-Claude_AI_website_screenshot.webp",
+        "nazov": "Claude AI website screenshot.webp",
+        "autor": "Software: Anthropic PBC Screenshot: VulcanSphere",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+        "povod": "wikimedia",
+        "dopyt": "Claude Code"
+      },
+      {
+        "url": "https://live.staticflickr.com/117/286304010_f0f01260d7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/61d61a54-3010-4c3c-b023-9cc692152716/thumb/",
+        "nazov": "Samuel F. B. Morse",
+        "autor": "dbking",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/65193799@N00/286304010",
+        "povod": "openverse",
+        "dopyt": "Claude Code"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Roses.jbg.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/Roses.jbg.jpg",
+        "nazov": "Roses.jbg.jpg",
+        "autor": "Vinoth offl",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Roses.jbg.jpg",
+        "povod": "wikimedia",
+        "dopyt": "programming workstation"
+      },
+      {
+        "url": "https://live.staticflickr.com/8453/8057051822_e8a2203315_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9d0b33c3-9808-4cfb-b618-cce0b0cdf3b2/thumb/",
+        "nazov": "I turned the flatscreen TV to statistical programming workstation with R ;)",
+        "autor": "xmacex",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/77136818@N00/8057051822",
+        "povod": "openverse",
+        "dopyt": "programming workstation"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Amiga500_system.jpg/1280px-Amiga500_system.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Amiga500_system.jpg/1280px-Amiga500_system.jpg",
+        "nazov": "Amiga500 system.jpg",
+        "autor": "Bill Bertram",
+        "licencia": "CC BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Amiga500_system.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer monitor"
+      },
+      {
+        "url": "https://live.staticflickr.com/3293/3126952638_de8f1c04d0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/fef32b07-171a-4850-87be-91d33abd5106/thumb/",
+        "nazov": "new computer / monitor setup",
+        "autor": "hodgers",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/35468147887@N01/3126952638",
+        "povod": "openverse",
+        "dopyt": "computer monitor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude_Code_loGO.png/1280px-Claude_Code_loGO.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude_Code_loGO.png/1280px-Claude_Code_loGO.png",
+        "nazov": "Claude Code loGO.png",
+        "autor": "WOTW2026",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Claude_Code_loGO.png",
+        "povod": "wikimedia",
+        "dopyt": "Claude Code"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52116430981_10153af1ec_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4e4dc723-6634-4ee8-be54-fb9f73a36e7f/thumb/",
+        "nazov": "The Royal Enclosure",
+        "autor": "fusion-of-horizons",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/9019841@N08/52116430981",
+        "povod": "openverse",
+        "dopyt": "Claude Code"
+      }
+    ],
+    "prompt_ilustracie": "A glowing holographic radar display projecting defensive shields and interceptor trajectories over a minimalist low-poly 3D map of a river city at night."
+  },
+  "prompt_ilustracie": "A glowing holographic radar display projecting defensive shields and interceptor trajectories over a minimalist low-poly 3D map of a river city at night.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/b8cad70302d2eb7a1a4cae9347980c09",
+  "text_agentov": {
+    "titulok": "Ukrajinský vývojár vytvoril hru na obranu Kyjeva za 25 dní. Pomohol mu nástroj Claude Code",
+    "perex": "Titul Kyiv 2027 simuluje protivzdušnú obranu ukrajinského hlavného mesta na detailnej mape v mierke jedna k jednej. Vďaka umelej inteligencii vzniklo 200-tisíc riadkov kódu za necelý mesiac.",
+    "telo": "Ukrajinský programátor Oleksandr Berdyšev vytvoril simulátor protivzdušnej obrany s názvom Kyiv 2027. Hra zasadená do fiktívneho roku 2027 stavia hráča pred náročnú úlohu chrániť hlavné mesto Ukrajiny pred vlnami ruských riadených striel a dronov Šáhid. Pozornosť technologického sveta však upútala najmä technická stránka jej vzniku – autorovi pri programovaní výrazne asistovala umelá inteligencia.\n\n## Od nápadu k funkčnému kódu za necelý mesiac\n\nAko informoval technologický portál Tom's Hardware s odvolaním sa na agentúru Reuters, Berdyšev využil pri programovaní nástroj Claude Code. Vďaka tomuto asistentovi dokázal základ projektu dokončiť za menej ako 25 dní.\n\nSám autor odhaduje, že napísanie približne 200-tisíc riadkov kódu tradičným spôsobom bez zapojenia umelej inteligencie by mu zabralo približne osem rokov práce. Využitie obsahu generovaného umelou inteligenciou priznáva aj oficiálna stránka titulu v obchode Steam. Okolo pôvodne samostatného projektu sa postupne vytvorila komunita a na jeho dokončení a testovaní sa v súčasnosti podieľa približne 30 ďalších ľudí.\n\n## Presná mapa a desiatky obranných systémov\n\nZ hľadiska hrateľnosti projekt pripomína modernú verziu klasickej arkádovej hry Missile Command, ide však do podstatne väčšej hĺbky a technickej presnosti. Vývojár pre hru vytvoril mapu Kyjeva v reálnej mierke jedna k jednej. Využil na to verejne dostupné geografické dáta z projektu OpenStreetMap a výškové profily terénu z modelu Copernicus DEM. Hráči tak môžu v teréne rozpoznať jednotlivé mestské štvrte aj rieku Dneper.\n\nObrana mesta prebieha nepretržite. Hra simuluje dynamický cyklus dňa a noci, zmeny počasia a zahŕňa aj následky útokov, ako sú požiare a zásahy záchranných zložiek. Hráč ovláda celkovo 35 typov systémov protivzdušnej obrany a jednotiek. Podobne ako v skutočnej vojne, aj tu je kľúčovým faktorom obmedzený počet zdrojov a ekonomika, čo si vyžaduje starostlivé plánovanie a určovanie priorít pri pokrývaní jednotlivých sektorov.\n\n## Ilúzia kontroly ako spôsob vyrovnania sa s realitou\n\nTéma hry je citlivá a pre mnohých obyvateľov Ukrajiny môže byť až príliš blízka skutočnosti. Berdyšev, ktorý v Kyjeve sám žije, pre agentúru Reuters pripustil, že titul môže niektorých ľudí rozrušiť. Pre neho samého však práca na hre a jej hranie predstavujú psychologickú úľavu. Uviedol, že mu titul poskytuje „ilúziu kontroly“, vďaka čomu sa v reálnom živote dokáže lepšie vyrovnať so sirénami a vzdušnými poplachmi. Verí, že rovnaký pocit môže pomôcť aj ďalším ľuďom poznačeným vojnou.\n\nAutor zdôrazňuje, že hra nezobrazuje žiadne krvavé scény, a to ani pri detailnom priblížení na ulice. Hráč zároveň nemá žiadnu možnosť postaviť sa na stranu agresora – jediným cieľom simulácie je ochrana obyvateľov mesta. Vydanie hry Kyiv 2027 na platforme Steam je naplánované na 31. decembra."
+  }
+}
