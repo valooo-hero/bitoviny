@@ -25,32 +25,630 @@
     "sha256_textu": "a97acdf3c512aaf85cff75e3fef3bfa9b964ac49f75853da1d0a7e8d202d95ce",
     "text_povod": "stranka"
   },
-  "stav": "chyba",
-  "chyba": "RuntimeError: Povinný factcheck zlyhal: Request timed out.",
-  "traceback": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_transports/default.py\", line 95, in map_httpcore_exceptions\n    yield\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_transports/default.py\", line 246, in handle_request\n    resp = self._pool.handle_request(req)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/connection_pool.py\", line 251, in handle_request\n    raise exc from None\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/connection_pool.py\", line 233, in handle_request\n    response = connection.handle_request(pool_request.request)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/connection.py\", line 98, in handle_request\n    return self._connection.handle_request(request)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/http11.py\", line 131, in handle_request\n    raise exc\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/http11.py\", line 103, in handle_request\n    ) = self._receive_response_headers(**kwargs)\n        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/http11.py\", line 173, in _receive_response_headers\n    event = self._receive_event(timeout=timeout)\nhttpcore2.ReadTimeout: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1325, in _request_with_retries\n    response = self._send_request(\n        request,\n        stream=stream or self._should_stream_response_body(request=request),\n        **kwargs,\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_client.py\", line 219, in _send_request\n    return sync_send_request(self, request, stream=stream, observation=observation, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/lib/_client_auth.py\", line 342, in sync_send_request\n    response = self._send_with_auth_retry(request, stream=stream, observation=observation, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_client.py\", line 198, in _send_with_auth_retry\n    return sync_send_with_auth_retry(\n        _runtime_cast(_RuntimeAny, super()).__thisclass__,\n    ...<5 lines>...\n        **kwargs,\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/lib/_client_auth.py\", line 321, in sync_send_with_auth_retry\n    response = super(_owner, self)._send_request(request, stream=stream, observation=observation, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1209, in _send_request\n    return self._client.send(request, stream=stream, **kwargs)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_client.py\", line 977, in send\n    response = self._send_handling_auth(\n        request,\n    ...<2 lines>...\n        history=[],\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_client.py\", line 1005, in _send_handling_auth\n    response = self._send_handling_redirects(\n        request,\n        follow_redirects=follow_redirects,\n        history=history,\n    )\nhttpx2.ReadTimeout: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_openai/chat_models/base.py\", line 2071, in _generate\n    raw_response = self.client.with_raw_response.create(**payload)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*args, **kwargs))\n                                      ~~~~^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_utils/_utils.py\", line 298, in wrapper\n    return func(*args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py\", line 1611, in create\n    return self._post(\n           ~~~~~~~~~~^\n        \"/chat/completions\",\n        ^^^^^^^^^^^^^^^^^^^^\n    ...<53 lines>...\n        stream_cls=Stream[ChatCompletionChunk],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1640, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1251, in request\n    result, response = self._request_with_retries(\n                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        cast_to, options, stream=stream, stream_cls=stream_cls, observation=observation\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1345, in _request_with_retries\n    raise APITimeoutError(request=request) from err\nopenai.APITimeoutError: Request timed out.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 191, in factcheck\n    fc: Factcheck = m.invoke(\n                    ~~~~~~~~^\n        [SystemMessage(_prompt(\"factcheck\")), HumanMessage(sprava)],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        **({\"config\": llm_config} if llm_config else {}),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 275, in invoke\n    vysledok = self.model.invoke(spravy, config=config)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_core/runnables/base.py\", line 3478, in invoke\n    input_ = context.run(step.invoke, input_, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_core/runnables/base.py\", line 4211, in invoke\n    key: future.result()\n         ~~~~~~~~~~~~~^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py\", line 460, in result\n    return self.__get_result()\n           ~~~~~~~~~~~~~~~~~^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py\", line 402, in __get_result\n    raise self._exception\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/thread.py\", line 59, in run\n    result = self.fn(*self.args, **self.kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_core/runnables/base.py\", line 4194, in _invoke_step\n    return context.run(\n           ~~~~~~~~~~~^\n        step.invoke,\n        ^^^^^^^^^^^^\n        input_,\n        ^^^^^^^\n        child_config,\n        ^^^^^^^^^^^^^\n    )\n    ^\nlangchain_openai.chat_models.base.OpenAITimeoutError: Request timed out.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 602, in main\n    beh = graf.invoke(stav)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 4040, in invoke\n    for chunk in self.stream(\n                 ~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<11 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 3088, in stream\n    for _ in runner.tick(\n             ~~~~~~~~~~~^\n        [t for t in loop.tasks.values() if not t.writes],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        schedule_task=loop.accept_push,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_runner.py\", line 215, in tick\n    run_with_retry(\n    ~~~~~~~~~~~~~~^\n        t,\n        ^^\n    ...<10 lines>...\n        },\n        ^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_retry.py\", line 626, in run_with_retry\n    return task.proc.invoke(task.input, config)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 788, in invoke\n    input = context.run(step.invoke, input, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 476, in invoke\n    ret = self.func(*args, **kwargs)\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 196, in factcheck\n    raise RuntimeError(f\"Povinný factcheck zlyhal: {e}\") from e\nRuntimeError: Povinný factcheck zlyhal: Request timed out.\nDuring task with name 'factcheck' and id 'da7cfdbc-c532-9c4c-6e0b-f34d8871996e'\n",
+  "stav": "ok",
+  "koncept": {
+    "titulok": "Ukrajinský vývojár vytvoril hru o obrane Kyjeva vďaka AI za menej než 25 dní",
+    "perex": "Ukrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027. Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.",
+    "sekcia": "ai",
+    "tagy": [
+      "AI",
+      "vývoj hier",
+      "Kyiv 2027",
+      "Claude Code"
+    ],
+    "telo": "# Ukrajinský vývojár vytvoril hru o obrane Kyjeva vďaka AI za menej než 25 dní\n\nUkrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027. Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.\n\n## Vývoj s využitím Claude Code\n\nVývoj hry Kyiv 2027 predstavuje výrazný skok v rýchlosti tvorby softvéru vďaka využitiu umelej inteligencie. Berdyshev uviedol, že bez nástroja Claude Code by mu písanie 200 000 riadkov kódu potrebných pre tento projekt trvalo približne osem rokov. Namiesto toho sa mu proces podarilo dokončiť v priebehu menej ako 25 dní. Oficiálna stránka hry na platforme Steam potvrdzuje, že pri vývoji titulu bol využitý obsah generovaný AI. \n\nProjekt, ktorý sa odohráva v „fiktívnom roku 2027“ sa zameriava na komplexnú a dynamickú obranu ukrajinského hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“, čo im môže pomôcť zvládať realitu leteckých útokov a leteckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva.\n\n## Realizmus a mechaniky hry\n\nHra Kyiv 2027 sa odlišuje od klasických arkádových titulov typu Missile Command svojím rozsahom a detailmi. Mapovanie mesta využíva údaje z OpenStreetMap a terénne dáta z Copernicus DEM, čo umožňuje vytvorenie mapy v pomere 1:1. Hráči tak môžu rozpoznať konkrétne mestské štvrte a rieku Dnieper.\n\nHra obsahuje niekoľko kľúčových prvkov:\n- **Ovládanie jednotiek:** Hráč má k dispozícii 35 rôznych typov protivzdušnej obrany a jednotiek.\n- **Dynamické prostredie:** Atmosféra sa mení v závislosti od dennej a nočnej doby, počasia, výskytu požiarov a aktivít záchranárskych služieb.\n- **Správa zdrojov:** Realizmus podčiarkuje fakt, že zdroje sú obmedzené, čo si vyžaduje strategické umiestnenie a prioritizáciu obrany. Okrem toho hra obsahuje širšie aspekty ekonomiky a riadenia zdrojov.\n\nNapriek vysokej úrovni realismu sa vývojár vyhýba explicitnému násiliu. Hra neobsahuje scény krvavosti ani gore, ani pri pohľade zblízka na mestské oblasti. Cieľom je výhradne ochrana obyvateľov hlavného mesta a hráč nemá možnosť prijať rolu agresora.\n\nVzhľadom na rast záujmu sa do projektu zapojilo až 30 ďalších ľudí, vrátane tímu testerov. Kyiv 2027 sa má na Steam objaviť 31. decembra.",
+    "pouzite_zdroje": [
+      "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually"
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration of a futuristic city skyline with protective energy shields under a night sky, representing air defense technology.",
+    "poznamky_pre_editora": "Opravila som termín vydania hry. Pôvodne som uviedla rok 2027, čo bol v rozpore so zdrojom (rok vydania nie je špecifikovaný, iba deň a mesiac 31. december). Zmenila som to na 'Kyiv 2027 sa má na Steam objaviť 31. decembra.' Podľa zdroja je 2027 len fiktívny časový rámec v hre."
+  },
+  "metriky": {
+    "slov": 353,
+    "titulok_znakov": 76,
+    "perex_znakov": 177
+  },
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené technické aj faktické údaje majú presnú oporu v poskytnutom zdroji. Žiadne nepodložené tvrdenia ani rozpory neboli zistené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 16,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Ukrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Berdyshev leveraged Claude Code to build the game in under 25 days. Otherwise, he says, it would have taken him eight years to write the 200,000 lines of code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bez nástroja Claude Code by mu písanie 200 000 riadkov kódu trvalo približne osem rokov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it would have taken him eight years to write the 200,000 lines of code to get Kyiv 2027 off the ground.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oficiálna stránka hry na platforme Steam potvrdzuje, že pri vývoji titulu bol využitý obsah generovaný AI.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Steam page for Kyiv 2027 acknowledges that AI-generated content helped develop this title.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt sa odohráva v „fiktívnom roku 2027“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Set \"in a fictional 2027,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra sa zameriava na obranu pred vlnami ruských dronov typu Shahed a krúznych rakiet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "unrelenting waves of Russian Shahed drones and cruise missiles.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva údaje z OpenStreetMap a terénne dáta z Copernicus DEM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map (using OpenStreetMap data and terrain from Copernicus DEM).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva mapu v pomere 1:1.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč má k dispozícii 35 rôznych typov protivzdušnej obrany a jednotiek.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Gamers control a range of 35 air defense types and units",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Atmosféra sa mení v závislosti od dennej a nočnej doby, počasia, požiarov a záchranárov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with day-and-night environments, weather, raging fires, and emergency services in action.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra neobsahuje scény krvavosti ani gore.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "there are no blood or gore scenes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč nemá možnosť prijať rolu agresora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no plans to let players take the role of the aggressor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do projektu sa zapojilo až 30 ďalších ľudí, vrátane tímu testerov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as many as 30 other folks are pitching in to launch the game, including a team of game testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kyiv 2027 sa má na Steam objaviť 31. decembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 is expected to become available on Steam from December 31.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "factcheck_po_korekture": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené technické aj faktické údaje majú presnú oporu v poskytnutom zdroji. Žiadne nepodložené tvrdenia ani rozpory neboli zistené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 16,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Ukrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Berdyshev leveraged Claude Code to build the game in under 25 days. Otherwise, he says, it would have taken him eight years to write the 200,000 lines of code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bez nástroja Claude Code by mu písanie 200 000 riadkov kódu trvalo približne osem rokov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it would have taken him eight years to write the 200,000 lines of code to get Kyiv 2027 off the ground.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oficiálna stránka hry na platforme Steam potvrdzuje, že pri vývoji titulu bol využitý obsah generovaný AI.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Steam page for Kyiv 2027 acknowledges that AI-generated content helped develop this title.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt sa odohráva v „fiktívnom roku 2027“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Set \"in a fictional 2027,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra sa zameriava na obranu pred vlnami ruských dronov typu Shahed a krúznych rakiet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "unrelenting waves of Russian Shahed drones and cruise missiles.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva údaje z OpenStreetMap a terénne dáta z Copernicus DEM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map (using OpenStreetMap data and terrain from Copernicus DEM).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva mapu v pomere 1:1.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč má k dispozícii 35 rôznych typov protivzdušnej obrany a jednotiek.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Gamers control a range of 35 air defense types and units",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Atmosféra sa mení v závislosti od dennej a nočnej doby, počasia, požiarov a záchranárov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with day-and-night environments, weather, raging fires, and emergency services in action.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra neobsahuje scény krvavosti ani gore.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "there are no blood or gore scenes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč nemá možnosť prijať rolu agresora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no plans to let players take the role of the aggressor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do projektu sa zapojilo až 30 ďalších ľudí, vrátane tímu testerov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as many as 30 other folks are pitching in to launch the game, including a team of game testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kyiv 2027 sa má na Steam objaviť 31. decembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 is expected to become available on Steam from December 31.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "v „fiktívnom roku 2027“, sa",
+        "opravene": "v „fiktívnom roku 2027“ sa",
+        "dovod": "odstránenie prebytočnej čiarky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "rieku Dnieper.",
+        "opravene": "rieku Dnepr.",
+        "dovod": "slovenský tvar názvu rieky",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "roces podarilo dokončiť v priebehu menej ako 25 dní. Oficiálna stránka hry na platfo",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "kého hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je ",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krúznych",
+        "kontext": "red vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berd",
+        "navrhy": [
+          "družných",
+          "krušných",
+          "krížnych"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "teckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva.\n\n## Realizmus a mecha",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prioritizáciu",
+        "kontext": "o si vyžaduje strategické umiestnenie a prioritizáciu obrany. Okrem toho hra obsahuje širšie ",
+        "navrhy": [
+          "politizáciu",
+          "privatizáciu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "realismu",
+        "kontext": "adenia zdrojov.\n\nNapriek vysokej úrovni realismu sa vývojár vyhýba explicitnému násiliu.",
+        "navrhy": [
+          "realistu",
+          "realizmu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krvavosti",
+        "kontext": "licitnému násiliu. Hra neobsahuje scény krvavosti ani gore, ani pri pohľade zblízka na me",
+        "navrhy": [
+          "krvavosť",
+          "krvav osti"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gore",
+        "kontext": "liu. Hra neobsahuje scény krvavosti ani gore, ani pri pohľade zblízka na mestské obl",
+        "navrhy": [
+          "Lore",
+          "Tore",
+          "bore"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testerov",
+        "kontext": "pojilo až 30 ďalších ľudí, vrátane tímu testerov. Kyiv 2027 sa má na Steam objaviť 31. d",
+        "navrhy": [
+          "esterov",
+          "teáterov",
+          "t esterov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -13 +13 @@\n-Projekt, ktorý sa odohráva v „fiktívnom roku 2027“, sa zameriava na komplexnú a dynamickú obranu ukrajinského hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“, čo im môže pomôcť zvládať realitu leteckých útokov a leteckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva.\n+Projekt, ktorý sa odohráva v „fiktívnom roku 2027“ sa zameriava na komplexnú a dynamickú obranu ukrajinského hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“, čo im môže pomôcť zvládať realitu leteckých útokov a leteckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva."
+  },
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie.",
+    "Telo obsahuje nadpis prvej úrovne."
+  ],
   "volania_gemmy": [
     {
       "rola": "autorka",
       "schema": "Koncept",
-      "trvanie_s": 172.91,
+      "trvanie_s": 6.75,
       "tokeny": {
-        "vstup": 3218,
-        "vystup": 8192,
-        "celkom": 11410
+        "vstup": 3221,
+        "vystup": 449,
+        "celkom": 3670
       },
       "response_metadata": {
         "model_name": "@cf/google/gemma-4-26b-a4b-it",
-        "id": "id-1797286686921",
-        "finish_reason": "length"
+        "id": "id-1797287860201",
+        "finish_reason": "stop"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 15.54,
+      "tokeny": {
+        "vstup": 2582,
+        "vystup": 1169,
+        "celkom": 3751
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287875739",
+        "finish_reason": "stop"
       },
       "parser": "langchain"
     },
     {
       "rola": "factcheck",
       "schema": "Factcheck",
-      "trvanie_s": 180.09,
-      "chyba": "OpenAITimeoutError: Request timed out."
+      "trvanie_s": 31.23,
+      "tokeny": {
+        "vstup": 2926,
+        "vystup": 1514,
+        "celkom": 4440
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287906966",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 27.25,
+      "tokeny": {
+        "vstup": 3382,
+        "vystup": 1140,
+        "celkom": 4522
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287934215",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 30.04,
+      "tokeny": {
+        "vstup": 2925,
+        "vystup": 1597,
+        "celkom": 4522
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287964250",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 23.01,
+      "tokeny": {
+        "vstup": 3444,
+        "vystup": 1196,
+        "celkom": 4640
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287987263",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 25.38,
+      "tokeny": {
+        "vstup": 2923,
+        "vystup": 1283,
+        "celkom": 4206
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288012650",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 24.92,
+      "tokeny": {
+        "vstup": 2923,
+        "vystup": 1374,
+        "celkom": 4297
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288041493",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
     }
   ],
-  "trvanie_s": 353.35
+  "trvanie_s": 188.49
 }

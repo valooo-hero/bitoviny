@@ -32,43 +32,636 @@
     "sha256_textu": "912c36ae6059a781ca9201713917fbcdfe2215239422ef15c61f5306dfa30ddd",
     "text_povod": "stranka"
   },
-  "stav": "chyba",
-  "chyba": "RuntimeError: Povinný factcheck zlyhal: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None",
-  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 191, in factcheck\n    fc: Factcheck = m.invoke(\n                    ~~~~~~~~^\n        [SystemMessage(_prompt(\"factcheck\")), HumanMessage(sprava)],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        **({\"config\": llm_config} if llm_config else {}),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 309, in invoke\n    raise ValueError(\n    ...<2 lines>...\n    )\nValueError: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 602, in main\n    beh = graf.invoke(stav)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 4040, in invoke\n    for chunk in self.stream(\n                 ~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<11 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 3088, in stream\n    for _ in runner.tick(\n             ~~~~~~~~~~~^\n        [t for t in loop.tasks.values() if not t.writes],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        schedule_task=loop.accept_push,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_runner.py\", line 215, in tick\n    run_with_retry(\n    ~~~~~~~~~~~~~~^\n        t,\n        ^^\n    ...<10 lines>...\n        },\n        ^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_retry.py\", line 626, in run_with_retry\n    return task.proc.invoke(task.input, config)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 788, in invoke\n    input = context.run(step.invoke, input, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 476, in invoke\n    ret = self.func(*args, **kwargs)\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 196, in factcheck\n    raise RuntimeError(f\"Povinný factcheck zlyhal: {e}\") from e\nRuntimeError: Povinný factcheck zlyhal: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None\nDuring task with name 'factcheck' and id '3f5adfbc-da52-db94-1b10-edd2112908e0'\n",
+  "stav": "ok",
+  "koncept": {
+    "titulok": "Fanúšik si vyrobil vlastné SSD pre retro počítač Sony Vaio",
+    "perex": "Fanúšik retro technológií vytvoril vlastný náhradný SSD disk pre populárny, no dnes už zastaraný ultrakompaktný počítač Sony Vaio P-Series.",
+    "sekcia": "hardver",
+    "tagy": [
+      "Sony",
+      "SSD",
+      "Vaio",
+      "retro technológie"
+    ],
+    "telo": "# Fanúšik si vyrobil vlastné SSD pre retro počítač Sony Vaio\n\nPoužívateľ známy pod prezývkou Dosdude1 sa rozhodol oživiť legendárny ultrakompaktný počítač (UMPC) Sony Vaio P-Series. Dôvodom nebol nedostatok výkonu, ale porucha pôvodného úložiska, ktoré je pre tento model nevyhnutné na prevádzku.\n\n## Problém s vlastným formátom Sony\n\nSony Vaio P-Series využíva v novších modeloch, ako je napríklad vzor VPCP11S1R, vlastný, neštandardný dizajn SSD modulu. Tento modul má špecifický tvar a rozmery, ktoré nezodpovedajú žiadnemu priemyselnému štandardu. Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.\n\nNa trhu už nie sú dostupné ani nové, ani staré zásoby (new-old-stock) náhradných SSD diskov. Dokonca aj použité komponenty sú vzácne a nákup iného, použitého zariadenia s cieľom vybrať z neho disk predstavuje riziko, pretože aj to môže mať podobnú poruchu. Dosdude1 sa preto rozhodol namiesto pokusu o opravu starého modulu s novými čipmi NAND alebo kontrolérom vyrobiť úplne nový, vlastný SSD disk.\n\n## Od návrhu až po výrobu\n\nPri tvorbe nového disku využil Dosdude1 softvér KiCad na vytvorenie vlastnej základnej dosky (PCB). Cieľom bolo zabezpečiť, aby dizajn a rozloženie komponentov presne zapadli do kompaktného priestoru Vaio. Hotové súbory následne odoslal do spoločnosti PCBWay na výrobu.\n\nPo návrate dosky si autor overil fyzické rozmery oproti originálu. Hoci výroba v PCBWay zahŕňala aj inštaláciu mnohých malých elektronických komponentov, samotné čipy NAND, kontrolér a konektor musel Dosdude1 osadiť manuálne. To mu zároveň umožnilo konfigurovať kapacitu disku podľa potreby. Autor pri tom spomínal, že model konektora, ktorý v dizajne použil, už nie je vo výrobe.\n\n## Nečakané komplikácie pri teste\n\nProces nebol úplne bez prekážok. Pri finálnej konfigurácii nového disku s dvojnásobnou kapacitou pomocou nástroja Silicon Motion SM2236 MPTool sa pri poslednom kroku odhalila chyba. Dosdude1 si totiž nevedomky navrhol smer konektora opačne oproti originálnemu riešeniu od Sony.\n\nKvôli tejto chyte musel disk pri osadení otočiť. Aby sa predišlo skratu, musel použiť Kaptonovú pásku na izoláciu disku od kovového šasi počítača. Napriek tejto komplikácii sa finálna verzia podarila a nový disk funguje presne tak, ako mal.\n\nDobrou správou pre komunitu retro nadšencov je, že Dosdude1 nezachováva svoj projekt len pre seba. Zdrojové súbory pre tento vlastný návrh „vaio-ide-ssd“ sú teraz verejne dostupné na platforme GitHub, čo umožní ďalším opravárom zachrániť svoje zariadenia.",
+    "pouzite_zdroje": [
+      "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again"
+    ],
+    "prompt_ilustracie": "An abstract digital illustration of a tiny, glowing electronic circuit board with golden traces, representing a custom-made SSD, in a dark, high-tech atmosphere.",
+    "poznamky_pre_editora": "V texte je uvedené, že konektor už nie je v výrobe, čo je dôležitý detail pre opravárov. Článok vychádza výhradne z jedného zdroja."
+  },
+  "metriky": {
+    "slov": 376,
+    "titulok_znakov": 58,
+    "perex_znakov": 139
+  },
+  "factcheck": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý a väčšina tvrdení je presne podložená zdrojom. Jediným problémom je subjektívna interpretácia o tom, že opravy sú 'takmer nemožné', čo v texte nie je priamo uvedené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.",
+        "komentar": "[nepodlozene] Zdroj neuvádza, že by sa opravy stali 'takmer nemožnými', len že sú náhradné diely vzácne.",
+        "navrh_opravy": "vypustiť"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Fanúšik retro technológií vytvoril vlastný náhradný SSD disk pre populárny, no dnes už zastaraný ultrakompaktný počítač Sony Vaio P-Series.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľ známy pod prezývkou Dosdude1 sa rozhodol oživiť legendárny ultrakompaktný počítač (UMPC) Sony Vaio P-Series.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sony Vaio P-Series využíva v novších modeloch, ako je napríklad vzor VPCP11S1R, vlastný, neštandardný dizajn SSD modulu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A proprietary storage module design is used in later models, like the VPCP11S1R sample shown off in the video.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento modul má špecifický tvar a rozmery, ktoré nezodpovedajú žiadnemu priemyselnému štandardu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "However, Sony's made it rather different from any industry standard by nature of its shape and size.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.",
+        "typ": "ine",
+        "verdikt": "nepodlozene",
+        "zdroj": "",
+        "dokaz": "",
+        "komentar": "Zdroj neuvádza, že by sa opravy stali 'takmer nemožnými', len že sú náhradné diely vzácne.",
+        "navrh_opravy": "vypustiť"
+      },
+      {
+        "text": "Na trhu už nie sú dostupné ani nové, ani staré zásoby (new-old-stock) náhradných SSD diskov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no new-old-stock replacement SSDs available",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokonca aj použité komponenty sú vzácne a nákup iného, použitého zariadenia s cieľom vybrať z neho disk predstavuje riziko, pretože aj to môže mať podobnú poruchu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "even used replacements are rare, and resorting to preloved devices which might be on the verge of the same issue(s) isn't the best choice.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 sa preto rozhodol namiesto pokusu o opravu starého modulu s novými čipmi NAND alebo kontrolérom vyrobiť úplne nový, vlastný SSD disk.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Rather than 'simply' repair the removable SSD with new NAND modules or controller chips, Dosdude1 decided to \"build a completely custom new SSD.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri tvorbe nového disku využil Dosdude1 softvér KiCad na vytvorenie vlastnej základnej dosky (PCB).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "DosDude1 fired up KiCad to create the foundational custom PCB for his new UMPC SSD",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hotové súbory následne odoslal do spoločnosti PCBWay na výrobu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The resulting files were sent along to PCBWay for fabrication.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci výroba v PCBWay zahŕňala aj inštaláciu mnohých malých elektronických komponentov, samotné čipy NAND, kontrolér a konektor musel Dosdude1 osadiť manuálne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Dosdude1 got a lot of the tiny electronic components pre-installed by PCBWay, but left the NANDs and controller(s) or connector.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Autor pri tom spomínal, že model konektora, ktorý v dizajne použil, už nie je vo výrobe.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Also, for example, the connector model used by this design \"is no longer in production,\" said the retro UMPC fan.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Proces nebol úplne bez prekážok. Pri finálnej konfigurácii nového disku s dvojnásobnou kapacitou pomocou nástroja Silicon Motion SM2236 MPTool sa pri poslednom kroku odhalila chyba.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The computing-themed creator finalized the first freshly populated test SSD design with the Silicon Motion SM2236 MPTool to configure the new double-capacity drive. However, it was noticed at the last minute that he had unintentionally routed the connector backward",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 si totiž nevedomky navrhol smer konektora opačne oproti originálnemu riešeniu od Sony.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it was noticed at the last minute that he had unintentionally routed the connector backward (compared to Sony)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kvôli tejto chyte musel disk pri osadení otočiť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "so the SSD had to be flipped",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aby sa predišlo skratu, musel použiť Kaptonovú pásku na izoláciu disku od kovového šasi počítača.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "and Kapton tape used to insulate it against the metal casing when fitted.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek tejto komplikácii sa finálna verzia podarila a nový disk funguje presne tak, ako mal.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Thankfully, with all the time and effort put in, the custom replacement drive worked as expected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdrojové súbory pre tento vlastný návrh „vaio-ide-ssd“ sú teraz verejne dostupné na platforme GitHub",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the source files for the custom redesigned vaio-ide-ssd are now available on GitHub.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "factcheck_po_korekture": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý a väčšina tvrdení je presne podložená zdrojom. Jediným problémom je subjektívna interpretácia o tom, že opravy sú 'takmer nemožné', čo v texte nie je priamo uvedené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.",
+        "komentar": "[nepodlozene] Zdroj neuvádza, že by sa opravy stali 'takmer nemožnými', len že sú náhradné diely vzácne.",
+        "navrh_opravy": "vypustiť"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Fanúšik retro technológií vytvoril vlastný náhradný SSD disk pre populárny, no dnes už zastaraný ultrakompaktný počítač Sony Vaio P-Series.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľ známy pod prezývkou Dosdude1 sa rozhodol oživiť legendárny ultrakompaktný počítač (UMPC) Sony Vaio P-Series.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sony Vaio P-Series využíva v novších modeloch, ako je napríklad vzor VPCP11S1R, vlastný, neštandardný dizajn SSD modulu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A proprietary storage module design is used in later models, like the VPCP11S1R sample shown off in the video.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento modul má špecifický tvar a rozmery, ktoré nezodpovedajú žiadnemu priemyselnému štandardu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "However, Sony's made it rather different from any industry standard by nature of its shape and size.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.",
+        "typ": "ine",
+        "verdikt": "nepodlozene",
+        "zdroj": "",
+        "dokaz": "",
+        "komentar": "Zdroj neuvádza, že by sa opravy stali 'takmer nemožnými', len že sú náhradné diely vzácne.",
+        "navrh_opravy": "vypustiť"
+      },
+      {
+        "text": "Na trhu už nie sú dostupné ani nové, ani staré zásoby (new-old-stock) náhradných SSD diskov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no new-old-stock replacement SSDs available",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokonca aj použité komponenty sú vzácne a nákup iného, použitého zariadenia s cieľom vybrať z neho disk predstavuje riziko, pretože aj to môže mať podobnú poruchu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "even used replacements are rare, and resorting to preloved devices which might be on the verge of the same issue(s) isn't the best choice.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 sa preto rozhodol namiesto pokusu o opravu starého modulu s novými čipmi NAND alebo kontrolérom vyrobiť úplne nový, vlastný SSD disk.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Rather than 'simply' repair the removable SSD with new NAND modules or controller chips, Dosdude1 decided to \"build a completely custom new SSD.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri tvorbe nového disku využil Dosdude1 softvér KiCad na vytvorenie vlastnej základnej dosky (PCB).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "DosDude1 fired up KiCad to create the foundational custom PCB for his new UMPC SSD",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hotové súbory následne odoslal do spoločnosti PCBWay na výrobu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The resulting files were sent along to PCBWay for fabrication.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci výroba v PCBWay zahŕňala aj inštaláciu mnohých malých elektronických komponentov, samotné čipy NAND, kontrolér a konektor musel Dosdude1 osadiť manuálne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Dosdude1 got a lot of the tiny electronic components pre-installed by PCBWay, but left the NANDs and controller(s) or connector.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Autor pri tom spomínal, že model konektora, ktorý v dizajne použil, už nie je vo výrobe.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Also, for example, the connector model used by this design \"is no longer in production,\" said the retro UMPC fan.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Proces nebol úplne bez prekážok. Pri finálnej konfigurácii nového disku s dvojnásobnou kapacitou pomocou nástroja Silicon Motion SM2236 MPTool sa pri poslednom kroku odhalila chyba.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The computing-themed creator finalized the first freshly populated test SSD design with the Silicon Motion SM2236 MPTool to configure the new double-capacity drive. However, it was noticed at the last minute that he had unintentionally routed the connector backward",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 si totiž nevedomky navrhol smer konektora opačne oproti originálnemu riešeniu od Sony.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it was noticed at the last minute that he had unintentionally routed the connector backward (compared to Sony)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kvôli tejto chyte musel disk pri osadení otočiť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "so the SSD had to be flipped",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aby sa predišlo skratu, musel použiť Kaptonovú pásku na izoláciu disku od kovového šasi počítača.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "and Kapton tape used to insulate it against the metal casing when fitted.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek tejto komplikácii sa finálna verzia podarila a nový disk funguje presne tak, ako mal.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Thankfully, with all the time and effort put in, the custom replacement drive worked as expected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdrojové súbory pre tento vlastný návrh „vaio-ide-ssd“ sú teraz verejne dostupné na platforme GitHub",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the source files for the custom redesigned vaio-ide-ssd are now available on GitHub.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "neodpovedajú žiadnému priemyselnemu štandardu",
+        "opravene": "nezodpovedajú žiadnemu priemyselnému štandardu",
+        "dovod": "gramatika a čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vytvorenie vlastnej základnej deky (PCB)",
+        "opravene": "vytvorenie vlastnej základnej dosky (PCB)",
+        "dovod": "oprava preklepu v slove",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Po návrate deky si",
+        "opravene": "Po návrate dosky si",
+        "dovod": "oprava preklepu v slove",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "nie je v výrobe.",
+        "opravene": "nie je vo výrobe.",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vlastný návrk „vaio-ide-ssd“",
+        "opravene": "vlastný návrh „vaio-ide-ssd“",
+        "dovod": "pravopis slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "retro",
+        "kontext": "Fanúšik si vyrobil vlastné SSD pre retro počítač Sony Vaio",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "retro",
+        "kontext": "Fanúšik retro technológií vytvoril vlastný náhradný S",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "ultrakompaktný",
+        "kontext": "isk pre populárny, no dnes už zastaraný ultrakompaktný počítač Sony Vaio P-Series.",
+        "navrhy": [
+          "ultra kompaktný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": "# Fanúšik si vyrobil vlastné SSD pre retro počítač Sony Vaio\n\nPoužívateľ známy pod",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ultrakompaktný",
+        "kontext": " Dosdude1 sa rozhodol oživiť legendárny ultrakompaktný počítač (UMPC) Sony Vaio P-Series. Dôvo",
+        "navrhy": [
+          "ultra kompaktný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "new-old-stock",
+        "kontext": "sú dostupné ani nové, ani staré zásoby (new-old-stock) náhradných SSD diskov. Dokonca aj použ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kontrolérom",
+        "kontext": "tarého modulu s novými čipmi NAND alebo kontrolérom vyrobiť úplne nový, vlastný SSD disk.\n\n",
+        "navrhy": [
+          "kontrolórom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kontrolér",
+        "kontext": "nických komponentov, samotné čipy NAND, kontrolér a konektor musel Dosdude1 osadiť manuál",
+        "navrhy": [
+          "kontrole",
+          "kontrolór",
+          "kontrol ér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chyte",
+        "kontext": "inálnemu riešeniu od Sony.\n\nKvôli tejto chyte musel disk pri osadení otočiť. Aby sa p",
+        "navrhy": [
+          "chate",
+          "chite",
+          "chute"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": ", ako mal.\n\nDobrou správou pre komunitu retro nadšencov je, že Dosdude1 nezachováva s",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vaio-ide-ssd",
+        "kontext": "drojové súbory pre tento vlastný návrh „vaio-ide-ssd“ sú teraz verejne dostupné na platforme",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Sony Vaio P-Series využíva v novších modeloch, ako je napríklad vzor VPCP11S1R, vlastný, neštandardný dizajn SSD modulu. Tento modul má špecifický tvar a rozmery, ktoré neodpovedajú žiadnému priemyselnemu štandardu. Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.\n+Sony Vaio P-Series využíva v novších modeloch, ako je napríklad vzor VPCP11S1R, vlastný, neštandardný dizajn SSD modulu. Tento modul má špecifický tvar a rozmery, ktoré nezodpovedajú žiadnemu priemyselnému štandardu. Podľa informácií portálu Tom's Hardware sa v dôsledku toho, že Sony nepoužívalo bežné komponenty, stalo opraviť tieto zariadenia takmer nemožným.\n@@ -17 +17 @@\n-Pri tvorbe nového disku využil Dosdude1 softvér KiCad na vytvorenie vlastnej základnej deky (PCB). Cieľom bolo zabezpečiť, aby dizajn a rozloženie komponentov presne zapadli do kompaktného priestoru Vaio. Hotové súbory následne odoslal do spoločnosti PCBWay na výrobu.\n+Pri tvorbe nového disku využil Dosdude1 softvér KiCad na vytvorenie vlastnej základnej dosky (PCB). Cieľom bolo zabezpečiť, aby dizajn a rozloženie komponentov presne zapadli do kompaktného priestoru Vaio. Hotové súbory následne odoslal do spoločnosti PCBWay na výrobu.\n@@ -19 +19 @@\n-Po návrate deky si autor overil fyzické rozmery oproti originálu. Hoci výroba v PCBWay zahŕňala aj inštaláciu mnohých malých elektronických komponentov, samotné čipy NAND, kontrolér a konektor musel Dosdude1 osadiť manuálne. To mu zároveň umožnilo konfigurovať kapacitu disku podľa potreby. Autor pri tom spomínal, že model konektora, ktorý v dizajne použil, už nie je v výrobe.\n+Po návrate dosky si autor overil fyzické rozmery oproti originálu. Hoci výroba v PCBWay zahŕňala aj inštaláciu mnohých malých elektronických komponentov, samotné čipy NAND, kontrolér a konektor musel Dosdude1 osadiť manuálne. To mu zároveň umožnilo konfigurovať kapacitu disku podľa potreby. Autor pri tom spomínal, že model konektora, ktorý v dizajne použil, už nie je vo výrobe.\n@@ -27 +27 @@\n-Dobrou správou pre komunitu retro nadšencov je, že Dosdude1 nezachováva svoj projekt len pre seba. Zdrojové súbory pre tento vlastný návrk „vaio-ide-ssd“ sú teraz verejne dostupné na platforme GitHub, čo umožní ďalším opravárom zachrániť svoje zariadenia.\n+Dobrou správou pre komunitu retro nadšencov je, že Dosdude1 nezachováva svoj projekt len pre seba. Zdrojové súbory pre tento vlastný návrh „vaio-ide-ssd“ sú teraz verejne dostupné na platforme GitHub, čo umožní ďalším opravárom zachrániť svoje zariadenia."
+  },
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie.",
+    "Telo obsahuje nadpis prvej úrovne."
+  ],
   "volania_gemmy": [
     {
       "rola": "autorka",
       "schema": "Koncept",
-      "trvanie_s": 74.26,
+      "trvanie_s": 27.75,
       "tokeny": {
-        "vstup": 3120,
-        "vystup": 3063,
-        "celkom": 6183
+        "vstup": 3122,
+        "vystup": 1095,
+        "celkom": 4217
       },
       "response_metadata": {
         "model_name": "@cf/google/gemma-4-26b-a4b-it",
-        "id": "id-1797287229150",
+        "id": "id-1797288470116",
         "finish_reason": "stop"
       },
-      "parser": "json"
+      "parser": "langchain"
     },
     {
       "rola": "factcheck",
       "schema": "Factcheck",
-      "trvanie_s": 115.64,
+      "trvanie_s": 32.59,
       "tokeny": {
-        "vstup": 2917,
-        "vystup": 8192,
-        "celkom": 11109
+        "vstup": 2829,
+        "vystup": 1509,
+        "celkom": 4338
       },
       "response_metadata": {
         "model_name": "@cf/google/gemma-4-26b-a4b-it",
-        "id": "id-1797287344783",
-        "finish_reason": "length"
+        "id": "id-1797288502704",
+        "finish_reason": "tool_calls"
       },
-      "parser": "neuspesny",
-      "obsah_zaciatok": ""
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 42.2,
+      "tokeny": {
+        "vstup": 2830,
+        "vystup": 1890,
+        "celkom": 4720
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288548665",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
     }
   ],
-  "trvanie_s": 190.24
+  "trvanie_s": 106.6
 }
