@@ -70,6 +70,17 @@ KONCEPTY = [
 ]
 
 
+# Keď pôvodný zdroj nemožno znova stiahnuť (robots.txt, rotácia RSS),
+# použije sa náhradný zdroj o tej istej udalosti a v správe sa to uvedie.
+NAHRADNE_ZDROJE = {
+    "vypadok-azure-storage-vyradil-z-prevadzky-viacero-klucovych-sluzieb-microsoftu": (
+        "Neowin",
+        "Major Microsoft Azure outage takes down services worldwide",
+        "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
+    ),
+}
+
+
 def factcheck_do_spravy(stav: StavClanku) -> dict | None:
     """Rovnaký súhrn factchecku ako produkčná redakcia, bez cyklického importu."""
     fc = stav.get("factcheck")
@@ -383,7 +394,7 @@ def dopln_z_rss(zprava: Sprava, klient: httpx.Client) -> None:
                 return
 
 
-def zostav_stav(frontmatter: dict, sprava: dict, stahovac: Stahovac, klient: httpx.Client) -> tuple[StavClanku, dict]:
+def zostav_stav(slug: str, frontmatter: dict, sprava: dict, stahovac: Stahovac, klient: httpx.Client) -> tuple[StavClanku, dict]:
     zdroje = frontmatter.get("zdroje") or []
     if len(zdroje) != 1:
         raise ValueError(f"Očakával sa jeden zdroj, našlo sa {len(zdroje)}.")
@@ -402,6 +413,16 @@ def zostav_stav(frontmatter: dict, sprava: dict, stahovac: Stahovac, klient: htt
     dopln_zo_stranky(zprava, stahovac)
     if len(zprava.text) < 500:
         dopln_z_rss(zprava, klient)
+    nahradny = False
+    if len(zprava.text) < 500 and slug in NAHRADNE_ZDROJE:
+        zdroj_nazov, zdroj_titulok, url = NAHRADNE_ZDROJE[slug]
+        zprava.zdroj_nazov = zdroj_nazov
+        zprava.titulok = zdroj_titulok
+        zprava.url = url
+        zprava.text = ""
+        zprava.zhrnutie = ""
+        dopln_zo_stranky(zprava, stahovac)
+        nahradny = True
     if len(zprava.text) < 500:
         raise RuntimeError(
             f"Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke "
@@ -425,6 +446,7 @@ def zostav_stav(frontmatter: dict, sprava: dict, stahovac: Stahovac, klient: htt
         "znakov_stiahnuteho_textu": len(zprava.text),
         "sha256_textu": hashlib.sha256(zprava.text.encode("utf-8")).hexdigest(),
         "text_povod": zprava.text_povod,
+        "nahradny_zdroj": nahradny,
     }
     return stav, metadata_zdroja
 
@@ -579,6 +601,8 @@ def zapis_readme(cesta: Path, suhrn: dict) -> None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--vystup", type=Path, default=VYCHODZI_VYSTUP)
+    parser.add_argument("--znova", action="store_true",
+                        help="generovať aj koncepty, ktoré už v predchádzajúcom behu vyšli")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 
@@ -587,6 +611,18 @@ def main(argv: list[str] | None = None) -> int:
     smoke_zaznamy: list[dict] = []
     koncepty: list[dict] = []
     chyby = 0
+    hotove_predtym: dict[str, dict] = {}
+    predchadzajuce = vystup / "vysledky.json"
+    if predchadzajuce.exists() and not args.znova:
+        try:
+            for k in json.loads(predchadzajuce.read_text(encoding="utf-8")).get("koncepty", []):
+                if k.get("stav") == "ok":
+                    hotove_predtym[k["slug"]] = k
+        except (ValueError, KeyError):
+            hotove_predtym = {}
+    if hotove_predtym:
+        log.info("Preskakujem %s hotových konceptov z predchádzajúceho behu.",
+                 len(hotove_predtym))
 
     try:
         log.info("Smoke test Gemmy pre schémy Koncept a Factcheck")
@@ -615,6 +651,9 @@ def main(argv: list[str] | None = None) -> int:
     with httpx.Client(http2=False) as klient:
         stahovac = Stahovac(klient)
         for pr, slug, ref in KONCEPTY:
+            if slug in hotove_predtym:
+                koncepty.append(hotove_predtym[slug])
+                continue
             zaznamy: list[dict] = []
             zaciatok = time.monotonic()
             frontmatter, sprava = povodny_koncept(slug, ref)
@@ -625,7 +664,7 @@ def main(argv: list[str] | None = None) -> int:
             }
             try:
                 log.info("PR #%s %s", pr, slug)
-                stav, metadata_zdroja = zostav_stav(frontmatter, sprava, stahovac, klient)
+                stav, metadata_zdroja = zostav_stav(slug, frontmatter, sprava, stahovac, klient)
                 vysledok["zdroj"] = metadata_zdroja
                 model_autorky = GemmaModel("autorka", Koncept, 0.6, zaznamy)
                 model_factchecku = GemmaModel("factcheck", Factcheck, 0.0, zaznamy)
