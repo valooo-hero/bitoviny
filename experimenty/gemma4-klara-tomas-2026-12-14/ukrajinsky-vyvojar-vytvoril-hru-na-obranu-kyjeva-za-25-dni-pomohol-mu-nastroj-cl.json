@@ -1,0 +1,654 @@
+{
+  "pr": 231,
+  "slug": "ukrajinsky-vyvojar-vytvoril-hru-na-obranu-kyjeva-za-25-dni-pomohol-mu-nastroj-cl",
+  "povodny": {
+    "titulok": "Ukrajinský vývojár vytvoril hru na obranu Kyjeva za 25 dní. Pomohol mu nástroj Claude Code",
+    "perex": "Titul Kyiv 2027 simuluje protivzdušnú obranu ukrajinského hlavného mesta na detailnej mape v mierke jedna k jednej. Vďaka umelej inteligencii vzniklo 200-tisíc riadkov kódu za necelý mesiac.",
+    "slov": 413,
+    "factcheck_kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": 0,
+    "korektura_uprav": 0
+  },
+  "zdroj": {
+    "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+    "zdroj": "Tom's Hardware",
+    "titulok_zdroja": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+    "znakov_stiahnuteho_textu": 3087,
+    "sha256_textu": "a97acdf3c512aaf85cff75e3fef3bfa9b964ac49f75853da1d0a7e8d202d95ce",
+    "text_povod": "stranka"
+  },
+  "stav": "ok",
+  "koncept": {
+    "titulok": "Ukrajinský vývojár vytvoril hru o obrane Kyjeva vďaka AI za menej než 25 dní",
+    "perex": "Ukrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027. Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.",
+    "sekcia": "ai",
+    "tagy": [
+      "AI",
+      "vývoj hier",
+      "Kyiv 2027",
+      "Claude Code"
+    ],
+    "telo": "# Ukrajinský vývojár vytvoril hru o obrane Kyjeva vďaka AI za menej než 25 dní\n\nUkrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027. Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.\n\n## Vývoj s využitím Claude Code\n\nVývoj hry Kyiv 2027 predstavuje výrazný skok v rýchlosti tvorby softvéru vďaka využitiu umelej inteligencie. Berdyshev uviedol, že bez nástroja Claude Code by mu písanie 200 000 riadkov kódu potrebných pre tento projekt trvalo približne osem rokov. Namiesto toho sa mu proces podarilo dokončiť v priebehu menej ako 25 dní. Oficiálna stránka hry na platforme Steam potvrdzuje, že pri vývoji titulu bol využitý obsah generovaný AI. \n\nProjekt, ktorý sa odohráva v „fiktívnom roku 2027“ sa zameriava na komplexnú a dynamickú obranu ukrajinského hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“, čo im môže pomôcť zvládať realitu leteckých útokov a leteckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva.\n\n## Realizmus a mechaniky hry\n\nHra Kyiv 2027 sa odlišuje od klasických arkádových titulov typu Missile Command svojím rozsahom a detailmi. Mapovanie mesta využíva údaje z OpenStreetMap a terénne dáta z Copernicus DEM, čo umožňuje vytvorenie mapy v pomere 1:1. Hráči tak môžu rozpoznať konkrétne mestské štvrte a rieku Dnieper.\n\nHra obsahuje niekoľko kľúčových prvkov:\n- **Ovládanie jednotiek:** Hráč má k dispozícii 35 rôznych typov protivzdušnej obrany a jednotiek.\n- **Dynamické prostredie:** Atmosféra sa mení v závislosti od dennej a nočnej doby, počasia, výskytu požiarov a aktivít záchranárskych služieb.\n- **Správa zdrojov:** Realizmus podčiarkuje fakt, že zdroje sú obmedzené, čo si vyžaduje strategické umiestnenie a prioritizáciu obrany. Okrem toho hra obsahuje širšie aspekty ekonomiky a riadenia zdrojov.\n\nNapriek vysokej úrovni realismu sa vývojár vyhýba explicitnému násiliu. Hra neobsahuje scény krvavosti ani gore, ani pri pohľade zblízka na mestské oblasti. Cieľom je výhradne ochrana obyvateľov hlavného mesta a hráč nemá možnosť prijať rolu agresora.\n\nVzhľadom na rast záujmu sa do projektu zapojilo až 30 ďalších ľudí, vrátane tímu testerov. Kyiv 2027 sa má na Steam objaviť 31. decembra.",
+    "pouzite_zdroje": [
+      "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually"
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration of a futuristic city skyline with protective energy shields under a night sky, representing air defense technology.",
+    "poznamky_pre_editora": "Opravila som termín vydania hry. Pôvodne som uviedla rok 2027, čo bol v rozpore so zdrojom (rok vydania nie je špecifikovaný, iba deň a mesiac 31. december). Zmenila som to na 'Kyiv 2027 sa má na Steam objaviť 31. decembra.' Podľa zdroja je 2027 len fiktívny časový rámec v hre."
+  },
+  "metriky": {
+    "slov": 353,
+    "titulok_znakov": 76,
+    "perex_znakov": 177
+  },
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené technické aj faktické údaje majú presnú oporu v poskytnutom zdroji. Žiadne nepodložené tvrdenia ani rozpory neboli zistené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 16,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Ukrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Berdyshev leveraged Claude Code to build the game in under 25 days. Otherwise, he says, it would have taken him eight years to write the 200,000 lines of code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bez nástroja Claude Code by mu písanie 200 000 riadkov kódu trvalo približne osem rokov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it would have taken him eight years to write the 200,000 lines of code to get Kyiv 2027 off the ground.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oficiálna stránka hry na platforme Steam potvrdzuje, že pri vývoji titulu bol využitý obsah generovaný AI.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Steam page for Kyiv 2027 acknowledges that AI-generated content helped develop this title.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt sa odohráva v „fiktívnom roku 2027“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Set \"in a fictional 2027,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra sa zameriava na obranu pred vlnami ruských dronov typu Shahed a krúznych rakiet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "unrelenting waves of Russian Shahed drones and cruise missiles.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva údaje z OpenStreetMap a terénne dáta z Copernicus DEM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map (using OpenStreetMap data and terrain from Copernicus DEM).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva mapu v pomere 1:1.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč má k dispozícii 35 rôznych typov protivzdušnej obrany a jednotiek.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Gamers control a range of 35 air defense types and units",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Atmosféra sa mení v závislosti od dennej a nočnej doby, počasia, požiarov a záchranárov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with day-and-night environments, weather, raging fires, and emergency services in action.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra neobsahuje scény krvavosti ani gore.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "there are no blood or gore scenes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč nemá možnosť prijať rolu agresora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no plans to let players take the role of the aggressor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do projektu sa zapojilo až 30 ďalších ľudí, vrátane tímu testerov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as many as 30 other folks are pitching in to launch the game, including a team of game testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kyiv 2027 sa má na Steam objaviť 31. decembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 is expected to become available on Steam from December 31.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "factcheck_po_korekture": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené technické aj faktické údaje majú presnú oporu v poskytnutom zdroji. Žiadne nepodložené tvrdenia ani rozpory neboli zistené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 16,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Ukrajinský vývojár Oleksandr Berdyshev vytvoril simulátor obrany Kyjeva Kyiv 2027.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pomocou nástroja Claude Code dokázal pripraviť hru s 200 000 riadkov kódu za menej než 25 dní.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Berdyshev leveraged Claude Code to build the game in under 25 days. Otherwise, he says, it would have taken him eight years to write the 200,000 lines of code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bez nástroja Claude Code by mu písanie 200 000 riadkov kódu trvalo približne osem rokov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it would have taken him eight years to write the 200,000 lines of code to get Kyiv 2027 off the ground.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oficiálna stránka hry na platforme Steam potvrdzuje, že pri vývoji titulu bol využitý obsah generovaný AI.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Steam page for Kyiv 2027 acknowledges that AI-generated content helped develop this title.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt sa odohráva v „fiktívnom roku 2027“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Set \"in a fictional 2027,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra sa zameriava na obranu pred vlnami ruských dronov typu Shahed a krúznych rakiet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "unrelenting waves of Russian Shahed drones and cruise missiles.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can help by giving folks \"an illusion of control\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva údaje z OpenStreetMap a terénne dáta z Copernicus DEM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map (using OpenStreetMap data and terrain from Copernicus DEM).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra využíva mapu v pomere 1:1.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 uses a huge 1:1 map",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč má k dispozícii 35 rôznych typov protivzdušnej obrany a jednotiek.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Gamers control a range of 35 air defense types and units",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Atmosféra sa mení v závislosti od dennej a nočnej doby, počasia, požiarov a záchranárov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with day-and-night environments, weather, raging fires, and emergency services in action.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hra neobsahuje scény krvavosti ani gore.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "there are no blood or gore scenes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hráč nemá možnosť prijať rolu agresora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no plans to let players take the role of the aggressor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do projektu sa zapojilo až 30 ďalších ľudí, vrátane tímu testerov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as many as 30 other folks are pitching in to launch the game, including a team of game testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kyiv 2027 sa má na Steam objaviť 31. decembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Kyiv 2027 is expected to become available on Steam from December 31.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "v „fiktívnom roku 2027“, sa",
+        "opravene": "v „fiktívnom roku 2027“ sa",
+        "dovod": "odstránenie prebytočnej čiarky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "rieku Dnieper.",
+        "opravene": "rieku Dnepr.",
+        "dovod": "slovenský tvar názvu rieky",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "roces podarilo dokončiť v priebehu menej ako 25 dní. Oficiálna stránka hry na platfo",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dronov",
+        "kontext": "kého hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je ",
+        "navrhy": [
+          "Hronov",
+          "Ronov",
+          "donov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krúznych",
+        "kontext": "red vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berd",
+        "navrhy": [
+          "družných",
+          "krušných",
+          "krížnych"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "teckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva.\n\n## Realizmus a mecha",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prioritizáciu",
+        "kontext": "o si vyžaduje strategické umiestnenie a prioritizáciu obrany. Okrem toho hra obsahuje širšie ",
+        "navrhy": [
+          "politizáciu",
+          "privatizáciu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "realismu",
+        "kontext": "adenia zdrojov.\n\nNapriek vysokej úrovni realismu sa vývojár vyhýba explicitnému násiliu.",
+        "navrhy": [
+          "realistu",
+          "realizmu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krvavosti",
+        "kontext": "licitnému násiliu. Hra neobsahuje scény krvavosti ani gore, ani pri pohľade zblízka na me",
+        "navrhy": [
+          "krvavosť",
+          "krvav osti"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gore",
+        "kontext": "liu. Hra neobsahuje scény krvavosti ani gore, ani pri pohľade zblízka na mestské obl",
+        "navrhy": [
+          "Lore",
+          "Tore",
+          "bore"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testerov",
+        "kontext": "pojilo až 30 ďalších ľudí, vrátane tímu testerov. Kyiv 2027 sa má na Steam objaviť 31. d",
+        "navrhy": [
+          "esterov",
+          "teáterov",
+          "t esterov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -13 +13 @@\n-Projekt, ktorý sa odohráva v „fiktívnom roku 2027“, sa zameriava na komplexnú a dynamickú obranu ukrajinského hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“, čo im môže pomôcť zvládať realitu leteckých útokov a leteckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva.\n+Projekt, ktorý sa odohráva v „fiktívnom roku 2027“ sa zameriava na komplexnú a dynamickú obranu ukrajinského hlavného mesta pred vlnami ruských dronov typu Shahed a krúznych rakiet. Hoci je téma kontroverzná, Berdyshev v rozhovore pre Reuters vysvetlil, že hra môže hráčom poskytnúť „ilúziu kontroly“, čo im môže pomôcť zvládať realitu leteckých útokov a leteckých varovaní v jeho skutočnom živote ako obyvateľa Kyjeva."
+  },
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie.",
+    "Telo obsahuje nadpis prvej úrovne."
+  ],
+  "volania_gemmy": [
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 6.75,
+      "tokeny": {
+        "vstup": 3221,
+        "vystup": 449,
+        "celkom": 3670
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287860201",
+        "finish_reason": "stop"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 15.54,
+      "tokeny": {
+        "vstup": 2582,
+        "vystup": 1169,
+        "celkom": 3751
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287875739",
+        "finish_reason": "stop"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 31.23,
+      "tokeny": {
+        "vstup": 2926,
+        "vystup": 1514,
+        "celkom": 4440
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287906966",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 27.25,
+      "tokeny": {
+        "vstup": 3382,
+        "vystup": 1140,
+        "celkom": 4522
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287934215",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 30.04,
+      "tokeny": {
+        "vstup": 2925,
+        "vystup": 1597,
+        "celkom": 4522
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287964250",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 23.01,
+      "tokeny": {
+        "vstup": 3444,
+        "vystup": 1196,
+        "celkom": 4640
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287987263",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 25.38,
+      "tokeny": {
+        "vstup": 2923,
+        "vystup": 1283,
+        "celkom": 4206
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288012650",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 24.92,
+      "tokeny": {
+        "vstup": 2923,
+        "vystup": 1374,
+        "celkom": 4297
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288041493",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    }
+  ],
+  "trvanie_s": 188.49
+}

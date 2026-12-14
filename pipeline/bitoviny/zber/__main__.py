@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import os
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -72,6 +73,11 @@ def spusti(den: date, pocet: int, vystup: Path, stahuj_stranky: bool = True) -> 
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Jednorazový experiment Gemma 4: na testovacej vetve sa témy nezbierajú,
+    # koncepty sa berú z nočného behu 14. 12. 2026. Pozri redakcia/gemma_test.py.
+    if os.getenv("GITHUB_REF_NAME") == "test/gemma4-klara-tomas-2026-12-14":
+        print("Testovacia vetva Gemma 4: Zberač sa preskakuje.")
+        return 0
     p = argparse.ArgumentParser(description="Zberač správ portálu Bitoviny")
     p.add_argument("--datum", type=date.fromisoformat, default=None, help="deň, predvolene včera (Europe/Bratislava)")
     p.add_argument("--pocet", type=int, default=5, help="počet vybraných tém")

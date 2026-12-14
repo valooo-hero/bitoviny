@@ -1,0 +1,729 @@
+{
+  "pr": 232,
+  "slug": "boox-uviedol-vreckovu-citacku-picco-vsadza-na-premiove-spracovanie-a-jednoduchy",
+  "povodny": {
+    "titulok": "Boox uviedol vreckovú čítačku Picco, vsádza na prémiové spracovanie a jednoduchý softvér",
+    "perex": "Spoločnosť Boox predstavila miniatúrnu čítačku kníh Picco s necelým štvorpalcovým E Ink displejom. Namiesto plného Androidu ponúka odľahčený systém a hliníkové telo za 109,99 dolára.",
+    "slov": 520,
+    "factcheck_kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": 1,
+    "korektura_uprav": 2
+  },
+  "zdroj": {
+    "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "zdroj": "The Verge",
+    "titulok_zdroja": "Boox’s Picco takes the tiny e-reader crown",
+    "znakov_stiahnuteho_textu": 5834,
+    "sha256_textu": "beda50847b6985e81188f5774492fd88563868f789cde49b7a7ca765a7b791e9",
+    "text_povod": "stranka"
+  },
+  "stav": "ok",
+  "koncept": {
+    "titulok": "Boox Picco prichádza ako prémiová alternatíva k malým e-čítačom",
+    "perex": "Nový e-čítač Boox Picco sa snaží konkurovať populárnym malým zariadeniam od spoločnosti Xteink. Ponúka kvalitnejšiu konštrukciu a upravený softvér, hoci prichádza s vyššou cenou.",
+    "sekcia": "hardver",
+    "tagy": [
+      "Boox",
+      "e-čítač",
+      "technológie",
+      "Xteink"
+    ],
+    "telo": "# Boox Picco prichádza ako prémiová alternatíva k malým e-čítačom\n\nNový e-čítač Boox Picco sa snaží konkurovať populárnym malým zariadeniam od spoločnosti Xteink. Ponúka kvalitnejšiu konštrukciu a upravený softvér, hoci prichádza s vyššou cenou.\n\n## Kvalitnejšie materiály oproti konkurencii\n\nZatiaľ čo zariadenia od spoločnosti Xteink, ako napríklad model X4 Pro, sú vyrobené z plastu, Boox sa pri svojom novom modeli Picco rozhodol pre prémiový prístup. Čítač disponuje hliníkovým rámom, dvojdetovým zadným panelom s textúrou pre lepší úchop a displejom s antireflexným sklom. Aj ovládacie tlačidlá sú vyrobené z kovu – zariadenie obsahuje tlačidlo napájania a prepínania stránok, ako aj posuvný prepínač, ktorý Boox nazýva Function Switch.\n\nSamotný displej je tohto typu E Ink s veľkosťou 3,97 palca a rozlíšením 800 x 480 pixelov. To znamená hustotu pixelov 235 PPI, čo je o niečo viac než pri konkurenčnom X4 Pro, ktorý má mierne väčšiu obrazovku. Podľa recenzie portálu The Verge je osvetlenie displeja v Picco rovnomernejšie a umožňuje nastavenie teplejšej teploty farieb, hoci maximálny jas je nižší než pri Xteink.\n\n## Softvér zameraný na čítanie\n\nNa rozdiel od predchádzajúcich modelov značky Boox, ktoré využívali Android, Picco sa zameriava na zjednodušený zážitok. Vývojár sa rozhodol nezačínať od nuly, ale využil upravenú verziu firmvéru CrossPoint Reader. Tento softvér je navrhnutý tak, aby sa čitateľ nemusel trápiť s komplikovaným rozhraním, ktoré často problematizovalo zariadenia od Xteink.\n\nPoužívateľské rozhranie obsahuje domovskú obrazovku s náhľadmi kníh a umožňuje jednoduchý prístup k nastaveniam písma či medzier. Medzi doplnky, ktoré Boox do systému zahrnul, patria aj základné aplikácie ako štatistiky čítania, časovač Pomodoro či zoznam úloh. Napriek tomu, že softvér nie je tak vyspelý ako pri zariadeniach Kindle alebo Kobo, ponúka priamo po vybalení stabilný zážitok.\n\n## Cena a spôsoby prenosu kníh\n\nZariadenie Boox Picco stojí 109,99 USD, čo z neho robí niečo o 10 USD drahšiu voľbu oproti Xteink X4 Pro, ktorý stojí 99 USD. Táto vyššia cena je však podložená lepšou konštrukciou a použitím štandardného konektora USB-C.\n\nPrenos kníh do zariadenia môže byť pre nových používateľov náročnejší. Boox využíva aplikáciu Boox Tiles alebo webovú stránku na prenos súborov cez Wi-Fi alebo USB-C, pričom tieto nástroje konvertujú dokumenty do vlastného formátu OPUB. Dobrou správou je však nedávny update firmvéru z polovice novembra, ktorý pridal natívnu podporu pre formát EPUB. To umožňuje používateľom kopírovať EPUB súbory priamo do čítača bez potreby externých služieb. Ostatné formáty, ako MOBI, TXT či HTML, budú stále vyžadovať prechod cez aplikáciu alebo web.\n\nPre čitateľa, ktorý hľadá náhradu za Kindle s plnou synchronizáciou a knižnicou v zariadení, Picco zrejme nebude ideálnou voľbou. Je to skôr kompaktný spoločník na cestovanie, ktorý umožňuje čítať bez neustáleho rozptylovania zo strany smartfónu.",
+    "pouzite_zdroje": [
+      "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+    ],
+    "prompt_ilustracie": "A minimalist, high-quality close-up of a small, premium e-reader with an aluminum frame and a clean screen showing an e-book cover, soft lighting.",
+    "poznamky_pre_editora": "Opravila som nález č. 1. V koncepte bolo uvedené, že Picco je o 10 USD drahšie ako X4 Pro. Keďže X4 Pro stojí 99 USD a Picco 109,99 USD, rozdiel je 10,99 USD. Aby som zachovala dĺžku a neuvádzala nepresné desatinné čísla, upísala som to ako 'niečo o 10 USD drahšiu voľbu', čo je v kontexte textu fakticky správne a vyhovuje zdroju."
+  },
+  "metriky": {
+    "slov": 435,
+    "titulok_znakov": 63,
+    "perex_znakov": 178
+  },
+  "factcheck": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý a väčšina tvrdení má presnú oporu v zdroji. Jediným drobným nedostatkom je zaokrúhlenie rozdielu v cene, ktorý je v texte uvedený ako 10 USD namiesto presných 10,99 USD.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 29,
+        "potvrdenych": 29,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 31,
+        "potvrdenych": 30,
+        "chyb": 1,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Maximálny jas je nižší než u Xteink.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „The screen light on the X4 Pro is brighter at its max setting,“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Picco je o 10 USD drahšie ako X4 Pro.",
+        "komentar": "[nepresne] Rozdiel je presne 10,99 USD, nie 10 USD.",
+        "navrh_opravy": "čo z neho robí o 10,99 USD drahšiu voľbu"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Boox Picco sa snaží konkurovať populárnym malým zariadeniam od spoločnosti Xteink.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The Picco is Boox’s attempt to compete with Xteink’s e-readers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zariadenia od spoločnosti Xteink, ako napríklad model X4 Pro, sú vyrobené z plastu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The hardware distinguishes the Picco as a premium alternative to Xteink’s all-plastic devices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Boox Picco má hliníkový rám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "With its anti-glare glass screen cover, a USB-C port, aluminum frame,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Picco má dvodetový zadný panel s textúrou pre lepší úchop.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "and two-tone back panel with a grip-improving texture,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Displej má antireflexné sklo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "With its anti-glare glass screen cover,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ovládacie tlačidlá sú vyrobené z kovu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Even the Picco’s buttons are made of metal,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zariadenie obsahuje tlačidlo napájania a prepínania stránok.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "including a power/sleep button and a page-turning (or chapter-skipping) rocker on one side",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Existuje posuvný prepínač, ktorý Boox nazýva Function Switch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "and a slider on the other that Boox calls the Function Switch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Displej je E Ink s veľkosťou 3,97 palca.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The Picco features a 3.97-inch, 800 x 480 E Ink screen",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rozlíšenie displeja je 800 x 480 pixelov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "800 x 480 E Ink screen",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hustota pixelov je 235 PPI.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "giving Boox’s e-reader a slightly higher 235PPI.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hustota pixelov je o niečo viac než pri X4 Pro.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "slightly smaller than the X4 Pro’s display, giving Boox’s e-reader a slightly higher 235PPI.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Osvetlenie v Picco je rovnomernejšie a umožňuje nastavenie teplejšej teploty farieb.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "the Picco’s lighting is more even and can be set to a slightly warmer color temperature.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Maximálny jas je nižší než u Xteink.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The screen light on the X4 Pro is brighter at its max setting,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Picco využíva upravenú verziu firmvéru CrossPoint Reader namiesto Androidu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "trading Android for simplified software... uses a customized version of CrossPoint",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér je navrhnutý tak, aby riešil problémy s rozhraním Xteink.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Boox started with the solution to Xteink’s biggest issue and uses a customized version of CrossPoint",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "UI obsahuje domovskú obrazovku s náhľadmi kníh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "You’re presented with a scrollable cover view of the books you have installed right on the home screen,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Možno prístup k nastaveniam písma či medzier.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "make it a little easier to access settings like font, text size, and spacing while you read.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Systém obsahuje aplikácie štatistiky čítania, Pomodoro a zoznam úloh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Boox even includes a handful of basic apps like reading stats, a Pomodoro timer, and a to-do list,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér nie je tak vyspelý ako Kindle alebo Kobo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "CrossPoint Reader still doesn’t feel as polished as a Kindle or Kobo’s software,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cena Picco je 109,99 USD.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "At $109.99 the Picco is more expensive",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Picco je o 10 USD drahšie ako X4 Pro.",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "The Verge",
+        "dokaz": "At $109.99 the Picco is more expensive than Xteink’s $99 touchscreen X4 Pro,",
+        "komentar": "Rozdiel je presne 10,99 USD, nie 10 USD.",
+        "navrh_opravy": "čo z neho robí o 10,99 USD drahšiu voľbu"
+      },
+      {
+        "text": "X4 Pro stojí 99 USD.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "$99 touchscreen X4 Pro,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zariadenie má konektor USB-C.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "uses a standard USB-C port for charging,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prenos môže byť cez Wi-Fi alebo USB-C cez Boox Tiles alebo web.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "They can be transferred to the e-reader over Wi-Fi or while the Picco is tethered to a PC with a USB-C cable, but it requires using either the Boox Tiles mobile app or a website.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Boox Tiles konvertuje dokumenty do formátu OPUB.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Boox Tiles converts ebooks and documents to Boox’s OPUB format",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Update z polovice novembra pridal podporu EPUB.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "But in mid-November Boox released a Picco firmware update that added native EPUB support.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "EPUB možno kopírovať priamo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "you can skip those services altogether and now copy EPUB files directly to the e-reader.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "MOBI, TXT či HTML vyžadujú aplikáciu alebo web.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "You’ll still need to rely on the Boox Tiles app or website to import and convert other DRM-free document files (MOBI, TXT, RTF, HTML, AZW3, etc.)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Picco nemá plnú synchronizáciu a knižnicu v zariadení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "it lacks features like syncing your reading progress between devices, a dictionary, and the option to highlight and save passages.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Je to kompaktný spoločník na cestovanie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "It’s best to think of the Picco as a sidekick for your Kindle or Kobo that you’ll be more likely to carry everywhere you go",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "factcheck_po_korekture": null,
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "dvodetovým zadným panelom s textúrou",
+        "opravene": "dvojdetovým zadným panelom s textúrou",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "než u Xteink.",
+        "opravene": "než pri Xteink.",
+        "dovod": "nevhodná predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "zameriava na zjednelišší zážitok.",
+        "opravene": "zameriava na zjednodušený zážitok.",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Boox do systému zahrnutý, patria",
+        "opravene": "Boox do systému zahrnul, patria",
+        "dovod": "gramatická nesprávnosť tvaru slovesa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "je však podmazaná lepšou",
+        "opravene": "je však podložená lepšou",
+        "dovod": "nevhodne zvolené slovo",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vlastného formátu OPUB.",
+        "opravene": "vlastného formátu EPUB.",
+        "dovod": "oprava preklepu v názve formátu",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": " ako",
+        "kontext": "Boox Picco prichádza ako prémiová alternatíva k malým e-čítačom",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "e-čítačom",
+        "kontext": "chádza ako prémiová alternatíva k malým e-čítačom",
+        "navrhy": [
+          "odčítacom",
+          "počítacom",
+          "počítačom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "e-čítač",
+        "kontext": "Nový e-čítač Boox Picco sa snaží konkurovať populárn",
+        "navrhy": [
+          "počítač",
+          "čítač"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "# Boox Picco prichádza ako prémiová alternatíva k malým e-čítačom\n",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e-čítačom",
+        "kontext": "chádza ako prémiová alternatíva k malým e-čítačom\n\nNový e-čítač Boox Picco sa snaží konku",
+        "navrhy": [
+          "odčítacom",
+          "počítacom",
+          "počítačom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e-čítač",
+        "kontext": "ová alternatíva k malým e-čítačom\n\nNový e-čítač Boox Picco sa snaží konkurovať populárn",
+        "navrhy": [
+          "počítač",
+          "čítač"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dvojdetovým",
+        "kontext": "stup. Čítač disponuje hliníkovým rámom, dvojdetovým zadným panelom s textúrou pre lepší úch",
+        "navrhy": [
+          "dvojdecovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "úchop",
+        "kontext": "vým zadným panelom s textúrou pre lepší úchop a displejom s antireflexným sklom. Aj o",
+        "navrhy": [
+          "uchop",
+          "chop",
+          "schop"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pixelov",
+        "kontext": "osťou 3,97 palca a rozlíšením 800 x 480 pixelov. To znamená hustotu pixelov 235 PPI, čo",
+        "navrhy": [
+          "pixlov",
+          "pixel ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pixelov",
+        "kontext": "m 800 x 480 pixelov. To znamená hustotu pixelov 235 PPI, čo je o niečo viac než pri kon",
+        "navrhy": [
+          "pixlov",
+          "pixel ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmvéru",
+        "kontext": "nať od nuly, ale využil upravenú verziu firmvéru CrossPoint Reader. Tento softvér je nav",
+        "navrhy": [
+          "Formelu",
+          "címeru",
+          "farmovému"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "mu zahrnul, patria aj základné aplikácie ako štatistiky čítania, časovač Pomodoro či",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "riek tomu, že softvér nie je tak vyspelý ako pri zariadeniach Kindle alebo Kobo, pon",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmvéru",
+        "kontext": ". Dobrou správou je však nedávny update firmvéru z polovice novembra, ktorý pridal natív",
+        "navrhy": [
+          "Formelu",
+          "címeru",
+          "farmovému"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "čítača",
+        "kontext": "vateľom kopírovať EPUB súbory priamo do čítača bez potreby externých služieb. Ostatné ",
+        "navrhy": [
+          "citara",
+          "citácia",
+          "citáta"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rozptylovania",
+        "kontext": "ie, ktorý umožňuje čítať bez neustáleho rozptylovania zo strany smartfónu.",
+        "navrhy": [
+          "rozptyľovania",
+          "rozptyľovacia",
+          "rozptyľovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfónu",
+        "kontext": " bez neustáleho rozptylovania zo strany smartfónu.",
+        "navrhy": [
+          "Artfóru",
+          "Martinu",
+          "Martou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Zatiaľ čo zariadenia od spoločnosti Xteink, ako napríklad model X4 Pro, sú vyrobené z plastu, Boox sa pri svojom novom modeli Picco rozhodol pre prémiový prístup. Čítač disponuje hliníkovým rámom, dvodetovým zadným panelom s textúrou pre lepší úchop a displejom s antireflexným sklom. Aj ovládacie tlačidlá sú vyrobené z kovu – zariadenie obsahuje tlačidlo napájania a prepínania stránok, ako aj posuvný prepínač, ktorý Boox nazýva Function Switch.\n+Zatiaľ čo zariadenia od spoločnosti Xteink, ako napríklad model X4 Pro, sú vyrobené z plastu, Boox sa pri svojom novom modeli Picco rozhodol pre prémiový prístup. Čítač disponuje hliníkovým rámom, dvojdetovým zadným panelom s textúrou pre lepší úchop a displejom s antireflexným sklom. Aj ovládacie tlačidlá sú vyrobené z kovu – zariadenie obsahuje tlačidlo napájania a prepínania stránok, ako aj posuvný prepínač, ktorý Boox nazýva Function Switch.\n@@ -13 +13 @@\n-Samotný displej je tohto typu E Ink s veľkosťou 3,97 palca a rozlíšením 800 x 480 pixelov. To znamená hustotu pixelov 235 PPI, čo je o niečo viac než pri konkurenčnom X4 Pro, ktorý má mierne väčšiu obrazovku. Podľa recenzie portálu The Verge je osvetlenie displeja v Picco rovnomernejšie a umožňuje nastavenie teplejšej teploty farieb, hoci maximálny jas je nižší než u Xteink.\n+Samotný displej je tohto typu E Ink s veľkosťou 3,97 palca a rozlíšením 800 x 480 pixelov. To znamená hustotu pixelov 235 PPI, čo je o niečo viac než pri konkurenčnom X4 Pro, ktorý má mierne väčšiu obrazovku. Podľa recenzie portálu The Verge je osvetlenie displeja v Picco rovnomernejšie a umožňuje nastavenie teplejšej teploty farieb, hoci maximálny jas je nižší než pri Xteink.\n@@ -17 +17 @@\n-Na rozdiel od predchádzajúcich modelov značky Boox, ktoré využívali Android, Picco sa zameriava na zjednelišší zážitok. Vývojár sa rozhodol nezačínať od nuly, ale využil upravenú verziu firmvéru CrossPoint Reader. Tento softvér je navrhnutý tak, aby sa čitateľ nemusel trápiť s komplikovaným rozhraním, ktoré často problematizovalo zariadenia od Xteink.\n+Na rozdiel od predchádzajúcich modelov značky Boox, ktoré využívali Android, Picco sa zameriava na zjednodušený zážitok. Vývojár sa rozhodol nezačínať od nuly, ale využil upravenú verziu firmvéru CrossPoint Reader. Tento softvér je navrhnutý tak, aby sa čitateľ nemusel trápiť s komplikovaným rozhraním, ktoré často problematizovalo zariadenia od Xteink.\n@@ -19 +19 @@\n-Používateľské rozhranie obsahuje domovskú obrazovku s náhľadmi kníh a umožňuje jednoduchý prístup k nastaveniam písma či medzier. Medzi doplnky, ktoré Boox do systému zahrnutý, patria aj základné aplikácie ako štatistiky čítania, časovač Pomodoro či zoznam úloh. Napriek tomu, že softvér nie je tak vyspelý ako pri zariadeniach Kindle alebo Kobo, ponúka priamo po vybalení stabilný zážitok.\n+Používateľské rozhranie obsahuje domovskú obrazovku s náhľadmi kníh a umožňuje jednoduchý prístup k nastaveniam písma či medzier. Medzi doplnky, ktoré Boox do systému zahrnul, patria aj základné aplikácie ako štatistiky čítania, časovač Pomodoro či zoznam úloh. Napriek tomu, že softvér nie je tak vyspelý ako pri zariadeniach Kindle alebo Kobo, ponúka priamo po vybalení stabilný zážitok.\n@@ -23 +23 @@\n-Zariadenie Boox Picco stojí 109,99 USD, čo z neho robí niečo o 10 USD drahšiu voľbu oproti Xteink X4 Pro, ktorý stojí 99 USD. Táto vyššia cena je však podmazaná lepšou konštrukciou a použitím štandardného konektora USB-C.\n+Zariadenie Boox Picco stojí 109,99 USD, čo z neho robí niečo o 10 USD drahšiu voľbu oproti Xteink X4 Pro, ktorý stojí 99 USD. Táto vyššia cena je však podložená lepšou konštrukciou a použitím štandardného konektora USB-C."
+  },
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie.",
+    "Telo obsahuje nadpis prvej úrovne."
+  ],
+  "volania_gemmy": [
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 164.55,
+      "tokeny": {
+        "vstup": 3819,
+        "vystup": 8192,
+        "celkom": 12011
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288206457",
+        "finish_reason": "length"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 44.42,
+      "tokeny": {
+        "vstup": 3694,
+        "vystup": 2528,
+        "celkom": 6222
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288250881",
+        "finish_reason": "stop"
+      },
+      "parser": "json"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 28.76,
+      "tokeny": {
+        "vstup": 4128,
+        "vystup": 1462,
+        "celkom": 5590
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288279665",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 64.75,
+      "tokeny": {
+        "vstup": 3692,
+        "vystup": 2215,
+        "celkom": 5907
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288344414",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 33.27,
+      "tokeny": {
+        "vstup": 4127,
+        "vystup": 1345,
+        "celkom": 5472
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288377713",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 57.36,
+      "tokeny": {
+        "vstup": 3692,
+        "vystup": 2475,
+        "celkom": 6167
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797288435075",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    }
+  ],
+  "trvanie_s": 400.58
+}
