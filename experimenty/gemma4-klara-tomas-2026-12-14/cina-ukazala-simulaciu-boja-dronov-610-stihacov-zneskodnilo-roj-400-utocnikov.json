@@ -1,0 +1,90 @@
+{
+  "pr": 229,
+  "slug": "cina-ukazala-simulaciu-boja-dronov-610-stihacov-zneskodnilo-roj-400-utocnikov",
+  "povodny": {
+    "titulok": "Čína ukázala simuláciu boja dronov: 610 stíhačov zneškodnilo roj 400 útočníkov",
+    "perex": "Na výstave Airshow China 2026 predviedli simuláciu masívneho vzdušného stretu. Proti štyrom stovkám útočiacich bezpilotných lietadiel nasadila obrana vyše šesťsto autonómnych stíhacích dronov.",
+    "slov": 319,
+    "factcheck_kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 15,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": 0,
+    "korektura_uprav": 0
+  },
+  "zdroj": {
+    "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
+    "zdroj": "Tom's Hardware",
+    "titulok_zdroja": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
+    "znakov_stiahnuteho_textu": 3276,
+    "sha256_textu": "a397b34d8d6e93648df3aefca7db22bb88b7c0a6d299f97614e58df9fde10d16",
+    "text_povod": "stranka"
+  },
+  "stav": "chyba",
+  "chyba": "RuntimeError: Povinný factcheck zlyhal: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 191, in factcheck\n    fc: Factcheck = m.invoke(\n                    ~~~~~~~~^\n        [SystemMessage(_prompt(\"factcheck\")), HumanMessage(sprava)],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        **({\"config\": llm_config} if llm_config else {}),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 309, in invoke\n    raise ValueError(\n    ...<2 lines>...\n    )\nValueError: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 602, in main\n    beh = graf.invoke(stav)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 4040, in invoke\n    for chunk in self.stream(\n                 ~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<11 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 3088, in stream\n    for _ in runner.tick(\n             ~~~~~~~~~~~^\n        [t for t in loop.tasks.values() if not t.writes],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        schedule_task=loop.accept_push,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_runner.py\", line 215, in tick\n    run_with_retry(\n    ~~~~~~~~~~~~~~^\n        t,\n        ^^\n    ...<10 lines>...\n        },\n        ^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_retry.py\", line 626, in run_with_retry\n    return task.proc.invoke(task.input, config)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 788, in invoke\n    input = context.run(step.invoke, input, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 476, in invoke\n    ret = self.func(*args, **kwargs)\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 196, in factcheck\n    raise RuntimeError(f\"Povinný factcheck zlyhal: {e}\") from e\nRuntimeError: Povinný factcheck zlyhal: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None\nDuring task with name 'factcheck' and id 'c9b941b9-66f4-fe24-d15d-30400c66fc82'\n",
+  "volania_gemmy": [
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 109.12,
+      "tokeny": {
+        "vstup": 3209,
+        "vystup": 5225,
+        "celkom": 8434
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797285981617",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 80.17,
+      "tokeny": {
+        "vstup": 3354,
+        "vystup": 3655,
+        "celkom": 7009
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797286061817",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 173.18,
+      "tokeny": {
+        "vstup": 2966,
+        "vystup": 8192,
+        "celkom": 11158
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797286234991",
+        "finish_reason": "length"
+      },
+      "parser": "neuspesny",
+      "obsah_zaciatok": ""
+    }
+  ],
+  "trvanie_s": 362.81
+}

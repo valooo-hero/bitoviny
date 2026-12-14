@@ -1,0 +1,39 @@
+{
+  "pr": 228,
+  "slug": "vypadok-azure-storage-vyradil-z-prevadzky-viacero-klucovych-sluzieb-microsoftu",
+  "povodny": {
+    "titulok": "Výpadok Azure Storage vyradil z prevádzky viacero kľúčových služieb Microsoftu",
+    "perex": "Chybná softvérová aktualizácia spôsobila celosvetové zlyhanie úložnej infraštruktúry Microsoft Azure s výnimkou Číny. Incident dočasne zasiahol vyše tucet nadväzujúcich služieb vrátane databáz.",
+    "slov": 341,
+    "factcheck_kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 25,
+        "chyb": 2,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": 0,
+    "korektura_uprav": 1
+  },
+  "stav": "chyba",
+  "chyba": "RuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267 stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 597, in main\n    stav, metadata_zdroja = zostav_stav(frontmatter, sprava, stahovac)\n                            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 375, in zostav_stav\n    raise RuntimeError(\n    ...<2 lines>...\n    )\nRuntimeError: Zdrojový text sa nepodarilo stiahnuť v použiteľnej dĺžke (0 znakov): https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267 stránku sa nepodarilo stiahnuť alebo to zakazuje robots.txt\n",
+  "volania_gemmy": [],
+  "trvanie_s": 0.26
+}

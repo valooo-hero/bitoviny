@@ -1,0 +1,74 @@
+{
+  "pr": 233,
+  "slug": "vyvojar-vyrobil-vlastny-ssd-disk-pre-retro-minipocitac-od-sony-plany-zverejnil-z",
+  "povodny": {
+    "titulok": "Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil zadarmo",
+    "perex": "Hardvérový nadšenec Dosdude1 oživil vreckový počítač Sony Vaio P vlastným úložiskom. Keďže originálne disky už nezoženie, navrhol novú dosku a plány dal na GitHub.",
+    "slov": 406,
+    "factcheck_kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 23,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": 1,
+    "korektura_uprav": 0
+  },
+  "zdroj": {
+    "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+    "zdroj": "Tom's Hardware",
+    "titulok_zdroja": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
+    "znakov_stiahnuteho_textu": 3006,
+    "sha256_textu": "912c36ae6059a781ca9201713917fbcdfe2215239422ef15c61f5306dfa30ddd",
+    "text_povod": "stranka"
+  },
+  "stav": "chyba",
+  "chyba": "RuntimeError: Povinný factcheck zlyhal: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 191, in factcheck\n    fc: Factcheck = m.invoke(\n                    ~~~~~~~~^\n        [SystemMessage(_prompt(\"factcheck\")), HumanMessage(sprava)],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        **({\"config\": llm_config} if llm_config else {}),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 309, in invoke\n    raise ValueError(\n    ...<2 lines>...\n    )\nValueError: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 602, in main\n    beh = graf.invoke(stav)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 4040, in invoke\n    for chunk in self.stream(\n                 ~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<11 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 3088, in stream\n    for _ in runner.tick(\n             ~~~~~~~~~~~^\n        [t for t in loop.tasks.values() if not t.writes],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        schedule_task=loop.accept_push,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_runner.py\", line 215, in tick\n    run_with_retry(\n    ~~~~~~~~~~~~~~^\n        t,\n        ^^\n    ...<10 lines>...\n        },\n        ^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_retry.py\", line 626, in run_with_retry\n    return task.proc.invoke(task.input, config)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 788, in invoke\n    input = context.run(step.invoke, input, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 476, in invoke\n    ret = self.func(*args, **kwargs)\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 196, in factcheck\n    raise RuntimeError(f\"Povinný factcheck zlyhal: {e}\") from e\nRuntimeError: Povinný factcheck zlyhal: Gemma nevrátila platný štruktúrovaný výstup pre Factcheck: None\nDuring task with name 'factcheck' and id '3f5adfbc-da52-db94-1b10-edd2112908e0'\n",
+  "volania_gemmy": [
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 74.26,
+      "tokeny": {
+        "vstup": 3120,
+        "vystup": 3063,
+        "celkom": 6183
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287229150",
+        "finish_reason": "stop"
+      },
+      "parser": "json"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 115.64,
+      "tokeny": {
+        "vstup": 2917,
+        "vystup": 8192,
+        "celkom": 11109
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797287344783",
+        "finish_reason": "length"
+      },
+      "parser": "neuspesny",
+      "obsah_zaciatok": ""
+    }
+  ],
+  "trvanie_s": 190.24
+}

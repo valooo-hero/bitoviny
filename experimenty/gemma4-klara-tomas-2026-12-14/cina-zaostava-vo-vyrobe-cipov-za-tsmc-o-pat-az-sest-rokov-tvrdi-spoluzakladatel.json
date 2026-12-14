@@ -1,0 +1,63 @@
+{
+  "pr": 230,
+  "slug": "cina-zaostava-vo-vyrobe-cipov-za-tsmc-o-pat-az-sest-rokov-tvrdi-spoluzakladatel",
+  "povodny": {
+    "titulok": "Čína zaostáva vo výrobe čipov za TSMC o päť až šesť rokov, tvrdí spoluzakladateľ SMIC",
+    "perex": "Podľa spoluzakladateľa najväčšej čínskej zlievarne SMIC Xie Zhifenga sa technologická priepasť medzi Čínou a lídrom TSMC opäť prehlbuje. Dôvodom sú najmä americké sankcie a nedostupnosť kľúčových zariadení.",
+    "slov": 479,
+    "factcheck_kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 17,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": 0,
+    "korektura_uprav": 0
+  },
+  "zdroj": {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+    "zdroj": "Tom's Hardware",
+    "titulok_zdroja": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+    "znakov_stiahnuteho_textu": 6771,
+    "sha256_textu": "f4beeef65a81cb887853e2bdad259e3bf306ab00158c6dcc4385dd9172b133f1",
+    "text_povod": "stranka"
+  },
+  "stav": "chyba",
+  "chyba": "RuntimeError: Povinný factcheck zlyhal: Request timed out.",
+  "traceback": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_transports/default.py\", line 95, in map_httpcore_exceptions\n    yield\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_transports/default.py\", line 246, in handle_request\n    resp = self._pool.handle_request(req)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/connection_pool.py\", line 251, in handle_request\n    raise exc from None\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/connection_pool.py\", line 233, in handle_request\n    response = connection.handle_request(pool_request.request)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/connection.py\", line 98, in handle_request\n    return self._connection.handle_request(request)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/http11.py\", line 131, in handle_request\n    raise exc\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/http11.py\", line 103, in handle_request\n    ) = self._receive_response_headers(**kwargs)\n        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpcore2/_sync/http11.py\", line 173, in _receive_response_headers\n    event = self._receive_event(timeout=timeout)\nhttpcore2.ReadTimeout: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1325, in _request_with_retries\n    response = self._send_request(\n        request,\n        stream=stream or self._should_stream_response_body(request=request),\n        **kwargs,\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_client.py\", line 219, in _send_request\n    return sync_send_request(self, request, stream=stream, observation=observation, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/lib/_client_auth.py\", line 342, in sync_send_request\n    response = self._send_with_auth_retry(request, stream=stream, observation=observation, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_client.py\", line 198, in _send_with_auth_retry\n    return sync_send_with_auth_retry(\n        _runtime_cast(_RuntimeAny, super()).__thisclass__,\n    ...<5 lines>...\n        **kwargs,\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/lib/_client_auth.py\", line 321, in sync_send_with_auth_retry\n    response = super(_owner, self)._send_request(request, stream=stream, observation=observation, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1209, in _send_request\n    return self._client.send(request, stream=stream, **kwargs)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_client.py\", line 977, in send\n    response = self._send_handling_auth(\n        request,\n    ...<2 lines>...\n        history=[],\n    )\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/httpx2/_client.py\", line 1005, in _send_handling_auth\n    response = self._send_handling_redirects(\n        request,\n        follow_redirects=follow_redirects,\n        history=history,\n    )\nhttpx2.ReadTimeout: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_openai/chat_models/base.py\", line 2071, in _generate\n    raw_response = self.client.with_raw_response.create(**payload)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*args, **kwargs))\n                                      ~~~~^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_utils/_utils.py\", line 298, in wrapper\n    return func(*args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py\", line 1611, in create\n    return self._post(\n           ~~~~~~~~~~^\n        \"/chat/completions\",\n        ^^^^^^^^^^^^^^^^^^^^\n    ...<53 lines>...\n        stream_cls=Stream[ChatCompletionChunk],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1640, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1251, in request\n    result, response = self._request_with_retries(\n                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        cast_to, options, stream=stream, stream_cls=stream_cls, observation=observation\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/openai/_base_client.py\", line 1345, in _request_with_retries\n    raise APITimeoutError(request=request) from err\nopenai.APITimeoutError: Request timed out.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 191, in factcheck\n    fc: Factcheck = m.invoke(\n                    ~~~~~~~~^\n        [SystemMessage(_prompt(\"factcheck\")), HumanMessage(sprava)],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        **({\"config\": llm_config} if llm_config else {}),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 275, in invoke\n    vysledok = self.model.invoke(spravy, config=config)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_core/runnables/base.py\", line 3478, in invoke\n    input_ = context.run(step.invoke, input_, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_core/runnables/base.py\", line 4211, in invoke\n    key: future.result()\n         ~~~~~~~~~~~~~^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py\", line 460, in result\n    return self.__get_result()\n           ~~~~~~~~~~~~~~~~~^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py\", line 402, in __get_result\n    raise self._exception\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/thread.py\", line 59, in run\n    result = self.fn(*self.args, **self.kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langchain_core/runnables/base.py\", line 4194, in _invoke_step\n    return context.run(\n           ~~~~~~~~~~~^\n        step.invoke,\n        ^^^^^^^^^^^^\n        input_,\n        ^^^^^^^\n        child_config,\n        ^^^^^^^^^^^^^\n    )\n    ^\nlangchain_openai.chat_models.base.OpenAITimeoutError: Request timed out.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/gemma_test.py\", line 602, in main\n    beh = graf.invoke(stav)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 4040, in invoke\n    for chunk in self.stream(\n                 ~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<11 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/main.py\", line 3088, in stream\n    for _ in runner.tick(\n             ~~~~~~~~~~~^\n        [t for t in loop.tasks.values() if not t.writes],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        schedule_task=loop.accept_push,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ):\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_runner.py\", line 215, in tick\n    run_with_retry(\n    ~~~~~~~~~~~~~~^\n        t,\n        ^^\n    ...<10 lines>...\n        },\n        ^^\n    )\n    ^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/pregel/_retry.py\", line 626, in run_with_retry\n    return task.proc.invoke(task.input, config)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 788, in invoke\n    input = context.run(step.invoke, input, config, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/langgraph/_internal/_runnable.py\", line 476, in invoke\n    ret = self.func(*args, **kwargs)\n  File \"/home/runner/work/bitoviny/bitoviny/pipeline/bitoviny/redakcia/graf.py\", line 196, in factcheck\n    raise RuntimeError(f\"Povinný factcheck zlyhal: {e}\") from e\nRuntimeError: Povinný factcheck zlyhal: Request timed out.\nDuring task with name 'factcheck' and id '25743e94-6f0b-7dfc-b6b2-d7bd9ab53acf'\n",
+  "volania_gemmy": [
+    {
+      "rola": "autorka",
+      "schema": "Koncept",
+      "trvanie_s": 98.22,
+      "tokeny": {
+        "vstup": 4105,
+        "vystup": 4537,
+        "celkom": 8642
+      },
+      "response_metadata": {
+        "model_name": "@cf/google/gemma-4-26b-a4b-it",
+        "id": "id-1797286333558",
+        "finish_reason": "tool_calls"
+      },
+      "parser": "langchain"
+    },
+    {
+      "rola": "factcheck",
+      "schema": "Factcheck",
+      "trvanie_s": 180.1,
+      "chyba": "OpenAITimeoutError: Request timed out."
+    }
+  ],
+  "trvanie_s": 278.66
+}
