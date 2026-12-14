@@ -1,0 +1,514 @@
+{
+  "slug": "vyvojar-vyrobil-vlastny-ssd-disk-pre-retro-minipocitac-od-sony-plany-zverejnil-z",
+  "datum_sprav": "2026-12-13",
+  "dovod_vyberu": "Ukazuje problémy s uzavretými ekosystémami a riešenia DIY, relevantné pre hardvérových nadšencov a vývojárov.",
+  "poznamky_pre_editora": "Opravené podľa nálezov factcheckera: 1. a 2. Vypustené nepodložené tvrdenia o zlatej ére UMPC spred 15 rokov a o tom, že Sony Vaio P bolo najznámejším zástupcom kategórie; úvodný odsek bol jemne preformulovaný, aby plynule nadväzoval. 3. Vypustená nepodložená zmienka o používateľoch na Slovensku a v Európe. 4. Odstránené tvrdenie, že dvojnásobná kapacita bola dosiahnutá vďaka modernejším súčiastkam, text bol upravený na presnú formuláciu zo zdroja.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné informácie zo zdrojového článku bez akýchkoľvek vymyslených faktov. Žiadne závažné chyby ani zavádzajúce tvrdenia sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 23,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Dosdude1 na konfiguráciu nového disku použil špecializovaný nástroj Silicon Motion SM2236 MPTool",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Dosdude1 finalized the first freshly populated test SSD design with the Silicon Motion SM2236 MPTool“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil zadarmo",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed ... source files for the custom redesigned vaio-ide-ssd are now available on GitHub.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 oživil vreckový počítač Sony Vaio P vlastným úložiskom",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 narazil na vážny problém, keď v jeho retro zariadení zlyhal pôvodný SSD disk",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém nastal konkrétne pri modeli VPCP11S1R",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "like the VPCP11S1R sample shown off in the video.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neskoršie verzie počítačov Sony Vaio P totiž využívali úložiská s proprietárnym vyhotovením",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A proprietary storage module design is used in later models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "samotný pokazený disk niesol značku SanDisk a navonok nepôsobil nijako nezvyčajne",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it doesn't look like anything special, and is even SanDisk branded.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "svojím tvarom a veľkosťou sa vymykal bežným priemyselným štandardom tej doby",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Sony's made it rather different from any industry standard by nature of its shape and size.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zohnať dnes nepoužitý náhradný kus zo starých skladových zásob je prakticky nezvratne/nemožné",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There are no new-old-stock replacement SSDs available; even used replacements are rare",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 preto zavrhol aj možnosť bežnej opravy výmenou pamäťových čipov NAND či radiča na pôvodnej doske",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Rather than 'simply' repair the removable SSD with new NAND modules or controller chips, Dosdude1 decided to \"build a completely custom new SSD.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Autor projektu nezačínal úplne od nuly, keďže už v minulosti navrhol niekoľko dosiek pre staršie disky typu IDE",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "DosDude1 had already previously designed a range of IDE SSD boards",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Základnú dosku plošných spojov navrhol v programe KiCad tak, aby presne zapadla do útrob drobného počítača Vaio",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "DosDude1 fired up KiCad to create the foundational custom PCB for his new UMPC SSD, ensuring the design and layout fit with the Vaio.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podklady následne odoslal výrobnej službe PCBWay, ktorá zabezpečila produkciu dosiek a predinštalovanie drobných elektronických súčiastok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The resulting files were sent along to PCBWay for fabrication ... Dosdude1 got a lot of the tiny electronic components pre-installed by PCBWay",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pamäťové čipy NAND, radič a samotný konektor si však autor nechal neosadené",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "but left the NANDs and controller(s) or connector.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento postup mu umožnil voľbu rôznych kapacít úložiska",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This leaves open configuration options such as making various SSD capacities.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zároveň upozornil na komplikáciu, že konkrétny typ použitého konektora sa už dnes nevyrába",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Also, for example, the connector model used by this design \"is no longer in production,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "kompletné zdrojové súbory projektu vaio-ide-ssd zverejnil ako open-source na platforme GitHub",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the source files for the custom redesigned vaio-ide-ssd are now available on GitHub.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dosdude1 na konfiguráciu nového disku použil špecializovaný nástroj Silicon Motion SM2236 MPTool",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Dosdude1 finalized the first freshly populated test SSD design with the Silicon Motion SM2236 MPTool",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podarilo sa mu vytvoriť disk s dvojnásobnou kapacitou oproti pôvodnému riešeniu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "to configure the new double-capacity drive.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "konektor bol na doske neúmyselne zapojený opačne oproti originálnemu rozloženiu od Sony",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "he had unintentionally routed the connector backward (compared to Sony)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aby bolo možné disk k zariadeniu pripojiť, musel ho tvorca mechanicky otočiť a použiť kaptonovú pásku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "so the SSD had to be flipped and Kapton tape used to insulate it against the metal casing when fitted.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po tejto úprave vlastnoručne vyrobený disk fungoval podľa očakávania a miniatúrny počítač sa podarilo úspešne oživiť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Thankfully, with all the time and effort put in, the custom replacement drive worked as expected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "retro",
+        "kontext": "Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil za",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "minipočítač",
+        "kontext": "ojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil zadarmo",
+        "navrhy": [
+          "mini počítač"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": "Prevádzka retro hardvéru v súčasnosti naráža na limity ",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "minipočítači",
+        "kontext": "onentov, čo sa ukázalo aj pri vreckovom minipočítači Sony Vaio P (UMPC). Známy hardvérový ku",
+        "navrhy": [
+          "mini počítači"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": "e1 narazil na vážny problém, keď v jeho retro zariadení zlyhal pôvodný SSD disk. Ako ",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predinštalovanie",
+        "kontext": "y, ktorá zabezpečila produkciu dosiek a predinštalovanie drobných elektronických súčiastok. Pamä",
+        "navrhy": [
+          "pred inštalovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "retro",
+        "kontext": "ába.\n\nVeľkým prínosom pre celú komunitu retro nadšencov je skutočnosť, že kompletné z",
+        "navrhy": [
+          "metro",
+          "rebro",
+          "rétor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vaio-ide-ssd",
+        "kontext": ", že kompletné zdrojové súbory projektu vaio-ide-ssd zverejnil ako open-source na platforme ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "é súbory projektu vaio-ide-ssd zverejnil ako open-source na platforme GitHub.\n\n## Dv",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "ory projektu vaio-ide-ssd zverejnil ako open-source na platforme GitHub.\n\n## Dvojnásobná ka",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "montáži",
+        "kontext": "sobná kapacita a drobná komplikácia pri montáži\n\nPo doručení a premeraní vyrobenej dosk",
+        "navrhy": [
+          "montáž",
+          "montážni",
+          "montáž i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kaptonovú",
+        "kontext": "el ho tvorca mechanicky otočiť a použiť kaptonovú pásku. Tá zabránila nežiaducemu elektri",
+        "navrhy": [
+          "kapronovú",
+          "kaprónovú",
+          "kartónovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "minipočítača",
+        "kontext": "ickému kontaktu a skratu s kovovým šasi minipočítača. Po tejto úprave vlastnoručne vyrobený ",
+        "navrhy": [
+          "mini počítača"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sony_VAIO_P.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/3PfDrWMQZE9s59iWxziUJ3-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "A broken Sony Vaio P-Series UMPC lives again",
+        "popisok": "Dosdude1",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/iQrqy74ZFk5RQTcyFZSBD3-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "A broken Sony Vaio P-Series UMPC lives again",
+        "popisok": "Dosdude1",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/64kxSL6F59MrqLZY6HXtK3-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Dosdude1",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Dosdude1."
+      }
+    ],
+    "dopyty": [
+      "Sony Vaio P",
+      "SSD drive",
+      "retro computer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sony_VAIO_P.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sony_VAIO_P.jpg",
+        "nazov": "Sony VAIO P.jpg",
+        "autor": "Yoggy from Yokohama, Kanagawa, Japan",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sony_VAIO_P.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Sony Vaio P"
+      },
+      {
+        "url": "https://live.staticflickr.com/3559/3353021926_d0971e0061_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f2171cfb-e23e-4283-824b-179960bf5852/thumb/",
+        "nazov": "Sony Vaio P",
+        "autor": "Marcus Q",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/41896843@N00/3353021926",
+        "povod": "openverse",
+        "dopyt": "Sony Vaio P"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg/1280px-2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg/1280px-2017_Dysk_SSD_Plextor_M8Pe%28Y%29_256GB.jpg",
+        "nazov": "2017 Dysk SSD Plextor M8Pe(Y) 256GB.jpg",
+        "autor": "Jacek Halicki",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2017_Dysk_SSD_Plextor_M8Pe(Y)_256GB.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SSD drive"
+      },
+      {
+        "url": "https://live.staticflickr.com/3829/12628268695_78885d2a5b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/38db3375-99f2-4b5e-a797-980e8658fabc/thumb/",
+        "nazov": "I've been away from the hardware side of computers for so long, I had no idea that mSATA SSD drives were this small! 240gb half the size of a playing card!!",
+        "autor": "aaronparecki",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/10970592@N04/12628268695",
+        "povod": "openverse",
+        "dopyt": "SSD drive"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2001_8c.jpg/1280px-2001_8c.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2001_8c.jpg/1280px-2001_8c.jpg",
+        "nazov": "2001 8c.jpg",
+        "autor": "OnlySoft",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2001_8c.jpg",
+        "povod": "wikimedia",
+        "dopyt": "retro computer"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Wikipedia20_background_Retro_computer.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f64df00c-ee74-41fa-bf2a-bdcb07772320/thumb/",
+        "nazov": "Wikipedia20 background Retro computer",
+        "autor": "Symbols illustrated by Jasmina El Bouamraoui and Karabo Poppy Moletsane",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=98813260",
+        "povod": "openverse",
+        "dopyt": "retro computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sony_Vaio_P_%283353021926%29.jpg/1280px-Sony_Vaio_P_%283353021926%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sony_Vaio_P_%283353021926%29.jpg/1280px-Sony_Vaio_P_%283353021926%29.jpg",
+        "nazov": "Sony Vaio P (3353021926).jpg",
+        "autor": "Marcus Quigmire from Florida, USA",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sony_Vaio_P_(3353021926).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Sony Vaio P"
+      },
+      {
+        "url": "https://live.staticflickr.com/5169/5330904927_1d6e991fc9_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2e97fd1a-01f3-4233-9af2-8c0d914aa048/thumb/",
+        "nazov": "Sony Vaio P",
+        "autor": "Microsoft Sweden",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/46411239@N05/5330904927",
+        "povod": "openverse",
+        "dopyt": "Sony Vaio P"
+      }
+    ],
+    "prompt_ilustracie": "A detailed close-up shot of a custom-designed small green printed circuit board with memory chips lying next to a vintage ultra-mobile personal computer on an electronics workbench."
+  },
+  "prompt_ilustracie": "A detailed close-up shot of a custom-designed small green printed circuit board with memory chips lying next to a vintage ultra-mobile personal computer on an electronics workbench.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/046ca8cee5b6efdbfbb5a96f6113db48",
+  "text_agentov": {
+    "titulok": "Vývojár vyrobil vlastný SSD disk pre retro minipočítač od Sony, plány zverejnil zadarmo",
+    "perex": "Hardvérový nadšenec Dosdude1 oživil vreckový počítač Sony Vaio P vlastným úložiskom. Keďže originálne disky už nezoženie, navrhol novú dosku a plány dal na GitHub.",
+    "telo": "Prevádzka retro hardvéru v súčasnosti naráža na limity starnúcich komponentov, čo sa ukázalo aj pri vreckovom minipočítači Sony Vaio P (UMPC). Známy hardvérový kutil vystupujúci pod prezývkou Dosdude1 narazil na vážny problém, keď v jeho retro zariadení zlyhal pôvodný SSD disk. Ako informoval technologický portál Tom's Hardware, namiesto zháňania ťažko dostupného originálu sa rozhodol navrhnúť a vyrobiť vlastnú plnohodnotnú náhradu.\n\n## Patentované rozmery a chýbajúce náhradné diely\n\nProblém nastal konkrétne pri modeli VPCP11S1R. Neskoršie verzie počítačov Sony Vaio P totiž využívali úložiská s proprietárnym vyhotovením. Hoci samotný pokazený disk niesol značku SanDisk a navonok nepôsobil nijako nezvyčajne, svojím tvarom a veľkosťou sa vymykal bežným priemyselným štandardom tej doby.\n\nZohnať dnes nepoužitý náhradný kus zo starých skladových zásob je prakticky nemožné. Kúpa použitého komponentu z iného vyradeného zariadenia je zasa riskantná, keďže aj ten môže byť na pokraji životnosti. Dosdude1 preto zavrhol aj možnosť bežnej opravy výmenou pamäťových čipov NAND či radiča na pôvodnej doske. Namiesto toho sa pustil do vytvorenia celkom nového disku od základov.\n\n## Výroba dosky na mieru a otvorený dizajn\n\nAutor projektu nezačínal úplne od nuly, keďže už v minulosti navrhol niekoľko dosiek pre staršie disky typu IDE. Vzal svoj existujúci návrh, ktorý mal k disku od Sony najbližšie, a upravil ho do kompaktnejších rozmerov. Základnú dosku plošných spojov navrhol v programe KiCad tak, aby presne zapadla do útrob drobného počítača Vaio.\n\nPodklady následne odoslal výrobnej službe PCBWay, ktorá zabezpečila produkciu dosiek a predinštalovanie drobných elektronických súčiastok. Pamäťové čipy NAND, radič a samotný konektor si však autor nechal neosadené. Tento postup mu umožnil voľbu rôznych kapacít úložiska. Zároveň upozornil na komplikáciu, že konkrétny typ použitého konektora sa už dnes nevyrába.\n\nVeľkým prínosom pre celú komunitu retro nadšencov je skutočnosť, že kompletné zdrojové súbory projektu vaio-ide-ssd zverejnil ako open-source na platforme GitHub.\n\n## Dvojnásobná kapacita a drobná komplikácia pri montáži\n\nPo doručení a premeraní vyrobenej dosky prišlo na rad oživenie úložiska. Dosdude1 na konfiguráciu nového disku použil špecializovaný nástroj Silicon Motion SM2236 MPTool a podarilo sa mu vytvoriť disk s dvojnásobnou kapacitou oproti pôvodnému riešeniu.\n\nProjekt sa však nezaobišiel bez nečakanej chyby. Až na poslednú chvíľu sa ukázalo, že konektor bol na doske neúmyselne zapojený opačne oproti originálnemu rozloženiu od Sony. Aby bolo možné disk k zariadeniu pripojiť, musel ho tvorca mechanicky otočiť a použiť kaptonovú pásku. Tá zabránila nežiaducemu elektrickému kontaktu a skratu s kovovým šasi minipočítača. Po tejto úprave vlastnoručne vyrobený disk fungoval podľa očakávania a miniatúrny počítač sa podarilo úspešne oživiť."
+  }
+}
