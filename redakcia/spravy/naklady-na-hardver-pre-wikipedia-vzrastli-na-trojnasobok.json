@@ -1,0 +1,430 @@
+{
+  "slug": "naklady-na-hardver-pre-wikipedia-vzrastli-na-trojnasobok",
+  "datum_sprav": "2026-12-14",
+  "dovod_vyberu": "Wikimedia Foundation hlási trojnásobný nárast nákladov na hardvér kvôli AI, čo upozorňuje na rastúce finančné zaťaženie infraštruktúry.",
+  "poznamky_pre_editora": "Opravila som tvrdenie o zoštvornásobení nákladov podľa zdrojov na trojnásobok. Vypustila som neopodstatnený prepočet meny na eurá, ako aj nepodložené informácie o prekladových nástrojoch, podpore pre menej rozvinuté jazyky a obmedzeniach pre komunitu.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, pretože všetky uvedené tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. Žiadne významné chyby ani zavádzajúce informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 17,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Nadácia prevádzkuje svoje služby na približne 2 500 serveroch a doteraz si tým udržiavala nízke náklady a chránila súkromie používateľov.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „host its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Náklady na hardvér pre Wikipedia vzrástli na trojnásobok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadácia Wikimedia čelí prudkému nárastu výdavkov na hardvér pre rozмах umelej inteligencie a automatizované boty, pričom ročné náklady stúpnu na 13 miliónov dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "now rising to $13 million this fiscal year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadácia Wikimedia Foundation, ktorá prevádzkuje populárnu encyklopédiu Wikipedia a ďalšie otvorené vedomostné projekty, upozorňuje na výrazný finančný tlak.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jej výdavky na nákup hardvéru v priebehu posledného roka vzrástli na trojnásobok.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "hardware bills have tripled in the last year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým po minulé roky nadácia míňala na nákup hardvéru ročne 4 až 5 miliónov dolárov, v aktuálnom fiškálnom roku tieto náklady vyskočia až na 13 miliónov dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "For the last couple of years, we have spent $4 to $5 million annually on hardware purchases alone, now rising to $13 million this fiscal year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyhlásenia nadácie stoja za touto situáciou globálne nedostatky pamäťových čipov, procesorov a komponentov pre ukladanie dát.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "global shortage of memory chips, processors, and data storage components",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto výpadky a zdražovanie spôsobuje masívna výstavba a prevádzka dátových centier pre umelú inteligenciu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "driven by the rise of AI data centers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadácia prevádzkuje svoje služby na približne 2 500 serveroch a doteraz si tým udržiavala nízke náklady a chránila súkromie používateľov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "host its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Teraz však musí organizácia bojovať o komponenty s globálnymi technologickými gigantmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "struggling to compete with global tech giants for hardware components",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Stránky nadácie čelia veľkému náporu automatizovaných botov a scraperov, ktoré využívajú umelú inteligenciu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "serve the AI bots and other scrapers that visit the foundation’s sites",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek lepšiemu filtrovaniu abuzívnej premávky sa stále objavujú periodické špičky, ktoré spotrebúvajú neúmerne veľkú časť zdrojov nadácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Even with improved filtering to block abusive traffic, we still see periodic spikes in automated traffic that threaten to consume a disproportionate share of resources",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Wikimedia sa však stavia k umelej inteligencii konštruktívne a sama ju vyvíja pre interné potreby komunity.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "working on self-hosted LLMs it will offer to “trusted community developers … to support the responsible use of AI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V testovacej prevádzke má napríklad nástroj s názvom AI Source Verifier, ktorý dokáže overovať, či citované zdroje v článkoch na Wikipédii správne popisujú tvrdenia na stránkach.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a tool called AI Source Verifier that can check if sources cited in Wikipedia articles accurately describe claims on the page.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobné iniciatívy si však vyžadujú ďalšiu serverovú kapacitu a nákup drahých grafických kariet (GPU), pretože budú bežať na vlastných LLM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "all of this will require more server capacity and hence more hardware (in this case also including GPUs)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi ne patrí zapojenie viacerých dodávateľov, zefektívnenie serverových konfigurácií a nákup väčšieho množstva zariadení naraz, čo pomáha zabezpečiť výhodnejšie ceny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "adding other suppliers and streamlining server configurations to allow us to buy more in bulk.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadácia tiež zakúpila vybavenie vopred, aby si zabezpečila cenu pred ďalšími nárastmi, a nahradila niektoré komponenty alternatívami, ktoré nie sú tak obmedzené v dodávkach.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "purchased equipment up front to secure pricing ahead of further increases, and substituted alternative components that are less constrained in supply",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšou taktikou je predlžovanie životnosti staršieho hardvéru a presun zariadení na menej kritické úlohy v ich posledných rokoch životného cyklu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "use some equipment for longer, and considering “which servers are best retired earlier.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyhlásenia nadácie neexistuje v dohľadnej blízkosti žiadny signál, že by sa situácia na trhu s komponentmi upokojila.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "sees “no sign of easing in the near future.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "To znamená, že rozpočet pre ďalší fiškálny rok pravdepodobne opäť vzrastie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "with costs likely increasing further in the future",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Wikimedia prevádzkuje 13 projektov, ktoré spoločne priťahujú miliardy návštev ročne a radia sa medzi 10-tým a 11-tým najnavštevovanejšími webmi na svete.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "operates 13 open knowledge projects... attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10 th or 11 th most visited in the world.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nadácia varuje, že v blízkej budúcnosti nevidia žiadne náznaky na uvoľnenie napätej situácie na trhu s komponentmi, čo bude mať dlhodobý vplyv na ich schopnosť poskytovať bezplatné a otvorené znalosti globálnej komunite.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "no sign of easing in the near future",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Ďalším taktikom je predlžovanie",
+        "opravene": "Ďalšou taktikou je predlžovanie",
+        "dovod": "gramatický rod a pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Dopad na komunitu",
+        "opravene": "Vplyv na komunitu",
+        "dovod": "zahraničný vplyv / bohemizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "medzi 10-tým a 11-tým",
+        "opravene": "medzi desiatym a jedenástym",
+        "dovod": "slovné vyjadrenie radových čísloviek",
+        "stav": "zamietnuta",
+        "poznamka": "mení čísla",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "dlhodobý dopad na",
+        "opravene": "dlhodobý vplyv na",
+        "dovod": "zahraničný vplyv / bohemizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "botov",
+        "kontext": "e čelia veľkému náporu automatizovaných botov a scraperov, ktoré využívajú umelú inte",
+        "navrhy": [
+          "Bohov",
+          "Otov",
+          "bitov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "abuzívnej",
+        "kontext": "eligenciu. Napriek lepšiemu filtrovaniu abuzívnej premávky sa stále objavujú periodické š",
+        "navrhy": [
+          "aluzívnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -19 +19 @@\n-Pre zvládnutie finančného tlaku prijala nezisková organizácia niekoľko úsporných opatrení. Medzi ne patrí zapojenie viacerých dodávateľov, zefektívnenie serverových konfigurácií a nákup väčšieho množstva zariadení naraz, čo pomáha zabezpečiť výhodnejšie ceny. Nadácia tiež zakúpila vybavenie vopred, aby si zabezpečila cenu pred ďalšími nárastmi, a nahradila niektoré komponenty alternatívami, ktoré nie sú tak obmedzené v dodávkach. Ďalším taktikom je predlžovanie životnosti staršieho hardvéru a presun zariadení na menej kritické úlohy v ich posledných rokoch životného cyklu.\n+Pre zvládnutie finančného tlaku prijala nezisková organizácia niekoľko úsporných opatrení. Medzi ne patrí zapojenie viacerých dodávateľov, zefektívnenie serverových konfigurácií a nákup väčšieho množstva zariadení naraz, čo pomáha zabezpečiť výhodnejšie ceny. Nadácia tiež zakúpila vybavenie vopred, aby si zabezpečila cenu pred ďalšími nárastmi, a nahradila niektoré komponenty alternatívami, ktoré nie sú tak obmedzené v dodávkach. Ďalšou taktikou je predlžovanie životnosti staršieho hardvéru a presun zariadení na menej kritické úlohy v ich posledných rokoch životného cyklu.\n@@ -21 +21 @@\n-## Dopad na komunitu a budúcnosť\n+## Vplyv na komunitu a budúcnosť\n@@ -23 +23 @@\n-Podľa vyhlásenia nadácie neexistuje v dohľadnej blízkosti žiadny signál, že by sa situácia na trhu s komponentmi upokojila. To znamená, že rozpočet pre ďalší fiškálny rok pravdepodobne opäť vzrastie. Wikimedia prevádzkuje 13 projektov, ktoré spoločne priťahujú miliardy návštev ročne a radia sa medzi 10-tým a 11-tým najnavštevovanejšími webmi na svete. Nadácia varuje, že v blízkej budúcnosti nevidia žiadne náznaky na uvoľnenie napätej situácie na trhu s komponentmi, čo bude mať dlhodobý dopad na ich schopnosť poskytovať bezplatné a otvorené znalosti globálnej komunite.\n+Podľa vyhlásenia nadácie neexistuje v dohľadnej blízkosti žiadny signál, že by sa situácia na trhu s komponentmi upokojila. To znamená, že rozpočet pre ďalší fiškálny rok pravdepodobne opäť vzrastie. Wikimedia prevádzkuje 13 projektov, ktoré spoločne priťahujú miliardy návštev ročne a radia sa medzi 10-tým a 11-tým najnavštevovanejšími webmi na svete. Nadácia varuje, že v blízkej budúcnosti nevidia žiadne náznaky na uvoľnenie napätej situácie na trhu s komponentmi, čo bude mať dlhodobý vplyv na ich schopnosť poskytovať bezplatné a otvorené znalosti globálnej komunite."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5316312&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/gNERAMxuxSFUifZK5UjHqV-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "VGrigas (WMF)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: VGrigas (WMF."
+      }
+    ],
+    "dopyty": [
+      "Wikimedia data center",
+      "server rack",
+      "data center interior"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "nazov": "Center of the Milky Way Galaxy IV – Composite.jpg",
+        "autor": "NASA/JPL-Caltech/ESA/CXC/STScI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Wikimedia data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Islam_percent_population_in_each_nation_World_Map_Muslim_data_by_Pew_Research.svg",
+        "nahlad": "https://api.openverse.org/v1/images/376ca58a-e104-463b-8487-b7e1073c0d94/thumb/",
+        "nazov": "Islam percent population in each nation World Map Muslim data by Pew Research",
+        "autor": "M Tracy Hunter",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=33660493",
+        "povod": "openverse",
+        "dopyt": "Wikimedia data center"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif/lossy-page1-1280px-Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif/lossy-page1-1280px-Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif.jpg",
+        "nazov": "Meester van Frankfurt - Epiphany Triptych, 1500, 168-170.tif",
+        "autor": "Master of Frankfurt",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Meester_van_Frankfurt_-_Epiphany_Triptych,_1500,_168-170.tif",
+        "povod": "wikimedia",
+        "dopyt": "data center interior"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Duga-1_radar_data_center_interior_server_room_2018.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/610ae9e4-dc2f-43f6-9ebe-11066cce1eed/thumb/",
+        "nazov": "Duga-1 radar data center interior server room 2018",
+        "autor": "Joël van der Loo",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=82940830",
+        "povod": "openverse",
+        "dopyt": "data center interior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Space_data_center_hexagon.webp/1280px-Space_data_center_hexagon.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Space_data_center_hexagon.webp/1280px-Space_data_center_hexagon.webp",
+        "nazov": "Space data center hexagon.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Space_data_center_hexagon.webp",
+        "povod": "wikimedia",
+        "dopyt": "Wikimedia data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hinduism_percent_population_in_each_nation_World_Map_Hindu_data_by_Pew_Research.svg",
+        "nahlad": "https://api.openverse.org/v1/images/1cfd2d9a-924e-42d5-ba46-ddaeb97da2fb/thumb/",
+        "nazov": "Hinduism percent population in each nation World Map Hindu data by Pew Research",
+        "autor": "M Tracy Hunter",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=33660494",
+        "povod": "openverse",
+        "dopyt": "Wikimedia data center"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration of server racks glowing under heavy digital load with rising cost charts."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration of server racks glowing under heavy digital load with rising cost charts.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/02c3cb62b4a6d3d265fd487306e3d0c4",
+  "text_agentov": {
+    "titulok": "Náklady na hardvér pre Wikipedia vzrástli na trojnásobok",
+    "perex": "Nadácia Wikimedia čelí prudkému nárastu výdavkov na hardvér pre rozmach umelej inteligencie a automatizované boty, pričom ročné náklady stúpnu na 13 miliónov dolárov.",
+    "telo": "Nadácia Wikimedia Foundation, ktorá prevádzkuje populárnu encyklopédiu Wikipedia a ďalšie otvorené vedomostné projekty, upozorňuje na výrazný finančný tlak. Jej výdavky na nákup hardvéru v priebehu posledného roka vzrástli na trojnásobok. Kým po minulé roky nadácia míňala na nákup hardvéru ročne 4 až 5 miliónov dolárov, v aktuálnom fiškálnom roku tieto náklady vyskočia až na 13 miliónov dolárov.\n\n## Rastúce ceny kvôli dátovým centrám pre AI\n\nPodľa vyhlásenia nadácie stoja za touto situáciou globálne nedostatky pamäťových čipov, procesorov a komponentov pre ukladanie dát. Tieto výpadky a zdražovanie spôsobuje masívna výstavba a prevádzka dátových centier pre umelú inteligenciu. Nadácia prevádzkuje svoje služby na približne 2 500 serveroch a doteraz si tým udržiavala nízke náklady a chránila súkromie používateľov. Teraz však musí organizácia bojovať o komponenty s globálnymi technologickými gigantmi.\n\nOkrem samotných cien hardvéru zaťažujú servery aj externé faktory. Stránky nadácie čelia veľkému náporu automatizovaných botov a scraperov, ktoré využívajú umelú inteligenciu. Napriek lepšiemu filtrovaniu abuzívnej premávky sa stále objavujú periodické špičky, ktoré spotrebúvajú neúmerne veľkú časť zdrojov nadácie.\n\n## Vlastná umelá inteligencia a nové projekty\n\nWikimedia sa však stavia k umelej inteligencii konštruktívne a sama ju vyvíja pre interné potreby komunity. V testovacej prevádzke má napríklad nástroj s názvom AI Source Verifier, ktorý dokáže overovať, či citované zdroje v článkoch na Wikipédii správne popisujú tvrdenia na stránkach. Podobné iniciatívy si však vyžadujú ďalšiu serverovú kapacitu a nákup drahých grafických kariet (GPU), pretože budú bežať na vlastných LLM.\n\n## Strategické opatrenia a optimalizácia nákladov\n\nPre zvládnutie finančného tlaku prijala nezisková organizácia niekoľko úsporných opatrení. Medzi ne patrí zapojenie viacerých dodávateľov, zefektívnenie serverových konfigurácií a nákup väčšieho množstva zariadení naraz, čo pomáha zabezpečiť výhodnejšie ceny. Nadácia tiež zakúpila vybavenie vopred, aby si zabezpečila cenu pred ďalšími nárastmi, a nahradila niektoré komponenty alternatívami, ktoré nie sú tak obmedzené v dodávkach. Ďalšou taktikou je predlžovanie životnosti staršieho hardvéru a presun zariadení na menej kritické úlohy v ich posledných rokoch životného cyklu.\n\n## Vplyv na komunitu a budúcnosť\n\nPodľa vyhlásenia nadácie neexistuje v dohľadnej blízkosti žiadny signál, že by sa situácia na trhu s komponentmi upokojila. To znamená, že rozpočet pre ďalší fiškálny rok pravdepodobne opäť vzrastie. Wikimedia prevádzkuje 13 projektov, ktoré spoločne priťahujú miliardy návštev ročne a radia sa medzi 10-tým a 11-tým najnavštevovanejšími webmi na svete. Nadácia varuje, že v blízkej budúcnosti nevidia žiadne náznaky na uvoľnenie napätej situácie na trhu s komponentmi, čo bude mať dlhodobý vplyv na ich schopnosť poskytovať bezplatné a otvorené znalosti globálnej komunite."
+  }
+}
