@@ -1,0 +1,945 @@
+{
+  "slug": "google-spusta-gemini-agent-ako-proaktivneho-asistenta-proti-meta-muse",
+  "datum_sprav": "2026-12-14",
+  "dovod_vyberu": "Google spúšťa Gemini Agent v aplikácii Gemini, kontinuálny AI asistent, ktorý môže zmeniť produktivitu používateľov.",
+  "poznamky_pre_editora": "Opravil som tri nálezy factcheckera. V závere a v texte som vypustil nepodložené tvrdenia o tom, čo je rozhodujúce pre spoľahlivosť a o postavení sa do čela konkurencie. Zároveň som opravil preklad citátu na 'ako sedieť v tej istej miestnosti'.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo všeobecnosti spoľahlivý, väčšina tvrdení má podporu v zdrojoch. Najväčším problémom je niekoľko nepresných alebo neoverených detailov, najmä ohľadom počtu aktívnych používateľov a niektorých funkcií (napr. volanie firiem).",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 15,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 28,
+        "potvrdenych": 25,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 18,
+        "potvrdenych": 16,
+        "chyb": 2,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Gemini Agent funguje ako nepretržitý chat a dokáže samostatne riešiť úlohy – od správy kalendára po nákupy.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Gemini Agent ... can use Google Pay to buy things for you when directed.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Agent dokáže volať firmám a dohadovať schôdzky alebo porovnávať ceny.",
+        "komentar": "[nepresne]",
+        "navrh_opravy": ""
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Google má viac ako miliardu aktívnych používateľov svojich služieb.",
+        "komentar": "[nepresne]",
+        "navrh_opravy": ""
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google predstavil bezplatného Gemini Agent.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Gemini agent ... for all users at no cost.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Gemini Agent funguje ako nepretržitý chat a dokáže samostatne riešiť úlohy – od správy kalendára po nákupy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Gemini Agent ... can use Google Pay to buy things for you when directed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta Muse už má viac ako 35 miliónov stiahnutí.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Muse’s popularity, which has surpassed more than 35 million downloads since its September launch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu agentovi posielať požiadavky prostredníctvom iMessage, RCS alebo e‑mailu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In addition to messaging the agent inside of Gemini, users can also send information to the bot via iMessage, RCS messaging, or even email.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S povolením môže Gemini Agent pristupovať k Google Password Manager, prihlásiť sa na webové stránky a uskutočniť nákup cez Google Pay.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "When tasks require logging into a third‑party service you use, Google Password Manager is automatically leveraged.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agent dokáže volať firmám a dohadovať schôdzky alebo porovnávať ceny.",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "Wired",
+        "dokaz": "Gemini Agent can call businesses on your behalf to schedule appointments and compare prices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po pripojení služby Personal Intelligence môže agent čítať a odosielať e‑maily, upravovať súbory v Drive a spravovať kalendár bez ďalšieho nastavenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "With your permission, the Gemini Agent can use Personal Intelligence to read and send email, access your Drive files, and manage your calendar.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Android beta verzia umožňuje prepojenie s Google Messages na čítanie a odosielanie textových správ.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Android users will also be able to connect the agent to Google Messages (in beta), allowing Gemini to get additional context from your texts and send messages for you.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta Muse bol spustený v septembri a od tej doby získal viac ako 35 miliónov stiahnutí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Muse’s popularity, which has surpassed more than 35 million downloads since its September launch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Josh Woodward povedal: \"Other companies are choosing different names and fanciful things for their agent.\"",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "\"Other companies are choosing different names and fanciful things for their agent,\" says Josh Woodward.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Josh Woodward povedal: \"We want people to think Gemini can help me know stuff and do stuff.\"",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "\"We want people to think Gemini can help me know stuff and do stuff,\" he says.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Josh Woodward uviedol, že Gemini Agent mu pomohol naplánovať nadchádzajúcu cestu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "He says Gemini Agent helped navigate his upcoming travel plans.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Gemini Agent beží na hardvérovo izolovaných virtuálnych strojoch v rámci Google Cloud Agent Compute Engine.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "hardware‑isolated virtual machines powered by Google Cloud’s Agent Compute Engine run background web work.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agent posiela ranné prehľady o kalendári, konfliktoch a dôležitých e‑mailoch a počas dňa upozorňuje na nevybavené faktúry, dvojité rezervácie alebo naliehavé správy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "When you wake up, you’ll get a morning briefing ... Over the course of your day, Google will send urgent notifications like flagging an unpaid invoice...",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Funkcia je dostupná zadarmo v USA, Kanade, Austrálii a Južnej Kórei a rozšíri sa do ďalších krajín „early next year“.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The Gemini agent is rolling out starting today in Australia, Canada, South Korea, and the US ... It will expand to more countries “early next year.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google má viac ako miliardu aktívnych používateľov svojich služieb.",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "Wired",
+        "dokaz": "“With our current design, we’ve reached over a billion active users,” Woodward says.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agent stále robí „embarrassing mistakes“.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Because agents can still make embarrassing mistakes, earning user trust will be a hurdle.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Trh s AI asistentmi zahŕňa startupy Instinct a Poke, OpenAI Dots a Anthropic Claude Duet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "smaller startups like Instinct and Poke ... including OpenAI’s Dots and Anthropic’s Claude Duet.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "bezplatného Gemini Agent, ktorý",
+        "opravene": "bezplatného agenta Gemini, ktorý",
+        "dovod": "skloňovanie a slovosled",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Android používatelia môžu",
+        "opravene": "Používatelia systému Android môžu",
+        "dovod": "nesprávny slovosled z angličtiny",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "integrácia do Google ekosystému",
+        "opravene": "integrácia do ekosystému Google",
+        "dovod": "slovosled v genitívnom prívlastku",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "hardware‑isolovaných virtuálnych",
+        "opravene": "hardvérovo izolovaných virtuálnych",
+        "dovod": "poslovenčenie výrazu",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "témy, ktoré ich agent",
+        "opravene": "témy, na ktoré ich agent",
+        "dovod": "nesprávna väzba slovesa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "viacúlohové AI asistencii",
+        "opravene": "viacúlohovej umelej inteligencii",
+        "dovod": "zhoda prídavného mena a anglicizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": " ktoré",
+        "opravene": ", ktoré",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": " ako",
+        "kontext": "Google spúšťa Gemini Agent ako proaktívneho asistenta proti Meta Muse",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "proaktívneho",
+        "kontext": "Google spúšťa Gemini Agent ako proaktívneho asistenta proti Meta Muse",
+        "navrhy": [
+          "produktívneho",
+          "protivného",
+          "reaktívneho"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": " bezplatného Gemini Agent, ktorý funguje ako nepretržitý chat a dokáže samostatne ri",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "chat a",
+        "kontext": "ni Agent, ktorý funguje ako nepretržitý chat a dokáže samostatne riešiť úlohy – od spr",
+        "navrhy": [
+          "chata",
+          "Chat a",
+          "chát a"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "mo konkuruje Meta Muse, ktorý už má viac ako 35 miliónov stiahnutí.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "Gemini o **Gemini Agent**, ktorý funguje ako nepretržitá konverzácia podobná textove",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "podobná",
+        "kontext": "orý funguje ako nepretržitá konverzácia podobná textovej správe. Používatelia môžu agen",
+        "navrhy": [
+          "podobnej"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (podobná) \"podobnej\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e‑mailu",
+        "kontext": " aj prostredníctvom iMessage, RCS alebo e‑mailu. S povolením môže Gemini Agent pristupo",
+        "navrhy": [
+          "e-mailu",
+          "emailu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e‑maily",
+        "kontext": "lligence** môže agent čítať a odosielať e‑maily, upravovať súbory v Drive a spravovať k",
+        "navrhy": [
+          "e-maily",
+          "emaily"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "svojho spustenia v septembri získal viac ako **35 miliónov stiahnutí**, sa stal refe",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "proaktívnych",
+        "kontext": "nutí**, sa stal referenčným modelom pre proaktívnych asistentov. Google jasne cieleným kroko",
+        "navrhy": [
+          "produktívnych",
+          "protivných",
+          "reaktívnych"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "companies",
+        "kontext": "m chce túto popularitu prekonať. „Other companies are choosing different names and fancif",
+        "navrhy": [
+          "kompánie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "choosing",
+        "kontext": "pularitu prekonať. „Other companies are choosing different names and fanciful things for",
+        "navrhy": [
+          "Chotín",
+          "Chotína",
+          "Chotíne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "different",
+        "kontext": "prekonať. „Other companies are choosing different names and fanciful things for their age",
+        "navrhy": [
+          "deferent"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "names",
+        "kontext": "„Other companies are choosing different names and fanciful things for their agent,“ u",
+        "navrhy": [
+          "lámeš",
+          "nadmeš",
+          "naješ"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "fanciful",
+        "kontext": "panies are choosing different names and fanciful things for their agent,“ uviedol **Josh",
+        "navrhy": [
+          "Fanči",
+          "Franciu",
+          "dánčinu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "things",
+        "kontext": "e choosing different names and fanciful things for their agent,“ uviedol **Josh Woodwa",
+        "navrhy": [
+          "Things",
+          "thanga",
+          "trinus"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "their",
+        "kontext": "different names and fanciful things for their agent,“ uviedol **Josh Woodward**, vice",
+        "navrhy": [
+          "TEI",
+          "TIR",
+          "ThDr"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "app",
+        "kontext": "dward**, viceprezident pre Labs, Gemini app a AI Studio, a doplnil: „**We want peop",
+        "navrhy": [
+          "AFP",
+          "AIP",
+          "AP"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "want",
+        "kontext": "emini app a AI Studio, a doplnil: „**We want people to think Gemini can help me know",
+        "navrhy": [
+          "Kant",
+          "bant",
+          "fant"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "people",
+        "kontext": " app a AI Studio, a doplnil: „**We want people to think Gemini can help me know stuff ",
+        "navrhy": [
+          "pople"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "think",
+        "kontext": "Studio, a doplnil: „**We want people to think Gemini can help me know stuff and do st",
+        "navrhy": [
+          "(suggestion limit reached)"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "can",
+        "kontext": "lnil: „**We want people to think Gemini can help me know stuff and do stuff**.“ Woo",
+        "navrhy": [
+          "(suggestion limit reached)"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "help",
+        "kontext": ": „**We want people to think Gemini can help me know stuff and do stuff**.“ Woodward",
+        "navrhy": [
+          "(suggestion limit reached)"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "me",
+        "kontext": "We want people to think Gemini can help me know stuff and do stuff**.“ Woodward ti",
+        "navrhy": [
+          "(suggestion limit reached)"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stuff",
+        "kontext": "people to think Gemini can help me know stuff and do stuff**.“ Woodward tiež spomenul",
+        "navrhy": [
+          "(suggestion limit reached)"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stuff",
+        "kontext": "nk Gemini can help me know stuff and do stuff**.“ Woodward tiež spomenul, že Gemini A",
+        "navrhy": [
+          "(suggestion limit reached)"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hardvérovo",
+        "kontext": "die a dostupnosť\nGemini Agent beží na **hardvérovo izolovaných virtuálnych strojoch** v rá",
+        "navrhy": [
+          "hardvérov",
+          "hardvérovom",
+          "hardvérovou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e‑mailoch",
+        "kontext": "y o kalendári, konfliktoch a dôležitých e‑mailoch a počas dňa upozornňuje na nevybavené f",
+        "navrhy": [
+          "e-mailoch",
+          "emailoch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "upozornňuje",
+        "kontext": "toch a dôležitých e‑mailoch a počas dňa upozornňuje na nevybavené faktúry, dvojité rezervác",
+        "navrhy": [
+          "upozorňuje"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "momentálne",
+        "kontext": "ácie alebo naliehavé správy. Funkcia je momentálne dostupná zadarmo v **USA, Kanade, Austr",
+        "navrhy": [
+          "momentálna"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (momentálne) \"momentálna\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "early",
+        "kontext": " postupne sa rozšíri do ďalších krajín „early next year“. Používatelia môžu upravovať",
+        "navrhy": [
+          "Karly",
+          "barly",
+          "earl"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "next",
+        "kontext": "pne sa rozšíri do ďalších krajín „early next year“. Používatelia môžu upravovať aleb",
+        "navrhy": [
+          "ext",
+          "necť",
+          "net"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "year",
+        "kontext": "a rozšíri do ďalších krajín „early next year“. Používatelia môžu upravovať alebo stl",
+        "navrhy": [
+          "AR",
+          "Aera",
+          "Avar"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "proaktívny",
+        "kontext": "## Budúcnosť a výzvy\nGoogle očakáva, že proaktívny asistent pomôže získať ďalšie miliardy ",
+        "navrhy": [
+          "produktívny",
+          "protivný",
+          "reaktívny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "miliardy používateľov, pričom už má viac ako **miliardu aktívnych používateľov** svo",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "embarrassing",
+        "kontext": " upozorňuje Woodward, agent stále robí „embarrassing mistakes“, takže získanie dôvery použív",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mistakes",
+        "kontext": "oodward, agent stále robí „embarrassing mistakes“, takže získanie dôvery používateľov zo",
+        "navrhy": [
+          "Marrákeš",
+          "Mikeš",
+          "Mister"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startupov",
+        "kontext": "h s AI asistentmi rozrastá – od menších startupov ako Instinct a Poke po OpenAI Dots a An",
+        "navrhy": [
+          "statusov",
+          "štartov",
+          "štartérov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "istentmi rozrastá – od menších startupov ako Instinct a Poke po OpenAI Dots a Anthro",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "viacúlohovej",
+        "kontext": "amný krok Google smerom k nepretržitej, viacúlohovej umelej inteligencii, ktorá sa snaží nah",
+        "navrhy": [
+          "viacpolohovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatboty",
+        "kontext": "encii, ktorá sa snaží nahradiť tradičné chatboty a reagovať na konkurenciu v podobe Meta",
+        "navrhy": [
+          "chatový",
+          "choboty"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " a to",
+        "kontext": "v tej istej miestnosti“ s používateľom – a to s ambíciou stať sa každodenným digitáln",
+        "navrhy": [
+          ", a to"
+        ],
+        "dovod": "Chýbajúca čiarka: \", a to\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -8 +8 @@\n-Jednou z najväčších výhod Gemini Agent je hlboká integrácia do **Google ekosystému** – Gmail, Calendar, Drive, Photos, Maps a ďalšie. Po pripojení služby **Personal Intelligence** môže agent čítať a odosielať e‑maily, upravovať súbory v Drive a spravovať kalendár bez ďalšieho nastavenia. Android používatelia môžu v beta verzii prepojiť agent s Google Messages, čo umožní čítať kontext z textových správ a odosielať ich v mene používateľa.\n+Jednou z najväčších výhod Gemini Agent je hlboká integrácia do **Google ekosystému** – Gmail, Calendar, Drive, Photos, Maps a ďalšie. Po pripojení služby **Personal Intelligence** môže agent čítať a odosielať e‑maily, upravovať súbory v Drive a spravovať kalendár bez ďalšieho nastavenia. Používatelia systému Android môžu v beta verzii prepojiť agent s Google Messages, čo umožní čítať kontext z textových správ a odosielať ich v mene používateľa.\n@@ -14 +14 @@\n-Gemini Agent beží na **hardware‑isolovaných virtuálnych strojoch** v rámci Google Cloud **Agent Compute Engine**, čo zabezpečuje bezpečné spracovanie úloh. Agent posiela používateľom ranné prehľady o kalendári, konfliktoch a dôležitých e‑mailoch a počas dňa upozornňuje na nevybavené faktúry, dvojité rezervácie alebo naliehavé správy. Funkcia je momentálne dostupná zadarmo v **USA, Kanade, Austrálii a Južnej Kórei** a postupne sa rozšíri do ďalších krajín „early next year“. Používatelia môžu upravovať alebo stlmiť témy, ktoré ich agent upozorňuje, priamo v konverzácii.\n+Gemini Agent beží na **hardvérovo izolovaných virtuálnych strojoch** v rámci Google Cloud **Agent Compute Engine**, čo zabezpečuje bezpečné spracovanie úloh. Agent posiela používateľom ranné prehľady o kalendári, konfliktoch a dôležitých e‑mailoch a počas dňa upozornňuje na nevybavené faktúry, dvojité rezervácie alebo naliehavé správy. Funkcia je momentálne dostupná zadarmo v **USA, Kanade, Austrálii a Južnej Kórei** a postupne sa rozšíri do ďalších krajín „early next year“. Používatelia môžu upravovať alebo stlmiť témy, na, ktoré ich agent upozorňuje, priamo v konverzácii.\n@@ -20 +20 @@\n-Gemini Agent predstavuje významný krok Google smerom k nepretržitej, viacúlohové AI asistencii, ktorá sa snaží nahradiť tradičné chatboty a reagovať na konkurenciu v podobe Meta Muse. Či už ide o plánovanie dovolenky, nákup online alebo rýchle upozornenie na dôležitú úlohu, nový asistent sľubuje, že bude „ako sedieť v tej istej miestnosti“ s používateľom – a to s ambíciou stať sa každodenným digitálnym pomocníkom.\n+Gemini Agent predstavuje významný krok Google smerom k nepretržitej, viacúlohovej umelej inteligencii, ktorá sa snaží nahradiť tradičné chatboty a reagovať na konkurenciu v podobe Meta Muse. Či už ide o plánovanie dovolenky, nákup online alebo rýchle upozornenie na dôležitú úlohu, nový asistent sľubuje, že bude „ako sedieť v tej istej miestnosti“ s používateľom – a to s ambíciou stať sa každodenným digitálnym pomocníkom."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg/1280px-Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/d8da06fcba2b80ec1f2d301d7376dae8e055ac48d88994a8042b1d6b2c352534?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Abner Li",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&w=1600",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/191:100/w_1280,c_limit/GettyImages-2266464544.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Aurich Lawson",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Aurich Lawson."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Aurich Lawson",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Aurich Lawson."
+      }
+    ],
+    "dopyty": [
+      "Google AI assistant",
+      "smartphone chat screen",
+      "voice assistant speaker"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg/1280px-Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg/1280px-Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg",
+        "nazov": "Android Assistant on the Google Pixel XL smartphone (29526761674).jpg",
+        "autor": "Maurizio Pesce from Milan, Italia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Android_Assistant_on_the_Google_Pixel_XL_smartphone_(29526761674).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Google AI assistant"
+      },
+      {
+        "url": "https://live.staticflickr.com/4795/38978030330_d1a2b1a730_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/358976c9-9c44-4294-8f22-40d531862095/thumb/",
+        "nazov": "Make Google Do It",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/38978030330",
+        "povod": "openverse",
+        "dopyt": "Google AI assistant"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Samsung_Galaxy_Ch%40t_%28Black%29_-_Front_%28splash_screen%29.jpg/1280px-Samsung_Galaxy_Ch%40t_%28Black%29_-_Front_%28splash_screen%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Samsung_Galaxy_Ch%40t_%28Black%29_-_Front_%28splash_screen%29.jpg/1280px-Samsung_Galaxy_Ch%40t_%28Black%29_-_Front_%28splash_screen%29.jpg",
+        "nazov": "Samsung Galaxy Ch@t (Black) - Front (splash screen).jpg",
+        "autor": "Beamish4",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Ch@t_(Black)_-_Front_(splash_screen).jpg",
+        "povod": "wikimedia",
+        "dopyt": "smartphone chat screen"
+      },
+      {
+        "url": "https://live.staticflickr.com/874/40568083764_f1813a4a22_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1b4ba184-4a0b-4e53-887a-b12b481b3505/thumb/",
+        "nazov": "Reflections in a Silhouette",
+        "autor": "garryknight",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8176740@N05/40568083764",
+        "povod": "openverse",
+        "dopyt": "smartphone chat screen"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_%28Creative_Commons%29_%2851048329348%29.jpg/1280px-Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_%28Creative_Commons%29_%2851048329348%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_%28Creative_Commons%29_%2851048329348%29.jpg/1280px-Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_%28Creative_Commons%29_%2851048329348%29.jpg",
+        "nazov": "Alexa Amazon Echo Smart Speaker - Flashing Red Ring (Creative Commons) (51048329348).jpg",
+        "autor": "Smart Home Perfected",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_(Creative_Commons)_(51048329348).jpg",
+        "povod": "wikimedia",
+        "dopyt": "voice assistant speaker"
+      },
+      {
+        "url": "https://live.staticflickr.com/649/21113918610_8a04a07849_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f081cf6a-ab2c-45fe-a52c-803717d8b5c9/thumb/",
+        "nazov": "150909-N-AT895-010",
+        "autor": "CNO Greenert",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/68069549@N05/21113918610",
+        "povod": "openverse",
+        "dopyt": "voice assistant speaker"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mediawiki-ai-assistant-admin-panel.png/1280px-Mediawiki-ai-assistant-admin-panel.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mediawiki-ai-assistant-admin-panel.png/1280px-Mediawiki-ai-assistant-admin-panel.png",
+        "nazov": "Mediawiki-ai-assistant-admin-panel.png",
+        "autor": "Jeroen De Dauw (Professional Wiki)",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Mediawiki-ai-assistant-admin-panel.png",
+        "povod": "wikimedia",
+        "dopyt": "Google AI assistant"
+      },
+      {
+        "url": "https://live.staticflickr.com/4590/38582651705_363f2ed47c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3fef6d67-91a7-4ee0-b057-c79998333999/thumb/",
+        "nazov": "LG전자, 인공지능 ‘씽큐(ThinQ) TV’ 공개2",
+        "autor": "LGEPR",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/32985045@N08/38582651705",
+        "povod": "openverse",
+        "dopyt": "Google AI assistant"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract representation of an AI assistant agent connecting digital calendar tasks and messaging threads on a glowing mobile screen."
+  },
+  "prompt_ilustracie": "A symbolic abstract representation of an AI assistant agent connecting digital calendar tasks and messaging threads on a glowing mobile screen.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/5161f6f6811c602292cb0e9d16e3d792",
+  "text_agentov": {
+    "titulok": "Google spúšťa Gemini Agent ako proaktívneho asistenta proti Meta Muse",
+    "perex": "Google predstavil bezplatného Gemini Agent, ktorý funguje ako nepretržitý chat a dokáže samostatne riešiť úlohy – od správy kalendára po nákupy, čím priamo konkuruje Meta Muse, ktorý už má viac ako 35 miliónov stiahnutí.",
+    "telo": "Google rozšíril svoju aplikáciu Gemini o **Gemini Agent**, ktorý funguje ako nepretržitá konverzácia podobná textovej správe. Používatelia môžu agentovi posielať požiadavky priamo v chatovom vlákne, ale aj prostredníctvom iMessage, RCS alebo e‑mailu. S povolením môže Gemini Agent pristupovať k vašim účtom v **Google Password Manager**, prihlásiť sa na webové stránky a dokonca uskutočniť nákup cez **Google Pay**. Agent tiež dokáže volať firmám a dohadovať schôdzky alebo porovnávať ceny.\n\n## Integrácia s Google ekosystémom\nJednou z najväčších výhod Gemini Agent je hlboká integrácia do **Google ekosystému** – Gmail, Calendar, Drive, Photos, Maps a ďalšie. Po pripojení služby **Personal Intelligence** môže agent čítať a odosielať e‑maily, upravovať súbory v Drive a spravovať kalendár bez ďalšieho nastavenia. Používatelia systému Android môžu v beta verzii prepojiť agent s Google Messages, čo umožní čítať kontext z textových správ a odosielať ich v mene používateľa.\n\n## Konkurenčný boj s Meta Muse\nMeta Muse, ktorý od svojho spustenia v septembri získal viac ako **35 miliónov stiahnutí**, sa stal referenčným modelom pre proaktívnych asistentov. Google jasne cieleným krokom chce túto popularitu prekonať. „Other companies are choosing different names and fanciful things for their agent,“ uviedol **Josh Woodward**, viceprezident pre Labs, Gemini app a AI Studio, a doplnil: „**We want people to think Gemini can help me know stuff and do stuff**.“ Woodward tiež spomenul, že Gemini Agent mu pomohol naplánovať nadchádzajúcu cestu.\n\n## Technické pozadie a dostupnosť\nGemini Agent beží na **hardvérovo izolovaných virtuálnych strojoch** v rámci Google Cloud **Agent Compute Engine**, čo zabezpečuje bezpečné spracovanie úloh. Agent posiela používateľom ranné prehľady o kalendári, konfliktoch a dôležitých e‑mailoch a počas dňa upozornňuje na nevybavené faktúry, dvojité rezervácie alebo naliehavé správy. Funkcia je momentálne dostupná zadarmo v **USA, Kanade, Austrálii a Južnej Kórei** a postupne sa rozšíri do ďalších krajín „early next year“. Používatelia môžu upravovať alebo stlmiť témy, na, ktoré ich agent upozorňuje, priamo v konverzácii.\n\n## Budúcnosť a výzvy\nGoogle očakáva, že proaktívny asistent pomôže získať ďalšie miliardy používateľov, pričom už má viac ako **miliardu aktívnych používateľov** svojich služieb. Avšak, ako upozorňuje Woodward, agent stále robí „embarrassing mistakes“, takže získanie dôvery používateľov zostáva kľúčovou výzvou. S tým, ako sa trh s AI asistentmi rozrastá – od menších startupov ako Instinct a Poke po OpenAI Dots a Anthropic Claude Duet – bude zaujímavé sledovať, ako si novinka poradí s očakávaniami verejnosti.\n\n## Záver\nGemini Agent predstavuje významný krok Google smerom k nepretržitej, viacúlohovej umelej inteligencii, ktorá sa snaží nahradiť tradičné chatboty a reagovať na konkurenciu v podobe Meta Muse. Či už ide o plánovanie dovolenky, nákup online alebo rýchle upozornenie na dôležitú úlohu, nový asistent sľubuje, že bude „ako sedieť v tej istej miestnosti“ s používateľom – a to s ambíciou stať sa každodenným digitálnym pomocníkom."
+  }
+}
