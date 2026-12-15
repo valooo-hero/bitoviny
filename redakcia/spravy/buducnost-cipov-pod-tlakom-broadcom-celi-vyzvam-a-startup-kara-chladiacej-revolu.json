@@ -1,0 +1,446 @@
+{
+  "slug": "buducnost-cipov-pod-tlakom-broadcom-celi-vyzvam-a-startup-kara-chladiacej-revolu",
+  "datum_sprav": "2026-12-14",
+  "dovod_vyberu": "Nové AI čipy a chladenie diamantmi od Kara ukazujú smer vývoja výkonných a energeticky úsporných riešení.",
+  "poznamky_pre_editora": "Zdroje sa venovali dvom rôznym témam v oblasti AI hardvéru – vyjadreniam šéfa Broadcomu o čipoch a startupu Kara, ktorý chladí čipy diamantmi. Článok ich prepojil do spravodajského kontextu o súčasných výzvach v hardvéri. Žiadne fakty si neodporovali, keďže išlo o samostatné správy.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža informácie z oboch poskytnutých zdrojov. Všetky overiteľné fakty, mená, štatistiky a technické detaily majú v textoch presnú oporu bez akýchkoľvek závažných chýb.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Šéf Broadcomu upozorňuje na neefektivitu bežných GPU pri trénovaní modelov umelej inteligencije.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Broadcom's Hock Tan stirred the pot on his company's Q4 earnings last week... accusations of architectural inefficiency in general-purpose GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "startup Kara získal milióny na chladenie čipov pomocou diamantov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hock Tan, šéf spoločnosti Broadcom, počas zverejnenia výsledkov za štvrtý kvartál upozornil na architektonickú neefektivitu bežných grafických procesorov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Broadcom's Hock Tan stirred the pot on his company's Q4 earnings last week. ... his accusations of architectural inefficiency in general-purpose GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "všeobecne určené GPU strácajú čas aj energiu pri násobení nulou, čo sa stáva pri trénovaní pokročilých modelov typu „mixture-of-experts“ (MoE).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "general-purpose GPUs waste time and energy multiplying by zero when training mixture-of-experts (MoE) models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rôzni experti totiž dostávajú odlišný počet tokenov a niektoré systémy svoju prácu dopĺňajú nulami, aby sa zmestili do pevne daných výpočtov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Different experts receive different numbers of tokens, and some implementations pad their workloads with zeros to make them fit fixed-size computations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vlastný kremík dokáže takúto zbytočnú prácu preskočiť, čo prináša vyšší zisk.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Custom silicon, he says, can skip that wasted work. Result: profit.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kritici však pripomínajú, že softvér pre grafické procesory dokáže znižovať réžiu a hardvér od spoločnosti Nvidia už teraz podporuje určité formy obchádzania núl.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "GPU software can also reduce padding overhead, while Nvidia's hardware already supports some forms of zero-skipping.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho závisia MoE úlohy aj od šírky pásma pamäte a komunikácie medzi samotnými čipmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "MoE workloads can be limited by memory bandwidth and communication between chips, not just compute.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prechod veľkých technologických firiem na vlastné akcelerátory, ako sú Google TPU, Amazon Trainium, Microsoft Maia či Meta MTIA, prináša väčšiu kontrolu nad celým systémom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "For hyperscalers developing their own AI accelerators – Google's TPU, Amazon's Trainium, Microsoft's Maia, Meta's MTIA – the attractions are greater control over the stack",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre dodávateľov, akým je Broadcom, to však predstavuje riziko, že zákazníci postupne prinesú návrhy čipov do vlastných rúk a obídu tradičný dodávateľský reťazec.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The problem for Broadcom and other chipmakers is that moves to take value out of the traditional supply chain... Once your customers learn to do their own IP licensing deals and bring chip design chops in-house",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Chladenie umelej inteligencie sa stalo jedným z najdrahších úzkych miest v odvetví.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Startup s názvom Kara, ktorý podporuje napríklad inkubátor Y Combinator, získal v seedovom kole financovanie vo výške 8,2 milióna dolárov na využitie diamantov pri odvádzaní tepla z čipov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Y Combinator startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Fyzici vedia už desaťročia, že diamant je jedným z najlepších vodičov tepla na svete a prekonáva meď približne päťkrát.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Doteraz bol však príliš drahý a náročný na čistú výrobu v dátových centrách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Kara tento problém rieši tak, že namiesto medi obopínajúcej čip používa tenké vrstvy diamantu, ktoré rýchlo roztiahnu teplo z horúcich bodov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "swap out the copper wrapped around the chip for diamond. When a tiny spot on the chip gets dangerously hot, thin pieces of diamond spread the heat out fast",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na výrobu týchto materiálov využívajú proces chemickej vaporizácie, pri ktorom sa plyny ako metán a vodík zahrievajú na plazmu, čo umožňuje uhlíkovým atómom usadzovať sa a vytvárať diamant vrstvu po vrstve.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "uses a process called chemical vapor deposition... heats gases like methane and hydrogen into a plasma, letting carbon atoms settle and build a diamond layer by layer.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Startup už posiela vzorky a uzavrel pilotné dohody, pričom nezávislé štúdie ukazujú, že diamantové rozvádzače tepla dokázali znížiť teploty o viac než 20 stupňov Celzia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Kara is shipping samples... and has lined up pilot agreements and purchase orders... a June 2026 chiplet study in which a diamond heat spreader reduced temperatures by more than 20°C.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "startup",
+        "kontext": "ipov pod tlakom: Broadcom čelí výzvam a startup Kara chladiacej revolúcii",
+        "navrhy": [
+          "štartu",
+          "štartuj",
+          "star tup"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "neefektivitu",
+        "kontext": "Šéf Broadcomu upozorňuje na neefektivitu bežných GPU pri trénovaní modelov umele",
+        "navrhy": [
+          "ne efektivitu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "startup",
+        "kontext": "í modelov umelej inteligencie. Medzitým startup Kara získal milióny na chladenie čipov ",
+        "navrhy": [
+          "štartu",
+          "štartuj",
+          "star tup"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "plným",
+        "kontext": "teligenciu prechádza zaujímavým obdobím plným technologických inovácií a strategickýc",
+        "navrhy": [
+          "plných"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (plným) \"plných\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neefektivitu",
+        "kontext": "tý kvartál upozornil na architektonickú neefektivitu bežných grafických procesorov. Podľa je",
+        "navrhy": [
+          "ne efektivitu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mixture-of-experts",
+        "kontext": "pri trénovaní pokročilých modelov typu „mixture-of-experts“ (MoE). Rôzni experti totiž dostávajú o",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "i experti totiž dostávajú odlišný počet tokenov a niektoré systémy svoju prácu dopĺňajú",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\nAko",
+        "kontext": "y sa zmestili do pevne daných výpočtov.\n\nAko uviedol portál The Register, vlastný kr",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "dičný dodávateľský reťazec.\n\n## Diamanty ako riešenie prehrievania\n\nZatiaľ čo sa gig",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najdrahších",
+        "kontext": "e umelej inteligencie sa stalo jedným z najdrahších úzkych miest v odvetví. Startup s názvo",
+        "navrhy": [
+          "drahých"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najdrahších) \"drahých\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "seedovom",
+        "kontext": "ríklad inkubátor Y Combinator, získal v seedovom kole financovanie vo výške 8,2 milióna ",
+        "navrhy": [
+          "sleďovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "obopínajúcej",
+        "kontext": "nto problém rieši tak, že namiesto medi obopínajúcej čip používa tenké vrstvy diamantu, ktor",
+        "navrhy": [
+          "obopínajúc ej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vaporizácie",
+        "kontext": "o materiálov využívajú proces chemickej vaporizácie, pri ktorom sa plyny ako metán a vodík ",
+        "navrhy": [
+          "valorizácie",
+          "vaporizácia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "emickej vaporizácie, pri ktorom sa plyny ako metán a vodík zahrievajú na plazmu, čo ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/8232/8371903034_3ee8a513e6_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=1685778&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/DSC_3839-e1790244675125.png?w=130",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Aditya Mehta",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Broadcom chip",
+      "Kara cooling system",
+      "semiconductor wafer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/8232/8371903034_3ee8a513e6_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b10a58d8-93ab-4160-b1c5-61bea72f727d/thumb/",
+        "nazov": "iPazzPort Bluetooth mini wireless keyboard / BCM2042 / HID / BT / Bluetooth",
+        "autor": "Arkadiusz Sikorski vel ArakuS",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12378203@N05/8371903034",
+        "povod": "openverse",
+        "dopyt": "Broadcom chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/A_semiconductor_wafer_on_a_dicing_%28blue%29_tape._Few_chips_%28dies%29_from_the_wafer_have_already_been_picked_up_%28removed%29_for_further_manufacturing.png",
+        "nahlad": "https://api.openverse.org/v1/images/0224f9f3-e50f-43b0-9c6c-6d35c752b2ae/thumb/",
+        "nazov": "A semiconductor wafer on a dicing (blue) tape. Few chips (dies) from the wafer have already been picked up (removed) for further manufacturing",
+        "autor": "Khpsoi",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=103681126",
+        "povod": "openverse",
+        "dopyt": "semiconductor wafer"
+      },
+      {
+        "url": "https://live.staticflickr.com/8055/8371903338_e8099659ca_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/85aa5467-f95c-4e89-bd8f-f0e3efd56a4c/thumb/",
+        "nazov": "iPazzPort Bluetooth mini wireless keyboard / BCM2042 / HID / BT / Bluetooth",
+        "autor": "Arkadiusz Sikorski vel ArakuS",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12378203@N05/8371903338",
+        "povod": "openverse",
+        "dopyt": "Broadcom chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/A_semiconductor_wafer_being_removed_from_processing_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/5e431bd3-f3d7-4a2f-8aa4-fb34c320805f/thumb/",
+        "nazov": "A semiconductor wafer being removed from processing equipment",
+        "autor": "YouTube — Purdue Engineering",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=199719261",
+        "povod": "openverse",
+        "dopyt": "semiconductor wafer"
+      },
+      {
+        "url": "https://live.staticflickr.com/8336/8371904122_655dbfcb7a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8c62c408-bfa2-4db7-93d9-57102a4a6b7d/thumb/",
+        "nazov": "iPazzPort Bluetooth mini wireless keyboard / BCM2042 / HID / BT / Bluetooth",
+        "autor": "Arkadiusz Sikorski vel ArakuS",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12378203@N05/8371904122",
+        "povod": "openverse",
+        "dopyt": "Broadcom chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Semiconductor_Wafer_of_Microelectronics.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/86f348e4-f161-4617-9348-ab716473035b/thumb/",
+        "nazov": "Semiconductor Wafer of Microelectronics",
+        "autor": "DrHughManning",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=74892083",
+        "povod": "openverse",
+        "dopyt": "semiconductor wafer"
+      }
+    ],
+    "prompt_ilustracie": "An abstract 3D visualization of advanced silicon microchips integrated with glowing diamond structures under cooling streams of light."
+  },
+  "prompt_ilustracie": "An abstract 3D visualization of advanced silicon microchips integrated with glowing diamond structures under cooling streams of light.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ad12f9ebbed411144c96f7576384a562",
+  "text_agentov": {
+    "titulok": "Budúcnosť čipov pod tlakom: Broadcom čelí výzvam a startup Kara chladiacej revolúcii",
+    "perex": "Šéf Broadcomu upozorňuje na neefektivitu bežných GPU pri trénovaní modelov umelej inteligencie. Medzitým startup Kara získal milióny na chladenie čipov pomocou diamantov.",
+    "telo": "Trh s hardvérom pre umelú inteligenciu prechádza zaujímavým obdobím plným technologických inovácií a strategických posunov. Spoločnosť Broadcom nedávno rozvírila hladinu vyhláseniami o nedostatkoch tradičných čipov, zatiaľ čo nová firma experimentuje s netradičnými materiálmi na chladenie výkonného hardvéru. Tieto zmeny môžu zásadne ovplyvniť to, ako budú vyzerať dátové centrá v blízkej budúcnosti.\n\n## Architektonické výzvy a vlastné čipy\n\nHock Tan, šéf spoločnosti Broadcom, počas zverejnenia výsledkov za štvrtý kvartál upozornil na architektonickú neefektivitu bežných grafických procesorov. Podľa jeho slov všeobecne určené GPU strácajú čas aj energiu pri násobení nulou, čo sa stáva pri trénovaní pokročilých modelov typu „mixture-of-experts“ (MoE). Rôzni experti totiž dostávajú odlišný počet tokenov a niektoré systémy svoju prácu dopĺňajú nulami, aby sa zmestili do pevne daných výpočtov.\n\nAko uviedol portál The Register, vlastný kremík dokáže takúto zbytočnú prácu preskočiť, čo prináša vyšší zisk. Kritici však pripomínajú, že softvér pre grafické procesory dokáže znižovať réžiu a hardvér od spoločnosti Nvidia už teraz podporuje určité formy obchádzania núl. Okrem toho závisia MoE úlohy aj od šírky pásma pamäte a komunikácie medzi samotnými čipmi.\n\nPrechod veľkých technologických firiem na vlastné akcelerátory, ako sú Google TPU, Amazon Trainium, Microsoft Maia či Meta MTIA, prináša väčšiu kontrolu nad celým systémom. Pre dodávateľov, akým je Broadcom, to však predstavuje riziko, že zákazníci postupne prinesú návrhy čipov do vlastných rúk a obídu tradičný dodávateľský reťazec.\n\n## Diamanty ako riešenie prehrievania\n\nZatiaľ čo sa giganti hádajú o efektivitu architektúry, inžinieri narážajú na fyzikálne limity chladenia. Chladenie umelej inteligencie sa stalo jedným z najdrahších úzkych miest v odvetví. Startup s názvom Kara, ktorý podporuje napríklad inkubátor Y Combinator, získal v seedovom kole financovanie vo výške 8,2 milióna dolárov na využitie diamantov pri odvádzaní tepla z čipov.\n\nFyzici vedia už desaťročia, že diamant je jedným z najlepších vodičov tepla na svete a prekonáva meď približne päťkrát. Doteraz bol však príliš drahý a náročný na čistú výrobu v dátových centrách. Spoločnosť Kara tento problém rieši tak, že namiesto medi obopínajúcej čip používa tenké vrstvy diamantu, ktoré rýchlo roztiahnu teplo z horúcich bodov.\n\nNa výrobu týchto materiálov využívajú proces chemickej vaporizácie, pri ktorom sa plyny ako metán a vodík zahrievajú na plazmu, čo umožňuje uhlíkovým atómom usadzovať sa a vytvárať diamant vrstvu po vrstve. Startup už posiela vzorky a uzavrel pilotné dohody, pričom nezávislé štúdie ukazujú, že diamantové rozvádzače tepla dokázali znížiť teploty o viac než 20 stupňov Celzia.\n\n## Smerovanie moderných technológií\n\nBudúcnosť výpočtovej techniky bude závisieť nielen od softvérových noviniek, ale aj od schopnosti obísť materiálové a dodávateľské obmedzenia. Využitie otvorených technológií urýchľuje vývoj podobne, ako to bolo v minulosti pri prechode od sálových počítačov k mikroprocesorom. Či už ide o prispôsobovanie kremíkových architektúr alebo experimentovanie s diamantmi v kvantovom hardvéri a letectve, celé odvetvie hľadá nové cesty k vyššiemu výkonu."
+  }
+}
