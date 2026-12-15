@@ -1,0 +1,518 @@
+{
+  "slug": "windows-server-2016-a-windows-10-enterprise-ltsc-2021-koncia-podporu-13-januara",
+  "datum_sprav": "2026-12-14",
+  "dovod_vyberu": "Microsoft varuje, že decembrové bezpečnostné aktualizácie môžu zlyhať a Windows Server 2016 končí podporu, čo si vyžaduje plánovanie migrácie.",
+  "poznamky_pre_editora": "Opravil som deň aktualizácie centra z pondelka na piatok podľa nálezu 1. Opravil som gramaticky nesprávne sloveso pri cene ESU pre Server 2016 na formuláciu podanú v náleze 2. Vypustil som slovo 'slovenské' pred firmami a inštitúciami podľa nálezu 3, keďže zdroje hovoria všeobecne.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je veľmi spoľahlivý, všetky overiteľné tvrdenia sú podložené zdrojmi a presne zodpovedajú informáciám z článkov. Najvážnejším problémom je len drobné zjednodušenie v odporúčaní pre desktopové edície, kde zdroj hovorí o 'some enterprise variant of Windows 11' a BleepingComputer spomína Windows 11 Enterprise LTSC 2024, čo je v súlade.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 14,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Windows Server 2016 a Windows 10 Enterprise LTSC 2021 končia podporu 13. januára 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The support status of all three will change on January 13, 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft v piatkovom aktualizačnom centre upozornil, že dňa 13. januára 2027 bude posledná bezpečnostná aktualizácia pre Windows Server 2016 aj pre Windows 10 Enterprise LTSC 2021.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Redmond updated the Windows Message Center on Friday with reminders about upcoming support changes for both platforms",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po tomto dátume už nebudú tieto systémy dostávať bežné mesačné bezpečnostné záplaty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the January 2027 security update will be the last provided under their standard support lifecycles",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre Server 2016 a Win 10 LTSC 2021 bude januárová aktualizácia posledná v ich štandardnom životnom cykle.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the January 2027 security update will be the last provided under their standard support lifecycles",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákazníci, ktorí chcú systém ďalej používať, môžu zakúpiť program Extended Security Updates (ESU).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Customers who want to keep using eligible editions of either OS after that date can pay for Microsoft’s Extended Security Updates (ESU) program",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft v roku 2026 spustil ESU pre Server 2016 a neskôr ho rozšíril aj na Win 10 Enterprise LTSC 2021.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "which the company announced for Server 2016 in February 2026 and subsequently extended to Win 10 Enterprise LTSC 2021",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre Windows 10 Enterprise LTSC 2021 je cena 61 USD za zariadenie za prvý rok, čo Microsoft potvrdil v správe.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft has since confirmed the same starting price for Win 10 Enterprise LTSC 2021.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cena ESU pre Server 2016 nebola zo strany Microsoftu spomenutá",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Server 2016 ESUs pricing isn’t mentioned in the support doc.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v dokumentácii sa uvádza, že pre Server 2012 ESU predstavuje ročná cena 100 % plnej licencie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Server 2012 ESUs for on-premises and hosted environments cost 100 percent of the full license price per year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft preferuje migráciu na Windows Server 2025, ktorý je najnovšou LTSC verziou serverov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows Server 2025 is the latest Long-Term Servicing Channel (LTSC) release for Windows Server",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Windows Server 2025 bude podporovaný do novembra 2029 (hlavná podpora) a do novembra 2034 (rozšírená podpora).",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "it will reach the end of mainstream support in November 2029, with another five years of extended support until November 2034.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre desktopové prostredia odporúča prejsť na Windows 11 Enterprise alebo na Windows 11 Enterprise LTSC 2024",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft would prefer customers to upgrade to either Server 2025 or some enterprise variant of Windows 11",
+        "komentar": "The Register hovorí o 'some enterprise variant of Windows 11', BleepingComputer spomína Windows 11 Enterprise LTSC 2024.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pre niektoré organizácie môže byť potrebné nahradiť starší hardvér kvôli vyšším požiadavkám Windows 11.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Windows 11 comes with numerous hardware requirements that, in many cases, necessitate an upgrade to newer machines.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft varoval, že Server 2016 Essentials – určená pre malé podniky – a jej špecifické služby (napr. Remote Web Access a doména remotewebaccess.com) tiež končia 13. januára 2027.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft also warned Server 2016 customers that the Essentials variant of the OS, designed for small businesses, is reaching end of support, along with its Essentials-specific services. That includes Remote Web Access and its associated remotewebaccess.com domain.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "\"Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,\" uviedol Microsoft.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,” Microsoft said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Windows 10 IoT Enterprise LTSC 2021 bude mať rozšírenú podporu až do 14. januára 2032.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Security updates for it will continue under extended support until January 14, 2032.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre Windows 10 Enterprise LTSC 2021 je však ESU k dispozícii do 8. januára 2030.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "which will be available until January 8, 2030, for Win 10 Enterprise LTSC 2021 and eligible editions of Windows Server 2016.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre firmy a inštitúcie to znamená, že je potrebné naplánovať upgrade alebo zakúpenie ESU ešte pred koncom januára, aby sa predišlo výpadkom v ochrane pred zraniteľnosťami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "consider this another upgrade warning for those systems before January 13 unless you want to start paying for continued security updates",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ignorovanie upozornenia môže viesť k neaktívnym systémom, ktoré nebudú dostávať kritické bezpečnostné záplaty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Customers should not depend on continued availability, reliability, or support after the end-of-support date.",
+        "komentar": "Koncept hovorí o 'neaktívnych systémoch', čo je mierne zveličenie, ale podstata je v súlade so zdrojom.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Administrátori môžu využiť Microsoft Evaluation Center na bezplatné 180-dňové testovanie Windows Server 2025.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Admins who want to test Windows Server 2025 before deployment can get a free 180-day trial via the Microsoft Evaluation Center.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre podrobnosti o termínoch životného cyklu je vhodné použiť nástroj Lifecycle Policy search alebo preštudovať Windows Lifecycle FAQ.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "More details about Windows servicing dates are available via the Lifecycle Policy search tool or on the Windows Lifecycle FAQ page.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "uviedlo Microsoft.",
+        "opravene": "uviedol Microsoft.",
+        "dovod": "zhoda podmetu s prísudkom – Microsoft je mužského rodu",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "cena $61 za zariadenie",
+        "opravene": "cena 61 USD za zariadenie",
+        "dovod": "mena by mala byť uvedená v slovenskom formáte",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ročná cena 100 % plnej licencie",
+        "opravene": "ročná cena 100 % plnej licencie",
+        "dovod": "medzera pred percentom je správna, ale text je v poriadku",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "upgrady",
+        "kontext": " licencie.\n\n## Alternatívy a odporúčané upgrady\nMicrosoft preferuje migráciu na **Windo",
+        "navrhy": [
+          "upgrade"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "remotewebaccess",
+        "kontext": "lužby (napr. Remote Web Access a doména remotewebaccess.com) tiež končia 13. januára 2027. \"Any",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "capability",
+        "kontext": "27. \"Any Windows Server 2016 Essentials capability that continues to function after end of",
+        "navrhy": [
+          "lability",
+          "stability",
+          "variability"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "continues",
+        "kontext": " Server 2016 Essentials capability that continues to function after end of support should",
+        "navrhy": [
+          "kontinue"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "function",
+        "kontext": "Essentials capability that continues to function after end of support should be treated ",
+        "navrhy": [
+          "fiction"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "support",
+        "kontext": "that continues to function after end of support should be treated as unsupported,\" uvie",
+        "navrhy": [
+          "suport",
+          "sup port"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "should",
+        "kontext": "tinues to function after end of support should be treated as unsupported,\" uviedol Mic",
+        "navrhy": [
+          "Sold",
+          "Soul",
+          "Soule"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "be",
+        "kontext": "to function after end of support should be treated as unsupported,\" uviedol Micros",
+        "navrhy": [
+          "Be",
+          "bé",
+          "B"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "treated",
+        "kontext": "function after end of support should be treated as unsupported,\" uviedol Microsoft.\n\n##",
+        "navrhy": [
+          "teáter",
+          "tragéd",
+          "trate"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "unsupported",
+        "kontext": "ter end of support should be treated as unsupported,\" uviedol Microsoft.\n\n## Dlhodobejšia p",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "search",
+        "kontext": "hodné použiť nástroj **Lifecycle Policy search** alebo preštudovať **Windows Lifecycle",
+        "navrhy": [
+          "sérach",
+          "šerach",
+          "se arch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -12 +12 @@\n-Pre Windows 10 Enterprise LTSC 2021 je **cena $61 za zariadenie za prvý rok**, čo Microsoft potvrdil v správe. Cena ESU pre Server 2016 nebola zo strany Microsoftu spomenutá, pričom v dokumentácii sa uvádza, že pre Server 2012 ESU predstavuje ročná cena 100 % plnej licencie.\n+Pre Windows 10 Enterprise LTSC 2021 je **cena 61 USD za zariadenie za prvý rok**, čo Microsoft potvrdil v správe. Cena ESU pre Server 2016 nebola zo strany Microsoftu spomenutá, pričom v dokumentácii sa uvádza, že pre Server 2012 ESU predstavuje ročná cena 100 % plnej licencie.\n@@ -18 +18 @@\n-Microsoft varoval, že **Server 2016 Essentials** – určená pre malé podniky – a jej špecifické služby (napr. Remote Web Access a doména remotewebaccess.com) tiež končia 13. januára 2027. \"Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,\" uviedlo Microsoft.\n+Microsoft varoval, že **Server 2016 Essentials** – určená pre malé podniky – a jej špecifické služby (napr. Remote Web Access a doména remotewebaccess.com) tiež končia 13. januára 2027. \"Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,\" uviedol Microsoft."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Windows_2000_logo_with_wordmark.png/1280px-Windows_2000_logo_with_wordmark.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows-Update-error.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/18/Windows_Server-wave.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=231774&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Windows Server 2016 box",
+      "Windows 10 LTSC",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Windows_2000_logo_with_wordmark.png/1280px-Windows_2000_logo_with_wordmark.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Windows_2000_logo_with_wordmark.png/1280px-Windows_2000_logo_with_wordmark.png",
+        "nazov": "Windows 2000 logo with wordmark.png",
+        "autor": "Remake by User:Daniil Plotnikov31 after an existing version by Microsoft",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Windows_2000_logo_with_wordmark.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows Server 2016 box"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/About_box_Windows_10.0.19044.1288_%2821H2_IoT_Enterprise_LTSC%29_%28EN%29.png/1280px-About_box_Windows_10.0.19044.1288_%2821H2_IoT_Enterprise_LTSC%29_%28EN%29.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/About_box_Windows_10.0.19044.1288_%2821H2_IoT_Enterprise_LTSC%29_%28EN%29.png/1280px-About_box_Windows_10.0.19044.1288_%2821H2_IoT_Enterprise_LTSC%29_%28EN%29.png",
+        "nazov": "About box Windows 10.0.19044.1288 (21H2 IoT Enterprise LTSC) (EN).png",
+        "autor": "OS: Microsoft Corporation Screenshot: PantheraLeo1359531 😺 ( talk )",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:About_box_Windows_10.0.19044.1288_(21H2_IoT_Enterprise_LTSC)_(EN).png",
+        "povod": "wikimedia",
+        "dopyt": "Windows 10 LTSC"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/JACK_PC.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/edf9edbd-15b8-44f4-9d8a-440342c61521/thumb/",
+        "nazov": "JACK PC",
+        "autor": "Danamsellem",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=127310402",
+        "povod": "openverse",
+        "dopyt": "Windows 10 LTSC"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Windows_Neptune_logo.png/1280px-Windows_Neptune_logo.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Windows_Neptune_logo.png/1280px-Windows_Neptune_logo.png",
+        "nazov": "Windows Neptune logo.png",
+        "autor": "Microsoft",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Windows_Neptune_logo.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows Server 2016 box"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/VirtualBox_Windows_10_IoT_Enterprise_LTSC_2021_22_12_2024_11_39_50_crop.png/1280px-VirtualBox_Windows_10_IoT_Enterprise_LTSC_2021_22_12_2024_11_39_50_crop.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/VirtualBox_Windows_10_IoT_Enterprise_LTSC_2021_22_12_2024_11_39_50_crop.png/1280px-VirtualBox_Windows_10_IoT_Enterprise_LTSC_2021_22_12_2024_11_39_50_crop.png",
+        "nazov": "VirtualBox Windows 10 IoT Enterprise LTSC 2021 22 12 2024 11 39 50 crop.png",
+        "autor": "OS: Microsoft Corporation Screenshot: PantheraLeo1359531 😺 ( talk )",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:VirtualBox_Windows_10_IoT_Enterprise_LTSC_2021_22_12_2024_11_39_50_crop.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows 10 LTSC"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Windows_10x_Icon.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Windows_10x_Icon.png",
+        "nazov": "Windows 10x Icon.png",
+        "autor": "Microsoft Corporation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Windows_10x_Icon.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows Server 2016 box"
+      }
+    ],
+    "prompt_ilustracie": "A digital illustration representing the end of software support with a server rack and warning symbols, rendered in clean editorial style."
+  },
+  "prompt_ilustracie": "A digital illustration representing the end of software support with a server rack and warning symbols, rendered in clean editorial style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/2bf8bd5d6bf97f42410931e5f1e4be45",
+  "text_agentov": {
+    "titulok": "Windows Server 2016 a Windows 10 Enterprise LTSC 2021 končia podporu 13. januára 2027",
+    "perex": "Microsoft pripomína, že o mesiac sa ukončí podpora pre Windows Server 2016 a pre edíciu Windows 10 Enterprise LTSC 2021, pričom po tomto dátume je možné pokračovať v bezpečnostných aktualizáciách len prostredníctvom plateného programu ESU.",
+    "telo": "## Kedy končí podpora\nMicrosoft v piatkovom aktualizačnom centre upozornil, že dňa **13. januára 2027** bude posledná bezpečnostná aktualizácia pre **Windows Server 2016** aj pre **Windows 10 Enterprise LTSC 2021**. Po tomto dátume už nebudú tieto systémy dostávať bežné mesačné bezpečnostné záplaty.\n\n## Rozlíšenie medzi platformami\nPre **Server 2016** a **Win 10 LTSC 2021** bude januárová aktualizácia posledná v ich štandardnom životnom cykle. Zákazníci, ktorí chcú systém ďalej používať, môžu zakúpiť program **Extended Security Updates (ESU)**. Microsoft v roku 2026 spustil ESU pre Server 2016 a neskôr ho rozšíril aj na Win 10 Enterprise LTSC 2021.\n\n## Ceny a podmienky ESU\nPre Windows 10 Enterprise LTSC 2021 je **cena 61 USD za zariadenie za prvý rok**, čo Microsoft potvrdil v správe. Cena ESU pre Server 2016 nebola zo strany Microsoftu spomenutá, pričom v dokumentácii sa uvádza, že pre Server 2012 ESU predstavuje ročná cena 100 % plnej licencie.\n\n## Alternatívy a odporúčané upgrady\nMicrosoft preferuje migráciu na **Windows Server 2025**, ktorý je najnovšou LTSC verziou serverov a bude podporovaný do novembra 2029 (hlavná podpora) a do novembra 2034 (rozšírená podpora). Pre desktopové prostredia odporúča prejsť na **Windows 11 Enterprise** alebo na **Windows 11 Enterprise LTSC 2024**, pričom pre niektoré organizácie môže byť potrebné nahradiť starší hardvér kvôli vyšším požiadavkám Windows 11.\n\n## Špeciálne upozornenie pre verziu Essentials\nMicrosoft varoval, že **Server 2016 Essentials** – určená pre malé podniky – a jej špecifické služby (napr. Remote Web Access a doména remotewebaccess.com) tiež končia 13. januára 2027. \"Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,\" uviedol Microsoft.\n\n## Dlhodobejšia podpora pre IoT verziu\nZatiaľ čo hlavné edície končia v januári 2027, **Windows 10 IoT Enterprise LTSC 2021** bude mať rozšírenú podporu až do **14. januára 2032**. Pre Windows 10 Enterprise LTSC 2021 je však ESU k dispozícii do **8. januára 2030**.\n\n## Čo to znamená pre organizácie\nPre firmy a inštitúcie to znamená, že je potrebné naplánovať upgrade alebo zakúpenie ESU ešte pred koncom januára, aby sa predišlo výpadkom v ochrane pred zraniteľnosťami. Ignorovanie upozornenia môže viesť k neaktívnym systémom, ktoré nebudú dostávať kritické bezpečnostné záplaty.\n\n## Ďalšie kroky\nAdministrátori môžu využiť **Microsoft Evaluation Center** na bezplatné 180-dňové testovanie Windows Server 2025. Pre podrobnosti o termínoch životného cyklu je vhodné použiť nástroj **Lifecycle Policy search** alebo preštudovať **Windows Lifecycle FAQ**."
+  }
+}
