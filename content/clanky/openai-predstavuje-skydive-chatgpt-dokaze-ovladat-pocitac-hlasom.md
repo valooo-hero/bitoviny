@@ -1,17 +1,17 @@
 ---
-title: 'OpenAI predstavuje Skydive: ChatGPT dokáže ovládať počítač hlasom'
+title: "OpenAI predstavuje Skydive: ChatGPT dokáže ovládať počítač hlasom"
 perex: Nová funkcia Skydive pre ChatGPT prináša hlasom ovládané prostredie počítača v reálnom čase, pričom sľubuje sedemnásťnásobne vyššiu rýchlosť než doterajšie nástroje.
 sekcia: ai
 tagy:
-- OpenAI
-- ChatGPT
-- Skydive
-- AI
-- macOS
-publikovane: '2026-12-15T04:36:06+00:00'
+  - OpenAI
+  - ChatGPT
+  - Skydive
+  - AI
+  - macOS
+publikovane: 2026-12-15T10:21:05Z
 obrazok:
   src: /obrazky/openai-predstavuje-skydive-chatgpt-dokaze-ovladat-pocitac-hlasom.webp
-  alt: 'Ilustrácia k článku: OpenAI predstavuje Skydive: ChatGPT dokáže ovládať počítač hlasom'
+  alt: "Ilustrácia k článku: OpenAI predstavuje Skydive: ChatGPT dokáže ovládať počítač hlasom"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,15 +20,16 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: ChatGPT can now use your computer while you tell it what to do'
-  url: https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/
-- nazov: 'TechCrunch: OpenAI’s Skydive offers high-speed voice-controlled computer use'
-  url: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
-- nazov: 'The Verge: OpenAI claims ChatGPT will use your computer faster than you can with Skydive'
-  url: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
-- nazov: '9to5Mac: OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT'
-  url: https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/
+  - nazov: "Engadget: ChatGPT can now use your computer while you tell it what to do"
+    url: https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/
+  - nazov: "TechCrunch: OpenAI’s Skydive offers high-speed voice-controlled computer use"
+    url: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+  - nazov: "The Verge: OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+    url: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+  - nazov: "9to5Mac: OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT"
+    url: https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/
 ---
 
 Spoločnosť OpenAI začala zavádzať významnú aktualizáciu pre aplikáciu ChatGPT s názvom Skydive. Táto nová funkcia umožňuje používateľom ovládať ich osobný počítač prostredníctvom hlasových príkazov alebo textu, pričom systém reaguje takmer okamžite. Podľa vyjadrení spoločnosti OpenAI je Skydive v predvolenom nastavení sedemnásťkrát rýchlejší než doterajšie nástroje na ovládanie počítača. Oproti minulosti, keď softvér fungoval na základe statických snímok obrazovky, nová architektúra využíva živý video stream obrazovky a spracovanie zvuku v reálnom čase.
