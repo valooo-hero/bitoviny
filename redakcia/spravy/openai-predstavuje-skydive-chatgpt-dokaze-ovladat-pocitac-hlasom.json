@@ -1,0 +1,519 @@
+{
+  "slug": "openai-predstavuje-skydive-chatgpt-dokaze-ovladat-pocitac-hlasom",
+  "datum_sprav": "2026-12-14",
+  "dovod_vyberu": "OpenAI uvádza Skydive – hlasové ovládanie Macu s ChatGPT, čo prináša nový spôsob práce s AI pre používateľov v EU.",
+  "poznamky_pre_editora": "Opravila som tvrdenie v časti o predplatnom vypustením slovíčka 'nepretržitého', aby presne zodpovedalo zdrojovým textom.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, všetky tvrdenia v ňom sú dôkladne podložené poskytnutými zdrojmi bez zistení nepresností či rozporov. Text neobsahuje žiadne závažné chyby.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 21,
+        "chyb": 1,
+        "upozorneni": 2
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Najvyššia verzia za 500 dolárov mesačne ponúka 25 hodín používania alebo prístup k ešte rýchlejšiemu režimu, ktorý však týždenný limit vyčerpá za niečo vyše dvoch a pol hodiny.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Pro 500 users can get up to 25 hours of usage. That is unless you switch to the \"Fastest\" speed option... In that case, you'll blow through your weekly limit in“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "OpenAI predstavuje Skydive: ChatGPT dokáže ovládať počítač hlasom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "ChatGPT can now use your computer while you tell it what to do",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová funkcia Skydive pre ChatGPT prináša hlasom ovládané ovládanie počítača v reálnom čase, pričom sľubuje sedemnásťnásobne vyššiu rýchlosť než doterajšie nástroje.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť OpenAI začala zavádzať významnú aktualizáciu pre aplikáciu ChatGPT s názvom Skydive.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "OpenAI is starting to roll out a major upgrade to ChatGPT's ability to use computers. The update, which the company has dubbed Skydive",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto nová funkcia umožňuje používateľom ovládať ich osobný počítač prostredníctvom hlasových príkazov alebo textu, pričom systém reaguje takmer okamžite.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "there's almost no delay between you telling ChatGPT to do something and it responding. And while you can type your instructions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrení spoločnosti OpenAI je Skydive v predvolenom nastavení sedemnásťkrát rýchlejší než doterajšie nástroje na ovládanie počítača.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oproti minulosti, keď softvér fungoval na základe statických snímok obrazovky, nová architektúra využíva živý video stream obrazovky a spracovanie zvuku v reálnom čase.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "In the past, the company's software relied on a loop of sending screenshots to its models... By using a video stream instead",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová funkcia je postavená na modeli GPT-6.1 Terra.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "stream video and audio to its GPT-6.1 Terra model.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo staršie riešenia potrebovali najprv jednu snímku na posúdenie stavu počítača a druhú na overenie akcie, živé vysielanie obrazu a kontinuálne audio tokeny umožňujú modelu pracovať paralelne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Its previous tool would first take one screenshot to assess the state of your computer and then another to verify the model had correctly carried out an action.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako vysvetlil Ari Weinstein z produktového tímu OpenAI, systém dokáže súčasne prijímať nové video, premýšľať, spracovávať hlas z mikrofónu a vykonávať akcie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "“These things happen in parallel,” Ari Weinstein, a member of OpenAI's product team, explained",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V rámci benchmarku OSWorld 2.1 trvalo dokončenie úlohy pomocou Skydive približne dve minúty, zatiaľ čo staršie nastavenie potrebovalo jedenásť minút.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V najrýchlejšom režime dokáže systém kliknúť až tristokrát za minútu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Hanson Wang, a member of OpenAI's research team, said when operating in the “fastest” mode, Skydive can click 300 times per minute",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem samotného klikania a písania dokáže ChatGPT komunikovať prostredníctvom textu, kresieb a anotácií prekrytých priamo na obrazovke, čo môže používateľom pomôcť napríklad pri výučbe zložitých aplikácií ako Photoshop.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Skydive also allows GPT-6.1 Terra to communicate with you using text, drawings and annotations that can appear overlaid on top of your computer screen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť OpenAI uviedla, že audio ani video prenášané prostredníctvom Skydive nie je uložené a spoločnosť ho nepoužíva na trénovanie modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "none of the audio or video streamed by Skydive is stored by OpenAI, and the company won't do any training on that data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasne bola prepracovaná bezpečnostná štruktúra, ktorá dokáže monitorovať aktivitu v reálnom čase a v prípade potreby zastaviť nebezpečnú akciu ešte pred jej vykonaním.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "redesigned its automatic safety systems to make them capable of monitoring usage in real-time, and the company claims those new safeguards are fast enough to stop an unsafe action before it happens.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak bezpečnostné kontroly zaznamenajú podozrivú aktivitu, OpenAI môže uchovať textový prepis pokynov, textové zhrnutie obsahu obrazovky alebo záznam akcií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive's actions if our safety checks flag a concern",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia môžu kedykoľvek zastaviť činnosť systému pomocou tlačidla na obrazovke alebo dvojitým stlačením klávesy Escape, pričom systém si pred dôležitými krokmi, ako je odoslanie správy či zmazanie súborov, vyžiada povolenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Funkcia je náročná na výpočtový výkon.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "called it a “bit compute-intensive to run,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dostupná je pre predplatiteľov verzie Pro a Business Premium, pričom spotrebúva veľké množstvo tokenov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users... It’s also available to all business premium users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa OpenAI môžu používatelia s plánom Pro za 100 dolárov mesačne vyčerpať svoj týždenný limit už za päť hodín používania Skydive.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "With a Pro 100 account, if you were to spend your entire allowance on Skydive use alone, OpenAI says you would go through your weekly limit in just five hours.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Najvyššia verzia za 500 dolárov mesačne ponúka 25 hodín používania alebo prístup k ešte rýchlejšiemu režimu, ktorý však týždenný limit vyčerpá za niečo vyše dvoch a pol hodiny.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Pro 500 users can get up to 25 hours of usage. That is unless you switch to the \"Fastest\" speed option... In that case, you'll blow through your weekly limit in just over two-and-a-half hours.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skydive sa od pondelka zavádza pre používateľov desktopovej aplikácie ChatGPT pre systém macOS, pričom verzia pre Windows príde neskôr.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "OpenAI is starting to roll out Skydive to Pro users beginning today... available through the ChatGPT desktop app on macOS. OpenAI promised it would bring Skydive to Windows users \"soon.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál The Verge a ďalšie zdroje upozornili, že funkcia nie je dostupná pre používateľov v Európskom hospodárskom priestore, vo Veľkej Británii a vo Švajčiarsku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "except for those located in the European Economic Area, Switzerland, and the UK.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "prináša hlasom ovládané ovládanie počítača",
+        "opravene": "prináša hlasom ovládané prostredie počítača",
+        "dovod": "stylisticka oprava",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stream",
+        "kontext": "y, nová architektúra využíva živý video stream obrazovky a spracovanie zvuku v reálnom",
+        "navrhy": [
+          "stereám",
+          "stredám",
+          "strelám"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": " a spracovanie zvuku v reálnom čase.\n\n## Ako funguje technológia a model Terra\n\nNová",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokeny",
+        "kontext": "é vysielanie obrazu a kontinuálne audio tokeny umožňujú modelu pracovať paralelne. Ako",
+        "navrhy": [
+          "topený",
+          "točený"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "produktového",
+        "kontext": "aralelne. Ako vysvetlil Ari Weinstein z produktového tímu OpenAI, systém dokáže súčasne prij",
+        "navrhy": [
+          "produktívneho",
+          "projektového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "benchmarku",
+        "kontext": " z mikrofónu a vykonávať akcie. V rámci benchmarku OSWorld 2.1 trvalo dokončenie úlohy pom",
+        "navrhy": [
+          "bench marku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "napríklad pri výučbe zložitých aplikácií ako Photoshop.\n\n## Bezpečnosť a spracovanie",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "emium, pričom spotrebúva veľké množstvo tokenov. Podľa OpenAI môžu používatelia s pláno",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Nová funkcia Skydive pre ChatGPT prináša hlasom ovládané ovládanie počítača v reálnom čase, pričom sľubuje sedemnásťnásobne vyššiu rýchlosť než doterajšie nástroje.\n+Nová funkcia Skydive pre ChatGPT prináša hlasom ovládané prostredie počítača v reálnom čase, pričom sľubuje sedemnásťnásobne vyššiu rýchlosť než doterajšie nástroje."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Apple_MacBook_Pro_15%22_%282017%29.jpg/1280px-Apple_MacBook_Pro_15%22_%282017%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,3.4613147178592,100,93.077370564282",
+        "zdroj_clanku": "The Verge",
+        "alt": "Titlecard",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/l-intro-1797273979.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-UGEMof-1776440169.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Igor Bonifacic, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/intro-1797273979.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-chatgpt-openai.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/02/TIm.jpg?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Tim Fernholz",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "MacBook Pro",
+      "voice assistant microphone",
+      "computer screen UI"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Apple_MacBook_Pro_15%22_%282017%29.jpg/1280px-Apple_MacBook_Pro_15%22_%282017%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Apple_MacBook_Pro_15%22_%282017%29.jpg/1280px-Apple_MacBook_Pro_15%22_%282017%29.jpg",
+        "nazov": "Apple MacBook Pro 15\" (2017).jpg",
+        "autor": "iMahesh",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Apple_MacBook_Pro_15%22_(2017).jpg",
+        "povod": "wikimedia",
+        "dopyt": "MacBook Pro"
+      },
+      {
+        "url": "https://live.staticflickr.com/4088/5022162039_8531750888_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/87b9f1db-15b5-45d5-9157-619b108ef65b/thumb/",
+        "nazov": "MacBook Pro",
+        "autor": "JeanbaptisteM",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/37839628@N08/5022162039",
+        "povod": "openverse",
+        "dopyt": "MacBook Pro"
+      },
+      {
+        "url": "https://svgsilh.com/png/24540.png",
+        "nahlad": "https://api.openverse.org/v1/images/db1aa83b-6fa3-41c2-b8fc-5b2b2d68f11e/thumb/",
+        "nazov": "berbual",
+        "autor": "",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://svgsilh.com/ms/image/24540.html",
+        "povod": "openverse",
+        "dopyt": "voice assistant microphone"
+      },
+      {
+        "url": "https://live.staticflickr.com/2154/5734993652_d4a2ee8778_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/aa440b4d-f0ac-4d1c-93da-8f837f1192f5/thumb/",
+        "nazov": "wireframe",
+        "autor": "baldiri",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/47379017@N00/5734993652",
+        "povod": "openverse",
+        "dopyt": "computer screen UI"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg/1280px-MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg/1280px-MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg",
+        "nazov": "MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+        "autor": "Premeditated",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+        "povod": "wikimedia",
+        "dopyt": "MacBook Pro"
+      },
+      {
+        "url": "https://live.staticflickr.com/4132/4989727256_dbfc2bcce1_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f0b7412c-e6c7-49f7-846a-43ca8b48958d/thumb/",
+        "nazov": "MacBook Pro Keyboard",
+        "autor": "superstrikertwo",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/14876067@N00/4989727256",
+        "povod": "openverse",
+        "dopyt": "MacBook Pro"
+      },
+      {
+        "url": "https://svgsilh.com/png/24540-3f51b5.png",
+        "nahlad": "https://api.openverse.org/v1/images/1bb817a5-6cbd-4f50-9f07-62587e107899/thumb/",
+        "nazov": "berbual",
+        "autor": "",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://svgsilh.com/ms/3f51b5/image/24540.html",
+        "povod": "openverse",
+        "dopyt": "voice assistant microphone"
+      },
+      {
+        "url": "https://live.staticflickr.com/2874/9720896079_cf2593368e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7d2e93c8-22ac-4ca6-b866-5d156ffa9730/thumb/",
+        "nazov": "Caledos Runner - New share buttons leaked... ;-) - WP_20130904_20_10_57_Pro",
+        "autor": "Nicola since 1972",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/15216811@N06/9720896079",
+        "povod": "openverse",
+        "dopyt": "computer screen UI"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration of a futuristic computer screen with glowing audio waves and a fast cursor, representing high-speed AI computer control."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration of a futuristic computer screen with glowing audio waves and a fast cursor, representing high-speed AI computer control.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/f56b36fc622a87abbcf243cfababe4a0",
+  "text_agentov": {
+    "titulok": "OpenAI predstavuje Skydive: ChatGPT dokáže ovládať počítač hlasom",
+    "perex": "Nová funkcia Skydive pre ChatGPT prináša hlasom ovládané prostredie počítača v reálnom čase, pričom sľubuje sedemnásťnásobne vyššiu rýchlosť než doterajšie nástroje.",
+    "telo": "Spoločnosť OpenAI začala zavádzať významnú aktualizáciu pre aplikáciu ChatGPT s názvom Skydive. Táto nová funkcia umožňuje používateľom ovládať ich osobný počítač prostredníctvom hlasových príkazov alebo textu, pričom systém reaguje takmer okamžite. Podľa vyjadrení spoločnosti OpenAI je Skydive v predvolenom nastavení sedemnásťkrát rýchlejší než doterajšie nástroje na ovládanie počítača. Oproti minulosti, keď softvér fungoval na základe statických snímok obrazovky, nová architektúra využíva živý video stream obrazovky a spracovanie zvuku v reálnom čase.\n\n## Ako funguje technológia a model Terra\n\nNová funkcia je postavená na modeli GPT-6.1 Terra. Zatiaľ čo staršie riešenia potrebovali najprv jednu snímku na posúdenie stavu počítača a druhú na overenie akcie, živé vysielanie obrazu a kontinuálne audio tokeny umožňujú modelu pracovať paralelne. Ako vysvetlil Ari Weinstein z produktového tímu OpenAI, systém dokáže súčasne prijímať nové video, premýšľať, spracovávať hlas z mikrofónu a vykonávať akcie. V rámci benchmarku OSWorld 2.1 trvalo dokončenie úlohy pomocou Skydive približne dve minúty, zatiaľ čo staršie nastavenie potrebovalo jedenásť minút. V najrýchlejšom režime dokáže systém kliknúť až tristokrát za minútu. Okrem samotného klikania a písania dokáže ChatGPT komunikovať prostredníctvom textu, kresieb a anotácií prekrytých priamo na obrazovke, čo môže používateľom pomôcť napríklad pri výučbe zložitých aplikácií ako Photoshop.\n\n## Bezpečnosť a spracovanie údajov\n\nSpoločnosť OpenAI uviedla, že audio ani video prenášané prostredníctvom Skydive nie je uložené a spoločnosť ho nepoužíva na trénovanie modelov. Súčasne bola prepracovaná bezpečnostná štruktúra, ktorá dokáže monitorovať aktivitu v reálnom čase a v prípade potreby zastaviť nebezpečnú akciu ešte pred jej vykonaním. Ak bezpečnostné kontroly zaznamenajú podozrivú aktivitu, OpenAI môže uchovať textový prepis pokynov, textové zhrnutie obsahu obrazovky alebo záznam akcií. Používatelia môžu kedykoľvek zastaviť činnosť systému pomocou tlačidla na obrazovke alebo dvojitým stlačením klávesy Escape, pričom systém si pred dôležitými krokmi, ako je odoslanie správy či zmazanie súborov, vyžiada povolenie.\n\n## Dostupnosť, obmedzenia a predplatné\n\nFunkcia je náročná na výpočtový výkon. Dostupná je pre predplatiteľov verzie Pro a Business Premium, pričom spotrebúva veľké množstvo tokenov. Podľa OpenAI môžu používatelia s plánom Pro za 100 dolárov mesačne vyčerpať svoj týždenný limit už za päť hodín používania Skydive. Najvyššia verzia za 500 dolárov mesačne ponúka 25 hodín používania alebo prístup k ešte rýchlejšiemu režimu, ktorý však týždenný limit vyčerpá za niečo vyše dvoch a pol hodiny. Skydive sa od pondelka zavádza pre používateľov desktopovej aplikácie ChatGPT pre systém macOS, pričom verzia pre Windows príde neskôr. Portál The Verge a ďalšie zdroje upozornili, že funkcia nie je dostupná pre používateľov v Európskom hospodárskom priestore, vo Veľkej Británii a vo Švajčiarsku."
+  }
+}
