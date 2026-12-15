@@ -3,15 +3,15 @@ title: Google spúšťa Gemini Agent ako proaktívneho asistenta proti Meta Muse
 perex: Google predstavil bezplatného Gemini Agent, ktorý funguje ako nepretržitý chat a dokáže samostatne riešiť úlohy – od správy kalendára po nákupy, čím priamo konkuruje Meta Muse, ktorý už má viac ako 35 miliónov stiahnutí.
 sekcia: ai
 tagy:
-- Google
-- Gemini Agent
-- Meta Muse
-- AI asistenti
-- umelá inteligencia
-publikovane: '2026-12-15T04:41:24+00:00'
+  - Google
+  - Gemini Agent
+  - Meta Muse
+  - AI asistenti
+  - umelá inteligencia
+publikovane: 2026-12-15T10:21:48Z
 obrazok:
   src: /obrazky/google-spusta-gemini-agent-ako-proaktivneho-asistenta-proti-meta-muse.webp
-  alt: 'Ilustrácia k článku: Google spúšťa Gemini Agent ako proaktívneho asistenta proti Meta Muse'
+  alt: "Ilustrácia k článku: Google spúšťa Gemini Agent ako proaktívneho asistenta proti Meta Muse"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,13 +20,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Wired: Google Takes on Meta’s Muse With Gemini Agent'
-  url: https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
-- nazov: '9to5Mac: ‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you'
-  url: https://9to5google.com/2026/12/14/gemini-app-agent/
-- nazov: 'Ars Technica: The free Gemini Agent begins rolling out in Gemini app today'
-  url: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+  - nazov: "Wired: Google Takes on Meta’s Muse With Gemini Agent"
+    url: https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
+  - nazov: "9to5Mac: ‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you"
+    url: https://9to5google.com/2026/12/14/gemini-app-agent/
+  - nazov: "Ars Technica: The free Gemini Agent begins rolling out in Gemini app today"
+    url: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
 ---
 
 Google rozšíril svoju aplikáciu Gemini o **Gemini Agent**, ktorý funguje ako nepretržitá konverzácia podobná textovej správe. Používatelia môžu agentovi posielať požiadavky priamo v chatovom vlákne, ale aj prostredníctvom iMessage, RCS alebo e‑mailu. S povolením môže Gemini Agent pristupovať k vašim účtom v **Google Password Manager**, prihlásiť sa na webové stránky a dokonca uskutočniť nákup cez **Google Pay**. Agent tiež dokáže volať firmám a dohadovať schôdzky alebo porovnávať ceny.
