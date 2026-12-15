@@ -3,15 +3,15 @@ title: Náklady na hardvér pre Wikipedia vzrástli na trojnásobok
 perex: Nadácia Wikimedia čelí prudkému nárastu výdavkov na hardvér pre rozmach umelej inteligencie a automatizované boty, pričom ročné náklady stúpnu na 13 miliónov dolárov.
 sekcia: biznis
 tagy:
-- Wikimedia
-- Wikipedia
-- hardvér
-- umelá inteligencia
-- biznis
-publikovane: '2026-12-15T04:48:40+00:00'
+  - Wikimedia
+  - Wikipedia
+  - hardvér
+  - umelá inteligencia
+  - biznis
+publikovane: 2026-12-15T10:18:03Z
 obrazok:
   src: /obrazky/naklady-na-hardver-pre-wikipedia-vzrastli-na-trojnasobok.webp
-  alt: 'Ilustrácia k článku: Náklady na hardvér pre Wikipedia vzrástli na trojnásobok'
+  alt: "Ilustrácia k článku: Náklady na hardvér pre Wikipedia vzrástli na trojnásobok"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: AI tripled our hardware bills in a year, wails Wikimedia Foundation'
-  url: https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307
-- nazov: 'Tom''s Hardware: Wikipedia owner says hardware costs have tripled in one year, pushing $13 million'
-  url: https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers
+  - nazov: "The Register: AI tripled our hardware bills in a year, wails Wikimedia Foundation"
+    url: https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307
+  - nazov: "Tom's Hardware: Wikipedia owner says hardware costs have tripled in one year, pushing $13 million"
+    url: https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers
 ---
 
 Nadácia Wikimedia Foundation, ktorá prevádzkuje populárnu encyklopédiu Wikipedia a ďalšie otvorené vedomostné projekty, upozorňuje na výrazný finančný tlak. Jej výdavky na nákup hardvéru v priebehu posledného roka vzrástli na trojnásobok. Kým po minulé roky nadácia míňala na nákup hardvéru ročne 4 až 5 miliónov dolárov, v aktuálnom fiškálnom roku tieto náklady vyskočia až na 13 miliónov dolárov.
