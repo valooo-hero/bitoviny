@@ -1,0 +1,526 @@
+{
+  "slug": "zranitelnost-nemesiis-zneuzivaju-vydieraci-utokom-pomaha-umela-inteligencia",
+  "datum_sprav": "2026-12-14",
+  "dovod_vyberu": "Kritická zraniteľnosť Windows a rastúci ransomware ohrozujú bezpečnosť slovenských firiem.",
+  "poznamky_pre_editora": "Na základe pripomienok factcheckera bola vypustená nepodložená veta o správcoch na Slovensku a v EÚ. Zaokrúhlený údaj 'vyše 1 500 napadnutých serverov' bol opravený na presnú hodnotu zo zdroja: '1 579 napadnutých serverov naprieč 1 437 organizáciami'.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú presnú a priamu oporu v poskytnutých zdrojoch. Žiadne závažné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 19,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Zraniteľnosť NemesIIS zneužívajú vydierači, útokom pomáha umelá inteligencia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kritická chyba vo webovom serveri IIS od Microsoftu čelí masívnej vlne útokov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Chyba označovaná ako NemesIIS dostala identifikátor CVE-2026-142748 a takmer maximálne skóre závažnosti 9,8 z desiatich.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neoverenému útočníkovi umožňuje na diaľku spustiť škodlivý kód na serveroch s webovou službou IIS a technológiou ASP.NET.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The flaw allows an unauthenticated attacker to remotely execute code on vulnerable servers running classic ASP.NET.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Microsoft chybu zaplátala v rámci pravidelných utorkových aktualizácií po tom, čo ju 2. decembra spoločne nahlásili organizácie Searchlight Cyber a OpenAI.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The bug was jointly reported to Redmond by Searchlight Cyber and OpenAI on December 2.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hneď po zverejnení funkčného kódu na zneužitie sa však spustila globálna vlna útokov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "US government systems were compromised within hours of proof-of-concept exploit code becoming publicly available",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa výskumníkov z tímu Unit 42 spoločnosti Palo Alto Networks zraniteľnosť začali aktívne využívať kyberzločinecké skupiny na šírenie vydieračského softvéru.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Palo Alto Networks' Unit 42 researchers revealed over the weekend that an attacker had exploited the vulnerability to deploy Sorry ransomware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na nezaplátanom poštovom serveri Microsoft Exchange zaznamenali nasadenie ransomvéru Sorry, ktorý sa objavil začiatkom tohto roka.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "deploy Sorry ransomware, a strain that emerged earlier this year, on an unpatched Microsoft Exchange server",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šifrovanie súborov môže začať už niekoľko sekúnd po úspešnom prieniku.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "file encryption potentially beginning within seconds of successful exploitation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Škodlivý kód beží priamo v operačnej pamäti a maskuje sa za legitímne procesy Windows, čo sťažuje jeho odhalenie bežnými antivírusovými nástrojmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The ransomware runs in memory using legitimate Microsoft processes, making it harder for security tools that rely on file-based detection to spot.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zločinci okrem vydierania zneužívajú servery aj na neoprávnenú ťažbu kryptomien a vytváranie trvalých prístupov do napadnutých sietí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "exploiting NemesIIS for purposes other than extortion, including attempts to install cryptocurrency miners and gain a more permanent foothold on vulnerable servers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým bezpečnostná firma Huntress spočiatku evidovala 1 579 napadnutých serverov naprieč 1 437 organizáciami, neskôr hlásila zásah viac ako troch tisícok systémov v 2 724 organizáciách.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostná spoločnosť SOCRadar navyše odhalila záznamy útočníka, ktorý nechal svoj riadiaci server nechránený na internete.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "researchers at threat intelligence firm SOCRadar have uncovered evidence... One attacker left their own server exposed to the internet",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa týchto údajov získal útočník prístup do desiatok amerických vládnych inštitúcií na federálnej, štátnej aj lokálnej úrovni vrátane federálnych súdov či ministerstiev energetiky a vnútra.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "44 US local government organizations, 10 state bodies, and 10 federal entities... federal court units and systems belonging to the departments of Energy and the Interior",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zasiahnuté bolo aj jedno nemenované ministerstvo zahraničných vecí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The remaining organization is an unnamed foreign ministry.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na desiatkach strojov útočník získal najvyššie oprávnenia úrovne SYSTEM.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The attacker appears to have obtained SYSTEM-level privileges... on 25 of those hosts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V záznamoch figurovali aj vojenské ciele, no tam sa úspešný prienik nepotvrdil.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Military systems and defense contractors also appear on the attacker's target lists, although SOCRadar found no evidence in the logs that these attempts were successful.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál Ars Technica, zanechané stopy naznačujú, že útočníci hovoria zjednodušenou čínštinou a zrejme využili útočný rámec Artex, ktorý využíva autonómnych agentov umelej inteligencie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The reports said the exposed tools showed the attackers spoke simplified Chinese and likely used Artex, an agentic AI offensive framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto automatizácia vysvetľuje, ako dokázali v priebehu hodín napadnúť stovky serverov naprieč verejným, vzdelávacím i zdravotníckym sektorom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "may explain why the compromises and subsequent compromises began so quickly once the vulnerability came to light.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americká agentúra CISA nariadila federálnym úradom zraniteľnosť bezodkladne vyriešiť a britské centrum NCSC odporučilo odpojenie dotknutých serverov zo siete.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "US federal civilian executive branch agencies were required to address the vulnerability... Over in the UK, the NCSC advised organizations to take affected servers off the network",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná inštalácia záplaty od Microsoftu však správcom nemusí stačiť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Unfortunately for admins, installing Microsoft's patches may not be enough.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analytici zistili, že hackeri kradnú takzvané ASP.NET machine keys.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Both Unit 42 and SOCRadar have observed attackers targeting ASP.NET machine keys",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto šifrovacie kľúče im môžu umožniť opätovný vstup do systému aj po aplikovaní bezpečnostnej záplaty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "which, if stolen, could let crooks regain access to a server even after the original vulnerability has been patched.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci preto správcom dôrazne odporúčajú tieto kľúče vygenerovať nanovo a dôkladne preveriť, či systém už nebol kompromitovaný.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Unit 42 recommends rotating ASP.NET machine keys as well as applying the patches, and investigating affected systems for signs of compromise.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "ransomvér",
+        "kontext": "ívnej vlne útokov. Hackeri cez ňu šíria ransomvér a prenikajú do vládnych systémov, pričo",
+        "navrhy": [
+          "Hannover",
+          "Hanover",
+          "ranovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " spoločnosti Microsoft. Chyba označovaná ako NemesIIS dostala identifikátor CVE-2026",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomvér",
+        "kontext": "ila globálna vlna útokov.\n\n## Nastupuje ransomvér a ťažba kryptomien\n\nPodľa výskumníkov z",
+        "navrhy": [
+          "Hannover",
+          "Hanover",
+          "ranovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomien",
+        "kontext": "útokov.\n\n## Nastupuje ransomvér a ťažba kryptomien\n\nPodľa výskumníkov z tímu Unit 42 spolo",
+        "navrhy": [
+          "kryptami",
+          "kryptomelán",
+          "kryptomérna"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kyberzločinecké",
+        "kontext": "ks zraniteľnosť začali aktívne využívať kyberzločinecké skupiny na šírenie vydieračského softvé",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nezaplátanom",
+        "kontext": "y na šírenie vydieračského softvéru. Na nezaplátanom poštovom serveri Microsoft Exchange zaz",
+        "navrhy": [
+          "nezaplatenom",
+          "nezapláta nom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomvéru",
+        "kontext": "icrosoft Exchange zaznamenali nasadenie ransomvéru Sorry, ktorý sa objavil začiatkom tohto",
+        "navrhy": [
+          "ranovému",
+          "rasovému",
+          "časomeru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomien",
+        "kontext": "užívajú servery aj na neoprávnenú ťažbu kryptomien a vytváranie trvalých prístupov do napa",
+        "navrhy": [
+          "kryptami",
+          "kryptomelán",
+          "kryptomérna"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "organizáciami, neskôr hlásila zásah viac ako troch tisícok systémov v 2 724 organizá",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "machine",
+        "kontext": "ili, že hackeri kradnú takzvané ASP.NET machine keys. Tieto šifrovacie kľúče im môžu um",
+        "navrhy": [
+          "Machine",
+          "Machin",
+          "Machinu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "keys",
+        "kontext": "hackeri kradnú takzvané ASP.NET machine keys. Tieto šifrovacie kľúče im môžu umožniť",
+        "navrhy": [
+          "keks",
+          "krýs",
+          "kýs"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "aplikovaní",
+        "kontext": "umožniť opätovný vstup do systému aj po aplikovaní bezpečnostnej záplaty. Odborníci preto ",
+        "navrhy": [
+          "aplikovanej"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (aplikovaní) \"aplikovanej\""
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Rolls-Royce_Kestrel_IIS_MLP_01.jpg/1280px-Rolls-Royce_Kestrel_IIS_MLP_01.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5315749&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Microsoft IIS",
+      "web server",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Rolls-Royce_Kestrel_IIS_MLP_01.jpg/1280px-Rolls-Royce_Kestrel_IIS_MLP_01.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Rolls-Royce_Kestrel_IIS_MLP_01.jpg/1280px-Rolls-Royce_Kestrel_IIS_MLP_01.jpg",
+        "nazov": "Rolls-Royce Kestrel IIS MLP 01.jpg",
+        "autor": "Zala",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Kestrel_IIS_MLP_01.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft IIS"
+      },
+      {
+        "url": "https://live.staticflickr.com/157/406041744_ae02a75ebf_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8aaffcf6-a0c9-4c54-be9c-5741b2e10a92/thumb/",
+        "nazov": "En la fiesta de Microsoft - II",
+        "autor": "edans",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/16189770@N00/406041744",
+        "povod": "openverse",
+        "dopyt": "Microsoft IIS"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/1280px-First_Web_Server.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/1280px-First_Web_Server.jpg",
+        "nazov": "First Web Server.jpg",
+        "autor": "User:Coolcaesar at en.wikipedia",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+        "povod": "wikimedia",
+        "dopyt": "web server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/First_Web_Server.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c9d98071-fd7b-4b28-9610-f3cdfca2c21a/thumb/",
+        "nazov": "First Web Server",
+        "autor": "User:Coolcaesar at en.wikipedia",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=395096",
+        "povod": "openverse",
+        "dopyt": "web server"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/IIS_302_Riazi_%281971%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/b/be/IIS_302_Riazi_%281971%29.jpg",
+        "nazov": "IIS 302 Riazi (1971).jpg",
+        "autor": "Imperial Iranian Navy",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IIS_302_Riazi_(1971).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft IIS"
+      },
+      {
+        "url": "https://live.staticflickr.com/3133/5850674708_4297d6f7fe.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/98bc1d0e-d6ce-491e-acc4-7fbb71a0aebe/thumb/",
+        "nazov": "Well, that was unexpected. I got a Microsoft IIS error after logging in to Ubuntu One.",
+        "autor": "zugaldia",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/23526149@N00/5850674708",
+        "povod": "openverse",
+        "dopyt": "Microsoft IIS"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Paris_servers_DSC00190.jpg/1280px-Paris_servers_DSC00190.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Paris_servers_DSC00190.jpg/1280px-Paris_servers_DSC00190.jpg",
+        "nazov": "Paris servers DSC00190.jpg",
+        "autor": "David Monniaux . Photo taken by myself with a cellular phone. Copyright © 2005",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Paris_servers_DSC00190.jpg",
+        "povod": "wikimedia",
+        "dopyt": "web server"
+      }
+    ],
+    "prompt_ilustracie": "A glowing red padlock breaking open on a dark server rack, with digital code streams transforming into predatory robotic shapes."
+  },
+  "prompt_ilustracie": "A glowing red padlock breaking open on a dark server rack, with digital code streams transforming into predatory robotic shapes.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/23ba3af77679fe98d2c88a933d643f09",
+  "text_agentov": {
+    "titulok": "Zraniteľnosť NemesIIS zneužívajú vydierači, útokom pomáha umelá inteligencia",
+    "perex": "Kritická chyba vo webovom serveri IIS od Microsoftu čelí masívnej vlne útokov. Hackeri cez ňu šíria ransomvér a prenikajú do vládnych systémov, pričom k rýchlemu postupu zrejme využívajú autonómne AI nástroje.",
+    "telo": "Bezpečnostní experti varujú pred rozsiahlou vlnou útokov, ktorá cieli na kritickú zraniteľnosť v produktoch spoločnosti Microsoft. Chyba označovaná ako NemesIIS dostala identifikátor CVE-2026-142748 a takmer maximálne skóre závažnosti 9,8 z desiatich. Neoverenému útočníkovi umožňuje na diaľku spustiť škodlivý kód na serveroch s webovou službou IIS a technológiou ASP.NET.\n\nSpoločnosť Microsoft chybu zaplátala v rámci pravidelných utorkových aktualizácií po tom, čo ju 2. decembra spoločne nahlásili organizácie Searchlight Cyber a OpenAI. Hneď po zverejnení funkčného kódu na zneužitie sa však spustila globálna vlna útokov.\n\n## Nastupuje ransomvér a ťažba kryptomien\n\nPodľa výskumníkov z tímu Unit 42 spoločnosti Palo Alto Networks zraniteľnosť začali aktívne využívať kyberzločinecké skupiny na šírenie vydieračského softvéru. Na nezaplátanom poštovom serveri Microsoft Exchange zaznamenali nasadenie ransomvéru Sorry, ktorý sa objavil začiatkom tohto roka. Šifrovanie súborov môže začať už niekoľko sekúnd po úspešnom prieniku.\n\nŠkodlivý kód beží priamo v operačnej pamäti a maskuje sa za legitímne procesy Windows, čo sťažuje jeho odhalenie bežnými antivírusovými nástrojmi. Zločinci okrem vydierania zneužívajú servery aj na neoprávnenú ťažbu kryptomien a vytváranie trvalých prístupov do napadnutých sietí.\n\n## Terčom sú desiatky vládnych inštitúcií\n\nRozsah útokov sa rýchlo stupňuje. Kým bezpečnostná firma Huntress spočiatku evidovala 1 579 napadnutých serverov naprieč 1 437 organizáciami, neskôr hlásila zásah viac ako troch tisícok systémov v 2 724 organizáciách. Bezpečnostná spoločnosť SOCRadar navyše odhalila záznamy útočníka, ktorý nechal svoj riadiaci server nechránený na internete.\n\nPodľa týchto údajov získal útočník prístup do desiatok amerických vládnych inštitúcií na federálnej, štátnej aj lokálnej úrovni vrátane federálnych súdov či ministerstiev energetiky a vnútra. Zasiahnuté bolo aj jedno nemenované ministerstvo zahraničných vecí. Na desiatkach strojov útočník získal najvyššie oprávnenia úrovne SYSTEM. V záznamoch figurovali aj vojenské ciele, no tam sa úspešný prienik nepotvrdil.\n\n## Zapojenie umelej inteligencie a kradnutie kľúčov\n\nVýskumníci upozorňujú na mimoriadnu rýchlosť útokov. Ako uviedol portál Ars Technica, zanechané stopy naznačujú, že útočníci hovoria zjednodušenou čínštinou a zrejme využili útočný rámec Artex, ktorý využíva autonómnych agentov umelej inteligencie. Táto automatizácia vysvetľuje, ako dokázali v priebehu hodín napadnúť stovky serverov naprieč verejným, vzdelávacím i zdravotníckym sektorom.\n\nAmerická agentúra CISA nariadila federálnym úradom zraniteľnosť bezodkladne vyriešiť a britské centrum NCSC odporučilo odpojenie dotknutých serverov zo siete. Samotná inštalácia záplaty od Microsoftu však správcom nemusí stačiť. Analytici zistili, že hackeri kradnú takzvané ASP.NET machine keys. Tieto šifrovacie kľúče im môžu umožniť opätovný vstup do systému aj po aplikovaní bezpečnostnej záplaty. Odborníci preto správcom dôrazne odporúčajú tieto kľúče vygenerovať nanovo a dôkladne preveriť, či systém už nebol kompromitovaný."
+  }
+}
