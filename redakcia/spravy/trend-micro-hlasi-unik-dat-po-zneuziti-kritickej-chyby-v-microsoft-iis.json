@@ -1,0 +1,619 @@
+{
+  "slug": "trend-micro-hlasi-unik-dat-po-zneuziti-kritickej-chyby-v-microsoft-iis",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "Nový samorozširujúci sa malware NemesIIS cieli neaktualizované IIS servery, čo predstavuje vážnu bezpečnostnú hrozbu pre podniky.",
+  "poznamky_pre_editora": "Faktografický nález: Číslo 50 (respektíve 'viac ako 50-tisíc aktív') sa nachádza v prvom zdroji BleepingComputer pod vetou: 'The cybersecurity company says it identified more than 50,000 assets across its corporate group potentially impacted by the vulnerability'. Nechal som tvrdenie nezmenené, keďže podpora v prvom zdroji existuje.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý a verne preberá informácie zo zdrojových článkov. Najvážnejším problémom je menšia nepresnosť pri zaokrúhľovaní počtu webových shellov.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 21,
+        "potvrdenych": 19,
+        "chyb": 3,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "91 web shellov",
+        "komentar": "[nepresne] V texte je uvedené slovo desiatkami, pričom zdroj hovorí presne o 91 webových shelloch.",
+        "navrh_opravy": "91 webových shellov"
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "3 milióny firiem",
+        "komentar": "[nepresne] Koncept zamieňa stav ohrozenosti firiem vyhlásením FBI za informáciu odovzdanú priamo podnikom, avšak samotné číslo 3 milióny sedí.",
+        "navrh_opravy": "potvrdilo, že 3 milióny firiem sú aktuálne zraniteľné"
+      },
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 50",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Trend Micro hlási únik dát po zneužití kritickej chyby v Microsoft IIS",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Trend Micro discloses data breach after NemesIIS attacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "CVE-2026-142748",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "tracked as CVE-2026-142748",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zverejnenia 8. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "since its disclosure on December 8",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "viac ako 50-tisíc aktív",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "identified more than 50,000 assets",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zdrojový server pre Japonsko",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the compromised server was a resource server for Japan",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "mená, priezviská, názvy spoločností, e-mailové adresy, používateľské mená a prihlasovacie hesla do partnerského portálu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "first and last names, company names, email addresses, usernames, and partner portal login passwords",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "skóre závažnosti 9,8",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "CVSS score: 9.8",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Adam Kues zo spoločnosti Searchlight Cyber",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Searchlight Cyber security researcher Adam Kues",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI Daybreak AI models",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "OpenAI's Daybreak AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Marcus Hutchins",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Marcus Hutchins, former principal threat researcher at Expleo",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NemesIIS Autohunt",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "NemesIIS Autohunt",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ipdeny",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "legitimate Ipdeny service",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "34 štátov vrátane USA, Číny, Ruská či európskych krajín",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "prioritize targets in 34 countries, including the United States, China, Russia, the UK, France, and Germany.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anton Čerepanov z ESET-u",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "ESET principal malware researcher Anton Cherepanov",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "niekoľko desiatok inštancií tohto červa",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "observed “a few dozen” instances of the worm",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "91 web shellov",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "The Register",
+        "dokaz": "91 web shells",
+        "komentar": "V texte je uvedené slovo desiatkami, pričom zdroj hovorí presne o 91 webových shelloch.",
+        "navrh_opravy": "91 webových shellov"
+      },
+      {
+        "text": "ťažiarov kryptomien Monero",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "deploying a Monero cryptocurrency miner",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Danny Jenkins",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "ThreatLocker CEO Danny Jenkins",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "3 milióny firiem",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "The Register",
+        "dokaz": "3 million businesses are currently vulnerable",
+        "komentar": "Koncept zamieňa stav ohrozenosti firiem vyhlásením FBI za informáciu odovzdanú priamo podnikom, avšak samotné číslo 3 milióny sedí.",
+        "navrh_opravy": "potvrdilo, že 3 milióny firiem sú aktuálne zraniteľné"
+      },
+      {
+        "text": "8. decembra .net framework",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "December 8 .NET Framework security updates",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "10. decembra núdzové záplaty pre IIS",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "December 10 emergency IIS updates",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "prihlasovacie hesla do partnerského",
+        "opravene": "prihlasovacie heslá do partnerského",
+        "dovod": "gramatika, y/i v koncovke podstatného mena",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "infukuje nezáplatované systémy",
+        "opravene": "infikuje nezáplatované systémy",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vrátane USA, Číny, Ruská či",
+        "opravene": "vrátane USA, Číny, Ruska či",
+        "dovod": "gramatika, tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Eksperti dôrazne odporúčajú",
+        "opravene": "Experti dôrazne odporúčajú",
+        "dovod": "pravopis, cudzie slovo",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "framework .net zo 8. decembra",
+        "opravene": "framework .net z 8. decembra",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "medzi ktoré patrí",
+        "opravene": "medzi, ktoré patrí",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "niteľnosť v rozhraní Microsoft IIS známu ako NemesIIS. Kritická chyba má označenie C",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "é organizácie. Firma identifikovala viac ako 50-tisíc aktív v rámci svojej korporátn",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "korporátnej",
+        "kontext": " viac ako 50-tisíc aktív v rámci svojej korporátnej skupiny, ktoré boli zraniteľnosťou pote",
+        "navrhy": [
+          "korporačnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " serverov.\n\nKompromitovaný server slúžil ako zdrojový server pre Japonsko a incident",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záplatovanie",
+        "kontext": "ponsko a incident odhalili počas snáh o záplatovanie. Medzi exponované dáta patrili mená, pr",
+        "navrhy": [
+          "zaplavovanie",
+          "zaplánovanie",
+          "zaplátavanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resetovala",
+        "kontext": "m či licenčným informáciám. Trend Micro resetovala všetky dotknuté heslá a zatiaľ nezaznam",
+        "navrhy": [
+          "restovala"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "framework",
+        "kontext": "plyvňuje webové servery Microsoft IIS a framework ASP.NET. Objavil ju bezpečnostný výskum",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "detegovateľné",
+        "kontext": "cese je pre bezpečnostné produkty ťažko detegovateľné.\n\nBezpečnostná firma ESET upozornila na",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nezáplatované",
+        "kontext": "t, ktorý automaticky skenuje a infikuje nezáplatované systémy. Červ využíva službu Ipdeny na ",
+        "navrhy": [
+          "nenaplánované",
+          "nezapracované"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "shellov",
+        "kontext": "tohto červa spolu s desiatkami webových shellov. Útočníci cez ne nasadzujú rôzne užitoč",
+        "navrhy": [
+          "Hellove",
+          "Stellou",
+          "šelfov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptomien",
+        "kontext": "zne užitočné zaťaženia vrátane ťažiarov kryptomien Monero či ransomvéru.\n\n## Reakcia úrado",
+        "navrhy": [
+          "kryptami",
+          "kryptomelán",
+          "kryptomérna"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomvéru",
+        "kontext": "a vrátane ťažiarov kryptomien Monero či ransomvéru.\n\n## Reakcia úradov a odporúčania pre s",
+        "navrhy": [
+          "ranovému",
+          "rasovému",
+          "časomeru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "framework",
+        "kontext": "taláciu bezpečnostných aktualizácií pre framework .net z 8. decembra a núdzové záplaty pr",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záplatovanie",
+        "kontext": "ločnosti taktiež upozorňujú, že samotné záplatovanie nestačí, ak už bol server predtým kompr",
+        "navrhy": [
+          "zaplavovanie",
+          "zaplánovanie",
+          "zaplátavanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "machine",
+        "kontext": "ieniku a vykonať rotáciu kľúčov ASP.NET machine keys.",
+        "navrhy": [
+          "Machine",
+          "Machin",
+          "Machinu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "keys",
+        "kontext": " vykonať rotáciu kľúčov ASP.NET machine keys.",
+        "navrhy": [
+          "keks",
+          "krýs",
+          "kýs"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Kompromitovaný server slúžil ako zdrojový server pre Japonsko a incident odhalili počas snáh o záplatovanie. Medzi exponované dáta patrili mená, priezviská, názvy spoločností, e-mailové adresy, používateľské mená a prihlasovacie hesla do partnerského portálu firmy. Portál slúži partnerom na prístup k predajným nástrojom, školeniam či licenčným informáciám. Trend Micro resetovala všetky dotknuté heslá a zatiaľ nezaznamenala neoprávnené prihlásenia.\n+Kompromitovaný server slúžil ako zdrojový server pre Japonsko a incident odhalili počas snáh o záplatovanie. Medzi exponované dáta patrili mená, priezviská, názvy spoločností, e-mailové adresy, používateľské mená a prihlasovacie heslá do partnerského portálu firmy. Portál slúži partnerom na prístup k predajným nástrojom, školeniam či licenčným informáciám. Trend Micro resetovala všetky dotknuté heslá a zatiaľ nezaznamenala neoprávnené prihlásenia.\n@@ -17 +17 @@\n-Bezpečnostná firma ESET upozornila na šírenie škodlivého softvéru s názvom NemesIIS Autohunt, ktorý automaticky skenuje a infukuje nezáplatované systémy. Červ využíva službu Ipdeny na získavanie rozsahov IP adries a náhodne vyberá zoznamy krajín, pričom prioritne cieli na 34 štátov vrátane USA, Číny, Ruská či európskych krajín. Podľa Antona Čerepanova z ESET-u zaznamenali niekoľko desiatok inštancií tohto červa spolu s desiatkami webových shellov. Útočníci cez ne nasadzujú rôzne užitočné zaťaženia vrátane ťažiarov kryptomien Monero či ransomvéru.\n+Bezpečnostná firma ESET upozornila na šírenie škodlivého softvéru s názvom NemesIIS Autohunt, ktorý automaticky skenuje a infikuje nezáplatované systémy. Červ využíva službu Ipdeny na získavanie rozsahov IP adries a náhodne vyberá zoznamy krajín, pričom prioritne cieli na 34 štátov vrátane USA, Číny, Ruska či európskych krajín. Podľa Antona Čerepanova z ESET-u zaznamenali niekoľko desiatok inštancií tohto červa spolu s desiatkami webových shellov. Útočníci cez ne nasadzujú rôzne užitočné zaťaženia vrátane ťažiarov kryptomien Monero či ransomvéru.\n@@ -21 +21 @@\n-Správcovia systémov čelia silnému tlaku zo strany úradov, medzi ktoré patrí americká CISA či britské NCSC. CISA zaradila zraniteľnosť do katalógu zneužitých chýb a nariadila federálnym úradom aktualizovať systémy. K útokom sa vyjadril aj generálny riaditeľ spoločnosti ThreatLocker Danny Jenkins, ktorý pre portál The Register uviedol, že podľa informácií z FBI sú ohrozené milióny firiem.\n+Správcovia systémov čelia silnému tlaku zo strany úradov, medzi, ktoré patrí americká CISA či britské NCSC. CISA zaradila zraniteľnosť do katalógu zneužitých chýb a nariadila federálnym úradom aktualizovať systémy. K útokom sa vyjadril aj generálny riaditeľ spoločnosti ThreatLocker Danny Jenkins, ktorý pre portál The Register uviedol, že podľa informácií z FBI sú ohrozené milióny firiem.\n@@ -23 +23 @@\n-Eksperti dôrazne odporúčajú okamžitú inštaláciu bezpečnostných aktualizácií pre framework .net zo 8. decembra a núdzové záplaty pre IIS z 10. decembra, po ktorých nasleduje reštart serverov. Bezpečnostné spoločnosti taktiež upozorňujú, že samotné záplatovanie nestačí, ak už bol server predtým kompromitovaný, preto je nutné skontrolovať príznaky prieniku a vykonať rotáciu kľúčov ASP.NET machine keys.\n+Experti dôrazne odporúčajú okamžitú inštaláciu bezpečnostných aktualizácií pre framework .net z 8. decembra a núdzové záplaty pre IIS z 10. decembra, po ktorých nasleduje reštart serverov. Bezpečnostné spoločnosti taktiež upozorňujú, že samotné záplatovanie nestačí, ak už bol server predtým kompromitovaný, preto je nutné skontrolovať príznaky prieniku a vykonať rotáciu kľúčov ASP.NET machine keys."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/1280px-PIIGS_Mk_4_map.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/15/iisworm.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5316835&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Trend Micro office",
+      "Microsoft IIS server",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/1280px-PIIGS_Mk_4_map.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/1280px-PIIGS_Mk_4_map.png",
+        "nazov": "PIIGS Mk 4 map.png",
+        "autor": "The original uploader was Snow storm in Eastern Asia at English Wikipedia .",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png",
+        "povod": "wikimedia",
+        "dopyt": "Trend Micro office"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/IIS_302_Riazi_%281971%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/b/be/IIS_302_Riazi_%281971%29.jpg",
+        "nazov": "IIS 302 Riazi (1971).jpg",
+        "autor": "Imperial Iranian Navy",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IIS_302_Riazi_(1971).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft IIS server"
+      },
+      {
+        "url": "https://live.staticflickr.com/2687/4202522712_676b6072d9_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/101515d7-3526-460b-ade9-8deb6f83c948/thumb/",
+        "nazov": "2009-12-17 Centrale LAN: Compagno Laptop - Hold on a little longer buddy",
+        "autor": "orcmid",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91555706@N00/4202522712",
+        "povod": "openverse",
+        "dopyt": "Microsoft IIS server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Iis_Sugianto.jpg/1280px-Iis_Sugianto.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Iis_Sugianto.jpg/1280px-Iis_Sugianto.jpg",
+        "nazov": "Iis Sugianto.jpg",
+        "autor": "General Elections Commission (Indonesian: Komisi Pemilihan Umum)",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Iis_Sugianto.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft IIS server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Enterprise_Data_Management_Solutions.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/56a9525b-8fad-4698-93d1-61789b725b0b/thumb/",
+        "nazov": "Enterprise Data Management Solutions",
+        "autor": "Enterprise data management",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=101581572",
+        "povod": "openverse",
+        "dopyt": "Microsoft IIS server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration depicting a secure corporate server interface being breached by automated malware code glowing in red and blue hues."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration depicting a secure corporate server interface being breached by automated malware code glowing in red and blue hues.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/7403e44c9867d1a3991e92d52a199835",
+  "text_agentov": {
+    "titulok": "Trend Micro hlási únik dát po zneužití kritickej chyby v Microsoft IIS",
+    "perex": "Kybernetická spoločnosť Trend Micro potvrdila únik údajov z partnerského portálu po masívnom zneužití nebezpečnej zraniteľnosti v platforme Microsoft IIS.",
+    "telo": "Spoločnosť Trend Micro varuje pred únikom dát po tom, čo útočníci zneužili široko cielenú zraniteľnosť v rozhraní Microsoft IIS známu ako NemesIIS. Kritická chyba má označenie CVE-2026-142748 a od svojho zverejnenia 8. decembra čelí masívnemu zneužívaniu v útokoch, ktoré ohrozujú tisíce serverov po celom svete.\n\n## Útok na Trend Micro a uniknuté údaje\n\nV bezpečnostnom oznámení zverejnenom na japonskom webe Trend Micro potvrdila, že patrila medzi zasiahnuté organizácie. Firma identifikovala viac ako 50-tisíc aktív v rámci svojej korporátnej skupiny, ktoré boli zraniteľnosťou potenciálne dotknuté, a prijala obranné opatrenia. Hoci spoločnosť útoky v počiatočnej fáze zachytila, útočníkom sa podarilo ukradnúť informácie zákazníkov z jedného z ovplyvnených serverov.\n\nKompromitovaný server slúžil ako zdrojový server pre Japonsko a incident odhalili počas snáh o záplatovanie. Medzi exponované dáta patrili mená, priezviská, názvy spoločností, e-mailové adresy, používateľské mená a prihlasovacie heslá do partnerského portálu firmy. Portál slúži partnerom na prístup k predajným nástrojom, školeniam či licenčným informáciám. Trend Micro resetovala všetky dotknuté heslá a zatiaľ nezaznamenala neoprávnené prihlásenia.\n\n## Celosvetová hrozba a červ NemesIIS Autohunt\n\nZraniteľnosť NemesIIS predstavuje chybu vzdialeného spúšťania kódu s maximálnym skóre závažnosti 9,8, pričom ovplyvňuje webové servery Microsoft IIS a framework ASP.NET. Objavil ju bezpečnostný výskumník Adam Kues zo spoločnosti Searchlight Cyber za pomoci modelov umelej inteligencie Daybreak od OpenAI. Ako uviedol Marcus Hutchins, ide o jednu z najzávažnejších chýb za posledné roky, pretože spúšťanie kódu v dôveryhodnom procese je pre bezpečnostné produkty ťažko detegovateľné.\n\nBezpečnostná firma ESET upozornila na šírenie škodlivého softvéru s názvom NemesIIS Autohunt, ktorý automaticky skenuje a infikuje nezáplatované systémy. Červ využíva službu Ipdeny na získavanie rozsahov IP adries a náhodne vyberá zoznamy krajín, pričom prioritne cieli na 34 štátov vrátane USA, Číny, Ruska či európskych krajín. Podľa Antona Čerepanova z ESET-u zaznamenali niekoľko desiatok inštancií tohto červa spolu s desiatkami webových shellov. Útočníci cez ne nasadzujú rôzne užitočné zaťaženia vrátane ťažiarov kryptomien Monero či ransomvéru.\n\n## Reakcia úradov a odporúčania pre správcov\n\nSprávcovia systémov čelia silnému tlaku zo strany úradov, medzi, ktoré patrí americká CISA či britské NCSC. CISA zaradila zraniteľnosť do katalógu zneužitých chýb a nariadila federálnym úradom aktualizovať systémy. K útokom sa vyjadril aj generálny riaditeľ spoločnosti ThreatLocker Danny Jenkins, ktorý pre portál The Register uviedol, že podľa informácií z FBI sú ohrozené milióny firiem.\n\nExperti dôrazne odporúčajú okamžitú inštaláciu bezpečnostných aktualizácií pre framework .net z 8. decembra a núdzové záplaty pre IIS z 10. decembra, po ktorých nasleduje reštart serverov. Bezpečnostné spoločnosti taktiež upozorňujú, že samotné záplatovanie nestačí, ak už bol server predtým kompromitovaný, preto je nutné skontrolovať príznaky prieniku a vykonať rotáciu kľúčov ASP.NET machine keys."
+  }
+}
