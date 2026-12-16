@@ -1,0 +1,477 @@
+{
+  "slug": "microsoft-varuje-pred-problemami-so-systemom-windows-11-bez-cipu-tpm",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "Microsoft upozorňuje na problémy s TPM pri Windows 11 po novom update, čo ovplyvňuje veľkú časť používateľov PC.",
+  "poznamky_pre_editora": "Doplnil som podrobnosti o error kódoch 0x80090010 a 0x80090030, presné názvy procesov ako svchost.exe a KeyPreGenTask, zmienku o historickom vyhlásení Microsoftu z júna 2021 a spred dvoch rokov o nutnosti TPM, špecifiká pre Known Issue Rollback (KIR) a Group Policies pre rôzne verzie Windows, nutnosť reštartu, postupy pre hotpatch aktualizácie a dodatočnú informáciu o problémoch s decembrovými aktualizáciami. Všetky fakty pochádzajú zo zdrojov BleepingComputer a The Register.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutými zdrojovými článkami. Žiadne zásadné problémy ani nepravdivé informácie som nenašiel.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Microsoft varuje pred problémami so systémom Windows 11 bez čipu TPM",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft warns of freezes, performance issues on PCs without TPM",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia systému Windows 11 hlásia zamŕzanie a vysoké zaťaženie procesora po nainštalovaní novembrových aktualizácií na zariadeniach bez čipu TPM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Microsoft vydala varovanie pre používateľov, ktorých zariadenia neobsahujú čip Trusted Platform Module, známy ako TPM 2.0.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po inštalácii novembrových bezpečnostných aktualizácií sa na takýchto počítačoch môžu objaviť problémy s výkonom, pomalé spúšťanie a zamŕzanie celého systému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "experience performance issues and freezes after installing the November 2026 security updates.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ťažkosti sa prejavujú najmä v prostrediach virtuálnej desktopovej infraštruktúry, kde zariadenia bez TPM trpia vysokým vyťažením procesora a oneskorením pri prihlasovaní.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows 11 devices without a TPM in virtual desktop infrastructure (VDI) environments are experiencing high CPU usage, startup or sign-in delays",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správca úloh môže ukazovať vysoké využitie procesora procesom svchost.exe",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Task Manager might show high CPU usage by svchost.exe",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v prehliadači udalostí sa zase objavujú opakujúce sa zlyhania úlohy KeyPreGenTask s chybovými kódmi 0x80090010 alebo 0x80090030.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Event Viewer might report repeated KeyPreGenTask failures (with error codes 0x80090010 or 0x80090030)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto komplikácie sa týkajú zariadení úplne bez fyzického čipu, ako aj niektorých konfigurácií virtuálneho čipu od tretích strán, hoci Microsoft zatiaľ presne nešpecifikoval, ktoré konkrétne tretie strany sú zasiahnuté.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "We asked Microsoft which ones, but the company has yet to respond.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Systém Windows 11 pritom vyžaduje TPM 2.0 ako povinnú požiadavku už od júna 2021",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In June 2021, Microsoft announced TPM 2.0 as a mandatory requirement for Windows 11",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "keď výrobca deklaroval, že tento prvok zvyšuje odolnosť voči útokom a manipuláciám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "saying it makes systems more resistant to tampering and cyberattacks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred dvoma rokmi spoločnosť opätovne zdôraznila, že prítomnosť tohto hardvéru je pre budúcnosť platformy nepriepustným štandardom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Two years ago, the company again said that having a TPM is \"a non-negotiable standard for the future of Windows\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hoci používatelia v minulosti vytvorili rôzne nástroje, skripty a techniky, aby túto požiadavku obišli a nainštalovali systém na starší hardvér.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "after Windows users created various tools, scripts, and techniques to bypass this requirement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "postihnutým používateľom odporúča zapnúť TPM 2.0 priamo v nastaveniach zariadenia, ak to hardvér podporuje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft has provided a temporary workaround which requires enabling TPM 2.0 on affected devices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre administrátorov, ktorí nemôžu čip aktivovať okamžite, pripravila dočasnú nápravu prostredníctvom funkcie Known Issue Rollback, čo je špeciálna funkcia Windows na vrátenie aktualizácií dodaných cez Windows Update.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Known Issue Rollback (KIR), a Windows feature that reverses updates delivered via Windows Update.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správcovia IT musia stiahnuť a nastaviť príslušnú politiku skupín pre konkrétnu verziu systému a nastaviť ju ako zakázanú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "IT administrators have to install and configure one of the Group Policies listed below and set it to Disabled",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podporované sú rôzne zostavy vrátane verzií pre Windows 11 a Windows Server 2025.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows 11 24H2, Windows 11 25H2, Windows 11 26H2 and Windows Server 2025 KB5132057",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na uplatnenie tejto politiky je nutné zariadenie reštartovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "You will also need to restart your device(s) to apply the Group Policy setting.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak bolo na zariadení nainštalované takzvané hotpatch predelenie, je nutné ho najprv odinštalovať a nahradiť štandardnou kumulatívnou aktualizáciou systému Windows, aby bolo možné opravu aplikovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "If your device has installed a Hotpatch update, you must uninstall it and install the corresponding standard Windows cumulative update for the KIR to apply",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podrobné pokyny pre nasadenie sú dostupné na oficiálnych stránkach podpory Microsoftu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Admins can also find guidance on deploying and configuring KIR group policies on Microsoft's support website.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho Microsoft v rovnakom období čelil hláseniam o zlyhaniach inštalácie decembrových bezpečnostných aktualizácií, ktoré súviseli s predchádzajúcimi balíkmi vydanými od októbra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "On Monday, Microsoft also confirmed it is investigating December 2026 security update failures caused by Windows updates released since October",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "vydala varowanie pre používateľov",
+        "opravene": "vydala varovanie pre používateľov",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "najmä vo vnútri prostredí virtuálnej",
+        "opravene": "najmä v prostrediach virtuálnej",
+        "dovod": "neobratná formulácia",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "už od júna 2021, kedy výrobca",
+        "opravene": "už od júna 2021, keď výrobca",
+        "dovod": "kedy vs keď",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na vrtenie aktualizácií dodaných",
+        "opravene": "na vrátenie aktualizácií dodaných",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "takzvané hotpatch predelenie, je",
+        "opravene": "takzvané hotpatch predelenie, je",
+        "dovod": "súlad s významom",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ahujú čip Trusted Platform Module, známy ako TPM 2.0. Po inštalácii novembrových bez",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "svchost",
+        "kontext": "ovať vysoké využitie procesora procesom svchost.exe, pričom pozadie služieb vykazuje ne",
+        "navrhy": [
+          "suchosť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exe",
+        "kontext": "oké využitie procesora procesom svchost.exe, pričom pozadie služieb vykazuje nezrov",
+        "navrhy": [
+          "EXE",
+          "Ede",
+          "Ele"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "0x80090010",
+        "kontext": "a úlohy KeyPreGenTask s chybovými kódmi 0x80090010 alebo 0x80090030.\n\nTieto komplikácie sa",
+        "navrhy": [
+          "0×80090010"
+        ],
+        "dovod": "Zameňte písmeno 'x' za znak násobenia: \"0×80090010\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "0x80090030",
+        "kontext": "Task s chybovými kódmi 0x80090010 alebo 0x80090030.\n\nTieto komplikácie sa týkajú zariadení",
+        "navrhy": [
+          "0×80090030"
+        ],
+        "dovod": "Zameňte písmeno 'x' za znak násobenia: \"0×80090030\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ystém Windows 11 pritom vyžaduje TPM 2.0 ako povinnú požiadavku už od júna 2021, keď",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "e konkrétnu verziu systému a nastaviť ju ako zakázanú. Podporované sú rôzne zostavy ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": "olo na zariadení nainštalované takzvané hotpatch predelenie, je nutné ho najprv odinštal",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosť Microsoft vydala varowanie pre používateľov, ktorých zariadenia neobsahujú čip Trusted Platform Module, známy ako TPM 2.0. Po inštalácii novembrových bezpečnostných aktualizácií sa na takýchto počítačoch môžu objaviť problémy s výkonom, pomalé spúšťanie a zamŕzanie celého systému.\n+Spoločnosť Microsoft vydala varovanie pre používateľov, ktorých zariadenia neobsahujú čip Trusted Platform Module, známy ako TPM 2.0. Po inštalácii novembrových bezpečnostných aktualizácií sa na takýchto počítačoch môžu objaviť problémy s výkonom, pomalé spúšťanie a zamŕzanie celého systému.\n@@ -9 +9 @@\n-Podľa informácií, ktoré zverejnil portál BleepingComputer, sa ťažkosti prejavujú najmä vo vnútri prostredí virtuálnej desktopovej infraštruktúry, kde zariadenia bez TPM trpia vysokým vyťažením procesora a oneskorením pri prihlasovaní. Portál The Register doplnil, že Správca úloh môže ukazovať vysoké využitie procesora procesom svchost.exe, pričom pozadie služieb vykazuje nezrovnalosti. V prehliadači udalostí sa zase objavujú opakujúce sa zlyhania úlohy KeyPreGenTask s chybovými kódmi 0x80090010 alebo 0x80090030.\n+Podľa informácií, ktoré zverejnil portál BleepingComputer, sa ťažkosti prejavujú najmä v prostrediach virtuálnej desktopovej infraštruktúry, kde zariadenia bez TPM trpia vysokým vyťažením procesora a oneskorením pri prihlasovaní. Portál The Register doplnil, že Správca úloh môže ukazovať vysoké využitie procesora procesom svchost.exe, pričom pozadie služieb vykazuje nezrovnalosti. V prehliadači udalostí sa zase objavujú opakujúce sa zlyhania úlohy KeyPreGenTask s chybovými kódmi 0x80090010 alebo 0x80090030.\n@@ -11 +11 @@\n-Tieto komplikácie sa týkajú zariadení úplne bez fyzického čipu, ako aj niektorých konfigurácií virtuálneho čipu od tretích strán, hoci Microsoft zatiaľ presne nešpecifikoval, ktoré konkrétne tretie strany sú zasiahnuté. Systém Windows 11 pritom vyžaduje TPM 2.0 ako povinnú požiadavku už od júna 2021, kedy výrobca deklaroval, že tento prvok zvyšuje odolnosť voči útokom a manipuláciám. Pred dvoma rokmi spoločnosť opätovne zdôraznila, že prítomnosť tohto hardvéru je pre budúcnosť platformy nepriepustným štandardom, hoci používatelia v minulosti vytvorili rôzne nástroje, skripty a techniky, aby túto požiadavku obišli a nainštalovali systém na starší hardvér.\n+Tieto komplikácie sa týkajú zariadení úplne bez fyzického čipu, ako aj niektorých konfigurácií virtuálneho čipu od tretích strán, hoci Microsoft zatiaľ presne nešpecifikoval, ktoré konkrétne tretie strany sú zasiahnuté. Systém Windows 11 pritom vyžaduje TPM 2.0 ako povinnú požiadavku už od júna 2021, keď výrobca deklaroval, že tento prvok zvyšuje odolnosť voči útokom a manipuláciám. Pred dvoma rokmi spoločnosť opätovne zdôraznila, že prítomnosť tohto hardvéru je pre budúcnosť platformy nepriepustným štandardom, hoci používatelia v minulosti vytvorili rôzne nástroje, skripty a techniky, aby túto požiadavku obišli a nainštalovali systém na starší hardvér.\n@@ -15 +15 @@\n-Kým spoločnosť situáciu ďalej prešetruje a hľadá hlbšiu príčinu, postihnutým používateľom odporúča zapnúť TPM 2.0 priamo v nastaveniach zariadenia, ak to hardvér podporuje. Pre administrátorov, ktorí nemôžu čip aktivovať okamžite, pripravila dočasnú nápravu prostredníctvom funkcie Known Issue Rollback, čo je špeciálna funkcia Windows na vrtenie aktualizácií dodaných cez Windows Update.\n+Kým spoločnosť situáciu ďalej prešetruje a hľadá hlbšiu príčinu, postihnutým používateľom odporúča zapnúť TPM 2.0 priamo v nastaveniach zariadenia, ak to hardvér podporuje. Pre administrátorov, ktorí nemôžu čip aktivovať okamžite, pripravila dočasnú nápravu prostredníctvom funkcie Known Issue Rollback, čo je špeciálna funkcia Windows na vrátenie aktualizácií dodaných cez Windows Update."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_14S.jpg/1280px-HP_Laptop_14S.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows11.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5230480&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Windows 11 laptop",
+      "TPM chip",
+      "computer motherboard"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_14S.jpg/1280px-HP_Laptop_14S.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HP_Laptop_14S.jpg/1280px-HP_Laptop_14S.jpg",
+        "nazov": "HP Laptop 14S.jpg",
+        "autor": "MayankMurthy0606",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HP_Laptop_14S.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows 11 laptop"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52581636861_eddfdcc841_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/134d8d5a-2fb0-49f9-8f36-7de70c11cb61/thumb/",
+        "nazov": "HP Windows 11 Laptop",
+        "autor": "slgckgc",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/14771153@N04/52581636861",
+        "povod": "openverse",
+        "dopyt": "Windows 11 laptop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/TPM_Asus.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/6/64/TPM_Asus.jpg",
+        "nazov": "TPM Asus.jpg",
+        "autor": "FxJ",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:TPM_Asus.jpg",
+        "povod": "wikimedia",
+        "dopyt": "TPM chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/47/121193384_21b67de9b0_m.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0136e31a-d368-41bb-b1b3-d1f90c63447e/thumb/",
+        "nazov": "tpm chip closeup.png",
+        "autor": "Paolo Attivissimo",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/97906049@N00/121193384",
+        "povod": "openverse",
+        "dopyt": "TPM chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/5129/5228433146_02c96cc88e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/632fd43f-f822-41d4-a7d0-03d24c0df3cb/thumb/",
+        "nazov": "computer motherboard tracks",
+        "autor": "Creativity103",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/36894712@N04/5228433146",
+        "povod": "openverse",
+        "dopyt": "computer motherboard"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/MEMZ_running_on_Windows_11.jpg/1280px-MEMZ_running_on_Windows_11.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/MEMZ_running_on_Windows_11.jpg/1280px-MEMZ_running_on_Windows_11.jpg",
+        "nazov": "MEMZ running on Windows 11.jpg",
+        "autor": "Paowee",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:MEMZ_running_on_Windows_11.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows 11 laptop"
+      },
+      {
+        "url": "https://live.staticflickr.com/2733/4135220672_bd04acf968_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4a1fe35b-e99d-4f73-9a0f-db8b3cec87de/thumb/",
+        "nazov": "Working at home",
+        "autor": "gibsonsgolfer",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/25728552@N00/4135220672",
+        "povod": "openverse",
+        "dopyt": "Windows 11 laptop"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lenovo_N20_Chrome_-_motherboard_-_Infineon_SLB9655TT12-49890.jpg/1280px-Lenovo_N20_Chrome_-_motherboard_-_Infineon_SLB9655TT12-49890.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lenovo_N20_Chrome_-_motherboard_-_Infineon_SLB9655TT12-49890.jpg/1280px-Lenovo_N20_Chrome_-_motherboard_-_Infineon_SLB9655TT12-49890.jpg",
+        "nazov": "Lenovo N20 Chrome - motherboard - Infineon SLB9655TT12-49890.jpg",
+        "autor": "Raimond Spekking",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Lenovo_N20_Chrome_-_motherboard_-_Infineon_SLB9655TT12-49890.jpg",
+        "povod": "wikimedia",
+        "dopyt": "TPM chip"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing a computer motherboard with a highlighted missing hardware chip and digital warning codes on a dark background."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing a computer motherboard with a highlighted missing hardware chip and digital warning codes on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/775865e07a889c080b831d293d2e7d8e",
+  "text_agentov": {
+    "titulok": "Microsoft varuje pred problémami so systémom Windows 11 bez čipu TPM",
+    "perex": "Používatelia systému Windows 11 hlásia zamŕzanie a vysoké zaťaženie procesora po nainštalovaní novembrových aktualizácií na zariadeniach bez čipu TPM.",
+    "telo": "Spoločnosť Microsoft vydala varovanie pre používateľov, ktorých zariadenia neobsahujú čip Trusted Platform Module, známy ako TPM 2.0. Po inštalácii novembrových bezpečnostných aktualizácií sa na takýchto počítačoch môžu objaviť problémy s výkonom, pomalé spúšťanie a zamŕzanie celého systému.\n\n## Problémy s výkonom a chybové hlásenia\n\nPodľa informácií, ktoré zverejnil portál BleepingComputer, sa ťažkosti prejavujú najmä v prostrediach virtuálnej desktopovej infraštruktúry, kde zariadenia bez TPM trpia vysokým vyťažením procesora a oneskorením pri prihlasovaní. Portál The Register doplnil, že Správca úloh môže ukazovať vysoké využitie procesora procesom svchost.exe, pričom pozadie služieb vykazuje nezrovnalosti. V prehliadači udalostí sa zase objavujú opakujúce sa zlyhania úlohy KeyPreGenTask s chybovými kódmi 0x80090010 alebo 0x80090030.\n\nTieto komplikácie sa týkajú zariadení úplne bez fyzického čipu, ako aj niektorých konfigurácií virtuálneho čipu od tretích strán, hoci Microsoft zatiaľ presne nešpecifikoval, ktoré konkrétne tretie strany sú zasiahnuté. Systém Windows 11 pritom vyžaduje TPM 2.0 ako povinnú požiadavku už od júna 2021, keď výrobca deklaroval, že tento prvok zvyšuje odolnosť voči útokom a manipuláciám. Pred dvoma rokmi spoločnosť opätovne zdôraznila, že prítomnosť tohto hardvéru je pre budúcnosť platformy nepriepustným štandardom, hoci používatelia v minulosti vytvorili rôzne nástroje, skripty a techniky, aby túto požiadavku obišli a nainštalovali systém na starší hardvér.\n\n## Odporúčané riešenia a dočasné opravy\n\nKým spoločnosť situáciu ďalej prešetruje a hľadá hlbšiu príčinu, postihnutým používateľom odporúča zapnúť TPM 2.0 priamo v nastaveniach zariadenia, ak to hardvér podporuje. Pre administrátorov, ktorí nemôžu čip aktivovať okamžite, pripravila dočasnú nápravu prostredníctvom funkcie Known Issue Rollback, čo je špeciálna funkcia Windows na vrátenie aktualizácií dodaných cez Windows Update.\n\nSprávcovia IT musia stiahnuť a nastaviť príslušnú politiku skupín pre konkrétnu verziu systému a nastaviť ju ako zakázanú. Podporované sú rôzne zostavy vrátane verzií pre Windows 11 a Windows Server 2025. Na uplatnenie tejto politiky je nutné zariadenie reštartovať. Ak bolo na zariadení nainštalované takzvané hotpatch predelenie, je nutné ho najprv odinštalovať a nahradiť štandardnou kumulatívnou aktualizáciou systému Windows, aby bolo možné opravu aplikovať. Podrobné pokyny pre nasadenie sú dostupné na oficiálnych stránkach podpory Microsoftu.\n\nTento technický incident pripomína, že obídenie oficiálnych hardvérových požiadaviek môže viesť k nestabilite pri dlhodobom používaní operačného systému a prijímaní ďalších záplat. Okrem toho Microsoft v rovnakom období čelil hláseniam o zlyhaniach inštalácie decembrových bezpečnostných aktualizácií, ktoré súviseli s predchádzajúcimi balíkmi vydanými od októbra."
+  }
+}
