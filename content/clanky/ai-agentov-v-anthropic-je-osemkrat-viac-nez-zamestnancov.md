@@ -7,7 +7,7 @@ tagy:
   - AI agents
   - productivity
   - swarm AI
-publikovane: 2026-12-16T04:46:40+00:00
+publikovane: 2026-12-16T08:30:43Z
 obrazok:
   src: /obrazky/ai-agentov-v-anthropic-je-osemkrat-viac-nez-zamestnancov.webp
   alt: "Ilustrácia k článku: AI agentov v Anthropic je osemkrát viac než zamestnancov"
@@ -19,6 +19,7 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
   - nazov: "Tom's Hardware: AI agents at Anthropic now outnumber employees 8 to 1"
     url: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
