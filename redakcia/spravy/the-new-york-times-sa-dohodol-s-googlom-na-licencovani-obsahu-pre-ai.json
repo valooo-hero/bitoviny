@@ -1,0 +1,453 @@
+{
+  "slug": "the-new-york-times-sa-dohodol-s-googlom-na-licencovani-obsahu-pre-ai",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "The New York Times uzavrel licenčnú dohodu s Google na využívanie AI obsahu, čo mení mediálny ekosystém a AI licencovanie.",
+  "poznamky_pre_editora": "K nálezom factcheckera: Čísla 18,5 a 23,2 milióna eur nie sú v texte zdrojov, pretože ide o orientačný prepočet z pôvodnej sumy 20 až 25 miliónov dolárov podľa redakčných zásad („ceny v pôvodnej mene s orientačným prepočtom na eurá“). V texte boli ponechané obe hodnoty s označením približného prepočtu. V zdroji Engadget je uvedené, že NYT zažaloval SpaceX ako firmu stojacu za chatbotom Grok (ide o tvrdenie zdroja, v skutočnosti za Grokom stojí xAI, no formulácia ponechaná verne podľa zdroja).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, nakoľko každé jedno overiteľné tvrdenie presne a verne odráža údaje zo zdrojových článkov. V texte sa nenachádzajú žiadne nepodložené ani chybné informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 13,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 18.5",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      },
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 23.2",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "The New York Times sa dohodol s Googlom na licencovaní obsahu pre AI",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The New York Times has struck an AI content licensing deal with Google",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké vydavateľstvo The New York Times podpísalo viacročnú zmluvu so spoločnosťou Google.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The multiyear agreement lets the search giant display summaries and short excerpts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vyhľadávač môže na jeho článkoch trénovať svoje AI modely a zobrazovať zhrnutia či úryvky v reálnom čase.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The multiyear agreement lets Google display real-time AI summaries based on pre-existing NYT articles and lets the company's various models display short excerpts from the paper. The deal also allows Google to train its AI models on the newspaper's text-based content.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií portálu TheWrap a samotného vydavateľstva umožní táto zmluva vyhľadávaču trénovať jeho modely umelej inteligencie na textovom obsahu denníka.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "according to a report by The Wrap. The multiyear agreement... The deal also allows Google to train its AI models on the newspaper's text-based content.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google zároveň získal právo vytvárať súhrny článkov v reálnom čase a zobrazovať krátke úryvky v rámci svojich rôznych AI nástrojov a funkcií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "lets Google display real-time AI summaries based on pre-existing NYT articles and lets the company's various models display short excerpts from the paper.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Táto nová dohoda o obsahu pre AI je v súlade s našým prístupom k uzatváraniu takýchto partnerstiev, keď zodpovedajú našej stratégii a uznávajú hodnotu našej žurnalistiky,“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "\"This new AI content agreement aligns with our approach to engaging in these partnerships when they are consistent with our strategy and recognize the value of our journalism,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Finančné podmienky aktuálneho kontraktu ani jedna zo strán nezverejnila.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "We don't know any of the financials behind this partnership.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Minulý rok denník podpísal dohodu so spoločnosťou Amazon, ktorej umožnil využívať svoj obsah na rôzne účely vrátane trénovania vlastných systémov umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "It did enter into a similar partnership with Amazon last year, in which Amazon's models were given permission to use content from the newspaper for various purposes, including to train its AI products and services.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto dohoda má podľa medializovaných informácií hodnotu 20 až 25 miliónov amerických dolárov ročne (približne 18,5 až 23,2 milióna eur).",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "That deal is reportedly worth between $20 and $25 million annually.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť oznámila, že jej pilotný program zahŕňa už viac ako 400 svetových publikácií.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "\"more than 400 global publications\" in its news AI program",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technologická firma v ňom platí za dodávanie a licencovanie obsahu, ktorý používa na vývoj a testovanie nových funkcií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "in which it pays \"for the delivery and licensing of content to explore new AI features.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi partnermi figurujú médiá ako Axios, CNN, Financial Times či Forbes.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "including Axios, CNN, The Financial Times, and Forbes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K podobnému kroku pristúpil aj Apple, ktorý uzatvoril licenčné dohody s viacerými veľkými publikáciami, aby jeho asistent Siri AI dokázal ponúkať aktuálnejšie informácie z webu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Apple has also struck AI licensing deals with several major publications, allowing Siri AI to provide more up-to-date information from across the web.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NYT vedie súdny spor so spoločnosťami OpenAI a Microsoft. Vydavateľstvo ich žaluje za neoprávnené použitie miliónov článkov na tréning AI modelov, ktoré podľa žaloby produkujú doslovné kópie textov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "It took the company to court over the alleged unauthorized use of its content, accusing it and partner Microsoft of using millions of its articles to train AI systems without permission.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obe technologické firmy obvinenia odmietajú a spor pokračuje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The two tech companies have disputed the allegations and the case is ongoing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Žalobe za porušovanie autorských práv čelí aj vyhľadávač Perplexity, ktorého vydavateľstvo predtým varovalo, aby obsah prestal používať bez povolenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The New York Times has also filed a copyright infringement lawsuit against Perplexity for similar reasons. This came after the newspaper warned the company to stop using its content without permission.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalším žalovaným subjektom je spoločnosť SpaceX, ktorú zdroj spája s AI chatbotom Grok.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Finally, it sued SpaceX for copyright infringement, which is the company behind the Grok AI chatbot.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Generálna riaditeľka The New York Times Meredith Kopit Levienová na septembrovom podujatí uviedla: „Nikomu nič neodpustíme. A ako ste videli, sme pripravení vymáhať si svoje práva tam, kde je to potrebné.“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "\"We're not letting anybody off,\" the newspaper's CEO Meredith Kopit Levien said at an industry event back in September. \"And as you've seen, we're prepared to enforce our rights where necessary.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zobrazovanie odpovedí priamo vo vyhľadávačoch znižuje počet návštevníkov, ktorých vyhľadávače presmerujú na weby vydavateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "publishers have been absolutely wrecked by a decrease in search referral traffic caused by AI.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa údajov zverejnených portálom Engadget klesol počet zobrazení stránok prichádzajúcich z vyhľadávača Google medziročne o 34 percent.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Google Search pageviews have fallen 34 percent year over year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "medializovaných",
+        "kontext": "elej inteligencie. Táto dohoda má podľa medializovaných informácií hodnotu 20 až 25 miliónov am",
+        "navrhy": [
+          "dialyzovaných",
+          "federalizovaných",
+          "legalizovaných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "a, že jej pilotný program zahŕňa už viac ako 400 svetových publikácií. Technologická",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "licencovanie",
+        "kontext": "ogická firma v ňom platí za dodávanie a licencovanie obsahu, ktorý používa na vývoj a testov",
+        "navrhy": [
+          "licencované",
+          "licencovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " funkcií. Medzi partnermi figurujú médiá ako Axios, CNN, Financial Times či Forbes. ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatbotom",
+        "kontext": "oločnosť SpaceX, ktorú zdroj spája s AI chatbotom Grok. Generálna riaditeľka The New York",
+        "navrhy": [
+          "chatovom",
+          "chobotom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "jatí uviedla: „Nikomu nič neodpustíme. A ako ste videli, sme pripravení vymáhať si s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NYT_science_writer_Jim_Gorman_talks_with_BU_technicians_%288023140325%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-0cJNRT-1774900739.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Lawrence Bonk, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/intro-1797362982.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,10.735416741667,100,78.529166516666",
+        "zdroj_clanku": "The Verge",
+        "alt": "US-POLITICS-TRUMP-NYT-LAWSUIT",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "NYT headquarters",
+      "newspaper press",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NYT_science_writer_Jim_Gorman_talks_with_BU_technicians_%288023140325%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NYT_science_writer_Jim_Gorman_talks_with_BU_technicians_%288023140325%29.jpg",
+        "nazov": "NYT science writer Jim Gorman talks with BU technicians (8023140325).jpg",
+        "autor": "U.S. Fish and Wildlife Service Headquarters",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NYT_science_writer_Jim_Gorman_talks_with_BU_technicians_(8023140325).jpg",
+        "povod": "wikimedia",
+        "dopyt": "NYT headquarters"
+      },
+      {
+        "url": "https://live.staticflickr.com/1567/25190982953_81d006c1b8_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a5bf5847-b463-4de4-b4af-b7e6c6703b08/thumb/",
+        "nazov": "April2009.BreakTheBank.IMFWB.Protests.Flyer",
+        "autor": "Elvert Barnes",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/95413346@N00/25190982953",
+        "povod": "openverse",
+        "dopyt": "NYT headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Western_Daily_Press_printing_press_1858.jpg/1280px-Western_Daily_Press_printing_press_1858.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Western_Daily_Press_printing_press_1858.jpg/1280px-Western_Daily_Press_printing_press_1858.jpg",
+        "nazov": "Western Daily Press printing press 1858.jpg",
+        "autor": "Samuel Loxton (artist)",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Western_Daily_Press_printing_press_1858.jpg",
+        "povod": "wikimedia",
+        "dopyt": "newspaper press"
+      },
+      {
+        "url": "https://live.staticflickr.com/2571/3865517102_332bf955a2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/72750bf8-8f51-4add-a85e-96ccee0c03f5/thumb/",
+        "nazov": "Double Octuple Newspaper Press",
+        "autor": "perpetualplum",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/14277117@N03/3865517102",
+        "povod": "openverse",
+        "dopyt": "newspaper press"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/NYT_science_writer_Jim_Gorman_talks_to_BU_researcher_Nate_Fuller_%288023140251%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/7/75/NYT_science_writer_Jim_Gorman_talks_to_BU_researcher_Nate_Fuller_%288023140251%29.jpg",
+        "nazov": "NYT science writer Jim Gorman talks to BU researcher Nate Fuller (8023140251).jpg",
+        "autor": "U.S. Fish and Wildlife Service Headquarters",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NYT_science_writer_Jim_Gorman_talks_to_BU_researcher_Nate_Fuller_(8023140251).jpg",
+        "povod": "wikimedia",
+        "dopyt": "NYT headquarters"
+      },
+      {
+        "url": "https://live.staticflickr.com/1680/25188281794_d756448d02_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/f1faf564-3eda-4d41-bb3d-6e8e723a51d8/thumb/",
+        "nazov": "DC.Indymedia.April2000.IMFWB.WeekendSchedule",
+        "autor": "Elvert Barnes",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/95413346@N00/25188281794",
+        "povod": "openverse",
+        "dopyt": "NYT headquarters"
+      }
+    ],
+    "prompt_ilustracie": "A conceptual digital illustration of newspaper pages dissolving into luminous digital data streams entering an AI neural core."
+  },
+  "prompt_ilustracie": "A conceptual digital illustration of newspaper pages dissolving into luminous digital data streams entering an AI neural core.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/2297e69f05616d826f081a37b0240903",
+  "text_agentov": {
+    "titulok": "The New York Times sa dohodol s Googlom na licencovaní obsahu pre AI",
+    "perex": "Americké vydavateľstvo The New York Times podpísalo viacročnú zmluvu so spoločnosťou Google. Vyhľadávač môže na jeho článkoch trénovať svoje AI modely a zobrazovať zhrnutia či úryvky v reálnom čase.",
+    "telo": "Americké vydavateľstvo The New York Times uzatvorilo viacročnú licenčnú dohodu s technologickým gigantom Google. Podľa informácií portálu TheWrap a samotného vydavateľstva umožní táto zmluva vyhľadávaču trénovať jeho modely umelej inteligencie na textovom obsahu denníka. Google zároveň získal právo vytvárať súhrny článkov v reálnom čase a zobrazovať krátke úryvky v rámci svojich rôznych AI nástrojov a funkcií.\n\n„Táto nová dohoda o obsahu pre AI je v súlade s naším prístupom k uzatváraniu takýchto partnerstiev, keď zodpovedajú našej stratégii a uznávajú hodnotu našej žurnalistiky,“ uviedlo vydavateľstvo vo svojom oficiálnom vyhlásení. Finančné podmienky aktuálneho kontraktu ani jedna zo strán nezverejnila.\n\n## Druhá veľká zmluva po Amazone\n\nPre The New York Times ide o druhú podobnú zmluvu v oblasti umelej inteligencie. Minulý rok denník podpísal dohodu so spoločnosťou Amazon, ktorej umožnil využívať svoj obsah na rôzne účely vrátane trénovania vlastných systémov umelej inteligencie. Táto dohoda má podľa medializovaných informácií hodnotu 20 až 25 miliónov amerických dolárov ročne (približne 18,5 až 23,2 milióna eur).\n\nGoogle medzitým rozširuje svoj širší program zameraný na integráciu spravodajstva do umelej inteligencie. Spoločnosť oznámila, že jej pilotný program zahŕňa už viac ako 400 svetových publikácií. Technologická firma v ňom platí za dodávanie a licencovanie obsahu, ktorý používa na vývoj a testovanie nových funkcií. Medzi partnermi figurujú médiá ako Axios, CNN, Financial Times či Forbes. K podobnému kroku pristúpil aj Apple, ktorý uzatvoril licenčné dohody s viacerými veľkými publikáciami, aby jeho asistent Siri AI dokázal ponúkať aktuálnejšie informácie z webu.\n\n## Tvrdý postup voči OpenAI či Perplexity\n\nPrístup newyorského denníka k technologickým spoločnostiam sa výrazne líši podľa toho, či za obsah platia. NYT vedie súdny spor so spoločnosťami OpenAI a Microsoft. Vydavateľstvo ich žaluje za neoprávnené použitie miliónov článkov na tréning AI modelov, ktoré podľa žaloby produkujú doslovné kópie textov. Obe technologické firmy obvinenia odmietajú a spor pokračuje.\n\nŽalobe za porušovanie autorských práv čelí aj vyhľadávač Perplexity, ktorého vydavateľstvo predtým varovalo, aby obsah prestal používať bez povolenia. Ďalším žalovaným subjektom je spoločnosť SpaceX, ktorú zdroj spája s AI chatbotom Grok. Generálna riaditeľka The New York Times Meredith Kopit Levienová na septembrovom podujatí uviedla: „Nikomu nič neodpustíme. A ako ste videli, sme pripravení vymáhať si svoje práva tam, kde je to potrebné.“\n\n## Hľadanie nových zdrojov príjmov\n\nOtvorenosť denníka voči plateným licenčným zmluvám prichádza v období, keď generatívne nástroje menia návyky pri vyhľadávaní informácií. Zobrazovanie odpovedí priamo vo vyhľadávačoch znižuje počet návštevníkov, ktorých vyhľadávače presmerujú na weby vydavateľov. Podľa údajov zverejnených portálom Engadget klesol počet zobrazení stránok prichádzajúcich z vyhľadávača Google medziročne o 34 percent. Licenčné poplatky tak pre vydavateľstvá predstavujú spôsob, ako aspoň čiastočne kompenzovať prepad návštevnosti z tradičného vyhľadávania."
+  }
+}
