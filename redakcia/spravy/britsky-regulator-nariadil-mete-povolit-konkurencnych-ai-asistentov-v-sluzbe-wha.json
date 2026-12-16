@@ -1,0 +1,381 @@
+{
+  "slug": "britsky-regulator-nariadil-mete-povolit-konkurencnych-ai-asistentov-v-sluzbe-wha",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "Britská CMA nariadila WhatsApp povoliť konkurenčným AI agentom, čo je dôležitý precedens pre reguláciu AI v komunikačných platformách.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú na podstate sporu aj nariadených predbežných opatreniach CMA. TechCrunch sa detailnejšie venoval konkrétnym zablokovaným službám (Instinct, Luzia, Zapia, Twin) a vyjadreniu Mety k API, kým The Register priniesol presné lehoty (5 dní na úpravu zmluvných podmienok, 15 dní na správu o plnení) a kontext vyšetrovania Európskou komisiou. Do textu som zapracovala obe roviny vrátane európskeho kontextu.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne presný a spoľahlivý, pričom všetky uvedené fakty, čísla, citácie aj kontext presne zodpovedajú zdrojovým článkom. V texte sa nenachádzajú žiadne nepodložené tvrdenia, vecné chyby ani faktické rozpory.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Britský protimonopolný úrad nariadil spoločnosti Meta, aby okamžite prestala blokovať cudzích AI agentov vo WhatsAppe.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Britain's competition watchdog has ordered Meta to stop blocking rival AI agents from WhatsApp immediately",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta musí do piatich pracovných dní upraviť zmluvné podmienky platformy WhatsApp Business.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "amend its terms within five working days amid concerns it is favoring its own AI offerings.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podmienky musia umožniť vývojárom tretích strán odosielať správy používateľom s britskými telefónnymi číslami (+44).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "rewrite its WhatsApp Business Platform terms to allow third-party AI assistants and agents to send messages to users with UK (+44) phone numbers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "CMA uvalil predbežné opatrenia necelý týždeň po spustení vyšetrovania zneužitia dominantného postavenia.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "imposed interim measures on Monday, less than a week after launching an investigation into whether Meta is abusing its dominant market position",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta minulý mesiac uviedla v Spojenom kráľovstve vlastného AI agenta Muse.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "At the heart of the probe is Muse, Meta's AI agent, which the company launched in the UK last month.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sarah Cardellová uviedla, že úrad konal rýchlo pre bezprostrednú hrozbu odstránenia konkurenčných AI agentov.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "\"We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp,\" said CMA chief executive Sarah Cardell.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obmedzenia zo strany platformy by podľa Cardellovej mohli znížiť výber používateľov a oslabiť hospodársku súťaž.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "reducing consumer choice and weakening competition at the critical moment these services first come to market",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sadzby a obchodné podmienky pre poskytovateľov umelej inteligencie musia byť minimálne také výhodné, aké platili pre ostatné podniky k 8. decembru.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "give AI providers terms, including pricing, at least as favorable as those offered to other businesses on December 8.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Poskytovatelia vyradených botov musia dostať právo poslať správu svojim britským používateľom a oznámiť im návrat.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "AI providers that previously had to bid farewell to their British WhatsApp users must also be allowed to message them to let them know they're back.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zakladateľ asistenta Instinct Noah Shinn oznámil ukončenie prevádzky na WhatsAppe po 14. decembri.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "its agent had to stop serving users on the messaging app after December 14.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľom asistenta Instinct bola ponúknutá možnosť prejsť na Signal, Telegram, iMessage či novú aplikáciu pre Android.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobným obmedzeniam čelili aj služby Luzia, Zapia a francúzsky startup Twin.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "several companies that provide agents, like Luzia and Zapia, were still impacted. More recently, French startup Twin was also affected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta má 15 pracovných dní na predloženie správy o splnení nariadení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Meta has 15 working days to tell the CMA what it has done to comply.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Za nesplnenie nariadenia hrozí pokuta až do výšky 5 percent celosvetového obratu alebo denné sankcie do 5 percent z denného obratu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "fine of up to 5 percent of its worldwide turnover, daily penalties of up to 5 percent of its daily worldwide turnover, or both.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa hovorcu Mety sa zákaz WhatsApp Business API vzťahuje na všetkých asistentov a Muse toto rozhranie nevyužíva.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "applies to all AI assistants and that Muse itself doesn’t use that API to serve customers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Mety je nesprávne predpokladať, že WhatsApp Business API je kľúčovým distribučným kanálom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "This logic incorrectly assumes the WhatsApp Business API is a key distribution channel for these chatbots",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta v minulosti argumentovala, že distribúcia AI agentov cez Business API zaťažuje jej infraštruktúru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "In the past, Meta noted that using WhatsApp’s Business API to distribute AI agents burdens its infrastructure.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta umožňuje pripojiť najviac päť osobných agentov cez kľúč API len v niekoľkých krajinách a bez prístupu k skupinovým četom.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "connect up to five personal AI agents to WhatsApp by using an API key, but agents connected in this way cannot access anything beyond one chat",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Európska komisia začala protimonopolné vyšetrovanie v decembri minulého roka po stiahnutí chatbotov firiem OpenAI a Microsoft.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The European Commission opened an antitrust investigation in December last year after changes to WhatsApp's business API terms prompted both OpenAI and Microsoft",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI vtedy uviedla, že ChatGPT cez WhatsApp používalo viac ako 50 miliónov ľudí.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "OpenAI said at the time that more than 50 million people had used ChatGPT through WhatsApp.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Brusel v predbežných zisteniach z februára obvinil Metu zo zneužitia dominantného postavenia a uvalil vlastné predbežné opatrenia.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Brussels escalated its probe in February , accusing Meta of abusing its market dominance in a preliminary finding, and has since imposed interim measures",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "právne",
+        "kontext": "odmienky a hrozba vysokých pokút\n\nPodľa právne záväzného nariadenia nesmie Meta znevýh",
+        "navrhy": [
+          "právneho"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (právne) \"právneho\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "botov",
+        "kontext": "iky k 8. decembru. Tvorcovia vyradených botov navyše dostanú právo osloviť svojich bý",
+        "navrhy": [
+          "Bohov",
+          "Otov",
+          "bitov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startup",
+        "kontext": "li aj služby Luzia, Zapia či francúzsky startup Twin.\n\nMeta má teraz 15 pracovných dní ",
+        "navrhy": [
+          "štartu",
+          "štartuj",
+          "star tup"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "regulátorovi",
+        "kontext": "a má teraz 15 pracovných dní na to, aby regulátorovi predložila správu o plnení nariadení. A",
+        "navrhy": [
+          "regulátorov",
+          "regulátor ovi",
+          "regulátorov i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatbotov",
+        "kontext": "a, keď zmeny podmienok viedli k odchodu chatbotov firiem OpenAI a Microsoft z WhatsAppu. ",
+        "navrhy": [
+          "chobotov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dominancie",
+        "kontext": "ebruári predbežne konštatoval zneužitie dominancie a rovnako uvalil predbežné opatrenia.",
+        "navrhy": [
+          "dominancia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/5602/31177097122_774f78d10c.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Ivan Mehta",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=254388&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "The Whatsapp app logo can be seen on the display of a smartphone on September 2, 2025. (Image: Matthias Balk/picture alliance via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "WhatsApp chat screen",
+      "AI chatbot",
+      "smartphone messaging"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/5602/31177097122_774f78d10c.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/6fceb6dc-bb00-45f6-87df-f2fa188ab802/thumb/",
+        "nazov": "Como Hacer videollamadas en Whatsapp Gratis – Descarga APK",
+        "autor": "Asesoría en Telefonía Celular",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/146760416@N03/31177097122",
+        "povod": "openverse",
+        "dopyt": "WhatsApp chat screen"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Reading_the_smartphone_messages_instead_of_the_book_%2835225380945%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ba6b57a1-0446-4069-be6d-9a1023ad0ec7/thumb/",
+        "nazov": "Reading the smartphone messages instead of the book (35225380945)",
+        "autor": "Pedro Ribeiro Simões from Lisboa, Portugal",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=85144658",
+        "povod": "openverse",
+        "dopyt": "smartphone messaging"
+      },
+      {
+        "url": "https://live.staticflickr.com/8099/8567961719_149876676a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb01119a-80bd-43ea-8823-1cabe645a43a/thumb/",
+        "nazov": "Communication",
+        "autor": "kleuske",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/96798515@N00/8567961719",
+        "povod": "openverse",
+        "dopyt": "smartphone messaging"
+      },
+      {
+        "url": "https://live.staticflickr.com/5696/22389367255_6ba8a17d76_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0e5e51f0-6116-483f-b26a-d89d0df3a7d8/thumb/",
+        "nazov": "Messaging on smartphone",
+        "autor": "StockyPics",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/135371437@N04/22389367255",
+        "povod": "openverse",
+        "dopyt": "smartphone messaging"
+      }
+    ],
+    "prompt_ilustracie": "A conceptual digital illustration of an open communication network with bright data nodes breaking through a semi-transparent digital wall."
+  },
+  "prompt_ilustracie": "A conceptual digital illustration of an open communication network with bright data nodes breaking through a semi-transparent digital wall.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/2b77a68bfeda76e982f486b3edb7171e",
+  "text_agentov": {
+    "titulok": "Britský regulátor nariadil Mete povoliť konkurenčných AI asistentov v službe WhatsApp",
+    "perex": "Britský protimonopolný úrad nariadil spoločnosti Meta, aby okamžite prestala blokovať cudzích AI agentov vo WhatsAppe. Reaguje na podozrenia, že technologický gigant zneužíva svoje postavenie a uprednostňuje vlastného asistenta Muse.",
+    "telo": "Britský Úrad pre hospodársku súťaž a trhy (CMA) nariadil americkej spoločnosti Meta, aby okamžite prestala blokovať konkurenčných asistentov umelej inteligencie v komunikačnej aplikácii WhatsApp. Spoločnosť musí do piatich pracovných dní upraviť zmluvné podmienky svojej platformy WhatsApp Business tak, aby umožnila vývojárom tretích strán odosielať správy používateľom s britskými telefónnymi číslami.\n\n## Rýchly zásah protimonopolného úradu\n\nRegulátor pristúpil k predbežným opatreniam necelý týždeň po tom, čo spustil vyšetrovanie možného zneužitia dominantného postavenia na trhu. Zásah prišiel krátko po tom, ako Meta v Spojenom kráľovstve uviedla vlastného AI agenta s názvom Muse. Zatiaľ čo svojho asistenta sprístupnila miliónom britských používateľov, konkurenčné služby začala z WhatsAppu vytláčať.\n\nŠéfka britského úradu Sarah Cardellová uviedla, že CMA konal rýchlo pre hroziace riziko odstránenia konkurenčných služieb. Trh s AI agentmi sa podľa nej len rozbieha a obmedzenia zo strany dominantnej platformy by mohli oslabiť hospodársku súťaž a obmedziť výber používateľov v kritickom momente, kedy tieto produkty prichádzajú na trh.\n\n## Podmienky a hrozba vysokých pokút\n\nPodľa právne záväzného nariadenia nesmie Meta znevýhodňovať konkurentov ani cenami. Sadzby a obchodné podmienky pre poskytovateľov umelej inteligencie musia byť minimálne také výhodné, aké platili pre ostatné podniky k 8. decembru. Tvorcovia vyradených botov navyše dostanú právo osloviť svojich bývalých používateľov a oznámiť im návrat.\n\nZákaz zasiahol viacero služieb. Zakladateľ asistenta Instinct Noah Shinn napríklad oznámil, že po 14. decembri museli komunikáciu cez WhatsApp ukončiť a používateľom ponúkli prechod na Signal, Telegram či iMessage. S podobnými obmedzeniami sa stretli aj služby Luzia, Zapia či francúzsky startup Twin.\n\nMeta má teraz 15 pracovných dní na to, aby regulátorovi predložila správu o plnení nariadení. Ak požiadavky nesplní bez riadneho odôvodnenia, čelí pokute až do výšky piatich percent celosvetového obratu, prípadne denným sankciám v rovnakej percentuálnej výške z denného obratu.\n\n## Argumenty Mety a vyšetrovanie v Únii\n\nMeta rozhodnutie britského úradu kritizovala. Hovorca spoločnosti vyhlásil, že zákaz používať WhatsApp Business API platí pre všetkých asistentov všeobecného určenia a samotný nástroj Muse toto rozhranie nevyužíva. WhatsApp podľa firmy nie je kľúčovým distribučným kanálom, keďže používatelia si môžu asistentov stiahnuť z obchodov s aplikáciami alebo ich používať cez web. V minulosti spoločnosť argumentovala aj nadmerným zaťažením infraštruktúry.\n\nMeta síce umožňuje používateľom pripojiť najviac päť osobných agentov cez kľúč API, no táto možnosť platí len v niekoľkých krajinách a funkcie sú obmedzené výhradne na jeden priamy rozhovor bez prístupu k skupinovým konverzáciám. Vlastný nástroj Muse pritom takéto obmedzenia nemá.\n\nTéma sa bezprostredne dotýka aj používateľov a regulačného prostredia v Európskej únii. Európska komisia začala protimonopolné vyšetrovanie už v decembri minulého roka, keď zmeny podmienok viedli k odchodu chatbotov firiem OpenAI a Microsoft z WhatsAppu. OpenAI v tom čase uviedla, že ChatGPT cez WhatsApp využívalo vyše 50 miliónov ľudí. Brusel vo februári predbežne konštatoval zneužitie dominancie a rovnako uvalil predbežné opatrenia."
+  }
+}
