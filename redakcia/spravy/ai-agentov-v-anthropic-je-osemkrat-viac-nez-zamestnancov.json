@@ -1,0 +1,569 @@
+{
+  "slug": "ai-agentov-v-anthropic-je-osemkrat-viac-nez-zamestnancov",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "Anthropic uvádza, že AI agenti už prevyšujú počet zamestnancov, čo poukazuje na rastúcu automatizáciu a jej dopady.",
+  "poznamky_pre_editora": "Overiť presné čísla ohľadom \"team scaling factor\" (0.9, 0.69‑0.38) a či sa tieto hodnoty skutočne objavili v zdrojoch; v Tom's Hardware nie je uvedený scaling factor, iba príklad s 10 vs 100 agentmi. V TechCrunch je uvedený scaling factor – treba skontrolovať, či je správne interpretovaný. Skontrolovať, či je v zdrojoch citát \"In March, 97% of messages...\" a či je potrebné uviesť presný dátum (marec 2026).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo všeobecnosti veľmi spoľahlivý a verne odráža údaje poskytnuté v zdrojoch. Najvážnejším problémom je len menšia nepresnosť pri interpretácii štatistiky interných správ.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 14,
+        "chyb": 1,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Anthropic má v októbri 2026 približne 43 000 AI agentov",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „its roughly 43,000 internal AI agents in October 2026.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "v marci 2026 bolo 97 % správ v kanáloch odosielaných ľuďmi",
+        "komentar": "[nepresne] Zdroj uvádza, že správy boli odoslané osobe alebo od osoby, nie výlučne len ľuďmi.",
+        "navrh_opravy": "v marci 2026 bolo 97 % správ odoslaných osobe alebo od osoby"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "AI agentov v Anthropic je osemkrát viac než zamestnancov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "In simple headcount, agents outnumbered human employees by roughly eight to one.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic má v októbri 2026 približne 43 000 AI agentov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "its roughly 43,000 internal AI agents in October 2026.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pomer 8 ku 1 oproti 5 300 zamestnancom",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "its 5,300-person team was dwarfed by roughly 43,000 internal AI agents",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vývojár modelu Claude",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic, the company behind Claude",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podiel náročných otvorených úloh sa zvýšil z 5 % v marci na 41 % v októbri",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The share of difficult open-ended work successfully handled by Anthropic's internal agents ballooned from 5% to 41% from March to October",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v experimente s návrhom liekov 10-agentný tím dosiahol rovnaký výsledok ako 100-agentný tím, pričom ten dokončil úlohu polovičným časom",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "detailed a drug design test that pitted a 10-agent team against a 100-agent team. Both teams achieved the same score on the test, but the 100-agent team took half as long",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "sedem ľudí spolu s agentmi postavili a integrovali nový kontrolný systém v piatich mesiacoch",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Seven humans working with agents built and integrated a new control system to track changes in internal code within the span of five months",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "našli memory leak v internom platformovom kóde, napísali opravu, otestovali ju a odovzdali na schválenie ľudskému inžinierovi",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "agents found a memory leak within their own platform, wrote and tested a fix, and handed it to a human for approval.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v marci 2026 bolo 97 % správ v kanáloch odosielaných ľuďmi",
+        "typ": "cislo",
+        "verdikt": "nepresne",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "97% of internal messages within the company were sent to or from a person in March 2026.",
+        "komentar": "Zdroj uvádza, že správy boli odoslané osobe alebo od osoby, nie výlučne len ľuďmi.",
+        "navrh_opravy": "v marci 2026 bolo 97 % správ odoslaných osobe alebo od osoby"
+      },
+      {
+        "text": "v októbri viac ako 99 % pochádzalo od ľudí alebo bolo adresované AI agentom",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "over 99% of messages were sent to or from an agent.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v jednom dni požiadal iného agenta o povolenie 61 435-krát",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "had to ask another agent for permission to run routine commands 61,435 times in one day.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre matematické dôkazy bola team scaling factor okolo 0.9",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "In tasks involving math proofs, the factor was around 0.9",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre vývoj softvéru sa faktor pohyboval medzi 0.69 a 0.38",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "for software development tasks, the factor ranged from 0.69 to 0.38",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zakladateľky Basecase Capital Alany Goyal",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Basecase Capital founder Alana Goyal",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Myslím, že swarmy fungujú najlepšie, keď ich zapojíme do nevyriešených problémov s takmer neobmedzeným časom a výpočtom",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "I think swarms really do work well when dozens or hundreds of agents tackle an unsolved problem with virtually unlimited time and compute",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "našli memory leak v internom",
+        "opravene": "našli únik pamäte v internom",
+        "dovod": "anglicizmus",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "masívne „busywork“.",
+        "opravene": "masívne „zbytočnú prácu“.",
+        "dovod": "anglicizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "bola team scaling factor okolo",
+        "opravene": "bola faktor škálovania tímu okolo",
+        "dovod": "anglicizmus",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "nevyřešených problémov",
+        "opravene": "nevyriešených problémov",
+        "dovod": "čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "pochádzalo od alebo bolo adresované AI agentom",
+        "opravene": "pochádzalo od ľudí alebo bolo adresované AI agentom",
+        "dovod": "gramatika, nejasná formulácia",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "solo agenti často ukázali",
+        "opravene": "samostatní agenti často ukázali",
+        "dovod": "anglicizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "openai/gpt-oss-120b (groq)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "reportu",
+        "kontext": "Podľa nového interného reportu má spoločnosť Anthropic v októbri 2026 ",
+        "navrhy": [
+          "raportu",
+          "report",
+          "reportuj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reportu",
+        "kontext": "* než jej **5 300 zamestnancov**. Podľa reportu sa podiel náročných otvorených úloh, kt",
+        "navrhy": [
+          "raportu",
+          "report",
+          "reportuj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": "5 % v marci** na **41 % v októbri**.\n\n## Ako agenti menia pracovný tok\nAgentné tímy ",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "10‑agentný tím dosiahol rovnaký výsledok ako 100‑agentný tím, pričom ten dokončil úl",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "memory",
+        "kontext": "ické problémy. V jednom prípade našli **memory leak** v internom platformovom kóde, na",
+        "navrhy": [
+          "Dekory",
+          "Emery",
+          "Gemery"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "leak",
+        "kontext": "oblémy. V jednom prípade našli **memory leak** v internom platformovom kóde, napísal",
+        "navrhy": [
+          "Lea",
+          "Leám",
+          "lak"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "platformovom",
+        "kontext": "rípade našli **memory leak** v internom platformovom kóde, napísali opravu, otestovali ju a ",
+        "navrhy": [
+          "plat formovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "busywork",
+        "kontext": "udskému inžinierovi.\n\n## Komunikácia a „busywork“\nZásadná zmena nastala aj v interných s",
+        "navrhy": [
+          "Upwork"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "laných ľuďmi, zatiaľ čo v októbri **viac ako 99 %** pochádzalo od ľudí alebo bolo ad",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "-krát",
+        "kontext": "adal iného agenta o povolenie **61 435**-krát, čím vzniklo masívne „zbytočnú prácu“.\n",
+        "navrhy": [
+          "krát",
+          "kráť",
+          "skrat"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "swarmov",
+        "kontext": "bytočnú prácu“.\n\n## Efektivita a limity swarmov\nVýskumníci z Anthropic zaznamenali, že ",
+        "navrhy": [
+          "šarmov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "scaling",
+        "kontext": "ohy. Pre matematické dôkazy bola **team scaling factor** okolo **0.9**, čo znamená, že ",
+        "navrhy": [
+          "Salina",
+          "Saline",
+          "ciling"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "factor",
+        "kontext": " matematické dôkazy bola **team scaling factor** okolo **0.9**, čo znamená, že zdvojná",
+        "navrhy": [
+          "facto",
+          "faktor",
+          "facto r"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "swarmami",
+        "kontext": "ntom (Codex, Claude, Gemini) a s malými swarmami (päť agentov) sa samostatní agenti čast",
+        "navrhy": [
+          "šarmami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "swarmy",
+        "kontext": " Goyal v závere napísala: „**Myslím, že swarmy fungujú najlepšie, keď ich zapojíme do ",
+        "navrhy": [
+          "šarmy",
+          "Swarm"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "solo",
+        "kontext": "zdôraznila, že momentálne uprednostňuje solo agentov.\n\n## Čo to znamená pre budúcnos",
+        "navrhy": [
+          "sólo",
+          "Polo",
+          "Soho"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -14 +14 @@\n-Zásadná zmena nastala aj v interných správach. V marci 2026 bolo **97 % správ** v kanáloch odosielaných ľuďmi, zatiaľ čo v októbri **viac ako 99 %** pochádzalo od alebo bolo adresované AI agentom. Tento nárast komunikácie však nie vždy znamená vyššiu produktivitu. Jeden tím agentov si vytvoril vlastnú byrokratickú vrstvu a v jednom dni požiadal iného agenta o povolenie **61 435**-krát, čím vzniklo masívne „busywork“.\n+Zásadná zmena nastala aj v interných správach. V marci 2026 bolo **97 % správ** v kanáloch odosielaných ľuďmi, zatiaľ čo v októbri **viac ako 99 %** pochádzalo od ľudí alebo bolo adresované AI agentom. Tento nárast komunikácie však nie vždy znamená vyššiu produktivitu. Jeden tím agentov si vytvoril vlastnú byrokratickú vrstvu a v jednom dni požiadal iného agenta o povolenie **61 435**-krát, čím vzniklo masívne „zbytočnú prácu“.\n@@ -19 +19 @@\n-Externá štúdia zakladateľky Basecase Capital Alany Goyal poukázala na opačný trend – v experimentoch s jedným agentom (Codex, Claude, Gemini) a s malými swarmami (päť agentov) sa solo agenti často ukázali efektívnejšími. Goyal v závere napísala: „**Myslím, že swarmy fungujú najlepšie, keď ich zapojíme do nevyřešených problémov s takmer neobmedzeným časom a výpočtom**“, a zdôraznila, že momentálne uprednostňuje solo agentov.\n+Externá štúdia zakladateľky Basecase Capital Alany Goyal poukázala na opačný trend – v experimentoch s jedným agentom (Codex, Claude, Gemini) a s malými swarmami (päť agentov) sa samostatní agenti často ukázali efektívnejšími. Goyal v závere napísala: „**Myslím, že swarmy fungujú najlepšie, keď ich zapojíme do nevyriešených problémov s takmer neobmedzeným časom a výpočtom**“, a zdôraznila, že momentálne uprednostňuje solo agentov."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "AI Chatbot Assistants, Artificial Intelligence Technology Concept. Digitally generated image. 3d render.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=110",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Russell Brandom",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/yw5MbtykwkPMNVVs6n2PwU-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-1.51.26-PM.jpg?w=680",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Image Credits: Anthropic (screenshot)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Anthropic (screenshot."
+      }
+    ],
+    "dopyty": [
+      "Anthropic headquarters",
+      "server rack",
+      "data center interior"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+        "nazov": "Secretary of State Peter Kyle visits Anthropic in San Francisco. (54099081629).jpg",
+        "autor": "Department for Science, Innovation and Technology",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54099081629).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif/lossy-page1-1280px-Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif/lossy-page1-1280px-Meester_van_Frankfurt_-_Epiphany_Triptych%2C_1500%2C_168-170.tif.jpg",
+        "nazov": "Meester van Frankfurt - Epiphany Triptych, 1500, 168-170.tif",
+        "autor": "Master of Frankfurt",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Meester_van_Frankfurt_-_Epiphany_Triptych,_1500,_168-170.tif",
+        "povod": "wikimedia",
+        "dopyt": "data center interior"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Duga-1_radar_data_center_interior_server_room_2018.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/610ae9e4-dc2f-43f6-9ebe-11066cce1eed/thumb/",
+        "nazov": "Duga-1 radar data center interior server room 2018",
+        "autor": "Joël van der Loo",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=82940830",
+        "povod": "openverse",
+        "dopyt": "data center interior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+        "nazov": "Secretary of State Peter Kyle visits Anthropic in San Francisco. (54098999333).jpg",
+        "autor": "Department for Science, Innovation and Technology",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "An abstract swarm of glowing AI icons surrounding a small human figure, with arrows indicating communication flow shifting from human to AI."
+  },
+  "prompt_ilustracie": "An abstract swarm of glowing AI icons surrounding a small human figure, with arrows indicating communication flow shifting from human to AI.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/fd71bd35d60c2eec32cb5ae06587a0c0",
+  "text_agentov": {
+    "titulok": "AI agentov v Anthropic je osemkrát viac než zamestnancov",
+    "perex": "Podľa nového interného reportu má spoločnosť Anthropic v októbri 2026 približne 43 000 AI agentov, čo predstavuje pomer 8 ku 1 oproti 5 300 zamestnancom, a agenti tak preberajú väčšinu náročných úloh.",
+    "telo": "## Prehľad zamestnaneckej štruktúry\nV októbri 2026 uviedla spoločnosť Anthropic, vývojár modelu Claude, že má vo svojom internom ekosystéme približne **43 000 AI agentov**. To je **osemkrát viac** než jej **5 300 zamestnancov**. Podľa reportu sa podiel náročných otvorených úloh, ktoré agenti zvládli, zvýšil z **5 % v marci** na **41 % v októbri**.\n\n## Ako agenti menia pracovný tok\nAgentné tímy – skupiny viacerých AI agentov, ktoré si rozdeľujú podúlohy a môžu spolupracovať s ľuďmi – výrazne zrýchľujú prácu. V experimente s návrhom liekov 10‑agentný tím dosiahol rovnaký výsledok ako 100‑agentný tím, pričom ten dokončil úlohu **polovičným časom**. Ďalší príklad ukazuje, že **sedem ľudí** spolu s agentmi postavili a integrovali nový kontrolný systém v **piatich mesiacoch**, čo by za normálnych podmienok trvalo niekoľko rokov.\n\nAgenti dokázali aj samostatne odhaliť technické problémy. V jednom prípade našli **memory leak** v internom platformovom kóde, napísali opravu, otestovali ju a odovzdali na schválenie ľudskému inžinierovi.\n\n## Komunikácia a „busywork“\nZásadná zmena nastala aj v interných správach. V marci 2026 bolo **97 % správ** v kanáloch odosielaných ľuďmi, zatiaľ čo v októbri **viac ako 99 %** pochádzalo od ľudí alebo bolo adresované AI agentom. Tento nárast komunikácie však nie vždy znamená vyššiu produktivitu. Jeden tím agentov si vytvoril vlastnú byrokratickú vrstvu a v jednom dni požiadal iného agenta o povolenie **61 435**-krát, čím vzniklo masívne „zbytočnú prácu“.\n\n## Efektivita a limity swarmov\nVýskumníci z Anthropic zaznamenali, že prínos pridania ďalších agentov sa líši podľa typu úlohy. Pre matematické dôkazy bola **team scaling factor** okolo **0.9**, čo znamená, že zdvojnásobenie tímu skrátilo čas takmer na polovicu. Pre vývoj softvéru sa faktor pohyboval medzi **0.69 a 0.38**, teda zdvojnásobenie tímu prinieslo len 1,3‑1,6‑násobné zrýchlenie.\n\nExterná štúdia zakladateľky Basecase Capital Alany Goyal poukázala na opačný trend – v experimentoch s jedným agentom (Codex, Claude, Gemini) a s malými swarmami (päť agentov) sa samostatní agenti často ukázali efektívnejšími. Goyal v závere napísala: „**Myslím, že swarmy fungujú najlepšie, keď ich zapojíme do nevyriešených problémov s takmer neobmedzeným časom a výpočtom**“, a zdôraznila, že momentálne uprednostňuje solo agentov.\n\n## Čo to znamená pre budúcnosť práce\nReport Anthropic naznačuje, že AI agenti môžu nahradiť veľkú časť rutinných a dokonca aj komplexných úloh, pričom ich počet a vplyv v podniku rýchlo rastú. Zároveň však upozorňujú na riziká nadmernej komunikácie a byrokratizácie, ktoré môžu znižovať reálnu pridanú hodnotu. Pre firmy bude kľúčové nájsť rovnováhu medzi automatizáciou a potrebou ľudského dohľadu, najmä pri úlohách, kde je dôležitá kreativita a kritické myslenie."
+  }
+}
