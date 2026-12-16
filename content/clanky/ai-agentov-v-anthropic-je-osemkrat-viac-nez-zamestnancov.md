@@ -3,14 +3,14 @@ title: AI agentov v Anthropic je osemkrát viac než zamestnancov
 perex: Podľa nového interného reportu má spoločnosť Anthropic v októbri 2026 približne 43 000 AI agentov, čo predstavuje pomer 8 ku 1 oproti 5 300 zamestnancom, a agenti tak preberajú väčšinu náročných úloh.
 sekcia: ai
 tagy:
-- Anthropic
-- AI agents
-- productivity
-- swarm AI
-publikovane: '2026-12-16T04:46:40+00:00'
+  - Anthropic
+  - AI agents
+  - productivity
+  - swarm AI
+publikovane: 2026-12-16T04:46:40+00:00
 obrazok:
   src: /obrazky/ai-agentov-v-anthropic-je-osemkrat-viac-nez-zamestnancov.webp
-  alt: 'Ilustrácia k článku: AI agentov v Anthropic je osemkrát viac než zamestnancov'
+  alt: "Ilustrácia k článku: AI agentov v Anthropic je osemkrát viac než zamestnancov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,10 +20,10 @@ redaktori:
   factcheck: tomas
   korektura: ciarka
 zdroje:
-- nazov: 'Tom''s Hardware: AI agents at Anthropic now outnumber employees 8 to 1'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
-- nazov: 'TechCrunch: AI agents are running into a busywork problem'
-  url: https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+  - nazov: "Tom's Hardware: AI agents at Anthropic now outnumber employees 8 to 1"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+  - nazov: "TechCrunch: AI agents are running into a busywork problem"
+    url: https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
 ---
 
 ## Prehľad zamestnaneckej štruktúry
@@ -35,7 +35,7 @@ Agentné tímy – skupiny viacerých AI agentov, ktoré si rozdeľujú podúloh
 Agenti dokázali aj samostatne odhaliť technické problémy. V jednom prípade našli **memory leak** v internom platformovom kóde, napísali opravu, otestovali ju a odovzdali na schválenie ľudskému inžinierovi.
 
 ## Komunikácia a „busywork“
-Zásadná zmena nastala aj v interných správach. V marci 2026 bolo **97 % správ** v kanáloch odosielaných ľuďmi, zatiaľ čo v októbri **viac ako 99 %** pochádzalo od ľudí alebo bolo adresované AI agentom. Tento nárast komunikácie však nie vždy znamená vyššiu produktivitu. Jeden tím agentov si vytvoril vlastnú byrokratickú vrstvu a v jednom dni požiadal iného agenta o povolenie **61 435**-krát, čím vzniklo masívne „zbytočnú prácu“.
+Zásadná zmena nastala aj v interných správach. V marci 2026 bolo 97 % správ odoslaných osobe alebo od osoby, zatiaľ čo v októbri **viac ako 99 %** pochádzalo od ľudí alebo bolo adresované AI agentom. Tento nárast komunikácie však nie vždy znamená vyššiu produktivitu. Jeden tím agentov si vytvoril vlastnú byrokratickú vrstvu a v jednom dni požiadal iného agenta o povolenie **61 435**-krát, čím vzniklo masívne „zbytočnú prácu“.
 
 ## Efektivita a limity swarmov
 Výskumníci z Anthropic zaznamenali, že prínos pridania ďalších agentov sa líši podľa typu úlohy. Pre matematické dôkazy bola **team scaling factor** okolo **0.9**, čo znamená, že zdvojnásobenie tímu skrátilo čas takmer na polovicu. Pre vývoj softvéru sa faktor pohyboval medzi **0.69 a 0.38**, teda zdvojnásobenie tímu prinieslo len 1,3‑1,6‑násobné zrýchlenie.
