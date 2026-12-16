@@ -1,0 +1,552 @@
+{
+  "slug": "microsoft-nasadzuje-nudzovu-opravu-po-problemoch-so-startom-windowsu",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "Microsoft vydal urgentný hotpatch pre štartovacie problémy Windows, čím rýchlo rieši kritickú stabilitu operačného systému.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú v príčine, rozsahu aj balíkoch opráv. Overiť pred publikovaním, či sa aktualizácie KB5144098 a KB5143994 už nasadzujú aj mimo interného prostredia Microsoftu; články uvádzajú automatickú distribúciu opráv, no zároveň hovoria, že pôvodný problém nebol hlásený externými zákazníkmi. Vynechaná je nesúvisiaca reklamná pasáž v zdroji BleepingComputer.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý a všetky overiteľné tvrdenia majú oporu v zdrojoch. Najvážnejším problémom nie je žiadna faktická chyba, ale možná redundancia v závere, ktorá však neovplyvňuje správnosť.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Microsoft začal automaticky distribuovať núdzové hotpatch aktualizácie po tom, čo niektoré podnikové zariadenia po decembrovej aktualizácii nedokázali naštartovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri reštarte sa na nich zobrazila chyba 0xC0000428.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "a limited number of enterprise devices failed to start and displayed error 0xC0000428.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa spoločnosti sa problém týkal len obmedzeného počtu zariadení v jej vlastnom prostredí a neevidovala hlásenia od zákazníkov mimo neho.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The issue has been observed only on a limited number of enterprise devices within Microsoft's own environment, with no reports of the issue outside this environment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oprava je určená pre zariadenia zapojené do programu hotpatching, ktoré používajú Windows 11 vo verzii 24H2 alebo novšej, prípadne Windows Server 2025.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The known issue affects only enterprise systems enrolled in hotpatching and running Windows Server 2025 or Windows 11 24H2 and later.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft uvádza, že ju nasadzuje automaticky ako preventívne opatrenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Microsoft is automatically deploying the fix to eligible enterprise devices enrolled in hotpatching as a precaution.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jej inštalácia nevyžaduje ďalší reštart.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Installing it does not require a restart.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém sa týkal zariadení s nainštalovanou niektorou z decembrových hotpatch aktualizácií KB5135659, KB5143587 alebo KB5143900.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako vysvetlil Microsoft v správe pre zákazníkov, Windows pri štarte nedokázal overiť podpisy niektorých ovládačov upravených hotpatchom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows can't verify the signatures of certain hotpatched drivers that load during startup",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výsledkom bola chyba 0xC0000428 a zlyhanie štartu systému.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "failed to start and displayed error 0xC0000428.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nešlo teda o chybu, ktorá by sa musela prejaviť bezprostredne pri inštalovaní aktualizácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This fault appears when a device subsequently restarts, rather than during installation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register upozorňuje, že problém nastal až pri následnom reštarte zariadenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This fault appears when a device subsequently restarts, rather than during installation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre Windows 11 vo verziách 24H2, 25H2 a 26H2 Microsoft vydal hotpatch KB5144098.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows 11, versions 26H2, 25H2, and 24H2: Hotpatch KB5144098",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Windows Server 2025 dostáva samostatnú opravu KB5143994.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows Server 2025: Hotpatch KB5143994",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa BleepingComputer sa aktualizácie distribuujú zariadeniam zapojeným do hotpatchingu; nejde o všeobecnú opravu pre všetky počítače s Windowsom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft is now installing the following out-of-band hotpatches automatically on hotpatch-enrolled enterprise devices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hotpatch umožňuje meniť kód bežiacich procesov bez toho, aby bolo treba systém hneď reštartovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows deploys security updates by patching the in-memory code of running processes without restarting them or rebooting the systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register však pripomína, že tento spôsob aktualizovania neruší všetky reštarty: takzvané základné aktualizácie ich naďalej vyžadujú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Hotpatching allows security fixes to take effect without restarting Windows, although periodic baseline updates still require a reboot.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V tomto prípade sa chyba prejavila práve pri reštarte po inštalácii decembrovej opravy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This fault appears when a device subsequently restarts, rather than during installation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "BleepingComputer uvádza, že Microsoft v novembri vydal mimoriadnu opravu pre pády Windows Servera 2025 spôsobené novembrovým bezpečnostným hotpatchom KB5131077.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "it pushed another set of emergency hotpatches to fix Windows Server 2025 crashes triggered by the November 2026 security hotpatch update (KB5131077)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Register spresňuje, že príslušný hotpatch vyšiel 25. novembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "On November 25, for example, it released an out-of-band hotpatch update to deal with Windows Server 2025 stop errors",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "BleepingComputer zároveň píše o skoršom decembrovom riešení problémov so štartom na systémoch so zastaraným ovládačom PxHlpa64.sys po aktualizáciách Windowsu 11 vydaných od októbra.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In early December, Microsoft resolved another known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hotpatching je určený podnikovým zákazníkom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Hotpatch updates have been available for business customers for Windows 11 Enterprise 24H2 on x64 (AMD/Intel) systems since April 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft ho pre Windows Server 2025 testoval vo verejnej ukážke",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft began testing hotpatches in public preview for Windows Server 2025 in September 2024",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hotpatch aktualizácie pre Windows 11 Enterprise 24H2 na počítačoch s procesormi AMD alebo Intel sprístupnil firemným zákazníkom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Hotpatch updates have been available for business customers for Windows 11 Enterprise 24H2 on x64 (AMD/Intel) systems since April 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre používateľov na Slovensku je dôležité najmä to, že opísané zlyhanie sa podľa dostupných správ týka podnikových zariadení zapojených do hotpatchingu, nie bežných domácich počítačov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The known issue affects only enterprise systems enrolled in hotpatching and running Windows Server 2025 or Windows 11 24H2 and later.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "hotpatch",
+        "kontext": "Decembrová aktualizácia hotpatch spôsobila na obmedzenom počte podnikový",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": " začal automaticky distribuovať núdzové hotpatch aktualizácie po tom, čo niektoré podnik",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatching",
+        "kontext": "ená pre zariadenia zapojené do programu hotpatching, ktoré používajú Windows 11 vo verzii 2",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "soft uvádza, že ju nasadzuje automaticky ako preventívne opatrenie. Jej inštalácia n",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": "nainštalovanou niektorou z decembrových hotpatch aktualizácií KB5135659, KB5143587 alebo",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatchom",
+        "kontext": "podpisy niektorých ovládačov upravených hotpatchom. Výsledkom bola chyba 0xC0000428 a zlyh",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatchingu",
+        "kontext": "zariadenia. To je podstatný rozdiel pri hotpatchingu, ktorého cieľom je nasadzovať bezpečnos",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reštartovania",
+        "kontext": "ovať bezpečnostné opravy bez okamžitého reštartovania systému.\n\n## Opravy pre Windows 11 aj S",
+        "navrhy": [
+          "reštartovaná",
+          "reštartovaní",
+          "re štartovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": "ziách 24H2, 25H2 a 26H2 Microsoft vydal hotpatch KB5144098. Windows Server 2025 dostáva ",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatchingu",
+        "kontext": "ie distribuujú zariadeniam zapojeným do hotpatchingu; nejde o všeobecnú opravu pre všetky po",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": "m po predchádzajúcich opravách\n\nNúdzový hotpatch prichádza po ďalších problémoch s aktua",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatchom",
+        "kontext": "025 spôsobené novembrovým bezpečnostným hotpatchom KB5131077. The Register spresňuje, že p",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": "7. The Register spresňuje, že príslušný hotpatch vyšiel 25. novembra. BleepingComputer z",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "skoršom",
+        "kontext": "vembra. BleepingComputer zároveň píše o skoršom decembrovom riešení problémov so štarto",
+        "navrhy": [
+          "skorom"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (skoršom) \"skorom\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sys",
+        "kontext": "témoch so zastaraným ovládačom PxHlpa64.sys po aktualizáciách Windowsu 11 vydaných ",
+        "navrhy": [
+          "Bys",
+          "SAS",
+          "SBS"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatch",
+        "kontext": "rver 2025 testoval vo verejnej ukážke a hotpatch aktualizácie pre Windows 11 Enterprise ",
+        "navrhy": [
+          "Hostiach",
+          "botách",
+          "fotkách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotpatchingu",
+        "kontext": "ýka podnikových zariadení zapojených do hotpatchingu, nie bežných domácich počítačov.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/1280px-Building92microsoft.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=254208&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Microsoft headquarters",
+      "Windows logo",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/1280px-Building92microsoft.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/1280px-Building92microsoft.jpg",
+        "nazov": "Building92microsoft.jpg",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft headquarters"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/51550282612_e80b9a2a5f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/281c3353-acb1-4b63-9a00-ec96021b935a/thumb/",
+        "nazov": "Seattle Washington - United States Panorama Skyline - Downtown",
+        "autor": "Onasill - Bill Badzo - 149 Million Views - Thank Y",
+        "licencia": "PDM 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "stranka": "https://www.flickr.com/photos/7156765@N05/51550282612",
+        "povod": "openverse",
+        "dopyt": "Microsoft headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Windows_Neptune_logo.png/1280px-Windows_Neptune_logo.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Windows_Neptune_logo.png/1280px-Windows_Neptune_logo.png",
+        "nazov": "Windows Neptune logo.png",
+        "autor": "Microsoft",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Windows_Neptune_logo.png",
+        "povod": "wikimedia",
+        "dopyt": "Windows logo"
+      },
+      {
+        "url": "https://live.staticflickr.com/4071/4702518136_38654791c2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/37d06518-0870-47a6-abd0-2b38508d1587/thumb/",
+        "nazov": "day 4, mykonos: real life windows logo found in a small chapel",
+        "autor": "koadmunkee",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/29946035@N08/4702518136",
+        "povod": "openverse",
+        "dopyt": "Windows logo"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg/1280px-Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg/1280px-Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg",
+        "nazov": "Microsoft Redmond Campus redevelopment aerial view, Sept. 2021.jpg",
+        "autor": "Atomic Taco",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Microsoft_Redmond_Campus_redevelopment_aerial_view,_Sept._2021.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Microsoft headquarters"
+      },
+      {
+        "url": "https://live.staticflickr.com/6208/6095289459_56905cf850_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/36e5db3e-985f-4b12-b787-560fb1dd3e66/thumb/",
+        "nazov": "Spot the angry birds",
+        "autor": "Marcin Wichary",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8399025@N07/6095289459",
+        "povod": "openverse",
+        "dopyt": "Microsoft headquarters"
+      }
+    ],
+    "prompt_ilustracie": "Create an abstract editorial illustration of a computer system restarting as a glowing security patch stabilizes fragmented startup signals, using a clean blue and amber palette, with no text, logos, or recognizable people."
+  },
+  "prompt_ilustracie": "Create an abstract editorial illustration of a computer system restarting as a glowing security patch stabilizes fragmented startup signals, using a clean blue and amber palette, with no text, logos, or recognizable people.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/481f91a70228e0f08def7d1c58425116",
+  "text_agentov": {
+    "titulok": "Microsoft nasadzuje núdzovú opravu po problémoch so štartom Windowsu",
+    "perex": "Decembrová aktualizácia hotpatch spôsobila na obmedzenom počte podnikových zariadení chybu pri reštarte. Microsoft teraz dotknutým systémom automaticky distribuuje ďalšiu opravu, ktorá nevyžaduje reštart.",
+    "telo": "Microsoft začal automaticky distribuovať núdzové hotpatch aktualizácie po tom, čo niektoré podnikové zariadenia po decembrovej aktualizácii nedokázali naštartovať. Pri reštarte sa na nich zobrazila chyba 0xC0000428. Podľa spoločnosti sa problém týkal len obmedzeného počtu zariadení v jej vlastnom prostredí a neevidovala hlásenia od zákazníkov mimo neho.\n\nOprava je určená pre zariadenia zapojené do programu hotpatching, ktoré používajú Windows 11 vo verzii 24H2 alebo novšej, prípadne Windows Server 2025. Microsoft uvádza, že ju nasadzuje automaticky ako preventívne opatrenie. Jej inštalácia nevyžaduje ďalší reštart.\n\n## Chyba sa prejavila až pri reštarte\n\nProblém sa týkal zariadení s nainštalovanou niektorou z decembrových hotpatch aktualizácií KB5135659, KB5143587 alebo KB5143900. Ako vysvetlil Microsoft v správe pre zákazníkov, Windows pri štarte nedokázal overiť podpisy niektorých ovládačov upravených hotpatchom. Výsledkom bola chyba 0xC0000428 a zlyhanie štartu systému.\n\nNešlo teda o chybu, ktorá by sa musela prejaviť bezprostredne pri inštalovaní aktualizácie. The Register upozorňuje, že problém nastal až pri následnom reštarte zariadenia. To je podstatný rozdiel pri hotpatchingu, ktorého cieľom je nasadzovať bezpečnostné opravy bez okamžitého reštartovania systému.\n\n## Opravy pre Windows 11 aj Server\n\nPre Windows 11 vo verziách 24H2, 25H2 a 26H2 Microsoft vydal hotpatch KB5144098. Windows Server 2025 dostáva samostatnú opravu KB5143994. Podľa BleepingComputer sa aktualizácie distribuujú zariadeniam zapojeným do hotpatchingu; nejde o všeobecnú opravu pre všetky počítače s Windowsom.\n\nHotpatch umožňuje meniť kód bežiacich procesov bez toho, aby bolo treba systém hneď reštartovať. The Register však pripomína, že tento spôsob aktualizovania neruší všetky reštarty: takzvané základné aktualizácie ich naďalej vyžadujú. V tomto prípade sa chyba prejavila práve pri reštarte po inštalácii decembrovej opravy.\n\n## Ďalší problém po predchádzajúcich opravách\n\nNúdzový hotpatch prichádza po ďalších problémoch s aktualizáciami. BleepingComputer uvádza, že Microsoft v novembri vydal mimoriadnu opravu pre pády Windows Servera 2025 spôsobené novembrovým bezpečnostným hotpatchom KB5131077. The Register spresňuje, že príslušný hotpatch vyšiel 25. novembra. BleepingComputer zároveň píše o skoršom decembrovom riešení problémov so štartom na systémoch so zastaraným ovládačom PxHlpa64.sys po aktualizáciách Windowsu 11 vydaných od októbra.\n\nHotpatching je určený podnikovým zákazníkom. Microsoft ho pre Windows Server 2025 testoval vo verejnej ukážke a hotpatch aktualizácie pre Windows 11 Enterprise 24H2 na počítačoch s procesormi AMD alebo Intel sprístupnil firemným zákazníkom. Pre používateľov na Slovensku je dôležité najmä to, že opísané zlyhanie sa podľa dostupných správ týka podnikových zariadení zapojených do hotpatchingu, nie bežných domácich počítačov."
+  }
+}
