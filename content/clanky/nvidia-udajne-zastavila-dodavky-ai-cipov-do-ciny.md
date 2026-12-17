@@ -7,7 +7,7 @@ tagy:
   - AI čipy
   - Čína
   - exportné obmedzenia
-publikovane: 2026-12-16T04:32:33+00:00
+publikovane: 2026-12-17T00:38:56Z
 obrazok:
   src: /obrazky/nvidia-udajne-zastavila-dodavky-ai-cipov-do-ciny.webp
   alt: "Ilustrácia k článku: Nvidia údajne zastavila dodávky AI čipov do Číny"
@@ -19,6 +19,7 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
   - nazov: "Tom's Hardware: Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers"
     url: https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business
