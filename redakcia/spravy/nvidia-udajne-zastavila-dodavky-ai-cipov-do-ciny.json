@@ -1,0 +1,389 @@
+{
+  "slug": "nvidia-udajne-zastavila-dodavky-ai-cipov-do-ciny",
+  "datum_sprav": "2026-12-15",
+  "dovod_vyberu": "Nvidia pozastavila dodávky AI čipov do Číny, čo má dopad na globálny trh s výkonným hardvérom a exportné regulácie.",
+  "poznamky_pre_editora": "Upravené podľa nálezov: rozlíšila som viac ako tri milióny kariet, ktoré firmy predtým nakúpili, od najmenej 35 miliárd dolárov pripravených na karty RTX Pro 5500. Spresnila som tiež, že úrady pašovanie serverov B300 vyšetrujú, no Nvidiu z účasti neobvinili.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo väčšine bodov spoľahlivý a verne preberá informácie zo zdrojov. Jediným menším nedostatkom je nepresnosť v zozname krajín juhovýchodnej Ázie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 18,
+        "chyb": 1,
+        "upozorneni": 3
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 18,
+        "chyb": 2,
+        "upozorneni": 2
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 17,
+        "potvrdenych": 16,
+        "chyb": 1,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Tieto firmy mali dohromady pripravených najmenej 35 miliárd dolárov na karty RTX Pro 5500, pričom predtým nakúpili viac ako tri milióny kariet.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „ByteDance, Alibaba, and Tencent, which collectively bought more than three million cards for a total sticker price of at least $35 billion.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "V reakcii na uzavretie medzery, ktorá umožňovala čínskym firmám prenajímať si AI čipy v iných krajinách, Nvidia už minulý mesiac pozastavila dodávky do krajín juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko, Taiwan a Indonézia.",
+        "komentar": "[nepresne] Koncept nesprávne uvádza Taiwan a Indonéziu súčasne, pričom zdroje sa v zozname krajín mierne líšia (Tom's Hardware uvádza Taiwan, TechCrunch Indonéziu).",
+        "navrh_opravy": "V reakcii na uzavretie medzery, ktorá umožňovala čínskym firmám prenajímať si AI čipy v iných krajinách, Nvidia už minulý mesiac pozastavila dodávky do krajín juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko a Indonézia."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Ešte dva týždne pred zmenou obhajoval pozíciu firmy a tvrdil, že dodržiava všetky platné zákony o kontrole vývozu a národnej bezpečnosti.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Only two weeks ago, Huang was defending the company’s China strategy... saying that Nvidia had “complied with all applicable export control and national securit“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Nvidia údajne zastavila dodávky AI čipov do Číny",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia has quietly paused the deliveries of several AI GPUs to China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Nvidia potichu pozastavila export vybraných grafických procesorov a zrušila plánované dodávky serverov pre čínsky trh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia has quietly paused the deliveries of several AI GPUs to China... shipments of RTX Pro 5500 servers... were reportedly canceled",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zastavenie sa týka modelov L20, RTX Pro 5000 a RTX Pro 6000D.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia has stopped shipments of the L20, RTX Pro 5000, and RTX Pro 6000D",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho boli zrušené aj plány na dodávky serverov RTX Pro 5500, ktoré sú vybavené 256 grafickými kartami, pretože by presiahli výkonnostné limity povolené Washingtonom.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "shipments of RTX Pro 5500 servers, equipped with 256 GPUs, were reportedly canceled because they would exceed the performance limits allowed by Washington.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zrušenie dodávok serverov RTX Pro 5500 zasiahne veľké čínske technologické spoločnosti ako ByteDance, Alibaba a Tencent.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the moves put the massive GPU orders of ByteDance, Alibaba, and Tencent at risk",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto firmy mali dohromady pripravených najmenej 35 miliárd dolárov na karty RTX Pro 5500, pričom predtým nakúpili viac ako tri milióny kariet.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "ByteDance, Alibaba, and Tencent, which collectively bought more than three million cards for a total sticker price of at least $35 billion.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tržby Nvidie od zákazníkov so sídlom v Číne a Hongkongu pritom v treťom štvrťroku vyskočili na 11,05 miliardy dolárov, čo predstavuje 372‑percentný nárast oproti rovnakému obdobiu minulého roka.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "revenue from its customers whose headquarters are in China and Hong Kong jumped to $11.05 billion during the company’s third quarter — a 372% jump",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Generálny riaditeľ Jensen Huang predtým uviedol, že firma má v krajine nulový trhový podiel.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "despite Jensen Huang saying that it now has “zero percent” market share in the country.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf Nvidie čelil otázkam v rámci viacerých vypočutí po tom, čo sa objavili informácie o jeho pomere s údajnou čínskou špiónkou.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the revelation of Jensen Huang’s affair with an alleged Chinese spy has got congressional leaders scrutinizing the company... grilling the embattled CEO across multiple hearings.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Existujú správy o pašovaní najnovších serverov B300 do Číny, pričom úrady túto vec vyšetrujú, hoci Nvidiu neobvinili z účasti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "there are still reports of groups of individuals smuggling the latest Nvidia B300 servers into China... authorities haven’t accused Nvidia of enabling these illicit operations",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci úrady Nvidiu neobvinili z umožnenia týchto nezákonných operácií, tlak na firmu narastal.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "authorities haven’t accused Nvidia of enabling these illicit operations; the revelation... has got congressional leaders scrutinizing the company",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V reakcii na uzavretie medzery, ktorá umožňovala čínskym firmám prenajímať si AI čipy v iných krajinách, Nvidia už minulý mesiac pozastavila dodávky do krajín juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko, Taiwan a Indonézia.",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "TechCrunch",
+        "dokaz": "Nvidia last month reportedly paused shipments of its chips to some countries in Southeast Asia, including Malaysia, Thailand, Singapore, and Indonesia.",
+        "komentar": "Koncept nesprávne uvádza Taiwan a Indonéziu súčasne, pričom zdroje sa v zozname krajín mierne líšia (Tom's Hardware uvádza Taiwan, TechCrunch Indonéziu).",
+        "navrh_opravy": "V reakcii na uzavretie medzery, ktorá umožňovala čínskym firmám prenajímať si AI čipy v iných krajinách, Nvidia už minulý mesiac pozastavila dodávky do krajín juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko a Indonézia."
+      },
+      {
+        "text": "Zákazníkom v regióne nariadila, aby si pred doručením objednávok zabezpečili vývozné licencie od vlády USA.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "asking its customers in the region to acquire export licenses from the U.S. government before delivering their orders.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ nie je známe, ako dlho bude táto situácia trvať ani či Washington plánuje sprísniť pravidlá a vyžadovať licencie aj na menej výkonné čipy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it remains unknown how long the situation will last... It’s not yet known if Washington plans to make its export rules more stringent and require Chinese companies to acquire licenses even for these less potent chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jensen Huang dlhodobo obhajoval stratégiu predaja obmedzených čipov do Číny s tvrdením, že to pomáha zaistiť americkú dominanciu v oblasti umelej inteligencie a zabraňuje tomu, aby sa krajina stala úplne nezávislou.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "saying that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure... arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ešte dva týždne pred zmenou obhajoval pozíciu firmy a tvrdil, že dodržiava všetky platné zákony o kontrole vývozu a národnej bezpečnosti.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Only two weeks ago, Huang was defending the company’s China strategy... saying that Nvidia had “complied with all applicable export control and national security laws”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Nvidia na žiadosť o komentár bezprostredne nereagovala.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Nvidia did not immediately respond to a request for comment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "e veľké čínske technologické spoločnosti ako ByteDance, Alibaba a Tencent. Tieto fir",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "X Pro 5500, pričom predtým nakúpili viac ako tri milióny kariet. Tržby Nvidie od zák",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dominanciu",
+        "kontext": "tvrdením, že to pomáha zaistiť americkú dominanciu v oblasti umelej inteligencie a zabraňu",
+        "navrhy": [
+          "dominancia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=147",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Rebecca Bellan",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/gR4k9gDGmcAoBw3dKzrfVB-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "CHONGQING, CHINA - MAY 19: In this photo illustration, the logo of Nvidia is displayed on a smartphone screen on May 19, 2025 in Chongqing, China. (Photo by Li Hongbo/VCG via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia H100 GPU",
+      "GPU server rack",
+      "data center interior"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 024.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_024.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/GPUYard.png",
+        "nahlad": "https://api.openverse.org/v1/images/eee04afc-ccd4-41e0-803c-b35399b210e4/thumb/",
+        "nazov": "GPUYard",
+        "autor": "Peterchambers-gpuyard",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=190766918",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "GPU server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Duga-1_radar_data_center_interior_server_room_2018.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/610ae9e4-dc2f-43f6-9ebe-11066cce1eed/thumb/",
+        "nazov": "Duga-1 radar data center interior server room 2018",
+        "autor": "Joël van der Loo",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=82940830",
+        "povod": "openverse",
+        "dopyt": "data center interior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 014.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_014.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/TSUBAME4.0_P5160984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/ed75437b-b872-4a78-b6df-af04cf7a6e4e/thumb/",
+        "nazov": "TSUBAME4.0 P5160984",
+        "autor": "Fukumoto",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=192576725",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/8339/8178539629_9b8fe51c08_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9a091467-f050-4fdf-9e98-5b4cf64568b7/thumb/",
+        "nazov": "Titan Supercomputer",
+        "autor": "GBPublic_PR",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/83620044@N06/8178539629",
+        "povod": "openverse",
+        "dopyt": "GPU server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3279/2712985768_a663364225_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/292d9ef1-3c75-412a-8bc3-dc61e0f0dc30/thumb/",
+        "nazov": "The Night Lights of Europe (as seen from space)",
+        "autor": "woodleywonderworks",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/73645804@N00/2712985768",
+        "povod": "openverse",
+        "dopyt": "data center interior"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of AI graphics cards suspended between the United States and China, with export-control paperwork and server racks in the background, editorial style, no logos or real people."
+  },
+  "prompt_ilustracie": "A symbolic illustration of AI graphics cards suspended between the United States and China, with export-control paperwork and server racks in the background, editorial style, no logos or real people.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/042055c9656d19d7253da2481bca50a0",
+  "text_agentov": {
+    "titulok": "Nvidia údajne zastavila dodávky AI čipov do Číny",
+    "perex": "Spoločnosť Nvidia potichu pozastavila export vybraných grafických procesorov a zrušila plánované dodávky serverov pre čínsky trh. Kroku predchádzal tlak amerických úradov a vyšetrovanie.",
+    "telo": "Spoločnosť Nvidia nečakane pozastavila dodávky viacerých AI grafických procesorov do Číny, hoci tieto čipy sú stále povolené podľa platných predpisov Spojených štátov o kontrole vývozu. Informovala o tom agentúra Reuters s odvolaním sa na anonymné zdroje. Zastavenie sa týka modelov L20, RTX Pro 5000 a RTX Pro 6000D. Okrem toho boli zrušené aj plány na dodávky serverov RTX Pro 5500, ktoré sú vybavené 256 grafickými kartami, pretože by presiahli výkonnostné limity povolené Washingtonom.\n\n## Ohrozené miliardové objednávky čínskych gigantov\nZrušenie dodávok serverov RTX Pro 5500 zasiahne veľké čínske technologické spoločnosti ako ByteDance, Alibaba a Tencent. Tieto firmy mali dohromady pripravených najmenej 35 miliárd dolárov na karty RTX Pro 5500, pričom predtým nakúpili viac ako tri milióny kariet. Tržby Nvidie od zákazníkov so sídlom v Číne a Hongkongu pritom v treťom štvrťroku vyskočili na 11,05 miliardy dolárov, čo predstavuje 372‑percentný nárast oproti rovnakému obdobiu minulého roka. Generálny riaditeľ Jensen Huang predtým uviedol, že firma má v krajine nulový trhový podiel.\n\n## Dôvody a sprísnenie kontroly\nNáhle prerušenie dodávok prichádza v čase zvýšenej kontroly a vyšetrovania zo strany amerických zákonodarcov. Šéf Nvidie čelil otázkam v rámci viacerých vypočutí po tom, čo sa objavili informácie o jeho pomere s údajnou čínskou špiónkou. Existujú správy o pašovaní najnovších serverov B300 do Číny, pričom úrady túto vec vyšetrujú, hoci Nvidiu neobvinili z účasti. Hoci úrady Nvidiu neobvinili z umožnenia týchto nezákonných operácií, tlak na firmu narastal. V reakcii na uzavretie medzery, ktorá umožňovala čínskym firmám prenajímať si AI čipy v iných krajinách, Nvidia už minulý mesiac pozastavila dodávky do krajín juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko, Taiwan a Indonézia. Zákazníkom v regióne nariadila, aby si pred doručením objednávok zabezpečili vývozné licencie od vlády USA.\n\n## Budúcnosť obchodu s Čínou\nZatiaľ nie je známe, ako dlho bude táto situácia trvať ani či Washington plánuje sprísniť pravidlá a vyžadovať licencie aj na menej výkonné čipy. Jensen Huang dlhodobo obhajoval stratégiu predaja obmedzených čipov do Číny s tvrdením, že to pomáha zaistiť americkú dominanciu v oblasti umelej inteligencie a zabraňuje tomu, aby sa krajina stala úplne nezávislou. Ešte dva týždne pred zmenou obhajoval pozíciu firmy a tvrdil, že dodržiava všetky platné zákony o kontrole vývozu a národnej bezpečnosti. Spoločnosť Nvidia na žiadosť o komentár bezprostredne nereagovala."
+  }
+}
