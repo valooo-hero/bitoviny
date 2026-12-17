@@ -1,0 +1,508 @@
+{
+  "slug": "kalifornska-policia-zaistila-odcudzene-cipy-nvidia-v-hodnote-vyse-200-milionov-d",
+  "datum_sprav": "2026-12-16",
+  "dovod_vyberu": "Policajná operácia v Kalifornii vrátila ukradnuté čipy Nvidia v hodnote 200 miliónov dolárov, čo poukazuje na bezpečnostné hrozby v dodávateľskom reťazci.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú na hodnote 200 miliónov dolárov a dvoch zadržaných osobách (Amrinder Singh a Partap Rana Bhanu). Tom's Hardware okrem toho spomína aj staršie krádeže v Brazílii (GeForce RTX 5090 v septembri), čo The Register nespomína; táto informácia bola v článku využitá pre kontext.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý, všetky overiteľné tvrdenia sú podložené zdrojmi a presne ich odrážajú. Najvážnejším problémom je drobný preklep „tokvaru“ namiesto „tovaru“, ktorý však nemá vplyv na faktickú správnosť.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Polícia na prípade naďalej pracuje a nevylučuje ďalšie zatknutia.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „investigation is ongoing. Police have suggested that other suspects may be arrested“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Polícia v Kalifornii odhalila rozsiahlu krádež nákladu s čipmi Nvidia v odhadovanej hodnote presahujúcej 200 miliónov dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the booty here is an estimated $200 million-plus worth of Nvidia chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V súvislosti s prípadom už zadržali dvoch podozrivých.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Two men have been arrested so far",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako informovala polícia v meste Fontana na sociálnej sieti X, celková hodnota zaistených čipov značke Nvidia presahuje hranicu 200 miliónov dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "recovered over $200 million in stolen Nvidia hardware, according to a post on X by the Fontana Police Department.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná vyšetrovacia akcia odštartovala 9. decembra, keď policajti v neďalekom Ontariu zachytili na diaľnici unikajúci ukradnutý ťahač s návesom.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "began on December 9, when police in nearby Ontario located a stolen tractor-trailer fleeing on the freeway.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po zastavení vozidla dôstojníci identifikovali 25-ročného vodiča, ktorým bol Amrinder Singh.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "officers identified 25-year-old Amrinder Singh",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem samotného ťahača sa polícii podarilo zaistiť aj ukradnutý náves a prevážaný náklad.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "recovered the stolen tractor, trailer, and cargo.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do akcie sa zapojila aj špecializovaná jednotka Inland Empire Cargo Theft Task Force.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "with assistance from the Inland Empire Cargo Theft Task Force",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vyšetrovatelia vďaka ďalším stopám identifikovali dve podozrivé vozidlá, ktoré mali ukradnutý poltahač sprevádzať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "develop leads on a pair of vehicles suspected of tailing the stolen semi.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Následne sa polícii podarilo vypátrať aj druhý ukradnutý náves plný čipov v meste Palmdale.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "identified a second stolen trailer, which was subsequently recovered in Palmdale.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri ďalších úkonoch policajti zaistili obidva sprievodné automobily a zatkli 36-ročného podozrivého menom Partap Rana Bhanu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Officers eventually located both suspected vehicles and arrested 36-year-old Partap Rana Bhanu",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obaja zadržaní muži, Amrinder Singh a Partap Rana Bhanu, boli umiestnení do väznice West Valley Detention Center v meste Rancho Cucamonga.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "were booked at West Valley Detention Center in Rancho Cucamonga, California",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrenia sergenta Natana Weiskeho z policajného zboru vo Fonte pre lokálnu televíziu ABC 7 sa na krádeži podieľal sofistikovaný kriminálny syndikát.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Fontana PD Sergeant Nathan Weiske, who spoke to local news outlet ABC 7 ... they believe it to be a sophisticated criminal syndicate",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vyšetrovateľom sa okrem zaistenia dvoch ukradnutých nákladov podarilo zabrániť aj krádeži tretieho nákladu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "successfully secure those two stolen loads and then prevent a third load from being stolen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Polícia na prípade naďalej pracuje a nevylučuje ďalšie zatknutia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "investigation is ongoing. Police have suggested that other suspects may be arrested",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Koridor medzi Los Angeles a San Bernardinom je dlhodobo známy ako oblasť s vysokým výskytom krádeží nákladnej dopravy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The corridor between Los Angeles and San Bernardino is a well-known hotspot for cargo theft",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál The Register, tento zásah výrazne prekonáva doterajšie rekordy miestnej task force v hodnote navráteného tovaru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "this bust dwarfs the task force’s previous high-value cargo recoveries.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Presné modelové označenie ukradnutých čipov ani totožnosť obete však úrady zatiaľ nezverejnili.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The victim of the theft has not been publicly identified, nor have the model numbers of the chips that were stolen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V auguste tohto roka došlo k prípadu, kedy šesť paliet hardvéru Nvidia v hodnote približne 11,4 milióna dolárov opustilo Oakland s namiereným cieľom v Texase, avšak vyšetrovatelia v San Bernardino County stratili stopu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "six pallets of Nvidia hardware, totaling around $11.4 million, left Oakland on their way to Texas before investigators lost track of the truck in – surprise, surprise – San Bernardino County.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ešte v septembri hlásili krádež dvoch paliet grafických kariet GeForce RTX 5090 z medzinárodného letiska v brazílskom Guarulhose.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Back in September, two pallets of cutting-edge GeForce RTX 5090 graphics cards were stolen from Brazil's Guarulhos International Airport",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obrovská finančná hodnota komponentov pre umelú inteligenciu, najmä pri ich prípadnom pašovaní mimo územia Spojených štátov, robí z týchto produktov atraktívny cieľ pre zlodejov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "These chips are incredibly valuable, particularly when sold or smuggled outside of the United States, so they're a natural target for theft.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná spoločnosť Nvidia už prisľúbila sprísnenie kontrol a boj proti nelegálnemu vývozu čipov do Číny či iných oblastí prostredníctvom zavádzania svojho systému Fleet Intelligence pre overovanie identity a polohy hardvéru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Nvidia has promised to crack down on chip smuggling to China and elsewhere by requiring overseas neocloud providers to deploy its Fleet Intelligence service to verify the identity and location of their hardware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ nie je jasné, či sa najnovší prípad v Kalifornii spája s predchádzajúcimi krádežami v Oaklande, nakoľko úrady túto spojitosť zatiaľ nepotvrdili a vyšetrovanie naďalej pokračuje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "officials in this latest Nvidia cargo theft case haven’t said whether the incidents are related.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "čipov značke Nvidia presahuje",
+        "opravene": "čipov značky Nvidia presahuje",
+        "dovod": "nesprávny pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "hodnote navráteného tokvaru.",
+        "opravene": "hodnote navráteného tovaru.",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeží",
+        "kontext": ", ktorý mal prsty v jednej z najväčších krádeží technologického hardvéru v novodobej hi",
+        "navrhy": [
+          "krádež",
+          "krádež í"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "poltahač",
+        "kontext": "podozrivé vozidlá, ktoré mali ukradnutý poltahač sprevádzať. Následne sa polícii podaril",
+        "navrhy": [
+          "Poltava",
+          "Poltára",
+          "poltiac"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sergenta",
+        "kontext": "este Rancho Cucamonga. Podľa vyjadrenia sergenta Natana Weiskeho z policajného zboru vo ",
+        "navrhy": [
+          "Argenta",
+          "Sergeja",
+          "percenta"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeži",
+        "kontext": "Fonte pre lokálnu televíziu ABC 7 sa na krádeži podieľal sofistikovaný kriminálny syndi",
+        "navrhy": [
+          "krádež",
+          "krádež i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeži",
+        "kontext": "radnutých nákladov podarilo zabrániť aj krádeži tretieho nákladu. Polícia na prípade na",
+        "navrhy": [
+          "krádež",
+          "krádež i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeží",
+        "kontext": "ďalšie zatknutia.\n\n## Rozsiahly problém krádeží AI hardvéru\n\nKoridor medzi Los Angeles ",
+        "navrhy": [
+          "krádež",
+          "krádež í"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "eles a San Bernardinom je dlhodobo známy ako oblasť s vysokým výskytom krádeží nákla",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeží",
+        "kontext": "obo známy ako oblasť s vysokým výskytom krádeží nákladnej dopravy. Ako uviedol portál T",
+        "navrhy": [
+          "krádež",
+          "krádež í"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "task",
+        "kontext": "e prekonáva doterajšie rekordy miestnej task force v hodnote navráteného tovaru. Pre",
+        "navrhy": [
+          "tašk",
+          "AŠK",
+          "Bask"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "force",
+        "kontext": "konáva doterajšie rekordy miestnej task force v hodnote navráteného tovaru. Presné mo",
+        "navrhy": [
+          "forme",
+          "forte",
+          "fóre"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádežami",
+        "kontext": "d v Kalifornii spája s predchádzajúcimi krádežami v Oaklande, nakoľko úrady túto spojitos",
+        "navrhy": [
+          "krádež ami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Americká polícia v Kalifornii úspešne zasiahla proti sofistikovanému syndikátu, ktorý mal prsty v jednej z najväčších krádeží technologického hardvéru v novodobej histórii. Ako informovala polícia v meste Fontana na sociálnej sieti X, celková hodnota zaistených čipov značke Nvidia presahuje hranicu 200 miliónov dolárov.\n+Americká polícia v Kalifornii úspešne zasiahla proti sofistikovanému syndikátu, ktorý mal prsty v jednej z najväčších krádeží technologického hardvéru v novodobej histórii. Ako informovala polícia v meste Fontana na sociálnej sieti X, celková hodnota zaistených čipov značky Nvidia presahuje hranicu 200 miliónov dolárov.\n@@ -17 +17 @@\n-Koridor medzi Los Angeles a San Bernardinom je dlhodobo známy ako oblasť s vysokým výskytom krádeží nákladnej dopravy. Ako uviedol portál The Register, tento zásah výrazne prekonáva doterajšie rekordy miestnej task force v hodnote navráteného tokvaru. Presné modelové označenie ukradnutých čipov ani totožnosť obete však úrady zatiaľ nezverejnili.\n+Koridor medzi Los Angeles a San Bernardinom je dlhodobo známy ako oblasť s vysokým výskytom krádeží nákladnej dopravy. Ako uviedol portál The Register, tento zásah výrazne prekonáva doterajšie rekordy miestnej task force v hodnote navráteného tovaru. Presné modelové označenie ukradnutých čipov ani totožnosť obete však úrady zatiaľ nezverejnili."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5317112&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/HouKAb8QnhuQBkZkvQ3NyS-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia GPU",
+      "graphics card",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nazov": "黑神话：悟空性能测试！需要什么显卡才能玩？(极客湾Geekerwan) (2160p 60fps VP9-160kbit Opus)-00.00.18.325.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_(2160p_60fps_VP9-160kbit_Opus)-00.00.18.325.png",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/7163/6421430821_f4e30b307f.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/23e7dbae-c2f7-4e5d-8756-67ffdc1ab277/thumb/",
+        "nazov": "Graphics Card",
+        "autor": "Sean MacEntee",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/18090920@N07/6421430821",
+        "povod": "openverse",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NVIDIA_GPU_Accelerator_Block_Diagram.png",
+        "nahlad": "https://api.openverse.org/v1/images/9393f53a-fc85-4b05-9aca-c2fd27462d59/thumb/",
+        "nazov": "NVIDIA GPU Accelerator Block Diagram",
+        "autor": "Mmanss",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=30034444",
+        "povod": "openverse",
+        "dopyt": "Nvidia GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sapphire-Radeon-HD-5570-Video-Card.jpg/1280px-Sapphire-Radeon-HD-5570-Video-Card.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sapphire-Radeon-HD-5570-Video-Card.jpg/1280px-Sapphire-Radeon-HD-5570-Video-Card.jpg",
+        "nazov": "Sapphire-Radeon-HD-5570-Video-Card.jpg",
+        "autor": "Evan-Amos",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sapphire-Radeon-HD-5570-Video-Card.jpg",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/7171/6421487495_e590cfde81_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c86ea4f0-b94e-4bb6-b21e-a081c4750f6d/thumb/",
+        "nazov": "Graphics Card",
+        "autor": "Sean MacEntee",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/18090920@N07/6421487495",
+        "povod": "openverse",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration of a glowing microchip secured inside a transparent digital container with digital locks and security paths."
+  },
+  "prompt_ilustracie": "Abstract digital illustration of a glowing microchip secured inside a transparent digital container with digital locks and security paths.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/bd5ee16f6e8abf774e48c8a2c93da0b0",
+  "text_agentov": {
+    "titulok": "Kalifornská polícia zaistila odcudzené čipy Nvidia v hodnote vyše 200 miliónov dolárov",
+    "perex": "Polícia v Kalifornii odhalila rozsiahlu krádež nákladu s čipmi Nvidia v odhadovanej hodnote presahujúcej 200 miliónov dolárov. V súvislosti s prípadom už zadržali dvoch podozrivých.",
+    "telo": "Americká polícia v Kalifornii úspešne zasiahla proti sofistikovanému syndikátu, ktorý mal prsty v jednej z najväčších krádeží technologického hardvéru v novodobej histórii. Ako informovala polícia v meste Fontana na sociálnej sieti X, celková hodnota zaistených čipov značky Nvidia presahuje hranicu 200 miliónov dolárov.\n\n## Priebeh zásahu a zadržané osoby\n\nSamotná vyšetrovacia akcia odštartovala 9. decembra, keď policajti v neďalekom Ontariu zachytili na diaľnici unikajúci ukradnutý ťahač s návesom. Po zastavení vozidla dôstojníci identifikovali 25-ročného vodiča, ktorým bol Amrinder Singh. Okrem samotného ťahača sa polícii podarilo zaistiť aj ukradnutý náves a prevážaný náklad.\n\nDo akcie sa zapojila aj špecializovaná jednotka Inland Empire Cargo Theft Task Force. Vyšetrovatelia vďaka ďalším stopám identifikovali dve podozrivé vozidlá, ktoré mali ukradnutý poltahač sprevádzať. Následne sa polícii podarilo vypátrať aj druhý ukradnutý náves plný čipov v meste Palmdale. Pri ďalších úkonoch policajti zaistili obidva sprievodné automobily a zatkli 36-ročného podozrivého menom Partap Rana Bhanu.\n\nObaja zadržaní muži, Amrinder Singh a Partap Rana Bhanu, boli umiestnení do väznice West Valley Detention Center v meste Rancho Cucamonga. Podľa vyjadrenia sergenta Natana Weiskeho z policajného zboru vo Fonte pre lokálnu televíziu ABC 7 sa na krádeži podieľal sofistikovaný kriminálny syndikát. Vyšetrovateľom sa okrem zaistenia dvoch ukradnutých nákladov podarilo zabrániť aj krádeži tretieho nákladu. Polícia na prípade naďalej pracuje a nevylučuje ďalšie zatknutia.\n\n## Rozsiahly problém krádeží AI hardvéru\n\nKoridor medzi Los Angeles a San Bernardinom je dlhodobo známy ako oblasť s vysokým výskytom krádeží nákladnej dopravy. Ako uviedol portál The Register, tento zásah výrazne prekonáva doterajšie rekordy miestnej task force v hodnote navráteného tovaru. Presné modelové označenie ukradnutých čipov ani totožnosť obete však úrady zatiaľ nezverejnili.\n\nPodobné incidenty nie sú vo svete umelej inteligencie ojedinelé. V auguste tohto roka došlo k prípadu, kedy šesť paliet hardvéru Nvidia v hodnote približne 11,4 milióna dolárov opustilo Oakland s namiereným cieľom v Texase, avšak vyšetrovatelia v San Bernardino County stratili stopu. Ešte v septembri hlásili krádež dvoch paliet grafických kariet GeForce RTX 5090 z medzinárodného letiska v brazílskom Guarulhose.\n\nSúvislosti a opatrenia spoločnosti Nvidia\n\nObrovská finančná hodnota komponentov pre umelú inteligenciu, najmä pri ich prípadnom pašovaní mimo územia Spojených štátov, robí z týchto produktov atraktívny cieľ pre zlodejov. Podobné pašerácke snahy a diverzie čipov pritom zamestnávajú aj federálne orgány. Samotná spoločnosť Nvidia už prisľúbila sprísnenie kontrol a boj proti nelegálnemu vývozu čipov do Číny či iných oblastí prostredníctvom zavádzania svojho systému Fleet Intelligence pre overovanie identity a polohy hardvéru.\n\nZatiaľ nie je jasné, či sa najnovší prípad v Kalifornii spája s predchádzajúcimi krádežami v Oaklande, nakoľko úrady túto spojitosť zatiaľ nepotvrdili a vyšetrovanie naďalej pokračuje."
+  }
+}
