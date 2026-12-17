@@ -3,15 +3,15 @@ title: Kalifornská polícia zaistila odcudzené čipy Nvidia v hodnote vyše 20
 perex: Polícia v Kalifornii odhalila rozsiahlu krádež nákladu s čipmi Nvidia v odhadovanej hodnote presahujúcej 200 miliónov dolárov. V súvislosti s prípadom už zadržali dvoch podozrivých.
 sekcia: biznis
 tagy:
-- Nvidia
-- Krim
-- Kalifornia
-- Hardware
-- AI
-publikovane: '2026-12-17T04:46:18+00:00'
+  - Nvidia
+  - Krim
+  - Kalifornia
+  - Hardware
+  - AI
+publikovane: 2026-12-17T16:34:49Z
 obrazok:
   src: /obrazky/kalifornska-policia-zaistila-odcudzene-cipy-nvidia-v-hodnote-vyse-200-milionov-d.webp
-  alt: 'Ilustrácia k článku: Kalifornská polícia zaistila odcudzené čipy Nvidia v hodnote vyše 200 miliónov dolárov'
+  alt: "Ilustrácia k článku: Kalifornská polícia zaistila odcudzené čipy Nvidia v hodnote vyše 200 miliónov dolárov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered'
-  url: https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105
-- nazov: 'Tom''s Hardware: Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing'
-  url: https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over
+  - nazov: "The Register: Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered"
+    url: https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105
+  - nazov: "Tom's Hardware: Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing"
+    url: https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over
 ---
 
 Americká polícia v Kalifornii úspešne zasiahla proti sofistikovanému syndikátu, ktorý mal prsty v jednej z najväčších krádeží technologického hardvéru v novodobej histórii. Ako informovala polícia v meste Fontana na sociálnej sieti X, celková hodnota zaistených čipov značky Nvidia presahuje hranicu 200 miliónov dolárov.
