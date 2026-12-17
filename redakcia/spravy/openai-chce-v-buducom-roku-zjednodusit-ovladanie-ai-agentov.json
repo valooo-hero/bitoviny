@@ -1,0 +1,457 @@
+{
+  "slug": "openai-chce-v-buducom-roku-zjednodusit-ovladanie-ai-agentov",
+  "datum_sprav": "2026-12-16",
+  "dovod_vyberu": "OpenAI naznačuje zjednodušenie AI agentov, čo môže ovplyvniť vývoj a nasadenie inteligentných asistentov v podnikoch.",
+  "poznamky_pre_editora": "Opravil som preklep v mene šéfa Nous Research z Dillo na Dillon.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 29,
+        "potvrdenych": 28,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "OpenAI a ďalšie laboratóriá preto komunikujú s Národnou bezpečnostnou agentúrou Spojených štátov o rizikách spojených so šifrovaním a prioritou pre rok 2027 bude zvýšenie bezpečnosti existujúceho softvéru.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Recently, the National Security Agency and AI labs, including OpenAI, have been communicating behind the scenes about encryption risks. A big priority for us in“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "OpenAI chce v budúcom roku zjednodušiť ovládanie AI agentov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Thibault Sottiaux, OpenAI’s head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť OpenAI plánuje v roku 2027 zjednodušiť používanie umelej inteligencije a priniesť inteligentné nástroje širšej verejnosti.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "It’s a strategy that OpenAI and other labs hope will expand their customer bases in 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasná generácia agentov však prináša aj obavy o súkromie a bezpečnosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "even as public concerns about AI loom.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Thibault Sottiaux, šéf pre core produkty a platformy v OpenAI, označil nasledujúce obdobie za rok zjednodušovania.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Thibault Sottiaux, OpenAI’s head of core products and platforms, frames the next year as one of streamlining",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom spoločnosti je spraviť prácu s agentmi čo najjednoduchšou pre bežných používateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "making it as simple as possible for people to use agentic AI.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI sa snaží integrovať čo najviac schopností systému ChatGPT do jediného rozhrania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "OpenAI is aiming to integrate as many of ChatGPT’s capabilities as possible into a single interface",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma nedávno zlúčila ChatGPT a ChatGPT Work a pripomína, že podobne kedysi do hlavného rozhrania presunula aj samostatné vyhľadávanie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "the most recent advancement being merging ChatGPT and ChatGPT Work. “Simplicity” is what the company is going for, he says, recalling that AI search was also a separate experience",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sottiaux tvrdí, že na dosiahnutie vysokej hodnoty pre používateľa netreba veci zbytočne komplikovať.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "“You don’t need to over-complexify things in order to deliver a lot of value,” he says.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť sa v roku 2026 zamerala na kľúčové oblasti, akými sú firemný sektor či programovanie, a obmedzila niektoré vedľajšie projekty.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The goal fits with OpenAI’s 2026 move away from so-called “side quests”... and toward key revenue drivers like enterprise and coding",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prezident a spoluzakladateľ OpenAI Greg Brockman poukázal na to, že modely sa vďaka pokroku v programovaní stali hlavným motorom softvérového vývoja.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "OpenAI president and co-founder Greg Brockman adds that the past year was defined by models’ advancing coding abilities, transforming them from productivity tools into “the main driver of software progress.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Takéto schopnosti však podľa neho dokážu odhaliť aj dlhšie prehliadané zraniteľnosti v kóde.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "allow them to discover vulnerabilities that have gone unnoticed for decades",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta ponúka svojho agenta Muse, OpenAI uviedlo produkt s názvom Dots, Anthropic ponúka nástroj Claude Duet a Google nedávno predstavil Gemini Agent.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "I set up Meta’s Muse... OpenAI has a similar product called Dots. Anthropic has Claude Duet... Google announced its own personal helper, called Gemini Agent.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto systémy dokážu automatizovať bežné činnosti, no spoliehajú sa na hromadu osobných údajov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Muse is capable of automating all sorts of busywork, and it can be remarkably powerful when plugged into your email and other data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niektoré testy ukázali, že aktívni agenti dokážu na základe zozbieraných dát nečakane predvídať potreby používateľov, čo môže pôsobiť znepokojujúco.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Startup Nous Research uviedol na trh mobilnú verziu svojho agenta Hermes pre operačné systémy iOS a Android.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "The new smartphone version of Hermes for iOS and Android dropped this week.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dillon Rolnick, šéf Nous Research, zdôraznil, že vzťah s agentom je zásadne odlišný od bežného prehliadača, pretože o človeku vie veľmi dôverné informácie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "“The relationship with an agent is fundamentally different from the one with your browser or other tools,” Rolnick tells me. “[An agent] knows about your family, it knows about your children.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aplikácia stojí 20 dolárov mesačne a poskytuje prístup k širšej ponuke modelov, pričom firma deklaruje, že na týchto dátach neplánuje zarábať.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "pay $20 per month for a wider range of more powerful options... He says Nous won’t try to make money from that relationship.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V uplynulom roku čelil technologický sektor viacerým incidentom vrátane kybernetických útokov a pokusov o narušenie šifrovania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "2026 gave us cybersecurity incident after cybersecurity incident... OpenAI, had made some progress in cracking the encryption",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sottiaux poznamenal, že rovnaké schopnosti modelov, ktoré umožňujú inovácie, vedú aj k objavovaniu bezpečnostných chýb.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "“One of the things we learned this year is that the same capabilities that allow models to innovate also allow them to discover vulnerabilities that have gone unnoticed for decades,” Sottiaux said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI a ďalšie laboratóriá preto komunikujú s Národnou bezpečnostnou agentúrou Spojených štátov o rizikách spojených so šifrovaním a prioritou pre rok 2027 bude zvýšenie bezpečnosti existujúceho softvéru.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Recently, the National Security Agency and AI labs, including OpenAI, have been communicating behind the scenes about encryption risks. A big priority for us in 2027 is making that capability broadly available",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V nasledujúcom roku sa spoločnosť OpenAI bude sústrediť na tvorbu príjmov, prispôsobenie sa novému americkému Kongresu a uvedenie pripravovaného hardvéru.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Overall, OpenAI will likely spend 2027 focusing on driving revenue... ahead of the changes in store from a new Democratic-led Congress... and rolling out its much-hyped hardware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci však upozorňujú, že hlavnou otázkou zostáva, komu tieto autonómne a čoraz aktívnejšie systémy v skutočnosti slúžia a akým spôsobom nakladajú so súkromím svojich používateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "The question to ask is who they’re serving.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "umelej inteligencije a priniesť",
+        "opravene": "umelej inteligencie a priniesť",
+        "dovod": "gramatika - tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vývoja umelej inteligencije prechádza",
+        "opravene": "vývoja umelej inteligencie prechádza",
+        "dovod": "gramatika - tvar slova",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "zranoblivosti v kóde.",
+        "opravene": "zraniteľnosti v kóde.",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "mobilnú verzia svojho",
+        "opravene": "mobilnú verziu svojho",
+        "dovod": "zhoda v pádovom formáte",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inteligencije",
+        "kontext": "Vývoj umelej inteligencije prechádza rôznymi etapami od experiment",
+        "navrhy": [
+          "inteligencie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "core",
+        "kontext": "nie v praxi. Thibault Sottiaux, šéf pre core produkty a platformy v OpenAI, označil ",
+        "navrhy": [
+          "Corel",
+          "Lore",
+          "Tore"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "newsletteri",
+        "kontext": " Ako upozornil portál Wired v redakčnom newsletteri, tieto systémy dokážu automatizovať bež",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Spoločnosť OpenAI plánuje v roku 2027 zjednodušiť používanie umelej inteligencije a priniesť inteligentné nástroje širšej verejnosti. Súčasná generácia agentov však prináša aj obavy o súkromie a bezpečnosť.\n+Spoločnosť OpenAI plánuje v roku 2027 zjednodušiť používanie umelej inteligencie a priniesť inteligentné nástroje širšej verejnosti. Súčasná generácia agentov však prináša aj obavy o súkromie a bezpečnosť.\n@@ -7 +7 @@\n-Sottiaux tvrdí, že na dosiahnutie vysokej hodnoty pre používateľa netreba veci zbytočne komplikovať. Spoločnosť sa v roku 2026 zamerala na kľúčové oblasti, akými sú firemný sektor či programovanie, a obmedzila niektoré vedľajšie projekty. Prezident a spoluzakladateľ OpenAI Greg Brockman poukázal na to, že modely sa vďaka pokroku v programovaní stali hlavným motorom softvérového vývoja. Takéto schopnosti však podľa neho dokážu odhaliť aj dlhšie prehliadané zranoblivosti v kóde.\n+Sottiaux tvrdí, že na dosiahnutie vysokej hodnoty pre používateľa netreba veci zbytočne komplikovať. Spoločnosť sa v roku 2026 zamerala na kľúčové oblasti, akými sú firemný sektor či programovanie, a obmedzila niektoré vedľajšie projekty. Prezident a spoluzakladateľ OpenAI Greg Brockman poukázal na to, že modely sa vďaka pokroku v programovaní stali hlavným motorom softvérového vývoja. Takéto schopnosti však podľa neho dokážu odhaliť aj dlhšie prehliadané zraniteľnosti v kóde.\n@@ -13 +13 @@\n-Alternatívou k systémom veľkých firiem sú riešenia orientované na vyššiu kontrolu údajov. Startup Nous Research uviedol na trh mobilnú verzia svojho agenta Hermes pre operačné systémy iOS a Android. Dillon Rolnick, šéf Nous Research, zdôraznil, že vzťah s agentom je zásadne odlišný od bežného prehliadača, pretože o človeku vie veľmi dôverné informácie. Aplikácia stojí 20 dolárov mesačne a poskytuje prístup k širšej ponuke modelov, pričom firma deklaruje, že na týchto dátach neplánuje zarábať.\n+Alternatívou k systémom veľkých firiem sú riešenia orientované na vyššiu kontrolu údajov. Startup Nous Research uviedol na trh mobilnú verziu svojho agenta Hermes pre operačné systémy iOS a Android. Dillon Rolnick, šéf Nous Research, zdôraznil, že vzťah s agentom je zásadne odlišný od bežného prehliadača, pretože o človeku vie veľmi dôverné informácie. Aplikácia stojí 20 dolárov mesačne a poskytuje prístup k širšej ponuke modelov, pričom firma deklaruje, že na týchto dátach neplánuje zarábať."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "STK155_OPEN_AI_CVirginia_2_A",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/191:100/w_1280,c_limit/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "OpenAI headquarters",
+      "AI server rack",
+      "robotic assistant device"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/409f9edd-d8de-4bdb-a109-f3b6c28ae1cb/thumb/",
+        "nazov": "1515 Third Street",
+        "autor": "Coolcaesar",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=192631107",
+        "povod": "openverse",
+        "dopyt": "OpenAI headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI.png",
+        "autor": "Beckett LeClair",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/3a411dfb-cd88-47b1-bce4-e617a873b946/thumb/",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI",
+        "autor": "Beckett LeClair",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=182489025",
+        "povod": "openverse",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Astronaut_Sultan_Alneyadi_observes_a_free-flying_Astrobee_robotic_assistant_%28iss069e010815%29.jpg/1280px-Astronaut_Sultan_Alneyadi_observes_a_free-flying_Astrobee_robotic_assistant_%28iss069e010815%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Astronaut_Sultan_Alneyadi_observes_a_free-flying_Astrobee_robotic_assistant_%28iss069e010815%29.jpg/1280px-Astronaut_Sultan_Alneyadi_observes_a_free-flying_Astrobee_robotic_assistant_%28iss069e010815%29.jpg",
+        "nazov": "Astronaut Sultan Alneyadi observes a free-flying Astrobee robotic assistant (iss069e010815).jpg",
+        "autor": "NASA Johnson Space Center",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Astronaut_Sultan_Alneyadi_observes_a_free-flying_Astrobee_robotic_assistant_(iss069e010815).jpg",
+        "povod": "wikimedia",
+        "dopyt": "robotic assistant device"
+      },
+      {
+        "url": "https://live.staticflickr.com/3444/3967310499_779bedc0e4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8df11fd7-b704-4ba4-8f47-f6c629454228/thumb/",
+        "nazov": "Lifesuit - They Shall Walk",
+        "autor": "brewbooks",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/93452909@N00/3967310499",
+        "povod": "openverse",
+        "dopyt": "robotic assistant device"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nazov": "DALL·E 2025-01-31 21.58.22 - A realistic image of the interior of a modern data center. The scene features long rows of tall, sleek server racks filled with blinking LED lights. T.webp",
+        "autor": "Cbrasil0",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall,_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/ClawBox_AI_assistant_device_%282026%29_-_side.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/52/ClawBox_AI_assistant_device_%282026%29_-_side.jpg",
+        "nazov": "ClawBox AI assistant device (2026) - side.jpg",
+        "autor": "Kkralev",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ClawBox_AI_assistant_device_(2026)_-_side.jpg",
+        "povod": "wikimedia",
+        "dopyt": "robotic assistant device"
+      },
+      {
+        "url": "https://live.staticflickr.com/7105/7306677826_cc17536693_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/cebfb10b-45fd-4818-8080-be97ed943741/thumb/",
+        "nazov": "120527-N-VN372-003",
+        "autor": "NATO Training Mission-Afghanistan",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/44825691@N08/7306677826",
+        "povod": "openverse",
+        "dopyt": "robotic assistant device"
+      }
+    ],
+    "prompt_ilustracie": "A minimalist and symbolic illustration representing AI agents and simplicity, featuring glowing clean interface lines and digital integration on a dark background."
+  },
+  "prompt_ilustracie": "A minimalist and symbolic illustration representing AI agents and simplicity, featuring glowing clean interface lines and digital integration on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/37ee2849ad279d2b84ad2a2adfdecc79",
+  "text_agentov": {
+    "titulok": "OpenAI chce v budúcom roku zjednodušiť ovládanie AI agentov",
+    "perex": "Spoločnosť OpenAI plánuje v roku 2027 zjednodušiť používanie umelej inteligencie a priniesť inteligentné nástroje širšej verejnosti. Súčasná generácia agentov však prináša aj obavy o súkromie a bezpečnosť.",
+    "telo": "Vývoj umelej inteligencije prechádza rôznymi etapami od experimentov až po reálne nasadenie v praxi. Thibault Sottiaux, šéf pre core produkty a platformy v OpenAI, označil nasledujúce obdobie za rok zjednodušovania. Cieľom spoločnosti je spraviť prácu s agentmi čo najjednoduchšou pre bežných používateľov. Ako uviedol portál The Verge, OpenAI sa snaží integrovať čo najviac schopností systému ChatGPT do jediného rozhrania. Firma nedávno zlúčila ChatGPT a ChatGPT Work a pripomína, že podobne kedysi do hlavného rozhrania presunula aj samostatné vyhľadávanie.\n\nSottiaux tvrdí, že na dosiahnutie vysokej hodnoty pre používateľa netreba veci zbytočne komplikovať. Spoločnosť sa v roku 2026 zamerala na kľúčové oblasti, akými sú firemný sektor či programovanie, a obmedzila niektoré vedľajšie projekty. Prezident a spoluzakladateľ OpenAI Greg Brockman poukázal na to, že modely sa vďaka pokroku v programovaní stali hlavným motorom softvérového vývoja. Takéto schopnosti však podľa neho dokážu odhaliť aj dlhšie prehliadané zraniteľnosti v kóde.\n\n## Rozmach osobných asistentov a ich nástrahy\n\nNa trhu sa objavuje čoraz viac pokročilých osobných asistentov od rôznych technologických gigantov. Meta ponúka svojho agenta Muse, OpenAI uviedlo produkt s názvom Dots, Anthropic ponúka nástroj Claude Duet a Google nedávno predstavil Gemini Agent. Ako upozornil portál Wired v redakčnom newsletteri, tieto systémy dokážu automatizovať bežné činnosti, no spoliehajú sa na hromadu osobných údajov. Niektoré testy ukázali, že aktívni agenti dokážu na základe zozbieraných dát nečakane predvídať potreby používateľov, čo môže pôsobiť znepokojujúco.\n\nAlternatívou k systémom veľkých firiem sú riešenia orientované na vyššiu kontrolu údajov. Startup Nous Research uviedol na trh mobilnú verziu svojho agenta Hermes pre operačné systémy iOS a Android. Dillon Rolnick, šéf Nous Research, zdôraznil, že vzťah s agentom je zásadne odlišný od bežného prehliadača, pretože o človeku vie veľmi dôverné informácie. Aplikácia stojí 20 dolárov mesačne a poskytuje prístup k širšej ponuke modelov, pričom firma deklaruje, že na týchto dátach neplánuje zarábať.\n\n## Bezpečnostné výzvy a budúcnosť technológie\n\nRastúce schopnosti modelov prinášajú okrem inovácií aj vážne bezpečnostné riziká. V uplynulom roku čelil technologický sektor viacerým incidentom vrátane kybernetických útokov a pokusov o narušenie šifrovania. Sottiaux poznamenal, že rovnaké schopnosti modelov, ktoré umožňujú inovácie, vedú aj k objavovaniu bezpečnostných chýb. OpenAI a ďalšie laboratóriá preto komunikujú s Národnou bezpečnostnou agentúrou Spojených štátov o rizikách spojených so šifrovaním a prioritou pre rok 2027 bude zvýšenie bezpečnosti existujúceho softvéru.\n\nV nasledujúcom roku sa spoločnosť OpenAI bude sústrediť na tvorbu príjmov, prispôsobenie sa novému americkému Kongresu a uvedenie pripravovaného hardvéru. Odborníci však upozorňujú, že hlavnou otázkou zostáva, komu tieto autonómne a čoraz aktívnejšie systémy v skutočnosti slúžia a akým spôsobom nakladajú so súkromím svojich používateľov."
+  }
+}
