@@ -3,14 +3,14 @@ title: OpenAI chce v budúcom roku zjednodušiť ovládanie AI agentov
 perex: Spoločnosť OpenAI plánuje v roku 2027 zjednodušiť používanie umelej inteligencie a priniesť inteligentné nástroje širšej verejnosti. Súčasná generácia agentov však prináša aj obavy o súkromie a bezpečnosť.
 sekcia: ai
 tagy:
-- OpenAI
-- AI agenti
-- umelá inteligencia
-- bezpečnosť
-publikovane: '2026-12-17T04:42:13+00:00'
+  - OpenAI
+  - AI agenti
+  - umelá inteligencia
+  - bezpečnosť
+publikovane: 2026-12-17T16:33:45Z
 obrazok:
   src: /obrazky/openai-chce-v-buducom-roku-zjednodusit-ovladanie-ai-agentov.webp
-  alt: 'Ilustrácia k článku: OpenAI chce v budúcom roku zjednodušiť ovládanie AI agentov'
+  alt: "Ilustrácia k článku: OpenAI chce v budúcom roku zjednodušiť ovládanie AI agentov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Verge: OpenAI thinks AI agents need to get simpler'
-  url: https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
-- nazov: 'Wired: My AI Agents Are Starting to Anticipate My Needs, and I’m Scared'
-  url: https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/
+  - nazov: "The Verge: OpenAI thinks AI agents need to get simpler"
+    url: https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
+  - nazov: "Wired: My AI Agents Are Starting to Anticipate My Needs, and I’m Scared"
+    url: https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/
 ---
 
 Vývoj umelej inteligencije prechádza rôznymi etapami od experimentov až po reálne nasadenie v praxi. Thibault Sottiaux, šéf pre core produkty a platformy v OpenAI, označil nasledujúce obdobie za rok zjednodušovania. Cieľom spoločnosti je spraviť prácu s agentmi čo najjednoduchšou pre bežných používateľov. Ako uviedol portál The Verge, OpenAI sa snaží integrovať čo najviac schopností systému ChatGPT do jediného rozhrania. Firma nedávno zlúčila ChatGPT a ChatGPT Work a pripomína, že podobne kedysi do hlavného rozhrania presunula aj samostatné vyhľadávanie.
