@@ -3,14 +3,14 @@ title: The New York Times sa dohodol s Googlom na licencovaní obsahu pre AI
 perex: Americké vydavateľstvo The New York Times podpísalo viacročnú zmluvu so spoločnosťou Google. Vyhľadávač môže na jeho článkoch trénovať svoje AI modely a zobrazovať zhrnutia či úryvky v reálnom čase.
 sekcia: ai
 tagy:
-- The New York Times
-- Google
-- umelá inteligencia
-- autorské práva
-publikovane: '2026-12-16T04:36:24+00:00'
+  - The New York Times
+  - Google
+  - umelá inteligencia
+  - autorské práva
+publikovane: 2026-12-17T00:37:09Z
 obrazok:
   src: /obrazky/the-new-york-times-sa-dohodol-s-googlom-na-licencovani-obsahu-pre-ai.webp
-  alt: 'Ilustrácia k článku: The New York Times sa dohodol s Googlom na licencovaní obsahu pre AI'
+  alt: "Ilustrácia k článku: The New York Times sa dohodol s Googlom na licencovaní obsahu pre AI"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: New York Times enters AI content partnership with Google'
-  url: https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/
-- nazov: 'The Verge: The New York Times reaches AI licensing deal with Google'
-  url: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
+  - nazov: "Engadget: New York Times enters AI content partnership with Google"
+    url: https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/
+  - nazov: "The Verge: The New York Times reaches AI licensing deal with Google"
+    url: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
 ---
 
 Americké vydavateľstvo The New York Times uzatvorilo viacročnú licenčnú dohodu s technologickým gigantom Google. Podľa informácií portálu TheWrap a samotného vydavateľstva umožní táto zmluva vyhľadávaču trénovať jeho modely umelej inteligencie na textovom obsahu denníka. Google zároveň získal právo vytvárať súhrny článkov v reálnom čase a zobrazovať krátke úryvky v rámci svojich rôznych AI nástrojov a funkcií.
