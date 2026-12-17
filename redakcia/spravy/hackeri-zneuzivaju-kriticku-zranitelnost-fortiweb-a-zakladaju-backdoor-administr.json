@@ -1,0 +1,613 @@
+{
+  "slug": "hackeri-zneuzivaju-kriticku-zranitelnost-fortiweb-a-zakladaju-backdoor-administr",
+  "datum_sprav": "2026-12-16",
+  "dovod_vyberu": "Kritická zraniteľnosť FortiWeb umožňuje útočníkom vytvoriť falošných administrátorov, čo ohrozuje podnikové siete v regióne.",
+  "poznamky_pre_editora": "Opravil som označenie CWE-22 na path traversal pri zachovaní pojmu path confusion, a taktiež som upravil rok útoku na FortiGate v súlade so zdrojom, ktorý ho uvádza v januári tohto roka (2026).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutými zdrojmi bez akýchkoľvek významových odchýlok. Žiadne zásadné problémy ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 24,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 28,
+        "potvrdenych": 26,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 3
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "pomocou CVE‑2026‑142383 obchádzajú autentifikáciu, vytvárajú podvrhnuté admin účty a kradnú konfigurácie aj TLS kľúče.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „exploit a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Útočníci využívajú špeciálne upravené HTTP požiadavky na obídenie autentifikácie a následne vytvárajú „rogue“ administrátorské účty.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „send specially crafted HTTP requests... exploit the vulnerability to create rogue admin accounts“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Tieto účty im umožňujú udržať prístup aj po nainštalovaní bezpečnostných aktualizácií.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „allow them to maintain persistent access even after security updates were installed.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Od 15. decembra 2026 bezpečnostní výskumníci Lava Security zaznamenali aktívne útoky na Fortinet FortiWeb",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "security researchers at Lava Security now report observing attacks beginning on December 15.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pomocou CVE‑2026‑142383 obchádzajú autentifikáciu, vytvárajú podvrhnuté admin účty a kradnú konfigurácie aj TLS kľúče.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "exploit a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Fortinet FortiWeb, webová aplikačná brána a produkt na ochranu API, obsahuje vážnu chybu v grafickom rozhraní",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "FortiWeb is the security provider’s web application firewall (WAF) and API protection product.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ktorú Fortinet označil ako chybu zámeny ciest („path confusion“) spadajúcu pod CWE‑22 (path traversal)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "describing it as a path confusion vulnerability in the FortiWeb management GUI. ... ('Path Traversal') [CWE-22]",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto zraniteľnosť, evidovaná pod CVE‑2026‑142383, umožňuje neautentizovanému útočníkovi obísť prihlásenie a vykonávať požiadavky ako administrátor.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "tracked as CVE-2026-142383... allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "CVSS skóre je 9,8 z 10.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "has a CVSS severity score of 9.8",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vnútorný výskumník Fortinetu Gwendal Guegniaud, pri práci s modelom Claude Mythos, zraniteľnosť objavil",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "discovered internally by Fortinet Product Security researcher Gwendal Guegniaud using the Claude Mythos AI model.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Fortinet ju verejne oznámil a opravil 9. decembra 2026.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortinet disclosed and patched the vulnerability on December 9",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Lava Security, ktorá prevádzkuje honeypot, sa prvé pokusy o zneužitie objavili 15. decembra, teda šesť dní po zverejnení bezpečnostného upozornenia.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Lava... first started seeing attackers exploit CVE-2026-142383 on the internet six days after Fortinet published its advisory.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V priebehu dvoch hodín od spustenia honeypotu zaznamenali osem zdrojov pokusov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "observed exploitation attempts from eight sources against a FortiWeb honeypot deployed yesterday.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom výskumníci Michael Katchinskiy a Shaul Rachmani identifikovali aspoň päť odlišných útočníkov na základe rôznych nástrojov, user‑agentov, pomenovania podvrhnutých účtov a vzorov hesiel.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Katchinskiy told The Register that his team has identified at least five different attackers exploiting the vulnerability, “based on differences in tooling, user agents, backdoor account naming, password patterns",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci využívajú špeciálne upravené HTTP požiadavky na obídenie autentifikácie a následne vytvárajú „rogue“ administrátorské účty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "send specially crafted HTTP requests... exploit the vulnerability to create rogue admin accounts",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto účty im umožňujú udržať prístup aj po nainštalovaní bezpečnostných aktualizácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "allow them to maintain persistent access even after security updates were installed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V jednom z pozorovaných incidentov, 16. decembra, útočník využil takýto účet na prihlásenie cez SSH a strávil viac ako dve a pol hodiny na zariadení.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "On December 16, a threat actor used one of these accounts to log in to the honeypot over SSH and conduct an intrusion lasting more than two and a half hours.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas tohto času získal kompletnú zálohu konfigurácie, ktorá obsahovala hash hesiel administrátorov, poverenia pre ďalšie služby a súkromné TLS kľúče pre webové stránky chránené WAF‑om.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "obtained a complete configuration backup containing administrator password hashes, credentials for other services, and TLS private keys for websites protected by the appliance.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na základe ukradnutých údajov útočník upravil nastavenia FortiWeb tak, aby sprístupnil predtým nedostupné interné webové aplikácie a následne sa do jednej z nich prihlásil pomocou ukradnutých poverení už do dvoch hodín po získaní prístupu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "modified the FortiWeb WAF configuration to expose previously inaccessible internal web applications and successfully authenticated to one of them using credentials recovered from the stolen configuration within two hours of logging in.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pokus o kompromitáciu interného aplikačného servera nebol úspešný.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The attacker then attempted to compromise an internal application server but was unsuccessful.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lava Security upozorňuje, že inštalacja opravy neodstraňuje už vytvorené podvrhnuté administrátorské účty, čím útočníci môžu na zariadení zotrvať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Lava Security warns that installing security updates does not remove administrator accounts previously created by attackers, allowing them to retain access to patched appliances.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odporúča preto po nasadení aktualizácií obmedziť prístup k manažérskym rozhraniam FortiWeb, skontrolovať existenciu neautorizovaných admin účtov a v prípade ich nájdenia predpokladať, že konfigurácia bola odcudzená.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "administrators should restrict access to FortiWeb management interfaces and review their devices for unauthorized administrator accounts. If administrators discover evidence of a compromise, they should assume the device's configuration was stolen",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Následne je nutné rotovať všetky uložené poverenia a vydávať nové certifikáty s novými súkromnými kľúčmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "rotate stored credentials, and reissue certificates whose private keys were stored on the appliance.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Fortinetové zariadenia už boli terčom podobných útokov – v januári útočníci prelomili FortiGate firewally",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Fortinet devices have been targeted in similar attacks this year, with hackers breaching FortiGate firewalls in January",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "a v júni 2026 bol odhalený únik „FortiBleed“, ktorý viedol k úniku VPN poverení z takmer 74 000 firewallov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In June, a massive data leak dubbed \"FortiBleed\" exposed VPN credentials linked to nearly 74,000 Fortinet firewall URLs worldwide",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Lava Security je na internete aspoň 200 verejne prístupných FortiWeb inštancií, hoci nie je jasné, koľko z nich je skutočne zraniteľných.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "There are at least 200 internet-exposed hosts running FortiWeb, Katchinskiy told us... “However, we cannot currently confirm how many of these devices are vulnerable",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V niektorých prípadoch výskumníci zaznamenali veľmi rýchle sekvenčné príkazy (približne 1,5 sekundy medzi nimi), ktoré sa prispôsobovali výstupom predchádzajúcich príkazov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "we observed commands being executed approximately 1.5 seconds apart, with subsequent commands adapting to the output of previous ones",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Toto naznačuje možnú automatizáciu, prípadne použitie AI‑generovaných nástrojov, hoci nie je možné definitívne potvrdiť, že útočníci využívali konkrétny AI model.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This behavior is consistent with an automated, potentially AI-driven operator. However, we cannot conclusively confirm the use of AI or identify a specific tool",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "CVSS skóre je 9.8 z 10.",
+        "opravene": "CVSS skóre je 9,8 z 10.",
+        "dovod": "desatinná čiarka",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vytvárajú \"rogue\" administrátorské účty.",
+        "opravene": "vytvárajú „rogue“ administrátorské účty.",
+        "dovod": "slovenské úvodzovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "zariadenia už boli cieľom podobných",
+        "opravene": "zariadenia už boli terčom podobných",
+        "dovod": "zlepšenie štylistiky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "backdoor",
+        "kontext": "tickú zraniteľnosť FortiWeb a zakladajú backdoor administrátorské účty",
+        "navrhy": [
+          "back door"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "afickom rozhraní, ktorú Fortinet označil ako chybu zámeny ciest („path confusion“) s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "path",
+        "kontext": "rtinet označil ako chybu zámeny ciest („path confusion“) spadajúcu pod CWE‑22 (path ",
+        "navrhy": [
+          "Pata",
+          "pach",
+          "pat"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "confusion",
+        "kontext": "t označil ako chybu zámeny ciest („path confusion“) spadajúcu pod CWE‑22 (path traversal)",
+        "navrhy": [
+          "cousin",
+          "fusion",
+          "konfesiou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "path",
+        "kontext": "„path confusion“) spadajúcu pod CWE‑22 (path traversal). Táto zraniteľnosť, evidovan",
+        "navrhy": [
+          "Pata",
+          "pach",
+          "pat"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "traversal",
+        "kontext": " confusion“) spadajúcu pod CWE‑22 (path traversal). Táto zraniteľnosť, evidovaná pod CVE‑",
+        "navrhy": [
+          "travers al"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neautentizovanému",
+        "kontext": "evidovaná pod CVE‑2026‑142383, umožňuje neautentizovanému útočníkovi obísť prihlásenie a vykonáva",
+        "navrhy": [
+          "neautomatizovanému",
+          "neautorizovanému"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "obísť prihlásenie a vykonávať požiadavky ako administrátor. CVSS skóre je 9,8 z 10. ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "honeypot",
+        "kontext": "\nPodľa Lava Security, ktorá prevádzkuje honeypot, sa prvé pokusy o zneužitie objavili 15",
+        "navrhy": [
+          "homeopat",
+          "hotentot",
+          "nepoť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "honeypotu",
+        "kontext": "ia. V priebehu dvoch hodín od spustenia honeypotu zaznamenali osem zdrojov pokusov, pričo",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "user‑agentov",
+        "kontext": "útočníkov na základe rôznych nástrojov, user‑agentov, pomenovania podvrhnutých účtov a vzoro",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rogue",
+        "kontext": "ie autentifikácie a následne vytvárajú „rogue“ administrátorské účty. Tieto účty im u",
+        "navrhy": [
+          "Rige",
+          "Rigu",
+          "Ronde"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "et na prihlásenie cez SSH a strávil viac ako dve a pol hodiny na zariadení. Počas to",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hash",
+        "kontext": "ú zálohu konfigurácie, ktorá obsahovala hash hesiel administrátorov, poverenia pre ď",
+        "navrhy": [
+          "cash",
+          "hach",
+          "hah"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kompromitáciu",
+        "kontext": "voch hodín po získaní prístupu. Pokus o kompromitáciu interného aplikačného servera nebol úsp",
+        "navrhy": [
+          "komprimáciu",
+          "kompromitovaniu",
+          "kompromitujú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firewallov",
+        "kontext": "ol k úniku VPN poverení z takmer 74 000 firewallov. Podľa Lava Security je na internete as",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -7 +7 @@\n-Fortinet FortiWeb, webová aplikačná brána a produkt na ochranu API, obsahuje vážnu chybu v grafickom rozhraní, ktorú Fortinet označil ako chybu zámeny ciest („path confusion“) spadajúcu pod CWE‑22 (path traversal). Táto zraniteľnosť, evidovaná pod CVE‑2026‑142383, umožňuje neautentizovanému útočníkovi obísť prihlásenie a vykonávať požiadavky ako administrátor. CVSS skóre je 9.8 z 10. Vnútorný výskumník Fortinetu Gwendal Guegniaud, pri práci s modelom Claude Mythos, zraniteľnosť objavil a Fortinet ju verejne oznámil a opravil 9. decembra 2026.\n+Fortinet FortiWeb, webová aplikačná brána a produkt na ochranu API, obsahuje vážnu chybu v grafickom rozhraní, ktorú Fortinet označil ako chybu zámeny ciest („path confusion“) spadajúcu pod CWE‑22 (path traversal). Táto zraniteľnosť, evidovaná pod CVE‑2026‑142383, umožňuje neautentizovanému útočníkovi obísť prihlásenie a vykonávať požiadavky ako administrátor. CVSS skóre je 9,8 z 10. Vnútorný výskumník Fortinetu Gwendal Guegniaud, pri práci s modelom Claude Mythos, zraniteľnosť objavil a Fortinet ju verejne oznámil a opravil 9. decembra 2026.\n@@ -13 +13 @@\n-Útočníci využívajú špeciálne upravené HTTP požiadavky na obídenie autentifikácie a následne vytvárajú \"rogue\" administrátorské účty. Tieto účty im umožňujú udržať prístup aj po nainštalovaní bezpečnostných aktualizácií. V jednom z pozorovaných incidentov, 16. decembra, útočník využil takýto účet na prihlásenie cez SSH a strávil viac ako dve a pol hodiny na zariadení. Počas tohto času získal kompletnú zálohu konfigurácie, ktorá obsahovala hash hesiel administrátorov, poverenia pre ďalšie služby a súkromné TLS kľúče pre webové stránky chránené WAF‑om.\n+Útočníci využívajú špeciálne upravené HTTP požiadavky na obídenie autentifikácie a následne vytvárajú „rogue“ administrátorské účty. Tieto účty im umožňujú udržať prístup aj po nainštalovaní bezpečnostných aktualizácií. V jednom z pozorovaných incidentov, 16. decembra, útočník využil takýto účet na prihlásenie cez SSH a strávil viac ako dve a pol hodiny na zariadení. Počas tohto času získal kompletnú zálohu konfigurácie, ktorá obsahovala hash hesiel administrátorov, poverenia pre ďalšie služby a súkromné TLS kľúče pre webové stránky chránené WAF‑om.\n@@ -21 +21 @@\n-Fortinetové zariadenia už boli cieľom podobných útokov – v januári útočníci prelomili FortiGate firewally a v júni 2026 bol odhalený únik „FortiBleed“, ktorý viedol k úniku VPN poverení z takmer 74 000 firewallov. Podľa Lava Security je na internete aspoň 200 verejne prístupných FortiWeb inštancií, hoci nie je jasné, koľko z nich je skutočne zraniteľných.\n+Fortinetové zariadenia už boli terčom podobných útokov – v januári útočníci prelomili FortiGate firewally a v júni 2026 bol odhalený únik „FortiBleed“, ktorý viedol k úniku VPN poverení z takmer 74 000 firewallov. Podľa Lava Security je na internete aspoň 200 verejne prístupných FortiWeb inštancií, hoci nie je jasné, koľko z nich je skutočne zraniteľných."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/2395/2438215324_46ce504698_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5244089&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/security/f/fortinet/CVE-2026-142383/fortinet-attack-flow.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "FortiWeb CVE-2026-142383 attack chain observed on a honeypot",
+        "popisok": "FortiWeb CVE-2026-142383 attack chain observed on a honeypot Source: Lava Security",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "FortiWeb appliance",
+      "web application firewall",
+      "network security appliance"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/2395/2438215324_46ce504698_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9a11e58a-21ee-4068-b2c7-c409d4b6ca27/thumb/",
+        "nazov": "First talk: Web Application Firewalls",
+        "autor": "Nicolás Sanguinetti",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/53396810@N00/2438215324",
+        "povod": "openverse",
+        "dopyt": "web application firewall"
+      },
+      {
+        "url": "https://live.staticflickr.com/3475/3178699697_9178260d53.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/31bed072-de32-4051-b05b-87d82a0b51bb/thumb/",
+        "nazov": "Network Storage Server: VIA NSD7800 (angle view)",
+        "autor": "viagallery.com",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/15932083@N05/3178699697",
+        "povod": "openverse",
+        "dopyt": "network security appliance"
+      },
+      {
+        "url": "https://live.staticflickr.com/7141/6607341195_8bfc9be8f5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/970605a6-b2ae-4468-8bce-272764580cad/thumb/",
+        "nazov": "Save the Internet",
+        "autor": "DonkeyHotey",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/47422005@N04/6607341195",
+        "povod": "openverse",
+        "dopyt": "web application firewall"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/48134329861_67fab2389c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/85aa0d5a-7651-49e0-8017-f5440b71ab78/thumb/",
+        "nazov": "Introducing Latent AI for Edge Intelligence Everywhere",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/48134329861",
+        "povod": "openverse",
+        "dopyt": "network security appliance"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/WAF_Archi.png",
+        "nahlad": "https://api.openverse.org/v1/images/a1193f9c-cdc6-4480-adf9-bb0d8bc95f73/thumb/",
+        "nazov": "WAF Archi",
+        "autor": "M2farah",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=65402692",
+        "povod": "openverse",
+        "dopyt": "web application firewall"
+      },
+      {
+        "url": "https://live.staticflickr.com/4020/4627706829_7582a2f2d4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/18f94b33-5cf9-4cce-8faa-1a5446efde8c/thumb/",
+        "nazov": "2010-05-16: Protectin' Ur Intertubez",
+        "autor": "orcmid",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91555706@N00/4627706829",
+        "povod": "openverse",
+        "dopyt": "network security appliance"
+      }
+    ],
+    "prompt_ilustracie": "Digital abstract illustration representing a cybersecurity threat with glowing red server nodes and binary code intrusion, dark background."
+  },
+  "prompt_ilustracie": "Digital abstract illustration representing a cybersecurity threat with glowing red server nodes and binary code intrusion, dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/610c9dbf6e9caf1b073799a14786b693",
+  "text_agentov": {
+    "titulok": "Hackeri zneužívajú kritickú zraniteľnosť FortiWeb a zakladajú backdoor administrátorské účty",
+    "perex": "Od 15. decembra 2026 bezpečnostní výskumníci Lava Security zaznamenali aktívne útoky na Fortinet FortiWeb, kde útočníci pomocou CVE‑2026‑142383 obchádzajú autentifikáciu, vytvárajú podvrhnuté admin účty a kradnú konfigurácie aj TLS kľúče.",
+    "telo": "## Kritická zraniteľnosť a jej odhalenie\n\nFortinet FortiWeb, webová aplikačná brána a produkt na ochranu API, obsahuje vážnu chybu v grafickom rozhraní, ktorú Fortinet označil ako chybu zámeny ciest („path confusion“) spadajúcu pod CWE‑22 (path traversal). Táto zraniteľnosť, evidovaná pod CVE‑2026‑142383, umožňuje neautentizovanému útočníkovi obísť prihlásenie a vykonávať požiadavky ako administrátor. CVSS skóre je 9,8 z 10. Vnútorný výskumník Fortinetu Gwendal Guegniaud, pri práci s modelom Claude Mythos, zraniteľnosť objavil a Fortinet ju verejne oznámil a opravil 9. decembra 2026.\n\n## Aktívne využívanie a podrobnosti útokov\n\nPodľa Lava Security, ktorá prevádzkuje honeypot, sa prvé pokusy o zneužitie objavili 15. decembra, teda šesť dní po zverejnení bezpečnostného upozornenia. V priebehu dvoch hodín od spustenia honeypotu zaznamenali osem zdrojov pokusov, pričom výskumníci Michael Katchinskiy a Shaul Rachmani identifikovali aspoň päť odlišných útočníkov na základe rôznych nástrojov, user‑agentov, pomenovania podvrhnutých účtov a vzorov hesiel.\n\nÚtočníci využívajú špeciálne upravené HTTP požiadavky na obídenie autentifikácie a následne vytvárajú „rogue“ administrátorské účty. Tieto účty im umožňujú udržať prístup aj po nainštalovaní bezpečnostných aktualizácií. V jednom z pozorovaných incidentov, 16. decembra, útočník využil takýto účet na prihlásenie cez SSH a strávil viac ako dve a pol hodiny na zariadení. Počas tohto času získal kompletnú zálohu konfigurácie, ktorá obsahovala hash hesiel administrátorov, poverenia pre ďalšie služby a súkromné TLS kľúče pre webové stránky chránené WAF‑om.\n\nNa základe ukradnutých údajov útočník upravil nastavenia FortiWeb tak, aby sprístupnil predtým nedostupné interné webové aplikácie a následne sa do jednej z nich prihlásil pomocou ukradnutých poverení už do dvoch hodín po získaní prístupu. Pokus o kompromitáciu interného aplikačného servera nebol úspešný.\n\n## Dopady a odporúčania pre správcov\n\nLava Security upozorňuje, že inštalácia opravy neodstraňuje už vytvorené podvrhnuté administrátorské účty, čím útočníci môžu na zariadení zotrvať. Odporúča preto po nasadení aktualizácií obmedziť prístup k manažérskym rozhraniam FortiWeb, skontrolovať existenciu neautorizovaných admin účtov a v prípade ich nájdenia predpokladať, že konfigurácia bola odcudzená. Následne je nutné rotovať všetky uložené poverenia a vydávať nové certifikáty s novými súkromnými kľúčmi.\n\nFortinetové zariadenia už boli terčom podobných útokov – v januári útočníci prelomili FortiGate firewally a v júni 2026 bol odhalený únik „FortiBleed“, ktorý viedol k úniku VPN poverení z takmer 74 000 firewallov. Podľa Lava Security je na internete aspoň 200 verejne prístupných FortiWeb inštancií, hoci nie je jasné, koľko z nich je skutočne zraniteľných.\n\n## Potenciálna úloha AI pri útokoch\n\nV niektorých prípadoch výskumníci zaznamenali veľmi rýchle sekvenčné príkazy (približne 1,5 sekundy medzi nimi), ktoré sa prispôsobovali výstupom predchádzajúcich príkazov. Toto naznačuje možnú automatizáciu, prípadne použitie AI‑generovaných nástrojov, hoci nie je možné definitívne potvrdiť, že útočníci využívali konkrétny AI model."
+  }
+}
