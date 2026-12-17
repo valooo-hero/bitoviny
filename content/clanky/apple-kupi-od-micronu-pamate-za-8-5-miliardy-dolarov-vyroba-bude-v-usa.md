@@ -3,14 +3,14 @@ title: Apple kúpi od Micronu pamäte za 8,5 miliardy dolárov, výroba bude v U
 perex: Apple a Micron uzavreli rozsiahle partnerstvo na výrobu pamätí pre vlastné mobilné modemy. Zákazkové čipy sa začnú vyrábať vo Virgínii v roku 2028.
 sekcia: biznis
 tagy:
-- Apple
-- Micron
-- polovodiče
-- USA
-publikovane: '2026-12-17T04:37:11+00:00'
+  - Apple
+  - Micron
+  - polovodiče
+  - USA
+publikovane: 2026-12-17T16:33:16Z
 obrazok:
   src: /obrazky/apple-kupi-od-micronu-pamate-za-8-5-miliardy-dolarov-vyroba-bude-v-usa.webp
-  alt: 'Ilustrácia k článku: Apple kúpi od Micronu pamäte za 8,5 miliardy dolárov, výroba bude v USA'
+  alt: "Ilustrácia k článku: Apple kúpi od Micronu pamäte za 8,5 miliardy dolárov, výroba bude v USA"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Apple to procure American-made memory from Micron starting in 2028 and beyond 2030'
-  url: https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
-- nazov: '9to5Mac: Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing'
-  url: https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/
+  - nazov: "Tom's Hardware: Apple to procure American-made memory from Micron starting in 2028 and beyond 2030"
+    url: https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
+  - nazov: "9to5Mac: Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing"
+    url: https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/
 ---
 
 Apple a polovodičový výrobca Micron oznámili uzavretie série dohôd v celkovej hodnote približne 8,5 miliardy amerických dolárov. Zmluva pokrýva dodávky špecializovaných operačných pamätí typu LPDDR5X, ktoré bude Micron vyrábať pre zariadenia značky Apple priamo v Spojených štátoch. Produkcia v závode Fab 6 v meste Manassas vo Virgínii má odštartovať v roku 2028 a pokračovať aj po roku 2030.
