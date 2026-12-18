@@ -3,15 +3,15 @@ title: TikTok dostal v Európskej únii rekordnú pokutu 1,91 miliardy eur za n�
 perex: Európska komisia uložila platforme TikTok historicky najvyššiu pokutu pod záštitou aktu o digitálnych službách. Dôvodom je nedostatočná ochrana používateľov pred nutkavým používaním.
 sekcia: slovensko-eu
 tagy:
-- TikTok
-- EU
-- Digital Services Act
-- pokuta
-- addictive design
-publikovane: '2026-12-18T04:25:50+00:00'
+  - TikTok
+  - EU
+  - Digital Services Act
+  - pokuta
+  - addictive design
+publikovane: 2026-12-18T19:59:39Z
 obrazok:
   src: /obrazky/tiktok-dostal-v-europskej-unii-rekordnu-pokutu-1-91-miliardy-eur-za-navykovy-diz.webp
-  alt: 'Ilustrácia k článku: TikTok dostal v Európskej únii rekordnú pokutu 1,91 miliardy eur za návykový dizajn'
+  alt: "Ilustrácia k článku: TikTok dostal v Európskej únii rekordnú pokutu 1,91 miliardy eur za návykový dizajn"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,15 +20,16 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: TikTok fined $2 bilion in Europe over addictive design'
-  url: https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/
-- nazov: 'Wired: TikTok Hit With Record $2 Billion Fine for Addictive Design'
-  url: https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/
-- nazov: 'Engadget: TikTok fined $2 billion by the EU over its ''addictive design'''
-  url: https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/
-- nazov: 'Ars Technica: TikTok fined $2 billion—largest yet under strict EU tech law'
-  url: https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/
+  - nazov: "BleepingComputer: TikTok fined $2 bilion in Europe over addictive design"
+    url: https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/
+  - nazov: "Wired: TikTok Hit With Record $2 Billion Fine for Addictive Design"
+    url: https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/
+  - nazov: "Engadget: TikTok fined $2 billion by the EU over its 'addictive design'"
+    url: https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/
+  - nazov: "Ars Technica: TikTok fined $2 billion—largest yet under strict EU tech law"
+    url: https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/
 ---
 
 Európska únia udelila prevádzkovateľovi sociálnej siete TikTok rekordnú pokutu vo výške 1,91 miliardy eur, čo v prepočte predstavuje približne 2 miliardy dolárov. Dôvodom je porušenie pravidiel európskeho aktu o digitálnych službách, keďže spoločnosť podcenila a neodstránila riziká spojené s návykovým dizajnom aplikácie. Podľa úradov má platforma negatívny vplyv na duševnú aj fyzickú pohodu používateľov.
