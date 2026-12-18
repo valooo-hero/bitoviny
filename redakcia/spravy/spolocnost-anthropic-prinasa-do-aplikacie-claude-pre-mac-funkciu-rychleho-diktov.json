@@ -1,0 +1,336 @@
+{
+  "slug": "spolocnost-anthropic-prinasa-do-aplikacie-claude-pre-mac-funkciu-rychleho-diktov",
+  "datum_sprav": "2026-12-17",
+  "dovod_vyberu": "Anthropic rozšíril Claude o čistenie diktátu, živý preklad a hlasové ovládanie, čím zvyšuje použiteľnosť AI asistentov na macOS.",
+  "poznamky_pre_editora": "Zdroj 9to5Mac uvádza zapnutie Quick write v nastaveniach Claude pre Mac, zatiaľ čo Engadget spomína aj Windows a Linux; v článku som pre istotu podrobnejšie popísal postup pre Mac, ktorý bol v 9to5Mac rozvedený presnejšie.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutými zdrojmi. Neobsahuje žiadne vecné chyby ani vymyslené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Anthropic prináša do aplikácie Claude pre Mac funkciu rýchleho diktovania",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Claude can now clean up your dictation in almost any Mac app",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová aktualizácia pre aplikáciu Claude prináša funkciu rýchleho diktovania textu v takmer každej aplikácii pre Mac a pridáva živý preklad pre mobilné zariadenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Claude can now take dictation in almost any Mac app... Claude for iPhone is also gaining live translation",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová funkcia s názvom Quick write, teda rýchle písanie, umožňuje diktovať text v takmer každej aplikácii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "To try Quick write, open Claude for Mac, go to Settings → Desktop app, and turn on Dictate anywhere.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií portálu 9to5Mac stačí v aplikácii Claude pre Mac prejsť do nastavení, vybrať desktopovú aplikáciu a zapnúť funkciu diktovania kdekoľvek.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "open Claude for Mac, go to Settings → Desktop app, and turn on Dictate anywhere.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Beta verzia vyžaduje operačný systém macOS 14 alebo novší a funguje bezplatne aj pre predplatiteľov vyšších plánov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The beta requires macOS 14 or later and works on Free, Pro, Max, and Ultra plans.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál Engadget dodáva, že funkcia pre rýchle písanie sa dá po aktivácii na desktopovej aplikácii sprístupniť a využívať v pripojenom softvéri, hoci z bezpečnostných dôvodov nefunguje pri zadávaní hesiel alebo v termináloch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Quick write needs to first be enabled on the desktop app... and then can be accessed in any connected software. For security reasons, it can't be used for passwords or terminals",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak chce používateľ diktovať a nechať text upraviť, podrží pravý kláves Command.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "While replying to a message, hold down the right Command key and say, “Let’s meet at 3, actually, make it 4.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vyskúšať sa dá aj úprava textu či jeho skrátenie, prípadne nadiktovanie celej odpovede podržaním pravého klávesu Command a pravého klávesu Option naraz.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Hold down the right Command and right Option keys together and tell Claude what to write. You can also select text and ask Claude to shorten it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic uvádza, že zvukové záznamy z rýchleho diktovania sa neukladajú a systém nerobí ani snímky obrazovky, avšak textové požiadavky a upravené diktáty sa ukladajú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Anthropic says Quick write doesn’t take screenshots or store audio. It does save your requests and cleaned-up dictation as text.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mobilná verzia aplikácie pre systémy iOS a Android získala funkciu živého prekladu konverzácií z tváre do tváre.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Claude for iPhone is also gaining live translation for face-to-face conversations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľ môže spustiť konverzáciu a požiadať systém o pomoc s rozhovorom v cudzom jazyku, pričom aplikácia preklady zobrazuje a zároveň číta nahlas.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Start a chat in Claude for iPhone and ask something like “Help me talk with someone who speaks French.”... Claude displays each translation and reads it aloud",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto beta verzia je určená pre predplatiteľov programov Pro, Max a Ultra a podporuje rovnakých päťdesiat jazykov ako hlasový režim.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The live translation beta is available on iPhone and Android for Pro, Max, and Ultra subscribers. It supports the same 50 languages as voice mode.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jazyková podpora sa celkovo výrazne rozšírila, pričom hlasový režim po novom podporuje päťdesiat jazykov a diktovanie zvládne šesťdesiat jazykov, pričom iné jazyky než angličtina sú v štádiu beta verzie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "voice mode expands from 15 to 50 languages and dictation goes from 23 to 60. Languages other than English are in beta.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predplatitelia služieb Pro, Max, Ultra a Team získali v hlasovom režime možnosť zadávať úkony rozprávaním a zároveň pokračovať v konverzácii, kým asistent pracuje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "It is getting more flexibility for Pro, Max, Ultra and Teams plans in today's update, which adds the ability to give Claude spoken tasks and then continue to converse with the chatbot while it works.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako príklad uvádza portál 9to5Mac vytváranie prezentácie z poznámok, pričom používateľ môže pokračovať v rozhovore aj počas cesty autom cez systém CarPlay a neskôr v práci otvoriť tú istú konverzáciu na počítači Mac.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "You can now ask Claude to turn your notes into a presentation and keep talking while it makes the slides. That even works in CarPlay. Ask on the way to a meeting, then open the same chat on your Mac when you get there.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do ponuky pribudla aj nová aplikácia pre hodinky Apple Watch, ktorá umožňuje hlasové rozhovory, no nie zadávanie úloh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The new Claude app for Apple Watch supports voice chats, but you can’t assign tasks from the Apple Watch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "četbota",
+        "kontext": "ropic rozšírila možnosti svojho známeho četbota a prináša viaceré vylepšenia zamerané n",
+        "navrhy": [
+          "chobota",
+          "setbola",
+          "Černota"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "write",
+        "kontext": "a počítači\n\nNová funkcia s názvom Quick write, teda rýchle písanie, umožňuje diktovať",
+        "navrhy": [
+          "Rite",
+          "drite",
+          "mrite"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nadiktovanie",
+        "kontext": "prava textu či jeho skrátenie, prípadne nadiktovanie celej odpovede podržaním pravého kláves",
+        "navrhy": [
+          "nadiktované",
+          "nadiktovaním",
+          "na diktovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " a podporuje rovnakých päťdesiat jazykov ako hlasový režim. Jazyková podpora sa celk",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/1280px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-voice.png?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "A black audio waveform inside a white speech bubble on a peach background.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-qXzggu-1774985304.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Anna Washenko, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/intro-1797534305.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Anthropic Claude Mac",
+      "MacBook Pro",
+      "iPhone"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/1280px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/1280px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "nazov": "Compare iPhone 16 Pro with the iPhone 15 Pro.jpg",
+        "autor": "Hannerdy",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/1280px-IPhone_models.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/1280px-IPhone_models.jpg",
+        "nazov": "IPhone models.jpg",
+        "autor": "Ka Kit Pang",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IPhone_13_iPhone_4s_frontside.jpg/1280px-IPhone_13_iPhone_4s_frontside.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IPhone_13_iPhone_4s_frontside.jpg/1280px-IPhone_13_iPhone_4s_frontside.jpg",
+        "nazov": "IPhone 13 iPhone 4s frontside.jpg",
+        "autor": "CGBR",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_frontside.jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Apple_iPhone.jpg/1280px-Apple_iPhone.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Apple_iPhone.jpg/1280px-Apple_iPhone.jpg",
+        "nazov": "Apple iPhone.jpg",
+        "autor": "Pangkakit at Japanese Wikipedia",
+        "licencia": "CC BY 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.5",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Apple_iPhone.jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone"
+      }
+    ],
+    "prompt_ilustracie": "An abstract 3D illustration of glowing sound waves transforming into digital text on a dark blue background."
+  },
+  "prompt_ilustracie": "An abstract 3D illustration of glowing sound waves transforming into digital text on a dark blue background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/0eb5a72a1d49fd8b3e0f136ebe08a7ae",
+  "text_agentov": {
+    "titulok": "Spoločnosť Anthropic prináša do aplikácie Claude pre Mac funkciu rýchleho diktovania",
+    "perex": "Nová aktualizácia pre aplikáciu Claude prináša funkciu rýchleho diktovania textu v takmer každej aplikácii pre Mac a pridáva živý preklad pre mobilné zariadenia.",
+    "telo": "Spoločnosť Anthropic rozšírila možnosti svojho známeho četbota a prináša viaceré vylepšenia zamerané na hlasové ovládanie, diktovanie a živý preklad. Používatelia môžu využívať nové funkcie v rámci počítačových aj mobilných aplikácií, pričom niektoré novinky sú dostupné aj pre bezplatných používateľov.\n\n## Rýchle diktovanie na počítači\n\nNová funkcia s názvom Quick write, teda rýchle písanie, umožňuje diktovať text v takmer každej aplikácii. Podľa informácií portálu 9to5Mac stačí v aplikácii Claude pre Mac prejsť do nastavení, vybrať desktopovú aplikáciu a zapnúť funkciu diktovania kdekoľvek. Beta verzia vyžaduje operačný systém macOS 14 alebo novší a funguje bezplatne aj pre predplatiteľov vyšších plánov. Portál Engadget dodáva, že funkcia pre rýchle písanie sa dá po aktivácii na desktopovej aplikácii sprístupniť a využívať v pripojenom softvéri, hoci z bezpečnostných dôvodov nefunguje pri zadávaní hesiel alebo v termináloch.\n\nAk chce používateľ diktovať a nechať text upraviť, podrží pravý kláves Command. Vyskúšať sa dá aj úprava textu či jeho skrátenie, prípadne nadiktovanie celej odpovede podržaním pravého klávesu Command a pravého klávesu Option naraz. Anthropic uvádza, že zvukové záznamy z rýchleho diktovania sa neukladajú a systém nerobí ani snímky obrazovky, avšak textové požiadavky a upravené diktáty sa ukladajú.\n\n## Živý preklad a podpora jazykov\n\nMobilná verzia aplikácie pre systémy iOS a Android získala funkciu živého prekladu konverzácií z tváre do tváre. Používateľ môže spustiť konverzáciu a požiadať systém o pomoc s rozhovorom v cudzom jazyku, pričom aplikácia preklady zobrazuje a zároveň číta nahlas. Táto beta verzia je určená pre predplatiteľov programov Pro, Max a Ultra a podporuje rovnakých päťdesiat jazykov ako hlasový režim. Jazyková podpora sa celkovo výrazne rozšírila, pričom hlasový režim po novom podporuje päťdesiat jazykov a diktovanie zvládne šesťdesiat jazykov, pričom iné jazyky než angličtina sú v štádiu beta verzie.\n\n## Rozšírenie úloh pre hlasový režim\n\nPredplatitelia služieb Pro, Max, Ultra a Team získali v hlasovom režime možnosť zadávať úkony rozprávaním a zároveň pokračovať v konverzácii, kým asistent pracuje. Ako príklad uvádza portál 9to5Mac vytváranie prezentácie z poznámok, pričom používateľ môže pokračovať v rozhovore aj počas cesty autom cez systém CarPlay a neskôr v práci otvoriť tú istú konverzáciu na počítači Mac. Do ponuky pribudla aj nová aplikácia pre hodinky Apple Watch, ktorá umožňuje hlasové rozhovory, no nie zadávanie úloh."
+  }
+}
