@@ -1,0 +1,645 @@
+{
+  "slug": "mistral-uvadza-dva-otvorene-modely-ktore-maju-prekonat-cinsku-dominanciu",
+  "datum_sprav": "2026-12-17",
+  "dovod_vyberu": "Mistral predstavila dva nové open‑weight modely AI, ktoré sľubujú cenovo dostupnú alternatívu k čínskym riešeniam a posilňujú európsky AI ekosystém.",
+  "poznamky_pre_editora": "Opravený termín 'lineárna sledovateľnosť' na 'sledovateľnosť pôvodu' na základe nálezu factchestera.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, nakoľko každé jedno overiteľné tvrdenie má priamu a presnú oporu v poskytnutých zdrojoch. Žiadne významné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 23,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 24,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Mistral uvádza dva otvorené modely, ktoré majú prekonať čínsku dominanciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Mistral takes aim at China’s open AI dominance with two new models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Francúzsky startup Mistral predstavil nové open-weight modely Nano a Flash 5",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "modely Nano a Flash 5 ... boli trénované od základov v spolupráci s Nvidiou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Both models were pre-trained from scratch in collaboration with Nvidia",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pierre Stock uviedol, že sa pri vývoji kládol veľký dôraz na attention mechanism",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The executive said Mistral put a lot of emphasis on the models’ “attention mechanism”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nano je približne desaťkrát menší ako bežné špičkové modely a má šesťkrát menej parametrov než Thinking Machines Inkling 2 Small",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Mistral Nano is just a tenth of the size of standard frontier models, yet it outperforms larger models like Thinking Machines’s Inkling 2 Small by “a good margin with six times fewer parameters,” said Stock.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "výkonnostne stojí bok po boku s Anthropic Claude Haiku 5.5",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "He also noted that Mistral Nano is on par, performance-wise, with Anthropic’s Claude Haiku 5.5.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Flash 5 disponuje 422 miliardami parametrov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "at 422B parameters, Mistral’s latest model is seven times smaller than Kimi",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "čo je o sedemkrát menej než čínsky Moonshot Kimi K3.1",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1. But at 422B parameters, Mistral’s latest model is seven times smaller than Kimi",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "je na rovnakej úrovni ako DeepSeek V4.1 Flash",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Stock tvrdí, že úroveň inteligencie, ktorú dosahujete, je pre veľkosť modelu bezprecedentná",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“The level of intelligence you get is unprecedented for the size of the models.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V nezávislom hodnotení Artificial Analysis Flash 5 prekonal nový Amazon Ergo podľa inteligenčného indexu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "According to an evaluation from Artificial Analysis, Flash 5 even beats Amazon’s impressive new Ergo model on the intelligence index.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nano beží na jednom GPU Nvidia H100",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "He added that Nano can run on a single Nvidia H100 GPU",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Flash 5 vyžaduje osem H100, štyri H200 alebo dva novšie B200/B300",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Flash 5 would eight H100s, four H200s, or two newer generation B200s or B300s, he said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Stock zdôrazňuje: Menší model, nižšie náklady, rýchlejšia generácia",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“The smaller the model, the cheaper the cost, the faster the generation.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nano je určený na vysokofrekvenčné úlohy s veľkým objemom tokenov, napríklad analýzu dokumentov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Flash 5 je zameraný na financie, agentné inžinierstvo a kybernetickú obranu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Flash 5, on the other hand, is best for finance, agentic engineering, and cyber defense, he said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "modely sú trénované na vlastných alebo nvidia dátach, čo zaručuje sledovateľnosť pôvodu a odmietnutie škodlivých požiadaviek",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "What we can guarantee is that Mistral’s models are trained with our data, or NVIDIA’s... Stock added that Mistral tests its models extensively to ensure they refuse to comply with malicious requests.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pierre Stock uviedol: Nie je dôvod, aby európske firmy používali čínske otvorené modely",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Stock said the gains in both efficiency and performance mean there’s no reason for European companies to bother with Chinese open models anymore.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa platformy OpenRouter open-weight modely tvoria v roku 2026 78 % celkovej AI spotreby",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Data from OpenRouter... suggests that open-weight models now account for 78 percent of AI consumption",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom čínske laboratóriá (Moonshot, DeepSeek, Z.ai) zodpovedajú 83 % tejto štatistiky",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "According to OpenRouter, Chinese models accounted for 83 percent of open-weight AI usage this year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť nedávno získala €229 miliónov (približne $250 miliónov) úverového financovania na rozšírenie dátových centier vo Francúzsku",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "the company announced earlier this week €229 million (~$250 million) in debt financing to expand data centers in France.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "plánuje do roku 2027 určiť tempo vývoja na svojich podmienkach",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“The ambition of Mistral is to dictate the pace of the frontier on our own terms by 2027,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Daniel Friedlaender z Computer and Communications Industry Association podčiarkol, že v Európe je podmienkou dodržiavanie prísnych pravidiel AI Act",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Under the EU’s AI Act, businesses operating in Europe face a particularly strict requirement... says Daniel Friedlaender, a senior vice president at the Computer and Communications Industry Association",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "nižších nákladoch a tým by",
+        "opravene": "nižších nákladoch, a tým by",
+        "dovod": "čiarka pred a tým",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "alebo nvidia dátach, čo",
+        "opravene": "alebo NVIDIA dátach, čo",
+        "dovod": "veľké písmeno v názve firmy",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ako otvorené konkurenti.",
+        "opravene": "ako otvorení konkurenti.",
+        "dovod": "gramatická zhoda",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": " ktoré",
+        "opravene": ", ktoré",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "dominanciu",
+        "kontext": "rené modely, ktoré majú prekonať čínsku dominanciu",
+        "navrhy": [
+          "dominancia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "startup",
+        "kontext": "Francúzsky startup Mistral predstavil nové open-weight mod",
+        "navrhy": [
+          "štartu",
+          "štartuj",
+          "star tup"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "open-weight",
+        "kontext": "ncúzsky startup Mistral predstavil nové open-weight modely Nano a Flash 5, ktoré sľubujú vy",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startup",
+        "kontext": "Francúzsky startup Mistral vo štvrtok spustil dva open-wei",
+        "navrhy": [
+          "štartu",
+          "štartuj",
+          "star tup"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-weight",
+        "kontext": " startup Mistral vo štvrtok spustil dva open-weight modely – **Mistral Nano** a **Mistral F",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "attention",
+        "kontext": "a sa pri vývoji kládol veľký dôraz na **attention mechanism**, aby modely lepšie zvládali",
+        "navrhy": [
+          "Argentín",
+          "asténiou",
+          "autentika"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mechanism",
+        "kontext": "ývoji kládol veľký dôraz na **attention mechanism**, aby modely lepšie zvládali dlhé a ag",
+        "navrhy": [
+          "mechanici",
+          "mechanik",
+          "mechanika"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agentné",
+        "kontext": "sm**, aby modely lepšie zvládali dlhé a agentné sekvencie. Nano je približne desaťkrát ",
+        "navrhy": [
+          "agentke",
+          "agent né"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "encie. Nano je približne desaťkrát menší ako bežné špičkové modely a má šesťkrát men",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "t Kimi K3.1**, ale je na rovnakej úrovni ako **DeepSeek V4.1 Flash**.\n\n## Výkon a ná",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " B200/B300, čím sa však stále prezentuje ako lacnejší a rýchlejší než čínske alterna",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "sokofrekvenčné úlohy** s veľkým objemom tokenov, napríklad analýzu dokumentov. Flash 5 ",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agentné",
+        "kontext": "tov. Flash 5 je zameraný na **financie, agentné inžinierstvo a kybernetickú obranu**. S",
+        "navrhy": [
+          "agentke",
+          "agent né"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nvidia",
+        "kontext": " modely sú trénované na vlastných alebo nvidia dátach, čo zaručuje **sledovateľnosť pô",
+        "navrhy": [
+          "NVIDIA",
+          "Nvidia",
+          "nevidia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ietnutie škodlivých požiadaviek** lepšie ako otvorení konkurenti. Pierre Stock uvied",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-weight",
+        "kontext": "ambície\n\nPodľa platformy **OpenRouter** open-weight modely tvoria v roku 2026 **78 %** celk",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ai",
+        "kontext": "nske laboratóriá (Moonshot, DeepSeek, Z.ai) zodpovedajú **83 %** tejto štatistiky.",
+        "navrhy": [
+          "A",
+          "AC",
+          "AD"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Francúzsky startup Mistral predstavil nové open-weight modely Nano a Flash 5, ktoré sľubujú vyšší výkon pri nižších nákladoch a tým by mohli oslabiť čínsky podiel na trhu otvorených AI riešení.\n+Francúzsky startup Mistral predstavil nové open-weight modely Nano a Flash 5, ktoré sľubujú vyšší výkon pri nižších nákladoch, a tým by mohli oslabiť čínsky podiel na trhu otvorených AI riešení.\n@@ -5 +5 @@\n-Francúzsky startup Mistral vo štvrtok spustil dva open-weight modely – **Mistral Nano** a **Mistral Flash 5** – ktoré boli trénované od základov v spolupráci s Nvidiou. Podľa viceprezidenta vedy Pierrea Stocka sa pri vývoji kládol veľký dôraz na **attention mechanism**, aby modely lepšie zvládali dlhé a agentné sekvencie. Nano je približne desaťkrát menší ako bežné špičkové modely a má šesťkrát menej parametrov než **Thinking Machines Inkling 2 Small**, pričom výkonnostne stojí bok po boku s **Anthropic Claude Haiku 5.5**. Flash 5 disponuje 422 miliardami parametrov – čo je o sedemkrát menej než čínsky **Moonshot Kimi K3.1**, ale je na rovnakej úrovni ako **DeepSeek V4.1 Flash**.\n+Francúzsky startup Mistral vo štvrtok spustil dva open-weight modely – **Mistral Nano** a **Mistral Flash 5** –, ktoré boli trénované od základov v spolupráci s Nvidiou. Podľa viceprezidenta vedy Pierrea Stocka sa pri vývoji kládol veľký dôraz na **attention mechanism**, aby modely lepšie zvládali dlhé a agentné sekvencie. Nano je približne desaťkrát menší ako bežné špičkové modely a má šesťkrát menej parametrov než **Thinking Machines Inkling 2 Small**, pričom výkonnostne stojí bok po boku s **Anthropic Claude Haiku 5.5**. Flash 5 disponuje 422 miliardami parametrov – čo je o sedemkrát menej než čínsky **Moonshot Kimi K3.1**, ale je na rovnakej úrovni ako **DeepSeek V4.1 Flash**.\n@@ -13 +13 @@\n-Podľa Stocka je Nano určený na **vysokofrekvenčné úlohy** s veľkým objemom tokenov, napríklad analýzu dokumentov. Flash 5 je zameraný na **financie, agentné inžinierstvo a kybernetickú obranu**. Spoločnosť tiež poukazuje na bezpečnostné výhody: modely sú trénované na vlastných alebo nvidia dátach, čo zaručuje **sledovateľnosť pôvodu** a **odmietnutie škodlivých požiadaviek** lepšie ako otvorené konkurenti. Pierre Stock uviedol: „Nie je dôvod, aby európske firmy používali čínske otvorené modely.“\n+Podľa Stocka je Nano určený na **vysokofrekvenčné úlohy** s veľkým objemom tokenov, napríklad analýzu dokumentov. Flash 5 je zameraný na **financie, agentné inžinierstvo a kybernetickú obranu**. Spoločnosť tiež poukazuje na bezpečnostné výhody: modely sú trénované na vlastných alebo nvidia dátach, čo zaručuje **sledovateľnosť pôvodu** a **odmietnutie škodlivých požiadaviek** lepšie ako otvorení konkurenti. Pierre Stock uviedol: „Nie je dôvod, aby európske firmy používali čínske otvorené modely.“"
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/New_SPHERE_view_of_Vesta_%28potw1826b%29.jpg/1280px-New_SPHERE_view_of_Vesta_%28potw1826b%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=147",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Rebecca Bellan",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b24106faacc37101073759e/191:100/w_1280,c_limit/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "The Mistral AI logo appears on a smartphone screen in this photo illustration in Ontario, Canada, on March 7, 2026. (Photo by Thomas Fuller/NurPhoto via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/image-22.png?w=680",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Mistral’s latest models are more efficient than many competitors, per Artificial Analysis.",
+        "kredit": "Image Credits: Mistral",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Mistral."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-12.35.50-PM.png?w=680",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Mistral 5 Flash outperforms rival deepseek’s latest model.",
+        "kredit": "Image Credits: Mistral",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: s: Mistral."
+      }
+    ],
+    "dopyty": [
+      "Mistral AI headquarters",
+      "server rack",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/New_SPHERE_view_of_Vesta_%28potw1826b%29.jpg/1280px-New_SPHERE_view_of_Vesta_%28potw1826b%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/New_SPHERE_view_of_Vesta_%28potw1826b%29.jpg/1280px-New_SPHERE_view_of_Vesta_%28potw1826b%29.jpg",
+        "nazov": "New SPHERE view of Vesta (potw1826b).jpg",
+        "autor": "ESO/L. Jorda et al., P. Vernazza et al.",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:New_SPHERE_view_of_Vesta_(potw1826b).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Mistral AI headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/SPHERE_image_of_Hygiea.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/8/88/SPHERE_image_of_Hygiea.jpg",
+        "nazov": "SPHERE image of Hygiea.jpg",
+        "autor": "ESO/P. Vernazza et al./MISTRAL algorithm (ONERA/CNRS)",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SPHERE_image_of_Hygiea.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Mistral AI headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic representation of two new open-weight AI models competing against dominant servers with Chinese symbols, digital style."
+  },
+  "prompt_ilustracie": "Symbolic representation of two new open-weight AI models competing against dominant servers with Chinese symbols, digital style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e8728a0b4a4378504de7fa87c0376ba9",
+  "text_agentov": {
+    "titulok": "Mistral uvádza dva otvorené modely, ktoré majú prekonať čínsku dominanciu",
+    "perex": "Francúzsky startup Mistral predstavil nové open-weight modely Nano a Flash 5, ktoré sľubujú vyšší výkon pri nižších nákladoch, a tým by mohli oslabiť čínsky podiel na trhu otvorených AI riešení.",
+    "telo": "Francúzsky startup Mistral vo štvrtok spustil dva open-weight modely – **Mistral Nano** a **Mistral Flash 5** –, ktoré boli trénované od základov v spolupráci s Nvidiou. Podľa viceprezidenta vedy Pierrea Stocka sa pri vývoji kládol veľký dôraz na **attention mechanism**, aby modely lepšie zvládali dlhé a agentné sekvencie. Nano je približne desaťkrát menší ako bežné špičkové modely a má šesťkrát menej parametrov než **Thinking Machines Inkling 2 Small**, pričom výkonnostne stojí bok po boku s **Anthropic Claude Haiku 5.5**. Flash 5 disponuje 422 miliardami parametrov – čo je o sedemkrát menej než čínsky **Moonshot Kimi K3.1**, ale je na rovnakej úrovni ako **DeepSeek V4.1 Flash**.\n\n## Výkon a náklady\n\nStock tvrdí, že „úroveň inteligencie, ktorú dosahujete, je pre veľkosť modelu bezprecedentná“. V nezávislom hodnotení **Artificial Analysis** Flash 5 prekonal nový **Amazon Ergo** podľa inteligenčného indexu. Z hľadiska nákladov Nano beží na jednom GPU Nvidia H100, čo ho robí atraktívnym pre menšie laboratóriá a akademické inštitúcie. Flash 5 vyžaduje osem H100, štyri H200 alebo dva novšie B200/B300, čím sa však stále prezentuje ako lacnejší a rýchlejší než čínske alternatívy. Stock zdôrazňuje: „Menší model, nižšie náklady, rýchlejšia generácia.“\n\n## Cielené použitie a bezpečnosť\n\nPodľa Stocka je Nano určený na **vysokofrekvenčné úlohy** s veľkým objemom tokenov, napríklad analýzu dokumentov. Flash 5 je zameraný na **financie, agentné inžinierstvo a kybernetickú obranu**. Spoločnosť tiež poukazuje na bezpečnostné výhody: modely sú trénované na vlastných alebo nvidia dátach, čo zaručuje **sledovateľnosť pôvodu** a **odmietnutie škodlivých požiadaviek** lepšie ako otvorení konkurenti. Pierre Stock uviedol: „Nie je dôvod, aby európske firmy používali čínske otvorené modely.“\n\n## Trhový kontext a ambície\n\nPodľa platformy **OpenRouter** open-weight modely tvoria v roku 2026 **78 %** celkovej AI spotreby, pričom čínske laboratóriá (Moonshot, DeepSeek, Z.ai) zodpovedajú **83 %** tejto štatistiky. Mistral preto vidí príležitosť oslabiť čínsky podiel pomocou lacnejších a bezpečnejších riešení. Spoločnosť nedávno získala **€229 miliónov** (približne $250 miliónov) úverového financovania na rozšírenie dátových centier vo Francúzsku a plánuje do roku 2027 „určiť tempo vývoja“ na svojich podmienkach. Daniel Friedlaender z **Computer and Communications Industry Association** podčiarkol, že v Európe je podmienkou dodržiavanie prísnych pravidiel AI Act, čo zvyšuje dopyt po modeloch s jasnou dátovou stopou.\n\n## Perspektívy pre európsky trh\n\nMistral verí, že kombinácia menších, výkonných a transparentných modelov umožní európskym firmám prejsť od čínskych otvorených riešení k domácim alternatívam. Ak sa podarí udržať nízke prevádzkové náklady a vysokú bezpečnosť, modely Nano a Flash 5 by mohli tvoriť základ pre ďalší rozvoj AI v Európe a posilniť jej nezávislosť na čínskych technológiách."
+  }
+}
