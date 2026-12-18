@@ -1,0 +1,417 @@
+{
+  "slug": "meta-spristupnila-vyvojarom-hlasovy-model-muse-realtime-voice",
+  "datum_sprav": "2026-12-17",
+  "dovod_vyberu": "Meta spustila platformu Muse, ktorá umožňuje vývojárom integrovať hlasové rozhranie do svojich aplikácií, čo rozširuje možnosti AI hlasových asistentov.",
+  "poznamky_pre_editora": "Opravila som záver článku. Vety o benefitoch pre používateľov na Slovensku boli vypustené a tvrdenie o úspechu asistenta Muse v App Store bolo upravené presne podľa znenia v zdroji na 27 členských štátov EÚ.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je prevažne spoľahlivý a všetky kľúčové tvrdenia majú oporu v zdrojoch. Jediným nepodloženým tvrdením je veta o tom, že tvorcovia softvéru nemusia investovať do vlastného vývoja plynulého hlasového prejavu, ktorú by bolo vhodné vypustiť.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 16,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 20,
+        "potvrdenych": 19,
+        "chyb": 1,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Nástroj Muse Realtime Voice ponúka nízke oneskorenie aj viac ako dvesto hlasov.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „a speech-to-speech model meant to provide fast replies with low-level reasoning. The model comes with more than 200 preset voices“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Tvorcovia softvéru tak nemusia investovať do vlastného vývoja plynulého hlasového prejavu.",
+        "komentar": "[nepodlozene] Zdroje nehovoria o investíciách do vývoja hlasového prejavu.",
+        "navrh_opravy": "vypustiť"
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Meta sprístupnila vývojárom hlasový model Muse Realtime Voice",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Meta announced today that developers can now use the same speech-to-speech model in their own apps.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nástroj Muse Realtime Voice ponúka nízke oneskorenie aj viac ako dvesto hlasov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a speech-to-speech model meant to provide fast replies with low-level reasoning. The model comes with more than 200 preset voices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Meta rozšírila svoje programovacie rozhranie o nový model Muse Realtime Voice.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Meta has added a new model to its API called Muse Realtime Voice",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o hlasový systém typu speech-to-speech, ktorý dokáže prevádzať hovorené slovo na reč v reálnom čase bez nutnosti najprv text prepisovať a spätne syntetizovať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a speech-to-speech model meant to provide fast replies with low-level reasoning.",
+        "komentar": "Zdroj potvrdzuje, že ide o speech-to-speech model, aj keď nešpecifikuje presný mechanizmus bez prepisu.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model nie je úplnou novinkou vo vnútri firmy, keďže od začiatku poháňa oficiálneho asistenta Muse.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "It’s not a new model exactly: it’s been powering the Muse assistant since launch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Doteraz ho však Meta využívala len vo vlastných rozhraniach, napríklad pri funkcii hovorov v systéme Apple CarPlay či v aplikácii pre hodinky Apple Watch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "If you’ve tapped “Call Muse” in CarPlay or talked to Meta’s AI assistant on Apple Watch, you’ve already used Muse Realtime Voice.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka je navrhnutá tak, aby poskytovala rýchle odpovede s nízkoúrovňovým uvažovaním.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a speech-to-speech model meant to provide fast replies with low-level reasoning.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako informoval technologický portál 9to5Mac, jednou z hlavných predností pre vývojárov je možnosť využiť model iba na vedenie samotného dialógu, zatiaľ čo zložitejšie úlohy v pozadí spracováva ich vlastný špecializovaný agent.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "What’s interesting is that developers can let Muse do the talking while their own AI agent does the work.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V oficiálnom predvádzacom príklade Meta ukázala asistenta leteckej spoločnosti. Ten dokáže prirodzene udržiavať plynulý rozhovor s volajúcim a priebežne reagovať na jeho otázky, kým iný systém na pozadí vyhľadáva náhradné lety a kontroluje pravidlá leteniek.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "In one of Meta’s demos, for example, an airline’s AI assistant keeps chatting with a caller while it checks fare rules and looks for another flight.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tvorcovia softvéru tak nemusia investovať do vlastného vývoja plynulého hlasového prejavu.",
+        "typ": "ine",
+        "verdikt": "nepodlozene",
+        "zdroj": "",
+        "dokaz": "",
+        "komentar": "Zdroje nehovoria o investíciách do vývoja hlasového prejavu.",
+        "navrh_opravy": "vypustiť"
+      },
+      {
+        "text": "Model ponúka viac ako 200 prednastavených hlasov a dovoľuje upravovať parametre osobnosti či štýl vystupovania virtuálneho agenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The model comes with more than 200 preset voices, and can be adjusted for personality and style.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Systém zároveň umožňuje nastaviť, akú dlhú pauzu môže používateľ v reči urobiť, než sa asistent rozhodne vstúpiť do rozhovoru a začať odpovedať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Developers can pick from more than 200 voices and even decide how long you can pause mid-sentence before the assistant chimes in.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prístup k technológii zabezpečuje Meta Model API, pričom integrácia je pripravená aj pre platformy LiveKit a Pipecat.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Muse Realtime Voice is available through the Meta Model API, LiveKit, and Pipecat.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používanie je spoplatnené sumou dva americké centy za každú minútu hlasovej prevádzky.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Meta charges developers 2 cents per minute for voice",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak aplikácia využíva aj hlbšie logické uvažovanie, Meta účtuje tieto výpočty samostatne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "and bills separately for reasoning.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Krok prichádza v období, keď celý technologický sektor výrazne posilňuje hlasové schopnosti generatívnej umelej inteligencije.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The move comes as AI tools across the industry shift to emphasize voice controls.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál TechCrunch pripomenul, že spoločnosť OpenAI len nedávno predstavila hlasovú funkciu Skydive a Anthropic upravil ovládanie hlasom pre svoj model Claude.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Earlier this week, OpenAI launched its new voice-powered Skydive feature; Anthropic refreshed Claude’s voice-control features just a few days later.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Muse Realtime Voice tak vstupuje na trh, kde už pôsobia priami konkurenti v podobe systémov GPT-Live-1 a Gemini 4 Live od Googlu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "There are plenty of voice models already competing with Muse Realtime Voice— Google’s Gemini 4 Live and OpenAI’s GPT-Live-1 in particular",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Meta sa spolieha na nízku cenu, dobré výsledky v benchmarkových testoch a popularitu samotného asistenta Muse.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Meta hopes the low cost and strong benchmark scores will give Muse Realtime Voice a fighting chance. And of course, it helps that Muse is finding its own success",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Asistent Muse sa navyše stal najsťahovanejšou bezplatnou aplikáciou v obchode App Store vo všetkých 27 členských štátoch Európskej únie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "slovo na rech v reálnom",
+        "opravene": "slovo na reč v reálnom",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "v období, kedy celý",
+        "opravene": "v období, keď celý",
+        "dovod": "zameniteľné spojky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "e Voice ponúka nízke oneskorenie aj viac ako dvesto hlasov.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "speech-to-speech",
+        "kontext": "altime Voice. Ide o hlasový systém typu speech-to-speech, ktorý dokáže prevádzať hovorené slovo ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nízkoúrovňovým",
+        "kontext": " tak, aby poskytovala rýchle odpovede s nízkoúrovňovým uvažovaním. Ako informoval technologick",
+        "navrhy": [
+          "nízko úrovňovým"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predvádzacom",
+        "kontext": "tný špecializovaný agent.\n\nV oficiálnom predvádzacom príklade Meta ukázala asistenta letecke",
+        "navrhy": [
+          "prevádzacom",
+          "prevádzačom",
+          "predvádza com"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ého prejavu.\n\n## Nastavenia pauzy a viac ako dvesto hlasov\n\nVývojári získavajú pri i",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ožnosti prispôsobenia. Model ponúka viac ako 200 prednastavených hlasov a dovoľuje u",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hlbšie",
+        "kontext": "ovej prevádzky. Ak aplikácia využíva aj hlbšie logické uvažovanie, Meta účtuje tieto v",
+        "navrhy": [
+          "hlboké"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (hlbšie) \"hlboké\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inteligencije",
+        "kontext": " hlasové schopnosti generatívnej umelej inteligencije. Portál TechCrunch pripomenul, že spolo",
+        "navrhy": [
+          "inteligencie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "benchmarkových",
+        "kontext": "polieha na nízku cenu, dobré výsledky v benchmarkových testoch a popularitu samotného asistent",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najsťahovanejšou",
+        "kontext": "enta Muse. Asistent Muse sa navyše stal najsťahovanejšou bezplatnou aplikáciou v obchode App Sto",
+        "navrhy": [
+          "naj sťahovanejšou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosť Meta rozšírila svoje programovacie rozhranie o nový model Muse Realtime Voice. Ide o hlasový systém typu speech-to-speech, ktorý dokáže prevádzať hovorené slovo na rech v reálnom čase bez nutnosti najprv text prepisovať a spätne syntetizovať. Model nie je úplnou novinkou vo vnútri firmy, keďže od začiatku poháňa oficiálneho asistenta Muse. Doteraz ho však Meta využívala len vo vlastných rozhraniach, napríklad pri funkcii hovorov v systéme Apple CarPlay či v aplikácii pre hodinky Apple Watch.\n+Spoločnosť Meta rozšírila svoje programovacie rozhranie o nový model Muse Realtime Voice. Ide o hlasový systém typu speech-to-speech, ktorý dokáže prevádzať hovorené slovo na reč v reálnom čase bez nutnosti najprv text prepisovať a spätne syntetizovať. Model nie je úplnou novinkou vo vnútri firmy, keďže od začiatku poháňa oficiálneho asistenta Muse. Doteraz ho však Meta využívala len vo vlastných rozhraniach, napríklad pri funkcii hovorov v systéme Apple CarPlay či v aplikácii pre hodinky Apple Watch.\n@@ -21 +21 @@\n-Krok prichádza v období, kedy celý technologický sektor výrazne posilňuje hlasové schopnosti generatívnej umelej inteligencije. Portál TechCrunch pripomenul, že spoločnosť OpenAI len nedávno predstavila hlasovú funkciu Skydive a Anthropic upravil ovládanie hlasom pre svoj model Claude. Muse Realtime Voice tak vstupuje na trh, kde už pôsobia priami konkurenti v podobe systémov GPT-Live-1 a Gemini 4 Live od Googlu.\n+Krok prichádza v období, keď celý technologický sektor výrazne posilňuje hlasové schopnosti generatívnej umelej inteligencije. Portál TechCrunch pripomenul, že spoločnosť OpenAI len nedávno predstavila hlasovú funkciu Skydive a Anthropic upravil ovládanie hlasom pre svoj model Claude. Muse Realtime Voice tak vstupuje na trh, kde už pôsobia priami konkurenti v podobe systémov GPT-Live-1 a Gemini 4 Live od Googlu."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "ilustracia",
+      "url": "",
+      "poznamka": "Nenašiel sa použiteľný obrázok. Vygenerovať ilustráciu z promptu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "Meta Muse mascot sitting at laptop",
+        "popisok": "Meta Muse mascot sitting at laptop",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=110",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Russell Brandom",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Meta headquarters",
+      "voice assistant device",
+      "microphone array"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "A symbolic illustration of a glowing digital soundwave connecting with various software applications in a minimalist tech environment."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a glowing digital soundwave connecting with various software applications in a minimalist tech environment.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/596462b679aca06cccf9f07d4ee250d0",
+  "text_agentov": {
+    "titulok": "Meta sprístupnila vývojárom hlasový model Muse Realtime Voice",
+    "perex": "Technologická spoločnosť Meta otvorila svoj rečový model pre tvorcov aplikácií. Nástroj Muse Realtime Voice ponúka nízke oneskorenie aj viac ako dvesto hlasov.",
+    "telo": "Spoločnosť Meta rozšírila svoje programovacie rozhranie o nový model Muse Realtime Voice. Ide o hlasový systém typu speech-to-speech, ktorý dokáže prevádzať hovorené slovo na reč v reálnom čase bez nutnosti najprv text prepisovať a spätne syntetizovať. Model nie je úplnou novinkou vo vnútri firmy, keďže od začiatku poháňa oficiálneho asistenta Muse. Doteraz ho však Meta využívala len vo vlastných rozhraniach, napríklad pri funkcii hovorov v systéme Apple CarPlay či v aplikácii pre hodinky Apple Watch.\n\n## Oddelenie hlasu od výpočtov\n\nNovinka je navrhnutá tak, aby poskytovala rýchle odpovede s nízkoúrovňovým uvažovaním. Ako informoval technologický portál 9to5Mac, jednou z hlavných predností pre vývojárov je možnosť využiť model iba na vedenie samotného dialógu, zatiaľ čo zložitejšie úlohy v pozadí spracováva ich vlastný špecializovaný agent.\n\nV oficiálnom predvádzacom príklade Meta ukázala asistenta leteckej spoločnosti. Ten dokáže prirodzene udržiavať plynulý rozhovor s volajúcim a priebežne reagovať na jeho otázky, kým iný systém na pozadí vyhľadáva náhradné lety a kontroluje pravidlá leteniek. Tvorcovia softvéru tak nemusia investovať do vlastného vývoja plynulého hlasového prejavu.\n\n## Nastavenia pauzy a viac ako dvesto hlasov\n\nVývojári získavajú pri integrácii široké možnosti prispôsobenia. Model ponúka viac ako 200 prednastavených hlasov a dovoľuje upravovať parametre osobnosti či štýl vystupovania virtuálneho agenta. Systém zároveň umožňuje nastaviť, akú dlhú pauzu môže používateľ v reči urobiť, než sa asistent rozhodne vstúpiť do rozhovoru a začať odpovedať.\n\nPrístup k technológii zabezpečuje Meta Model API, pričom integrácia je pripravená aj pre platformy LiveKit a Pipecat. Používanie je spoplatnené sumou dva americké centy za každú minútu hlasovej prevádzky. Ak aplikácia využíva aj hlbšie logické uvažovanie, Meta účtuje tieto výpočty samostatne.\n\n## Konkurenčný boj na trhu hlasových modelov\n\nKrok prichádza v období, keď celý technologický sektor výrazne posilňuje hlasové schopnosti generatívnej umelej inteligencije. Portál TechCrunch pripomenul, že spoločnosť OpenAI len nedávno predstavila hlasovú funkciu Skydive a Anthropic upravil ovládanie hlasom pre svoj model Claude. Muse Realtime Voice tak vstupuje na trh, kde už pôsobia priami konkurenti v podobe systémov GPT-Live-1 a Gemini 4 Live od Googlu.\n\nMeta sa spolieha na nízku cenu, dobré výsledky v benchmarkových testoch a popularitu samotného asistenta Muse. Asistent Muse sa navyše stal najsťahovanejšou bezplatnou aplikáciou v obchode App Store vo všetkých 27 členských štátoch Európskej únie."
+  }
+}
