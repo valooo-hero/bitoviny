@@ -24,6 +24,18 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
     <div id="redakcia-obsah" hidden>
     <section id="zoznam">
       <h2 class="nadpis-bloku">Koncepty na schválenie</h2>
+      <div id="hromadne" class="hromadne" hidden>
+        <label class="potvrdenie">
+          <input type="checkbox" id="hromadne-potvrdenie" />
+          Označené články som prečítal, skontroloval fakty, obrázky aj licencie a zodpovedám za ich zverejnenie.
+        </label>
+        <div class="riadok">
+          <button id="oznacit-vsetky" class="tl" type="button">Označiť všetky</button>
+          <button id="zrusit-oznacenie" class="tl" type="button">Zrušiť označenie</button>
+          <button id="zverejnit-oznacene" class="tl hlavne" type="button" disabled>Zverejniť označené</button>
+          <span id="pocet-oznacenych" class="meta"></span>
+        </div>
+      </div>
       <div id="zoznam-koncepty"><p class="meta">Načítavam koncepty…</p></div>
       <h2 class="nadpis-bloku">Zverejnené články</h2>
       <p class="meta">Zoznam sa po zmene aktualizuje až po zostavení webu, zhruba o minútu.</p>
@@ -275,9 +287,12 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
   .hlasenie { padding: 10px 14px; border-radius: 6px; background: var(--warn-bg); color: var(--warn-text); }
   .hlasenie.chyba { background: color-mix(in srgb, var(--zle) 15%, var(--surface)); color: var(--text); border: 1px solid var(--zle); }
   .koncept-riadok { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
-  .koncept-riadok > button { font-family: var(--serif); font-size: 1.15rem; font-weight: 700; background: none; border: 0; color: inherit; text-align: left; cursor: pointer; padding: 0; }
-  .koncept-riadok > button:hover { color: var(--accent); }
+  .koncept-riadok > button, .koncept-riadok .vyber > button { font-family: var(--serif); font-size: 1.15rem; font-weight: 700; background: none; border: 0; color: inherit; text-align: left; cursor: pointer; padding: 0; }
+  .koncept-riadok > button:hover, .koncept-riadok .vyber > button:hover { color: var(--accent); }
   .koncept-akcie { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .koncept-riadok .vyber { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 240px; }
+  .koncept-riadok .vyber input[type='checkbox'] { width: 20px; height: 20px; flex: none; cursor: pointer; }
+  .hromadne { padding: 14px; border: 2px solid var(--line); border-radius: 10px; background: var(--surface); margin-bottom: 8px; }
   .karty { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 16px 0; overflow-x: auto; }
   .karta-tl { font: inherit; font-weight: 600; padding: 10px 14px; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--muted); cursor: pointer; white-space: nowrap; }
   .karta-tl[aria-selected='true'] { color: var(--accent); border-bottom-color: var(--accent); }
@@ -372,16 +387,82 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
 
   // ---------- zoznam ----------
 
+  // Hromadné zverejnenie: označené koncepty sa zverejňujú jeden po druhom,
+  // aby sa zlúčenia do main navzájom nerušili. Chyba pri jednom nezastaví ostatné.
+  let konceptyZoznam: any[] = [];
+  const oznacene = new Set<number>();
+
+  function aktualizujHromadne() {
+    const n = oznacene.size;
+    $('hromadne').hidden = konceptyZoznam.length === 0;
+    $('pocet-oznacenych').textContent = n ? `Označených: ${n}` : '';
+    const tl = $('zverejnit-oznacene') as HTMLButtonElement;
+    tl.textContent = n ? `Zverejniť označené (${n})` : 'Zverejniť označené';
+    tl.disabled = n === 0 || !($('hromadne-potvrdenie') as HTMLInputElement).checked;
+  }
+  $('hromadne-potvrdenie').addEventListener('change', aktualizujHromadne);
+  $('oznacit-vsetky').addEventListener('click', () => {
+    for (const k of konceptyZoznam) oznacene.add(k.pr);
+    document.querySelectorAll<HTMLInputElement>('.koncept-vyber').forEach((c) => (c.checked = true));
+    aktualizujHromadne();
+  });
+  $('zrusit-oznacenie').addEventListener('click', () => {
+    oznacene.clear();
+    document.querySelectorAll<HTMLInputElement>('.koncept-vyber').forEach((c) => (c.checked = false));
+    aktualizujHromadne();
+  });
+  $('zverejnit-oznacene').addEventListener('click', (e) => {
+    const vybrane = konceptyZoznam.filter((k) => oznacene.has(k.pr));
+    if (!vybrane.length) return;
+    const zoznam = vybrane.map((k) => `• ${k.titulok}`).join('\n');
+    if (!confirm(`Zverejniť ${vybrane.length} označených článkov na verejnom webe?\n\n${zoznam}`)) return;
+    pracuj(e.currentTarget as HTMLButtonElement, 'Zverejňujem…', async () => {
+      const hotove: string[] = [];
+      const chyby: string[] = [];
+      for (const k of vybrane) {
+        hlas(`Zverejňujem ${hotove.length + chyby.length + 1} z ${vybrane.length}: ${k.titulok}`);
+        try {
+          await api(`/api/koncept/${k.pr}/zverejnit`, 'POST', { potvrdenie: true });
+          hotove.push(k.titulok);
+          oznacene.delete(k.pr);
+        } catch (err: any) {
+          chyby.push(`„${k.titulok}“: ${err.message}`);
+        }
+      }
+      ($('hromadne-potvrdenie') as HTMLInputElement).checked = false;
+      await nacitajZoznam();
+      const casti: string[] = [];
+      if (hotove.length) casti.push(`Zverejnených článkov: ${hotove.length}. Na webe sa objavia po zostavení, zhruba o minútu.`);
+      if (chyby.length) casti.push(`Nepodarilo sa zverejniť ${chyby.length}: ${chyby.join(' ')}`);
+      hlas(casti.join(' '), chyby.length > 0);
+    });
+  });
+
   async function nacitajZoznam() {
     const z = $('zoznam-koncepty');
     z.replaceChildren(el('p', { class: 'meta' }, 'Načítavam koncepty…'));
     try {
       const { koncepty } = await api('/api/koncepty');
+      konceptyZoznam = koncepty;
+      for (const pr of [...oznacene]) if (!koncepty.some((k: any) => k.pr === pr)) oznacene.delete(pr);
       if (!koncepty.length) z.replaceChildren(el('p', {}, 'Žiadny koncept nečaká na schválenie.'));
       else z.replaceChildren(
         ...koncepty.map((k: any) =>
           el('div', { class: 'koncept-riadok' },
-            el('button', { type: 'button', onclick: () => otvor(k.pr) }, k.titulok),
+            el('div', { class: 'vyber' },
+              el('input', {
+                type: 'checkbox',
+                class: 'koncept-vyber',
+                'aria-label': 'Označiť článok „' + k.titulok + '“ na hromadné zverejnenie',
+                ...(oznacene.has(k.pr) ? { checked: 'checked' } : {}),
+                onchange: (e: Event) => {
+                  if ((e.currentTarget as HTMLInputElement).checked) oznacene.add(k.pr);
+                  else oznacene.delete(k.pr);
+                  aktualizujHromadne();
+                },
+              }),
+              el('button', { type: 'button', onclick: () => otvor(k.pr) }, k.titulok),
+            ),
             el('div', { class: 'koncept-akcie' },
               el('span', { class: 'meta' }, new Date(k.vytvorene).toLocaleString('sk-SK')),
               el('button', {
@@ -394,6 +475,7 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
           ),
         ),
       );
+      aktualizujHromadne();
     } catch (e: any) {
       z.replaceChildren();
       hlas(e.message, true);
