@@ -1,0 +1,379 @@
+{
+  "slug": "foxconn-prepustil-zamestnancov-pre-kradez-cipov-nvidia-b200",
+  "datum_sprav": "2026-12-17",
+  "dovod_vyberu": "Dodávateľ Apple Foxconn bol zapletený do škandálu s predajom čipov NVIDIA do Číny, čo poukazuje na zraniteľnosti v globálnych dodávateľských reťazcoch.",
+  "poznamky_pre_editora": "Doplnil som konkrétne podrobnosti o zatknutí spoluzakladateľa Supermicro Wallyho Liawa, vyšetrovaní v americkom Kongrese, zapojení Alice Huang a konkrétnych typoch čipov, ktoré Nvidia prestala dodávať do Číny a juhovýchodnej Ázie, všetko zo zdroja Tom's Hardware. Slovo Ingrasys bolo opravené na správny tvar Ingrasys namiesto preklepu v pôvodnom koncepte.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné informácie zo zdrojových článkov bez zistených chýb. Všetky overiteľné údaje a fakty majú priamu oporu v textoch.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Foxconn prepustil zamestnancov pre krádež čipov Nvidia B200",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Foxconn prepustil zamestnancov dcérskej firmy po tom, čo zistila krádeže a pašovanie pokročilých AI čipov do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ingrasys Technology Inc., a Foxconn subsidiary that manufactures AI servers, has fired several employees who were involved in the theft of Nvidia B200 AI chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Foxconn je známy najmä ako hlavný výrobca iPhonov pre spoločnosť Apple",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Apple’s primary iPhone assembler, Foxconn, has also been implicated in the illegal supply of Nvidia chips to China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dcérska spoločnosť Ingrasys Technology Inc. sa špecializuje na výrobu serverov pre umelú inteligenciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ingrasys Technology Inc., a Foxconn subsidiary that manufactures AI servers, has fired several employees",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zmizli stovky týchto čipov zo závodu v taiwanskom meste Hsinchu a následne mali byť pašované do Číny",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "hundreds of Nvidia B200 chips were stolen from its assembly plant in Hsinchu, Taiwan, which are then believed to have been smuggled into China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Interné systémy odhalili nekonzistentné údaje o zásielkách a podozrivé správanie pracovníkov na montážnej linke",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "discovered inconsistent shipment data and observed suspicious behavior involving several employees, including production line workers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť okamžite kontaktovala políciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The company said that it has called the police",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hovorca firmy vyhlásil, že Foxconn dodržiava zásady zákonného podnikania a uplatňuje nulovú toleranciu voči akejkoľvek nezákonnej činnosti",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Foxconn has always adhered to the principles of lawful and compliant business operations and maintains a zero-tolerance policy toward any illegal activities",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podnik sprísňuje interné manažérske a bezpečnostné kontrolné mechanizmy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "improving its internal management and security control mechanisms",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V súvislosti s týmto prípadom neexistujú žiadne náznaky o akomkoľvek zapojení spoločnosti Apple",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "there is absolutely no suggestion that Apple was in any way involved.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americká vláda začala zakročovať proti pašovaniu AI čipov už v marci 2026 zatknutím spoluzakladateľa spoločnosti Supermicro Yih-Shyana Wallyho Liawa kvôli podozreniu z pašovania hardvéru Nvidia do Číny v hodnote 2,5 miliardy dolárov",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "arrest of Supermicro co-founder Yih-Shyan “Wally” Liaw in March 2026 on suspicion of smuggling $2.5 billion worth of Nvidia hardware to China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obe komory amerického Kongresu vykonávajú vyšetrovanie a šéf Nvidie Jensen Huang sa zúčastnil na uzavretých vypočutiach",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "both the U.S. House of Representatives and Senate are conducting investigations into chip smuggling, with Jensen Huang attending two closed-door hearings",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zákonodarcovia sa zamerali aj na jeho vzťah s bývalou exekutívou spoločnosti Megaspeed Alice Huang, ktorá mala zabezpečiť zakázané čipy v hodnote vyše 7,5 miliardy dolárov pre čínsku spravodajskú službu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "relationship with former Megaspeed executive Alice Huang, who allegedly reported to the Ministry of State Security, China’s top spy agency, and was instrumental in securing over $7.5 billion of banned Nvidia chips",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zastavila dodávky AI čipov do dátových centier v niektorých krajinách juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko a Indonézia, pokiaľ nezískajú vývoznú licenciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "stopped AI GPU shipments to data centers located in several Southeast Asian countries , including Singapore, Malaysia, Thailand, and Indonesia, with the Commerce Department asking them to secure an export license first.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho plánuje pokročilé AI čipy zákazníkom v regiónoch radšej prenajímať než predávať, aby si nad nimi zachovala kontrolu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia plans to address chip smuggling concerns by leasing advanced AI chips to regional cloud providers instead of selling them outright , ensuring that the chips remain under its control.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia tiež pozastavila dodávky serverov Nvidia L20, RTX Pro 5000, RTX Pro 6000D a RTX Pro 5500 do Číny napriek tomu, že to pravidlá kontroly vývozu USA povoľovali",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "recently suspended deliveries of Nvidia L20, RTX Pro 5000, RTX Pro 6000D, and RTX Pro 5500 servers to China despite being allowed by U.S. export control rules.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nie je zatiaľ isté, či taiwanské orgány činné v trestnom konaní formálne obžalujú prepustených zamestnancov Foxconnu, keďže vyšetrovanie stále pokračuje",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It remains unclear if Taiwanese authorities will prosecute the dismissed Foxconn employees as the case is still under investigation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Začiatkom roka bol obžalovaný napríklad bývalý manažér spoločnosti TSMC pod hrozbou zákona o národnej bezpečnosti pre krádež čipových tajomstiev",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "One ex-TSMC manager was indicted earlier this year under Taiwan’s National Security Act for stealing chip secrets",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Deväť osôb vrátane pracovníkov taiwanských dcérskych firiem spoločností Supermicro a Nvidia čelí obvineniam v súvislosti s pašovaním čipov Nvidia B300",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "nine individuals, including workers from the Taiwanese subsidiaries of Supermicro and Nvidia, have been indicted over Nvidia B300 smuggling",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Obidve komory amerického Kongresu",
+        "opravene": "Obe komory amerického Kongresu",
+        "dovod": "zmena čechizmu obidve na obe",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "šéf Nvidias Jensen Huang",
+        "opravene": "šéf Nvidie Jensen Huang",
+        "dovod": "oprava pádovej koncovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Nvidia taktiež pozastavila",
+        "opravene": "Nvidia tiež pozastavila",
+        "dovod": "vhodnejšie slovenské slovo namiesto bohemizmu",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "krádeže",
+        "kontext": "ancov dcérskej firmy po tom, čo zistila krádeže a pašovanie pokročilých AI čipov do Čín",
+        "navrhy": [
+          "kadeže",
+          "krádež",
+          "krádež e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "Spoločnosť Foxconn, známa najmä ako hlavný výrobca iPhonov pre spoločnosť A",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPhonov",
+        "kontext": "Foxconn, známa najmä ako hlavný výrobca iPhonov pre spoločnosť Apple, čelí škandálu s n",
+        "navrhy": [
+          "Iónov",
+          "honov",
+          "iónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeže",
+        "kontext": "a niekoľkých zamestnancov zapojených do krádeže pokročilých polovodičov Nvidia B200. Po",
+        "navrhy": [
+          "kadeže",
+          "krádež",
+          "krádež e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "200. Podľa dostupných informácií z médií ako Nikkei Asia a Bloomberg zmizli stovky t",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taiwanskom",
+        "kontext": " zmizli stovky týchto čipov zo závodu v taiwanskom meste Hsinchu a následne mali byť pašov",
+        "navrhy": [
+          "Talianskom",
+          "talianskom",
+          "tanzánskom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taiwanské",
+        "kontext": "ledky na Taiwane Nie je zatiaľ isté, či taiwanské orgány činné v trestnom konaní formálne",
+        "navrhy": [
+          "Talianske",
+          "talianske",
+          "tanzánske"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taiwanských",
+        "kontext": "omstiev. Deväť osôb vrátane pracovníkov taiwanských dcérskych firiem spoločností Supermicro",
+        "navrhy": [
+          "talianskych",
+          "tanzánskych",
+          "tatranských"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosť Foxconn, známa najmä ako hlavný výrobca iPhonov pre spoločnosť Apple, čelí škandálu s nelegálnym predajom čipov. Dcérska spoločnosť Ingrasys Technology Inc., ktorá sa špecializuje na výrobu serverov pre umelú inteligenciu, prepustila niekoľkých zamestnancov zapojených do krádeže pokročilých polovodičov Nvidia B200. Podľa dostupných informácií z médií ako Nikkei Asia a Bloomberg zmizli stovky týchto čipov zo závodu v taiwanskom meste Hsinchu a následne mali byť pašované do Číny. ## Odhalenie a zásah polície Vedenie podniku pristúpilo k radikálnym krokom po tom, ako interné systémy odhalili nekonzistentné údaje o zásielkách a podozrivé správanie pracovníkov na montážnej linke. Spoločnosť okamžite kontaktovala políciu. Hovorca firmy vyhlásil, že Foxconn dodržiava zásady zákonného podnikania a uplatňuje nulovú toleranciu voči akejkoľvek nezákonnej činnosti. V reakcii na incident podnik sprísňuje interné manažérske a bezpečnostné kontrolné mechanizmy. Zdroje zároveň zdôrazňujú, že v súvislosti s týmto prípadom neexistujú žiadne náznaky o akomkoľvek zapojení spoločnosti Apple. ## Širšie vyšetrovanie v USA a opatrenia Nvidie Tento incident prichádza v čase, keď americká vláda a zákonodarcovia intenzívne preverujú nelegálny predaj a pašovanie čipov určených pre umelú inteligenciu do Číny. Americké úrady a ministerstvo obchodu sprísňujú kontroly a vyšetrovanie sa dotýka aj samotných partnerov Nvidie. Americká vláda začala zakročovať proti pašovaniu AI čipov už v marci 2026 zatknutím spoluzakladateľa spoločnosti Supermicro Yih-Shyana Wallyho Liawa kvôli podozreniu z pašovania hardvéru Nvidia do Číny v hodnote 2,5 miliardy dolárov. Obidve komory amerického Kongresu vykonávajú vyšetrovanie a šéf Nvidias Jensen Huang sa zúčastnil na uzavretých vypočutiach. Zákonodarcovia sa zamerali aj na jeho vzťah s bývalou exekutívou spoločnosti Megaspeed Alice Huang, ktorá mala zabezpečiť zakázané čipy v hodnote vyše 7,5 miliardy dolárov pre čínsku spravodajskú službu. Spoločnosť Nvidia v reakcii na tlak zaviedla rozsiahle zmeny v politikách pre rizikové oblasti. Zastavila dodávky AI čipov do dátových centier v niektorých krajinách juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko a Indonézia, pokiaľ nezískajú vývoznú licenciu. Okrem toho plánuje pokročilé AI čipy zákazníkom v regiónoch radšej prenajímať než predávať, aby si nad nimi zachovala kontrolu. Nvidia taktiež pozastavila dodávky serverov Nvidia L20, RTX Pro 5000, RTX Pro 6000D a RTX Pro 5500 do Číny napriek tomu, že to pravidlá kontroly vývozu USA povoľovali. ## Právne dôsledky na Taiwane Nie je zatiaľ isté, či taiwanské orgány činné v trestnom konaní formálne obžalujú prepustených zamestnancov Foxconnu, keďže vyšetrovanie stále pokračuje. Taiwanská prokuratúra však v poslednom období neváha stíhať pracovníkov technologického sektora pre podobné prehrešky. Začiatkom roka bol obžalovaný napríklad bývalý manažér spoločnosti TSMC pod hrozbou zákona o národnej bezpečnosti pre krádež čipových tajomstiev. Deväť osôb vrátane pracovníkov taiwanských dcérskych firiem spoločností Supermicro a Nvidia čelí obvineniam v súvislosti s pašovaním čipov Nvidia B300.\n+Spoločnosť Foxconn, známa najmä ako hlavný výrobca iPhonov pre spoločnosť Apple, čelí škandálu s nelegálnym predajom čipov. Dcérska spoločnosť Ingrasys Technology Inc., ktorá sa špecializuje na výrobu serverov pre umelú inteligenciu, prepustila niekoľkých zamestnancov zapojených do krádeže pokročilých polovodičov Nvidia B200. Podľa dostupných informácií z médií ako Nikkei Asia a Bloomberg zmizli stovky týchto čipov zo závodu v taiwanskom meste Hsinchu a následne mali byť pašované do Číny. ## Odhalenie a zásah polície Vedenie podniku pristúpilo k radikálnym krokom po tom, ako interné systémy odhalili nekonzistentné údaje o zásielkách a podozrivé správanie pracovníkov na montážnej linke. Spoločnosť okamžite kontaktovala políciu. Hovorca firmy vyhlásil, že Foxconn dodržiava zásady zákonného podnikania a uplatňuje nulovú toleranciu voči akejkoľvek nezákonnej činnosti. V reakcii na incident podnik sprísňuje interné manažérske a bezpečnostné kontrolné mechanizmy. Zdroje zároveň zdôrazňujú, že v súvislosti s týmto prípadom neexistujú žiadne náznaky o akomkoľvek zapojení spoločnosti Apple. ## Širšie vyšetrovanie v USA a opatrenia Nvidie Tento incident prichádza v čase, keď americká vláda a zákonodarcovia intenzívne preverujú nelegálny predaj a pašovanie čipov určených pre umelú inteligenciu do Číny. Americké úrady a ministerstvo obchodu sprísňujú kontroly a vyšetrovanie sa dotýka aj samotných partnerov Nvidie. Americká vláda začala zakročovať proti pašovaniu AI čipov už v marci 2026 zatknutím spoluzakladateľa spoločnosti Supermicro Yih-Shyana Wallyho Liawa kvôli podozreniu z pašovania hardvéru Nvidia do Číny v hodnote 2,5 miliardy dolárov. Obe komory amerického Kongresu vykonávajú vyšetrovanie a šéf Nvidie Jensen Huang sa zúčastnil na uzavretých vypočutiach. Zákonodarcovia sa zamerali aj na jeho vzťah s bývalou exekutívou spoločnosti Megaspeed Alice Huang, ktorá mala zabezpečiť zakázané čipy v hodnote vyše 7,5 miliardy dolárov pre čínsku spravodajskú službu. Spoločnosť Nvidia v reakcii na tlak zaviedla rozsiahle zmeny v politikách pre rizikové oblasti. Zastavila dodávky AI čipov do dátových centier v niektorých krajinách juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko a Indonézia, pokiaľ nezískajú vývoznú licenciu. Okrem toho plánuje pokročilé AI čipy zákazníkom v regiónoch radšej prenajímať než predávať, aby si nad nimi zachovala kontrolu. Nvidia tiež pozastavila dodávky serverov Nvidia L20, RTX Pro 5000, RTX Pro 6000D a RTX Pro 5500 do Číny napriek tomu, že to pravidlá kontroly vývozu USA povoľovali. ## Právne dôsledky na Taiwane Nie je zatiaľ isté, či taiwanské orgány činné v trestnom konaní formálne obžalujú prepustených zamestnancov Foxconnu, keďže vyšetrovanie stále pokračuje. Taiwanská prokuratúra však v poslednom období neváha stíhať pracovníkov technologického sektora pre podobné prehrešky. Začiatkom roka bol obžalovaný napríklad bývalý manažér spoločnosti TSMC pod hrozbou zákona o národnej bezpečnosti pre krádež čipových tajomstiev. Deväť osôb vrátane pracovníkov taiwanských dcérskych firiem spoločností Supermicro a Nvidia čelí obvineniam v súvislosti s pašovaním čipov Nvidia B300."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "ilustracia",
+      "url": "",
+      "poznamka": "Nenašiel sa použiteľný obrázok. Vygenerovať ilustráciu z promptu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-supplier-Foxconn-gets-dragged-into-the-Nvidia-Chinese-chip-sale-scandal.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal | Photo shows a gaming PC set up with an Nvidia GPU",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/b9db61d5cef3fec85352bf3d7768d06ff353055f7b4b968a103f9fba4b451a1a?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Ben Lovejoy",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/jBucZjroVBQrZ2kdWyG5bb-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia B200 chip",
+      "Foxconn factory",
+      "semiconductor wafer"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "A symbolic abstract image representing server hardware security and semiconductor chips factory environment with digital surveillance elements."
+  },
+  "prompt_ilustracie": "A symbolic abstract image representing server hardware security and semiconductor chips factory environment with digital surveillance elements.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/a0b2bc4ecd0e66f38d5baa2e283f6de6",
+  "text_agentov": {
+    "titulok": "Foxconn prepustil zamestnancov pre krádež čipov Nvidia B200",
+    "perex": "Spoločnosť Foxconn prepustila zamestnancov dcérskej firmy po tom, čo zistila krádeže a pašovanie pokročilých AI čipov do Číny.",
+    "telo": "Spoločnosť Foxconn, známa najmä ako hlavný výrobca iPhonov pre spoločnosť Apple, čelí škandálu s nelegálnym predajom čipov. Dcérska spoločnosť Ingrasys Technology Inc., ktorá sa špecializuje na výrobu serverov pre umelú inteligenciu, prepustila niekoľkých zamestnancov zapojených do krádeže pokročilých polovodičov Nvidia B200. Podľa dostupných informácií z médií ako Nikkei Asia a Bloomberg zmizli stovky týchto čipov zo závodu v taiwanskom meste Hsinchu a následne mali byť pašované do Číny. ## Odhalenie a zásah polície Vedenie podniku pristúpilo k radikálnym krokom po tom, ako interné systémy odhalili nekonzistentné údaje o zásielkách a podozrivé správanie pracovníkov na montážnej linke. Spoločnosť okamžite kontaktovala políciu. Hovorca firmy vyhlásil, že Foxconn dodržiava zásady zákonného podnikania a uplatňuje nulovú toleranciu voči akejkoľvek nezákonnej činnosti. V reakcii na incident podnik sprísňuje interné manažérske a bezpečnostné kontrolné mechanizmy. Zdroje zároveň zdôrazňujú, že v súvislosti s týmto prípadom neexistujú žiadne náznaky o akomkoľvek zapojení spoločnosti Apple. ## Širšie vyšetrovanie v USA a opatrenia Nvidie Tento incident prichádza v čase, keď americká vláda a zákonodarcovia intenzívne preverujú nelegálny predaj a pašovanie čipov určených pre umelú inteligenciu do Číny. Americké úrady a ministerstvo obchodu sprísňujú kontroly a vyšetrovanie sa dotýka aj samotných partnerov Nvidie. Americká vláda začala zakročovať proti pašovaniu AI čipov už v marci 2026 zatknutím spoluzakladateľa spoločnosti Supermicro Yih-Shyana Wallyho Liawa kvôli podozreniu z pašovania hardvéru Nvidia do Číny v hodnote 2,5 miliardy dolárov. Obe komory amerického Kongresu vykonávajú vyšetrovanie a šéf Nvidie Jensen Huang sa zúčastnil na uzavretých vypočutiach. Zákonodarcovia sa zamerali aj na jeho vzťah s bývalou exekutívou spoločnosti Megaspeed Alice Huang, ktorá mala zabezpečiť zakázané čipy v hodnote vyše 7,5 miliardy dolárov pre čínsku spravodajskú službu. Spoločnosť Nvidia v reakcii na tlak zaviedla rozsiahle zmeny v politikách pre rizikové oblasti. Zastavila dodávky AI čipov do dátových centier v niektorých krajinách juhovýchodnej Ázie, ako sú Singapur, Malajzia, Thajsko a Indonézia, pokiaľ nezískajú vývoznú licenciu. Okrem toho plánuje pokročilé AI čipy zákazníkom v regiónoch radšej prenajímať než predávať, aby si nad nimi zachovala kontrolu. Nvidia tiež pozastavila dodávky serverov Nvidia L20, RTX Pro 5000, RTX Pro 6000D a RTX Pro 5500 do Číny napriek tomu, že to pravidlá kontroly vývozu USA povoľovali. ## Právne dôsledky na Taiwane Nie je zatiaľ isté, či taiwanské orgány činné v trestnom konaní formálne obžalujú prepustených zamestnancov Foxconnu, keďže vyšetrovanie stále pokračuje. Taiwanská prokuratúra však v poslednom období neváha stíhať pracovníkov technologického sektora pre podobné prehrešky. Začiatkom roka bol obžalovaný napríklad bývalý manažér spoločnosti TSMC pod hrozbou zákona o národnej bezpečnosti pre krádež čipových tajomstiev. Deväť osôb vrátane pracovníkov taiwanských dcérskych firiem spoločností Supermicro a Nvidia čelí obvineniam v súvislosti s pašovaním čipov Nvidia B300."
+  }
+}
