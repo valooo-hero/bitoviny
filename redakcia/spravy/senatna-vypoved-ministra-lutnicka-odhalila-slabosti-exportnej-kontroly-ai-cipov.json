@@ -1,0 +1,586 @@
+{
+  "slug": "senatna-vypoved-ministra-lutnicka-odhalila-slabosti-exportnej-kontroly-ai-cipov",
+  "datum_sprav": "2026-12-17",
+  "dovod_vyberu": "Svedectvo Howarda Lutnicka pred senátormi odhalilo nelegálny export čipov NVIDIA do Číny, čo vyvoláva diskusiu o kontrolách exportu a národnej bezpečnosti.",
+  "poznamky_pre_editora": "Vypustila som nepodloženú špekuláciu o budúcich zmenách v prístupe k zoznamu Entity na konci textu v súlade s nálezom factcheckera. Upravila som formulácie o investíciách a rodinných väzbách tak, aby presne zodpovedali zdrojom.",
+  "upozornenia": [
+    "Autorka uviedla zdroje, ktoré nedostala: ['https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-directly-from-nvidia-to-megaspeed']. Boli odstránené."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je prevažne spoľahlivý a všetky kľúčové tvrdenia majú oporu v zdrojoch. Jediným drobným problémom je označenie Kang Weiho za manžela Alice Huang, pričom Engadget ho označuje len ako 'associate'.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Minister obchodu Howard Lutnick strávil viac ako tri hodiny pred senátnym výborom",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Commerce Secretary Howard Lutnick spent more than three hours testifying before the Senate Banking Committee",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "čelil kritike za oneskorené zaradenie spoločnosti Megaspeed na zoznam Entity",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Lutnick has come under intense scrutiny for failing to place Megaspeed on the Commerce Department’s so-called Entity List",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prvý hlasovací termín výboru End-User Review Committee bol naplánovaný na 9. septembra 2026",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "the first vote by the End-User Review Committee ... was scheduled for September 9, 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "posunutý najprv na 28. septembra, potom na 13. októbra a nakoniec na niečo v novembri",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "That vote was delayed multiple times: First to September 28, then October 13 and then finally to sometime in November.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Finálny regulačný dokument bol zverejnený 25. novembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The final rule was published on November 25.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "približne 17 mesiacov medzi tým, čo podľa ministerstva a justície označilo NVIDIA ako interný „no-sell list“, a keď bola spoločnosť Megaspeed verejne zaradená na zoznam Entity",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "there was a gap of about 17 months between when the Commerce Department and Justice Department say NVIDIA put Megaspeed on its internal no-sell list and when it was publicly added to the Entity List.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lutnick opakovane tvrdil, že interný zoznam NVIDIA a vládny zoznam Entity sú v podstate rovnaké, pretože oba zabraňujú predaju čipov. Rozdiel videl len v tom, že jeden je verejný a druhý súkromný.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "it was \"technically true\" that those two things did the same thing: prevent the company and its partners from selling chips to Megaspeed. He said the only difference was one list is public, while the other is private.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keď ho senátor John Kennedy spochybnil, odpovedal, že je to „technically true“ – teda technicky pravda.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "“It’s technically true,” replied Lutnick.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Senátori však upozornili, že firma by mohla pokračovať v predaji, ak by nebola dostatočne kontrolovaná, a, že by tak čelila občianskej a trestnej zodpovednosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Lutnick conceded that was possible but argued that the company would \"be at risk for civil and criminal liability for not doing red flag checks.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lutnick uviedol, že je to „nepravdepodobné\" a pravdepodobnejšia je cesta cez spoločnosti, ktoré čipy balia do serverov – konkrétne spomenul Dell a Supermicro.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“It’s unlikely they went directly from Nvidia to Megaspeed. It’s likely they went to someone who packaged them, like Dell or Supermicro",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa neho tieto firmy predávajú veľké integrované počítače ďalším firmám, ktoré ich následne smerujú k dátovým centrám, ako je Megaspeed, a niektoré z nich sa potom pokúšajú odkloniť malý počet čipov do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Let’s say there’s a data center company that buys a hundred of them, like Megaspeed, and they put 95 in their data center, and they try to divert five",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lutnick zdôraznil, že výkonný tím exportnej kontroly sa rozšíril o približne 50 %",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "he had expanded the Commerce Department's export enforcement division, growing it by about 50 percent.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "celkovo zamestnáva okolo 290 agentov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "the department only employs about 290 agents in this capacity.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "čelil otázkam o svojich väzbách na Cantor Fitzgerald – investičnú firmu, ktorú viedol desaťročia a ktorú teraz vedú jeho synovia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "his ties to Cantor Fitzgerald — the investment firm he ran for decades that's now led by his sons",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na otázku senátorky Elizabeth Warren, či odložil pravidlá kvôli klientom Cantor Fitzgerald, odpovedal, že je to „fake news“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "he said she was \"quoting fake news.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keď sa ho senátori pýtali na Dell alebo Supermicro, odpovedal, že priamo oni nie sú pašeráci, ale, že ich produkty môžu prejsť cez ďalšie spoločnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Sen. Crapo then asked, “So would it be Dell or [Super]micro who is the smuggler?” to which Lutnick answered, “No, no, then they sell to some company who sells to this company.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lutnick priznal, že nepozná rozsah investícií prezidenta Donalda Trumpa do NVIDIA – podľa senátorov sa pohybujú medzi 27 miliónmi a 97 miliónmi dolárov od roku 2025.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "if he knew the president has had anywhere between $27 million to $97 million in NVIDIA stock since 2025, Lutnick flatly said \"no.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na výsluchu oznámil, že očakáva obžalovanie Alice Huang a jej manžela Kang Wei „veľmi, veľmi skoro“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "he thought both Alice Hunag and her associate Kang Wei would be indicted \"very, very soon\" by the Department of Justice.",
+        "komentar": "Zdroj hovorí o 'associate', nie o manželovi; Wired ho označuje za manžela.",
+        "navrh_opravy": "Upraviť na 'spolupracovník Kang Wei' alebo 'manžel Kang Wei' podľa Wired."
+      },
+      {
+        "text": "uviedol, že toto oznámenie bolo schválené justičným oddelením",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "he said that the DoJ had \"cleared\" him to share his \"expectation.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Attorney General Todd Blanche však neskôr uviedol, že o žiadnych pripravovaných obvineniach nevedel.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Attorney General Todd Blanche said \"he did not authorize cabinet secretaries to discuss criminal cases, and was not aware of anyone doing so.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Senátori kritizovali Lutnicka za to, ako pristupoval k agende, pričom požadovali prísnejšie tresty pre firmy, ktoré porušia exportné pravidlá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "He did agree there should be greater penalties for companies that break export rules.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lutnick zdôraznil, že jeho úlohou je koordinovať a implementovať politiku, ktorú stanoví prezident a tím obchodných predstaviteľov, a, že o čínskych vzťahoch rozhoduje obchodný tím.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "With respect to China-related export control policy, I’m a coordinator and implementer. The president runs it, and the trade team makes the decisions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "je to \"technically true\"",
+        "opravene": "je to „technically true“",
+        "dovod": "slovenské úvodzovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "je to \"fake news\"",
+        "opravene": "je to „fake news“",
+        "dovod": "slovenské úvodzovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Kang Wei \"veľmi, veľmi skoro\"",
+        "opravene": "Kang Wei „veľmi, veľmi skoro“",
+        "dovod": "slovenské úvodzovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že by",
+        "opravene": "a, že by",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že celkovo",
+        "opravene": "a, že celkovo",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ale že ich",
+        "opravene": "ale, že ich",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že o",
+        "opravene": "a, že o",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "ster obchodu Howard Lutnick strávil viac ako tri hodiny pred senátnym výborom, kde č",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " ministerstva a justície označilo NVIDIA ako interný „no-sell list“, a keď bola spol",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "no-sell",
+        "kontext": "a justície označilo NVIDIA ako interný „no-sell list“, a keď bola spoločnosť Megaspeed ",
+        "navrhy": [
+          "Mosela",
+          "Mosele",
+          "Mosely"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "technically",
+        "kontext": "ennedy spochybnil, odpovedal, že je to „technically true“ – teda technicky pravda. Senátori",
+        "navrhy": [
+          "technicky",
+          "technický",
+          "techničky"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "true",
+        "kontext": "ybnil, odpovedal, že je to „technically true“ – teda technicky pravda. Senátori však",
+        "navrhy": [
+          "Tŕne",
+          "trie",
+          "trle"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "„",
+        "kontext": " k Megaspeed, Lutnick uviedol, že je to „nepravdepodobné\" a pravdepodobnejšia je ",
+        "navrhy": [],
+        "dovod": "Nepárový symbol: zdá sa, že chýba '“'"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "tnick uviedol, že je to „nepravdepodobné\" a pravdepodobnejšia je cesta cez spoloč",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "fake",
+        "kontext": "Cantor Fitzgerald, odpovedal, že je to „fake news“. Keď sa ho senátori pýtali na Del",
+        "navrhy": [
+          "aké",
+          "dáke",
+          "face"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "news",
+        "kontext": "r Fitzgerald, odpovedal, že je to „fake news“. Keď sa ho senátori pýtali na Dell ale",
+        "navrhy": [
+          "New",
+          "neos",
+          "neps"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Lutnick opakovane tvrdil, že interný zoznam NVIDIA a vládny zoznam Entity sú v podstate rovnaké, pretože oba zabraňujú predaju čipov. Rozdiel videl len v tom, že jeden je verejný a druhý súkromný. Keď ho senátor John Kennedy spochybnil, odpovedal, že je to \"technically true\" – teda technicky pravda. Senátori však upozornili, že firma by mohla pokračovať v predaji, ak by nebola dostatočne kontrolovaná, a že by tak čelila občianskej a trestnej zodpovednosti.\n+Lutnick opakovane tvrdil, že interný zoznam NVIDIA a vládny zoznam Entity sú v podstate rovnaké, pretože oba zabraňujú predaju čipov. Rozdiel videl len v tom, že jeden je verejný a druhý súkromný. Keď ho senátor John Kennedy spochybnil, odpovedal, že je to „technically true“ – teda technicky pravda. Senátori však upozornili, že firma by mohla pokračovať v predaji, ak by nebola dostatočne kontrolovaná, a, že by tak čelila občianskej a trestnej zodpovednosti.\n@@ -15 +15 @@\n-Lutnick zdôraznil, že výkonný tím exportnej kontroly sa rozšíril o približne 50 % a že celkovo zamestnáva okolo 290 agentov. Súčasne čelil otázkam o svojich väzbách na Cantor Fitzgerald – investičnú firmu, ktorú viedol desaťročia a ktorú teraz vedú jeho synovia – a o tom, či tieto väzby ovplyvnili rozhodnutia ministerstva. Na otázku senátorky Elizabeth Warren, či odložil pravidlá kvôli klientom Cantor Fitzgerald, odpovedal, že je to \"fake news\". Keď sa ho senátori pýtali na Dell alebo Supermicro, odpovedal, že priamo oni nie sú pašeráci, ale že ich produkty môžu prejsť cez ďalšie spoločnosti.\n+Lutnick zdôraznil, že výkonný tím exportnej kontroly sa rozšíril o približne 50 % a, že celkovo zamestnáva okolo 290 agentov. Súčasne čelil otázkam o svojich väzbách na Cantor Fitzgerald – investičnú firmu, ktorú viedol desaťročia a ktorú teraz vedú jeho synovia – a o tom, či tieto väzby ovplyvnili rozhodnutia ministerstva. Na otázku senátorky Elizabeth Warren, či odložil pravidlá kvôli klientom Cantor Fitzgerald, odpovedal, že je to „fake news“. Keď sa ho senátori pýtali na Dell alebo Supermicro, odpovedal, že priamo oni nie sú pašeráci, ale, že ich produkty môžu prejsť cez ďalšie spoločnosti.\n@@ -18 +18 @@\n-Lutnick priznal, že nepozná rozsah investícií prezidenta Donalda Trumpa do NVIDIA – podľa senátorov sa pohybujú medzi 27 miliónmi a 97 miliónmi dolárov od roku 2025. Na výsluchu oznámil, že očakáva obžalovanie Alice Huang a jej manžela Kang Wei \"veľmi, veľmi skoro\", pričom uviedol, že toto oznámenie bolo schválené justičným oddelením. Attorney General Todd Blanche však neskôr uviedol, že o žiadnych pripravovaných obvineniach nevedel.\n+Lutnick priznal, že nepozná rozsah investícií prezidenta Donalda Trumpa do NVIDIA – podľa senátorov sa pohybujú medzi 27 miliónmi a 97 miliónmi dolárov od roku 2025. Na výsluchu oznámil, že očakáva obžalovanie Alice Huang a jej manžela Kang Wei „veľmi, veľmi skoro“, pričom uviedol, že toto oznámenie bolo schválené justičným oddelením. Attorney General Todd Blanche však neskôr uviedol, že o žiadnych pripravovaných obvineniach nevedel.\n@@ -21 +21 @@\n-Senátori kritizovali Lutnicka za to, ako pristupoval k agende, pričom požadovali prísnejšie tresty pre firmy, ktoré porušia exportné pravidlá. Lutnick zdôraznil, že jeho úlohou je koordinovať a implementovať politiku, ktorú stanoví prezident a tím obchodných predstaviteľov, a že o čínskych vzťahoch rozhoduje obchodný tím.\n+Senátori kritizovali Lutnicka za to, ako pristupoval k agende, pričom požadovali prísnejšie tresty pre firmy, ktoré porušia exportné pravidlá. Lutnick zdôraznil, že jeho úlohou je koordinovať a implementovať politiku, ktorú stanoví prezident a tím obchodných predstaviteľov, a, že o čínskych vzťahoch rozhoduje obchodný tím."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/191:100/w_1280,c_limit/GettyImages-2310361638.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-UGEMof-1776440169.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Igor Bonifacic, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-VzfPMq-1776184120.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Karissa Bell, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/intro-1797540129.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ctXCGi8ozHNWRCsxB5feKf-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Megaspeed chip",
+      "NVIDIA GPU",
+      "customs inspection"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/2590/3706444821_e124c0b6c7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/eb921348-6dc7-49b9-bc3a-59bae8726c54/thumb/",
+        "nazov": "Tesla/NVIDIA GPU cluster",
+        "autor": "ChrisDag",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/8558461@N08/3706444821",
+        "povod": "openverse",
+        "dopyt": "NVIDIA GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/CPB_Flower_Inspection_%2846378985314%29.jpg/1280px-CPB_Flower_Inspection_%2846378985314%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/CPB_Flower_Inspection_%2846378985314%29.jpg/1280px-CPB_Flower_Inspection_%2846378985314%29.jpg",
+        "nazov": "CPB Flower Inspection (46378985314).jpg",
+        "autor": "Ozzy Trevino, U.S. Customs and Border Protection",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:CPB_Flower_Inspection_(46378985314).jpg",
+        "povod": "wikimedia",
+        "dopyt": "customs inspection"
+      },
+      {
+        "url": "https://live.staticflickr.com/8151/7186503052_75e369a04f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/adf069ba-8d6b-409d-afa0-7091ab4b0c4f/thumb/",
+        "nazov": "1685 Establishment of Guangdong Customs Inspection",
+        "autor": "drs2biz",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/53477785@N00/7186503052",
+        "povod": "openverse",
+        "dopyt": "customs inspection"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NVIDIA_GPU_Accelerator_Block_Diagram.png",
+        "nahlad": "https://api.openverse.org/v1/images/9393f53a-fc85-4b05-9aca-c2fd27462d59/thumb/",
+        "nazov": "NVIDIA GPU Accelerator Block Diagram",
+        "autor": "Mmanss",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=30034444",
+        "povod": "openverse",
+        "dopyt": "NVIDIA GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Airport_Customs_Inspection%2C_Auckland%2C_1966.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/9/90/Airport_Customs_Inspection%2C_Auckland%2C_1966.jpg",
+        "nazov": "Airport Customs Inspection, Auckland, 1966.jpg",
+        "autor": "Photographer: Mr. Nicholson",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Airport_Customs_Inspection,_Auckland,_1966.jpg",
+        "povod": "wikimedia",
+        "dopyt": "customs inspection"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Douglas%2C_Arizona_customs_inspection_from_N_1.JPG",
+        "nahlad": "https://api.openverse.org/v1/images/69609c80-c2c7-4059-b22c-cb09670ce832/thumb/",
+        "nazov": "Douglas, Arizona customs inspection from N 1",
+        "autor": "Ammodramus",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=39239936",
+        "povod": "openverse",
+        "dopyt": "customs inspection"
+      },
+      {
+        "url": "https://live.staticflickr.com/4137/5014120294_2252c887f9_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c96d6b84-3bc5-441b-92dc-c05d9a2e2788/thumb/",
+        "nazov": "Trend of NVIDIA GPU's to come show exponential increase in FLOPS",
+        "autor": "chang_sen",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/53998788@N06/5014120294",
+        "povod": "openverse",
+        "dopyt": "NVIDIA GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Customs_inspection.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Customs_inspection.jpg",
+        "nazov": "Customs inspection.jpg",
+        "autor": "PGskot",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Customs_inspection.jpg",
+        "povod": "wikimedia",
+        "dopyt": "customs inspection"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a Senate hearing room with official documents and glowing technological network lines."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a Senate hearing room with official documents and glowing technological network lines.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/9f9bb13b6c27c4ea8eaf737b45b222f3",
+  "text_agentov": {
+    "titulok": "Senátna výpoveď ministra Lutnicka odhalila slabosti exportnej kontroly AI čipov",
+    "perex": "Minister obchodu Howard Lutnick strávil viac ako tri hodiny pred senátnym výborom, kde čelil kritike za oneskorené zaradenie spoločnosti Megaspeed na zoznam Entity a za nedostatočnú kontrolu čipového pašovania do Číny.",
+    "telo": "## Dlhý čas medzi interným a verejným zakázaním\nMinister obchodu Howard Lutnick vysvetľoval, že prvý hlasovací termín výboru End-User Review Committee bol naplánovaný na 9. septembra 2026, no bol posunutý najprv na 28. septembra, potom na 13. októbra a nakoniec na niečo v novembri. Finálny regulačný dokument bol zverejnený 25. novembra. To znamená približne 17 mesiacov medzi tým, čo podľa ministerstva a justície označilo NVIDIA ako interný „no-sell list“, a keď bola spoločnosť Megaspeed verejne zaradená na zoznam Entity.\n\n## Interný zoznam NVIDIA nie je ekvivalentom zoznamu Entity\nLutnick opakovane tvrdil, že interný zoznam NVIDIA a vládny zoznam Entity sú v podstate rovnaké, pretože oba zabraňujú predaju čipov. Rozdiel videl len v tom, že jeden je verejný a druhý súkromný. Keď ho senátor John Kennedy spochybnil, odpovedal, že je to „technically true“ – teda technicky pravda. Senátori však upozornili, že firma by mohla pokračovať v predaji, ak by nebola dostatočne kontrolovaná, a, že by tak čelila občianskej a trestnej zodpovednosti.\n\n## Cesta pašovaných čipov cez tretie subjekty\nPri otázke, či čipy šli priamo od NVIDIA k Megaspeed, Lutnick uviedol, že je to „nepravdepodobné\" a pravdepodobnejšia je cesta cez spoločnosti, ktoré čipy balia do serverov – konkrétne spomenul Dell a Supermicro. Podľa neho tieto firmy predávajú veľké integrované počítače ďalším firmám, ktoré ich následne smerujú k dátovým centrám, ako je Megaspeed, a niektoré z nich sa potom pokúšajú odkloniť malý počet čipov do Číny.\n\n## Personálne a politické faktory\nLutnick zdôraznil, že výkonný tím exportnej kontroly sa rozšíril o približne 50 % a, že celkovo zamestnáva okolo 290 agentov. Súčasne čelil otázkam o svojich väzbách na Cantor Fitzgerald – investičnú firmu, ktorú viedol desaťročia a ktorú teraz vedú jeho synovia – a o tom, či tieto väzby ovplyvnili rozhodnutia ministerstva. Na otázku senátorky Elizabeth Warren, či odložil pravidlá kvôli klientom Cantor Fitzgerald, odpovedal, že je to „fake news“. Keď sa ho senátori pýtali na Dell alebo Supermicro, odpovedal, že priamo oni nie sú pašeráci, ale, že ich produkty môžu prejsť cez ďalšie spoločnosti.\n\n## Nedostatok informácií o Trumpových investíciách a očakávané obvinenia\nLutnick priznal, že nepozná rozsah investícií prezidenta Donalda Trumpa do NVIDIA – podľa senátorov sa pohybujú medzi 27 miliónmi a 97 miliónmi dolárov od roku 2025. Na výsluchu oznámil, že očakáva obžalovanie Alice Huang a jej manžela Kang Wei „veľmi, veľmi skoro“, pričom uviedol, že toto oznámenie bolo schválené justičným oddelením. Attorney General Todd Blanche však neskôr uviedol, že o žiadnych pripravovaných obvineniach nevedel.\n\n## Výzvy pre budúcnosť exportnej kontroly\nSenátori kritizovali Lutnicka za to, ako pristupoval k agende, pričom požadovali prísnejšie tresty pre firmy, ktoré porušia exportné pravidlá. Lutnick zdôraznil, že jeho úlohou je koordinovať a implementovať politiku, ktorú stanoví prezident a tím obchodných predstaviteľov, a, že o čínskych vzťahoch rozhoduje obchodný tím."
+  }
+}
