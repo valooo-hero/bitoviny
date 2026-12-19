@@ -1,0 +1,399 @@
+{
+  "slug": "chatgpt-ziskava-prepojenie-hlasu-s-kamerou-a-zdielanim-obrazovky",
+  "datum_sprav": "2026-12-18",
+  "dovod_vyberu": "ChatGPT rozširuje hlasový režim o vizuálne vnímanie a nové iPhone funkcie, čím zvyšuje schopnosti konverzačnej AI.",
+  "poznamky_pre_editora": "Na základe nálezu factcheckera bola z posledného odseku vypustená nepodložená veta o dostupnosti noviniek pre čitateľov v Európskej únii a na Slovensku.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú priamu oporu v zdrojových článkoch. V texte sa nenachádzajú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 18,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "OpenAI pridáva 15 nových hlasov, čím celkový počet dosahuje 41 hlasov v 11 jazykoch.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „OpenAI is also adding 15 new voices, bringing the total to 41 across 11 languages.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "ChatGPT získava prepojenie hlasu s kamerou a zdieľaním obrazovky",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť OpenAI vydáva aktualizáciu pre model GPT-Live-1.2, ktorá prináša živé video a zdieľanie obrazovky priamo do hlasového režimu na iPhonoch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový model označený ako GPT-Live-1.2 prináša na zariadenia iPhone funkcie, ktoré doteraz chýbali, a to živé video spolu so zdieľaním obrazovky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť OpenAI ešte v júli uviedla architektúru, ktorá umožňovala hlasovému režimu počúvať a hovoriť súčasne.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Back in July, I tested GPT-Live... GPT-Live could listen while it talked",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Starší režim Advanced Voice, ktorý podporoval živé video a zdieľanie obrazovky ešte od decembra 2024, však v priebehu tohto mesiaca ukončil svoju prevádzku.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Live video and screen sharing, which OpenAI introduced in December 2024, still required the older Advanced Voice mode. OpenAI retired Advanced Voice earlier this month.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka GPT-Live-1.2 teraz tieto funkcie integruje priamo do novšieho systému a vytvára tak takzvané plne duplexné video.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI calls this “full-duplex video.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas bežného hlasového rozhovoru tak model nepretržite spracováva nielen hovorené slovo, ale aj jednotlivé snímky z kamery či zdieľanej obrazovky telefónu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "\"During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen,\" OpenAI explains.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál Engadget, novinka priamo konkuruje nástrojom ako Google Lens či Visual Intelligence od spoločnosti Apple.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Notably, the update sees the company offering a product that competes directly with the likes of Google Lens and Apple's Visual Intelligence.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kamera sa pritom pri spustení hlasového režimu nezapne automaticky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The feature won’t automatically turn on your camera.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi praktické scenáre patrí napríklad preklad písaného textu alebo získavanie podrobných inštrukcií krok za krokom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "OpenAI suggests the addition will be useful for those looking to translate written text or get step-by-step guidance on something.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Organizácia Be My Eyes už novinku testovala s ľuďmi so zrakovým postihnutím.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Be My Eyes has been testing GPT-Live-1.2 with people who are blind or have low vision.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jedna z testeriek menom Danielle využila živé video pri skúšaní novej palety očných tieňov, pričom ChatGPT jej radil s miestom aplikácie a pomáhal kontrolovať súmernosť.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "A tester named Danielle used live video to try a new eyeshadow palette. ChatGPT suggested where to apply the powder and helped check that both eyes matched.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI zároveň upozorňuje, že umelá inteligencia môže občas prehliadnuť rýchle pohyby, nesprávne prečítať drobnú tlač alebo chybne usúdiť, že používateľ už dokončil krok, ktorý v skutočnosti preskočil.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI cautions that ChatGPT can still miss quick movements, misread small print, or think you’ve completed a step you skipped.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotné zdieľanie obrazovky sa spúšťa cez tlačidlo plus v hlasovej konverzácii, zatiaľ čo obraz z kamery sa zapína ikonou videa v pravom hornom rohu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Start a voice conversation in ChatGPT for iPhone, tap the + button, then select Share screen... tap the video icon in the top right corner",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI pridáva 15 nových hlasov, čím celkový počet dosahuje 41 hlasov v 11 jazykoch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI is also adding 15 new voices, bringing the total to 41 across 11 languages.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre predplatiteľov služieb Plus, Pro, Business a Enterprise je nový model k dispozícii na operačných systémoch iOS a Android, pričom poháňa aj funkcie v nástrojoch ako Codex.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Live video and screen sharing are available on iOS and Android for ChatGPT Plus, Pro, Business, and Enterprise users. GPT-Live-1.2 also powers voice in Codex",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre používateľov bezplatnej verzie a programu Go je pripravená špeciálna verzia GPT-Live-1.2 Quip, ktorá lepšie rozumie zvuku a nasledovaniu pokynov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Free and Go users get GPT-Live-1.2 Quip, which OpenAI says is better at understanding audio and following instructions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI tiež informuje, že model si v hlučnom prostredí lepšie poradí s rozoznávaním hovoriacej osoby a s identifikáciou toho, či vôbec niekto hovorí priamo na četbota.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI says the new model is better at telling who’s talking in a noisy room and whether anyone is actually talking to ChatGPT.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "iPhonoch",
+        "kontext": "obrazovky priamo do hlasového režimu na iPhonoch.",
+        "navrhy": [
+          "Iónoch",
+          "honoch",
+          "iónoch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ležitú aktualizáciu. Nový model označený ako GPT-Live-1.2 prináša na zariadenia iPho",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "četbota",
+        "kontext": "ím obrazovky. Zlepšuje sa tým schopnosť četbota reagovať na to, čo sa práve nachádza pr",
+        "navrhy": [
+          "chobota",
+          "setbola",
+          "Černota"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "dget, novinka priamo konkuruje nástrojom ako Google Lens či Visual Intelligence od s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testeriek",
+        "kontext": " ľuďmi so zrakovým postihnutím. Jedna z testeriek menom Danielle využila živé video pri s",
+        "navrhy": [
+          "teste riek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "d, pričom poháňa aj funkcie v nástrojoch ako Codex.\n\nPre používateľov bezplatnej ver",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "četbota",
+        "kontext": " toho, či vôbec niekto hovorí priamo na četbota.",
+        "navrhy": [
+          "chobota",
+          "setbola",
+          "Černota"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/IPhone_17_about_screen_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_about_screen_%28Oct_1%2C_2025%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-UGEMof-1776440169.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Igor Bonifacic, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/intro-1797609704.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-voice-iphone-screen-sharing-gpt-live-1-2.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "OpenAI shows how to tap the plus button, choose Share screen, and start sharing an iPhone screen with ChatGPT Voice.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "iPhone ChatGPT app",
+      "iPhone screen sharing",
+      "smartphone video call"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/IPhone_17_about_screen_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_about_screen_%28Oct_1%2C_2025%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/IPhone_17_about_screen_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_about_screen_%28Oct_1%2C_2025%29.jpg",
+        "nazov": "IPhone 17 about screen (Oct 1, 2025).jpg",
+        "autor": "茅野ふたば",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IPhone_17_about_screen_(Oct_1,_2025).jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone screen sharing"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/White_iPhone_4S_with_screen_protector_vs_iPhone_5S.jpg/1280px-White_iPhone_4S_with_screen_protector_vs_iPhone_5S.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/White_iPhone_4S_with_screen_protector_vs_iPhone_5S.jpg/1280px-White_iPhone_4S_with_screen_protector_vs_iPhone_5S.jpg",
+        "nazov": "White iPhone 4S with screen protector vs iPhone 5S.jpg",
+        "autor": "Awu1996",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:White_iPhone_4S_with_screen_protector_vs_iPhone_5S.jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone screen sharing"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/IPhone_17_Pro_about_screen_%281%29_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_Pro_about_screen_%281%29_%28Oct_1%2C_2025%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/IPhone_17_Pro_about_screen_%281%29_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_Pro_about_screen_%281%29_%28Oct_1%2C_2025%29.jpg",
+        "nazov": "IPhone 17 Pro about screen (1) (Oct 1, 2025).jpg",
+        "autor": "茅野ふたば",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_about_screen_(1)_(Oct_1,_2025).jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone screen sharing"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/IPhone_17_Pro_about_screen_%282%29_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_Pro_about_screen_%282%29_%28Oct_1%2C_2025%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/IPhone_17_Pro_about_screen_%282%29_%28Oct_1%2C_2025%29.jpg/1280px-IPhone_17_Pro_about_screen_%282%29_%28Oct_1%2C_2025%29.jpg",
+        "nazov": "IPhone 17 Pro about screen (2) (Oct 1, 2025).jpg",
+        "autor": "茅野ふたば",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_about_screen_(2)_(Oct_1,_2025).jpg",
+        "povod": "wikimedia",
+        "dopyt": "iPhone screen sharing"
+      }
+    ],
+    "prompt_ilustracie": "A smartphone displaying an AI voice wave interacting with camera vision and screen interface in a clean, modern, minimalist tech style."
+  },
+  "prompt_ilustracie": "A smartphone displaying an AI voice wave interacting with camera vision and screen interface in a clean, modern, minimalist tech style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/66379dbb1a869516944b3bbe8810dac6",
+  "text_agentov": {
+    "titulok": "ChatGPT získava prepojenie hlasu s kamerou a zdieľaním obrazovky",
+    "perex": "Spoločnosť OpenAI vydáva aktualizáciu pre model GPT-Live-1.2, ktorá prináša živé video a zdieľanie obrazovky priamo do hlasového režimu na iPhonoch.",
+    "telo": "Hlasový režim umelej inteligencie od spoločnosti OpenAI dostáva dôležitú aktualizáciu. Nový model označený ako GPT-Live-1.2 prináša na zariadenia iPhone funkcie, ktoré doteraz chýbali, a to živé video spolu so zdieľaním obrazovky. Zlepšuje sa tým schopnosť četbota reagovať na to, čo sa práve nachádza pred kamerou používateľa alebo na jeho displeji.\n\n## Súbežné spracovanie hlasu a obrazu\n\nSpoločnosť OpenAI ešte v júli uviedla architektúru, ktorá umožňovala hlasovému režimu počúvať a hovoriť súčasne. Starší režim Advanced Voice, ktorý podporoval živé video a zdieľanie obrazovky ešte od decembra 2024, však v priebehu tohto mesiaca ukončil svoju prevádzku. Novinka GPT-Live-1.2 teraz tieto funkcie integruje priamo do novšieho systému a vytvára tak takzvané plne duplexné video.\n\nPočas bežného hlasového rozhovoru tak model nepretržite spracováva nielen hovorené slovo, ale aj jednotlivé snímky z kamery či zdieľanej obrazovky telefónu. Ako uviedol portál Engadget, novinka priamo konkuruje nástrojom ako Google Lens či Visual Intelligence od spoločnosti Apple. Kamera sa pritom pri spustení hlasového režimu nezapne automaticky.\n\n## Možnosti využitia a testovanie\n\nMedzi praktické scenáre patrí napríklad preklad písaného textu alebo získavanie podrobných inštrukcií krok za krokom. Organizácia Be My Eyes už novinku testovala s ľuďmi so zrakovým postihnutím. Jedna z testeriek menom Danielle využila živé video pri skúšaní novej palety očných tieňov, pričom ChatGPT jej radil s miestom aplikácie a pomáhal kontrolovať súmernosť.\n\nOpenAI zároveň upozorňuje, že umelá inteligencia môže občas prehliadnuť rýchle pohyby, nesprávne prečítať drobnú tlač alebo chybne usúdiť, že používateľ už dokončil krok, ktorý v skutočnosti preskočil. Samotné zdieľanie obrazovky sa spúšťa cez tlačidlo plus v hlasovej konverzácii, zatiaľ čo obraz z kamery sa zapína ikonou videa v pravom hornom rohu.\n\n## Nové hlasy a dostupnosť pre rôzne predplatné\n\nAktualizácia prináša aj rozšírenie zvukových možností. OpenAI pridáva 15 nových hlasov, čím celkový počet dosahuje 41 hlasov v 11 jazykoch. Pre predplatiteľov služieb Plus, Pro, Business a Enterprise je nový model k dispozícii na operačných systémoch iOS a Android, pričom poháňa aj funkcie v nástrojoch ako Codex.\n\nPre používateľov bezplatnej verzie a programu Go je pripravená špeciálna verzia GPT-Live-1.2 Quip, ktorá lepšie rozumie zvuku a nasledovaniu pokynov. OpenAI tiež informuje, že model si v hlučnom prostredí lepšie poradí s rozoznávaním hovoriacej osoby a s identifikáciou toho, či vôbec niekto hovorí priamo na četbota."
+  }
+}
