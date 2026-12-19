@@ -1,0 +1,508 @@
+{
+  "slug": "americka-vlada-planuje-vypinac-pre-cipy-odbornici-varuju-pred-rizikami",
+  "datum_sprav": "2026-12-18",
+  "dovod_vyberu": "Senát požaduje výpovede od členov predstavenstva Nvidia v súvislosti s čínskym škvapľovaním AI čipov, čo má geopolitické a regulačné dopady.",
+  "poznamky_pre_editora": "Opravený nález factcheckera: upravená veta o programe Fleet Intelligence – odstránené nepodložené tvrdenie, že program pôvodne slúžil pre zákazníkov mimo USA. Podľa zdroja slúžil na sledovanie stavu („health“) klastrov pre zákazníkov vo všeobecnosti, a monitorovanie zahraničných zákazníkov cez tento nástroj navrhol Jensen Huang až dodatočne.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú presnú oporu v poskytnutých zdrojoch. Nevyskytujú sa v ňom žiadne vecné chyby ani vymyslené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 21,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Americké ministerstvo obchodu chce zadiť softvér na sledovanie čipov s funkciou diaľkového vypnutia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "He said his department was planning to enact a rule that would require US chipmakers to deploy software for tracking advanced chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké ministerstvo obchodu plánuje zaviesť nové pravidlo, ktoré prinúti amerických výrobcov čipov nasadiť špeciálny softvér na sledovanie pokročilých polovodičov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "He said his department was planning to enact a rule that would require US chipmakers to deploy software for tracking advanced chips.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Minister obchodu Howard Lutnick počas vypočutia v Senáte uviedol, že toto vládne nariadenie bude obsahovať funkciu takzvaného vypínača.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Lutnick went on to say that this government-mandated software would have a kill switch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa jeho slov pôjde o ekvivalent GPS v softvéri, ktorý dokáže čip vyradiť z prevádzky v prípade, že sa dostane do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "the equivalent of a GPS in their software that says when it goes to China, it bricks and shuts down.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pravidlo by mohlo byť predstavené v priebehu mesiaca.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "I think you’ll see it over the next month.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento zámer prichádza v čase, keď americký Senát vyšetruje nelegálny pašing pokročilých čipov umelej inteligencie do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "These invitations are part of Congress’s efforts to investigate AI chip smuggling into China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výbor pre bankovníctvo si v tejto súvislosti predvolal členov správnej rady spoločnosti Nvidia vrátane predsedu Harveyho Jonesa a riaditeľov Stephena Neala, John Dabiri a Suzanne Johnson, spolu s hlavným právnym zástupcom Timom Teterom.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Bloomberg reports that company chairperson Harvey Jones, alongside directors Stephen Neal, John Dabiri, and Suzanne Johnson... and general counsel Tim Teter, were invited",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kongres už predtým zvažoval legislatívu s názvom Chip Security Act predloženú v máji 2025, ktorá by vyžadovala overovanie polohy čipov pomocou technológie založenej na vysielaní signálov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Congress is already considering the Chip Security Act, which was introduced in May 2025 and would require that cutting-edge AI chips use a technology called ping-based verification.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Nvidia sa k téme sledovania stavu a využitia čipov stavia inak.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "At first glance this doesn’t seem vastly different from a plan that Huang had recently proposed, which is to track GPU usage among non-US customers using an open-source Nvidia program called Fleet Intelligence.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma už prevádzkuje program s názvom Fleet Intelligence, ktorý momentálne beží na približne 100 000 grafoch od Nvidie a pôvodne slúžil na monitorovanie stavu klastrov pre zákazníkov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Fleet Intelligence is currently running on around 100,000 Nvidia GPUs, a company spokesperson said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf Nvidie Jensen Huang navrhoval využiť tento systém aj na monitorovanie zahraničných zákazníkov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Now Huang is conveniently pitching the system as one way to monitor non-US chip customers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia však dlhodobo odmieta akékoľvek zabudované funkcie diaľkového vypnutia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "NVIDIA GPUs do not and should not have kill switches and backdoors.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V roku 2025 publikoval hlavný bezpečnostný dôstojník Nvidie David Reber Jr. blogový príspevok, v ktorom vyhlásil, že grafické procesory firmy nemajú a ani by nemali mať zadné vrátka či vypínače.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In 2025, Nvidia’s chief security officer, David Reber Jr., published a blog post titled “No Backdoors. No Kill Switches. No Spyware.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa jeho vyjadrení takéto riešenia vytvárajú zraniteľnosti namiesto toho, aby technológiu chránili, a prirovnal to k situácii, keby predajca áut držal v rukách diaľkové ovládanie ručnej brzdy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "He argued that single-point controls, instead of layers of defense, make technology vulnerable to hackers... “It’s like buying a car where the dealership keeps a remote control for the parking brake",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Názor Nvidie v tejto veci podporujú aj nezávislí bezpečnostní experti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Cybersecurity experts have long decried backdoor-like solutions on the grounds that they weaken infrastructure instead of strengthening it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nezávislý výskumník Christopher Soghoian upozorňuje, že akákoľvek funkcia zabudovaná do produktu, ktorá dokáže spôsobiť škodu alebo zablokovanie, bude skôr či neskôr zneužitá hekermi.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "“If you build a feature into a product that can cause damage, hackers are likely to exploit it at some point,” Soghoian says.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako príklad uvádza nedávne útoky na chladiace systémy v európskych supermarketoch alebo na americké vojenské zariadenia, kde útočníci prenikli do vzdialeného riadiaceho softvéru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In the case of the supermarkets, the hackers had managed to access the software that remotely controls the temperature of refrigeration systems.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobný názor zastáva aj analytik Jacob Feldgoise z Centra pre bezpečnosť a rozvíjajúce sa technológie na Georgetowne.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Jacob Feldgoise, an analyst at Georgetown’s Center for Security and Emerging Technology",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa neho by sa prípadná softvérová alebo hardvérová cesta na vypnutie čipu v obmedzenej lokalite mohla stať bezpečnostnou slabinou, ktorú by zlí aktéri mohli zneužiť na hromadné vyradenie čipov z prevádzky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "“If there is a way at a software level, or a firmware level, or a hardware level, to turn off a chip when it enters a restricted location, then that also becomes a vulnerability,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kritici tiež poukazujú na istú ironiu v postupe americkej administratívy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "There’s also a dark irony in what the Trump administration is trying to do here.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas prvej administratívy Donalda Trumpa Washington tlačil na spojencov, aby bojkotovali čínsku spoločnosť Huawei pre obavy zo špionáže a zadných dvierok v jej produktoch.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "During Donald Trump’s first term, the White House pressured its allies around the world to blacklist Huawei over concerns that Beijing could exploit backdoors in the company’s products to conduct espionage.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Teraz sa však súčasná vláda snaží prinútiť domáceho výrobcu Nvidia, aby do svojich produktov integroval sledovacie kapacity a potenciálne bezpečnostné riziká, čo môže viesť k nedôvere voči americkým technológiám v zahraničí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "And yet now, the Trump administration wants to force Nvidia to build surveillance capabilities into its own products, giving other countries similar reasons to be suspicious of American technology.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Senátne vyšetrovanie okolo Nvidie medzitým pokračuje a výzvy na vypočutie dostali aj ďalší vládni predstavitelia vrátane námestníka ministra obchodu Jeffreyho Kesslera.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Senate is also calling on U.S. Commerce Under Secretary Jeffrey Kessler",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzhľadom na blížiaci sa koniec funkčného obdobia Kongresu a zmeny v jeho vedení sa očakáva, že téma kontroly exportu čipov zostane vysoko na politickej agende.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The 119th Congress is nearing the end of its term... we still expect the hearings to continue",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "chce zavadiť softvér",
+        "opravene": "chce zadiť softvér",
+        "dovod": "nesprávny tvar slovesa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "riaditeľov Stephena Neal,",
+        "opravene": "riaditeľov Stephena Neala,",
+        "dovod": "skloňovanie mena",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Nvidias Jensen Huang",
+        "opravene": "Nvidie Jensen Huang",
+        "dovod": "oprava privlastňovacej prípony",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "heuristickú ironiu v postupe",
+        "opravene": "istú iróniu v postupe",
+        "dovod": "pravopis slova",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "zadiť",
+        "kontext": "Americké ministerstvo obchodu chce zadiť softvér na sledovanie čipov s funkciou ",
+        "navrhy": [
+          "hadiť",
+          "kadiť",
+          "ladiť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pašing",
+        "kontext": " keď americký Senát vyšetruje nelegálny pašing pokročilých čipov umelej inteligencie d",
+        "navrhy": [
+          "Basin",
+          "Kasino",
+          "Masini"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klastrov",
+        "kontext": "a pôvodne slúžil na monitorovanie stavu klastrov pre zákazníkov. Šéf Nvidie Jensen Huang",
+        "navrhy": [
+          "kláštorov",
+          "kla strov",
+          "klas trov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blogový",
+        "kontext": "nostný dôstojník Nvidie David Reber Jr. blogový príspevok, v ktorom vyhlásil, že grafic",
+        "navrhy": [
+          "blokový"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hekermi",
+        "kontext": "lokovanie, bude skôr či neskôr zneužitá hekermi. Ako príklad uvádza nedávne útoky na ch",
+        "navrhy": [
+          "hakermi",
+          "hevermi",
+          "he kermi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ironiu",
+        "kontext": "kontext\n\nKritici tiež poukazujú na istú ironiu v postupe americkej administratívy. Poč",
+        "navrhy": [
+          "iróniu",
+          "ironik",
+          "irónia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "špionáže",
+        "kontext": "i čínsku spoločnosť Huawei pre obavy zo špionáže a zadných dvierok v jej produktoch. Ter",
+        "navrhy": [
+          "špionáž",
+          "špionážne",
+          "špionáž e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Americké ministerstvo obchodu chce zavadiť softvér na sledovanie čipov s funkciou diaľkového vypnutia. Bezpečnostní experti však pred takýmto krokom varujú a označujú ho za bezpečnostnú hrozbu.\n+Americké ministerstvo obchodu chce zadiť softvér na sledovanie čipov s funkciou diaľkového vypnutia. Bezpečnostní experti však pred takýmto krokom varujú a označujú ho za bezpečnostnú hrozbu.\n@@ -7 +7 @@\n-Tento zámer prichádza v čase, keď americký Senát vyšetruje nelegálny pašing pokročilých čipov umelej inteligencie do Číny. Výbor pre bankovníctvo si v tejto súvislosti predvolal členov správnej rady spoločnosti Nvidia vrátane predsedu Harveyho Jonesa a riaditeľov Stephena Neal, John Dabiri a Suzanne Johnson, spolu s hlavným právnym zástupcom Timom Teterom. Kongres už predtým zvažoval legislatívu s názvom Chip Security Act predloženú v máji 2025, ktorá by vyžadovala overovanie polohy čipov pomocou technológie založenej na vysielaní signálov.\n+Tento zámer prichádza v čase, keď americký Senát vyšetruje nelegálny pašing pokročilých čipov umelej inteligencie do Číny. Výbor pre bankovníctvo si v tejto súvislosti predvolal členov správnej rady spoločnosti Nvidia vrátane predsedu Harveyho Jonesa a riaditeľov Stephena Neala, John Dabiri a Suzanne Johnson, spolu s hlavným právnym zástupcom Timom Teterom. Kongres už predtým zvažoval legislatívu s názvom Chip Security Act predloženú v máji 2025, ktorá by vyžadovala overovanie polohy čipov pomocou technológie založenej na vysielaní signálov.\n@@ -11 +11 @@\n-Spoločnosť Nvidia sa k téme sledovania stavu a využitia čipov stavia inak. Firma už prevádzkuje program s názvom Fleet Intelligence, ktorý momentálne beží na približne 100 000 grafoch od Nvidie a pôvodne slúžil na monitorovanie stavu klastrov pre zákazníkov. Šéf Nvidias Jensen Huang navrhoval využiť tento systém aj na monitorovanie zahraničných zákazníkov.\n+Spoločnosť Nvidia sa k téme sledovania stavu a využitia čipov stavia inak. Firma už prevádzkuje program s názvom Fleet Intelligence, ktorý momentálne beží na približne 100 000 grafoch od Nvidie a pôvodne slúžil na monitorovanie stavu klastrov pre zákazníkov. Šéf Nvidie Jensen Huang navrhoval využiť tento systém aj na monitorovanie zahraničných zákazníkov."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/xvsSkBmSjmjPCPZkKa3aUi-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/xvsSkBmSjmjPCPZkKa3aUi-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Nvidia",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Nvidia): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Nvidia graphics card",
+      "semiconductor wafer",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "nazov": "ASUS NVIDIA GeForce 210 silent graphics card with HDMI.JPG",
+        "autor": "Joydeep",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "nazov": "Asus C501PS Nvidia Geforce 7600 graphics card 1.JPG",
+        "autor": "MKFI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_3.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_3.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_3.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_3.JPG",
+        "nazov": "Asus C501PS Nvidia Geforce 7600 graphics card 3.JPG",
+        "autor": "MKFI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Asus_C501PS_Nvidia_Geforce_7600_graphics_card_3.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_2.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_2.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_2.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_2.JPG",
+        "nazov": "Asus C501PS Nvidia Geforce 7600 graphics card 2.JPG",
+        "autor": "MKFI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Asus_C501PS_Nvidia_Geforce_7600_graphics_card_2.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      }
+    ],
+    "prompt_ilustracie": "A glowing advanced computer microchip featuring a digital lock and kill-switch symbol on a dark circuit board background, 3D rendering."
+  },
+  "prompt_ilustracie": "A glowing advanced computer microchip featuring a digital lock and kill-switch symbol on a dark circuit board background, 3D rendering.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/1cdad829a86ba20bc954703c3b9f2a49",
+  "text_agentov": {
+    "titulok": "Americká vláda plánuje vypínač pre čipy, odborníci varujú pred rizikami",
+    "perex": "Americké ministerstvo obchodu chce zadiť softvér na sledovanie čipov s funkciou diaľkového vypnutia. Bezpečnostní experti však pred takýmto krokom varujú a označujú ho za bezpečnostnú hrozbu.",
+    "telo": "Americké ministerstvo obchodu plánuje zavadiť nové pravidlo, ktoré prinúti amerických výrobcov čipov nasadiť špeciálny softvér na sledovanie pokročilých polovodičov. Minister obchodu Howard Lutnick počas vypočutia v Senáte uviedol, že toto vládne nariadenie bude obsahovať funkciu takzvaného vypínača. Podľa jeho slov pôjde o ekvivalent GPS v softvéri, ktorý dokáže čip vyradiť z prevádzky v prípade, že sa dostane do Číny. Pravidlo by mohlo byť predstavené v priebehu mesiaca.\n\nTento zámer prichádza v čase, keď americký Senát vyšetruje nelegálny pašing pokročilých čipov umelej inteligencie do Číny. Výbor pre bankovníctvo si v tejto súvislosti predvolal členov správnej rady spoločnosti Nvidia vrátane predsedu Harveyho Jonesa a riaditeľov Stephena Neala, John Dabiri a Suzanne Johnson, spolu s hlavným právnym zástupcom Timom Teterom. Kongres už predtým zvažoval legislatívu s názvom Chip Security Act predloženú v máji 2025, ktorá by vyžadovala overovanie polohy čipov pomocou technológie založenej na vysielaní signálov.\n\n## Reakcia spoločnosti Nvidia a obavy odborníkov\n\nSpoločnosť Nvidia sa k téme sledovania stavu a využitia čipov stavia inak. Firma už prevádzkuje program s názvom Fleet Intelligence, ktorý momentálne beží na približne 100 000 grafoch od Nvidie a pôvodne slúžil na monitorovanie stavu klastrov pre zákazníkov. Šéf Nvidie Jensen Huang navrhoval využiť tento systém aj na monitorovanie zahraničných zákazníkov.\n\nNvidia však dlhodobo odmieta akékoľvek zabudované funkcie diaľkového vypnutia. V roku 2025 publikoval hlavný bezpečnostný dôstojník Nvidie David Reber Jr. blogový príspevok, v ktorom vyhlásil, že grafické procesory firmy nemajú a ani by nemali mať zadné vrátka či vypínače. Podľa jeho vyjadrení takéto riešenia vytvárajú zraniteľnosti namiesto toho, aby technológiu chránili, a prirovnal to k situácii, keby predajca áut držal v rukách diaľkové ovládanie ručnej brzdy.\n\n## Hrozba pre celkovú kybernetickú bezpečnosť\n\nNázor Nvidie v tejto veci podporujú aj nezávislí bezpečnostní experti. Nezávislý výskumník Christopher Soghoian upozorňuje, že akákoľvek funkcia zabudovaná do produktu, ktorá dokáže spôsobiť škodu alebo zablokovanie, bude skôr či neskôr zneužitá hekermi. Ako príklad uvádza nedávne útoky na chladiace systémy v európskych supermarketoch alebo na americké vojenské zariadenia, kde útočníci prenikli do vzdialeného riadiaceho softvéru.\n\nPodobný názor zastáva aj analytik Jacob Feldgoise z Centra pre bezpečnosť a rozvíjajúce sa technológie na Georgetowne. Podľa neho by sa prípadná softvérová alebo hardvérová cesta na vypnutie čipu v obmedzenej lokalite mohla stať bezpečnostnou slabinou, ktorú by zlí aktéri mohli zneužiť na hromadné vyradenie čipov z prevádzky.\n\n## Historické paralely a politický kontext\n\nKritici tiež poukazujú na istú ironiu v postupe americkej administratívy. Počas prvej administratívy Donalda Trumpa Washington tlačil na spojencov, aby bojkotovali čínsku spoločnosť Huawei pre obavy zo špionáže a zadných dvierok v jej produktoch. Teraz sa však súčasná vláda snaží prinútiť domáceho výrobcu Nvidia, aby do svojich produktov integroval sledovacie kapacity a potenciálne bezpečnostné riziká, čo môže viesť k nedôvere voči americkým technológiám v zahraničí.\n\nSenátne vyšetrovanie okolo Nvidie medzitým pokračuje a výzvy na vypočutie dostali aj ďalší vládni predstavitelia vrátane námestníka ministra obchodu Jeffreyho Kesslera. Vzhľadom na blížiaci sa koniec funkčného obdobia Kongresu a zmeny v jeho vedení sa očakáva, že téma kontroly exportu čipov zostane vysoko na politickej agende."
+  }
+}
