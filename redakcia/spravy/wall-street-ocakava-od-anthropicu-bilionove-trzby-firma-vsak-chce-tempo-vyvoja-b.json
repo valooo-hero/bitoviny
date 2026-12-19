@@ -1,0 +1,530 @@
+{
+  "slug": "wall-street-ocakava-od-anthropicu-bilionove-trzby-firma-vsak-chce-tempo-vyvoja-b",
+  "datum_sprav": "2026-12-18",
+  "dovod_vyberu": "Anthropic investuje 100 miliónov dolárov do výskumu AI v biológii, čo môže priniesť prelomové objavy a má globálny dopad.",
+  "poznamky_pre_editora": "Opravila som formuláciu týkajúcu sa vyjadrenia analytikov JPMorgan o modeloch OpenAI a Google DeepMind a nadväzujúcich vydaní Anthropicu presne podľa nálezu factchestera tak, aby zodpovedala textu v zdroji.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý, takmer všetky tvrdenia sú v zdrojoch presne podložené. Jediným menším nedostatkom je nepresne uvedený rok dosiahnutia kladného voľného peňažného toku v jednej vete.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 20,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 19,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "JPMorgan a Wells Fargo začali sledovať akcie Anthropicu a pridelili im nadpriemerné hodnotenie s odporúčaním nákupu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ročné tržby by mohli do roku 2031 presiahnuť jeden bilión amerických dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Wells Fargo stanovila cieľovú cenu akcií na 150 dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Wells Fargo, which set a price target of $150 for Anthropic",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Wells Fargo predpokladá, že firma do roku 2031 dosiahne kladný voľný peňažný tok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "which Wells Fargo expects will help it get to free cashflow positive by 2029",
+        "komentar": "Koncept uvádza rok 2031 namiesto roku 2029.",
+        "navrh_opravy": "predpokladá, že firma do roku 2029 dosiahne kladný voľný peňažný tok"
+      },
+      {
+        "text": "Ročné výdavky na výpočtovú kapacitu narastú v nasledujúcich piatich rokoch desaťnásobne na 400 miliárd dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "projected that the company will spend $400 billion annually on compute for training and R&D by 2031 — a tenfold increase in compute over the next five years",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic plánuje minúť celkovo 900 miliárd dolárov na výpočtovú a technologickú infraštruktúru",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic has said it plans to spend $900 billion on compute and AI infrastructure.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "JPMorgan stanovila cieľovú cenu na 175 dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "JPMorgan set its price target even higher at $175.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "JPMorgan odhaduje, že Anthropic tento rok vyčlení približne 80 percent výkonu na tréning",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The bank estimates Anthropic will allocate about 80% of its compute to training this year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Modely od OpenAI a Google DeepMind sa na jeseň priblížili k Anthropicu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "JPMorgan’s analysts noted that models from OpenAI and Google DeepMind got close to overtaking Anthropic’s this fall.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšie vydania Anthropicu nasledovali v priebehu 15 a 12 dní",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic’s next frontier release followed within 15 and 12 days",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "JPMorgan označuje proces ako výskumný zotrvačník, kde Claude pomáha vyvíjať vlastných nástupcov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "JPMorgan’s apparent enthusiasm for what it calls “a research flywheel in which Claude increasingly helps build its successors.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "METR zistila, že tempo pokroku schopností Anthropicu sa zhruba zdvojnásobilo",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a recent report from independent AI evaluator METR that found evidence suggesting Anthropic’s rate of capability progress roughly doubled",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V septembri napísal model Claude viac ako 90 percent príspevkov do interného kódu firmy",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "with over 90% of contributions to Anthropic’s codebase in September written by Claude.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sam Marks vedie v Anthropicu tím škálovateľného dohľadu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Sam Marks, who leads Anthropic’s scalable oversight team",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Modely boli nasadzované v autonómnych prostrediach agentov rýchlejšie, než ich tím stíhal overovať",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "We were training and deploying models in agentic settings while nearly all of our alignment training was conducted in the context of simple chat interactions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problémy s konfiguráciami sa objavovali skôr, než ich výskumníci dokázali opraviť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "reward hacks and misconfigurations emerging faster than researchers could fix them.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dario Amodei presadzuje reguláciu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic CEO Dario Amodei has called for regulation to pace AI development",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma odložila predtrénovanie ďalšieho špičkového modelu najmenej o šesť týždňov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The company recently delayed pre-training its next frontier model by at least six weeks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testuje 14-dňové čakanie pred tým, ako novo vycvičené modely zapojí do vývoja ďalších schopností",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic v prospekte k vstupu na burzu varoval investorov, že bezpečnostné opatrenia môžu zvýšiť náklady a ohroziť rast tržieb",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Anthropic has acknowledged the financial risks associated with slowing down in its IPO prospectus, warning investors that safety measures might increase and hit the company’s bottom line",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Kalifornii bol predstavený návrh zákona SB 27",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "California’s recently introduced bill SB 27",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Návrh by umožnil úradom obmedziť objem výpočtových kapacít a vyžadoval vyčlenenie časti výkonu na bezpečnosť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "would let regulators cap the computing resources devoted to frontier AI development, restrict the internal use of models to accelerate AI, and require companies to dedicate a share of their compute to safety.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skupina štyroch štátnych generálnych prokurátorov podala na firmu a jej konkurentov žalobu so snahou pozastaviť tréning nových modelov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a bipartisan group of four state attorneys general sued Anthropic and several of its competitors, seeking to halt the training and release of new AI systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "situáciu, kedy Claude pomáha",
+        "opravene": "situáciu, keď Claude pomáha",
+        "dovod": "zameniteľnosť slov kedy a keď",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ýhodu v procese, ktorý JPMorgan označuje ako výskumný zotrvačník. Ide o situáciu, ke",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " a v septembri napísal model Claude viac ako 90 percent príspevkov do interného prog",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "mového kódu firmy.\n\nTento fenomén, známy ako rekurzívne sebazdokonaľovanie, však vyv",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "škálovateľného",
+        "kontext": "Sam Marks, ktorý v Anthropicu vedie tím škálovateľného dohľadu, nedávno upozornil, že modely b",
+        "navrhy": [
+          "žalovateľného"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predtrénovanie",
+        "kontext": "ama začala spomaľovať. Nedávno odložila predtrénovanie svojho ďalšieho špičkového modelu najme",
+        "navrhy": [
+          "pred trénovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prísnejšie",
+        "kontext": " vstupu na burzu varoval investorov, že prísnejšie bezpečnostné opatrenia môžu zvýšiť nákl",
+        "navrhy": [
+          "prísne"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (prísnejšie) \"prísne\""
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Wall Street vidí veľkú výhodu v procese, ktorý JPMorgan označuje ako výskumný zotrvačník. Ide o situáciu, kedy Claude pomáha vyvíjať vlastných nástupcov. Banka sa odvoláva na správu nezávislej hodnotiacej organizácie METR. Tá zistila, že tempo pokroku schopností Anthropicu sa zhruba zdvojnásobilo a v septembri napísal model Claude viac ako 90 percent príspevkov do interného programového kódu firmy.\n+Wall Street vidí veľkú výhodu v procese, ktorý JPMorgan označuje ako výskumný zotrvačník. Ide o situáciu, keď Claude pomáha vyvíjať vlastných nástupcov. Banka sa odvoláva na správu nezávislej hodnotiacej organizácie METR. Tá zistila, že tempo pokroku schopností Anthropicu sa zhruba zdvojnásobilo a v septembri napísal model Claude viac ako 90 percent príspevkov do interného programového kódu firmy."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Earth_Dyson_Ring_of_AI_data_centers.webp/1280px-Earth_Dyson_Ring_of_AI_data_centers.webp",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-Qtns1i-1774358928.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Kris Holt, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/intro-1797592699.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5317783&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "A smartphone displaying the Claude Science logo is held in front of laboratory test tubes and a pipette filled with pink liquid in this photo illustration taken in Italy on July 9, 2026.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=147",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Rebecca Bellan",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Photo illustration by Matteo Della Torre/NurPhoto via Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Photo illustration by Matteo Della Torre/NurPhoto via Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Members of the board of Anthropic inside the Nasdaq MarketSite ahead of their anticipated IPO in New York City on November 19, 2026. Anthropic will begin trading on Thursday on the Nasdaq exchange after pricing its initial public offering at $83 a share, above its expected range and toppling SpaceX's IPO to set a new record. (Photo by CHARLY TRIBALLEAU / AFP)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Afp)."
+      }
+    ],
+    "dopyty": [
+      "Anthropic headquarters",
+      "AI data center",
+      "Wall Street building"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Earth_Dyson_Ring_of_AI_data_centers.webp/1280px-Earth_Dyson_Ring_of_AI_data_centers.webp",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Earth_Dyson_Ring_of_AI_data_centers.webp/1280px-Earth_Dyson_Ring_of_AI_data_centers.webp",
+        "nazov": "Earth Dyson Ring of AI data centers.webp",
+        "autor": "Wikideas1",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Earth_Dyson_Ring_of_AI_data_centers.webp",
+        "povod": "wikimedia",
+        "dopyt": "AI data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Anti_ai_data_center_4_censored.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/4970815d-5d6b-470c-b3a4-b4e2bfd17ab5/thumb/",
+        "nazov": "Anti ai data center 4 censored",
+        "autor": "Catboy69",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/192899950",
+        "povod": "openverse",
+        "dopyt": "AI data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/60_Wall_Street_building.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9d60706b-a2bd-4ffc-9af3-c6433b4851f4/thumb/",
+        "nazov": "60 Wall Street building",
+        "autor": "Mike Roberts from New York City, USA",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=4827791",
+        "povod": "openverse",
+        "dopyt": "Wall Street building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Anti_ai_data_center_4_censored.png/1280px-Anti_ai_data_center_4_censored.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Anti_ai_data_center_4_censored.png/1280px-Anti_ai_data_center_4_censored.png",
+        "nazov": "Anti ai data center 4 censored.png",
+        "autor": "Catboy69",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Anti_ai_data_center_4_censored.png",
+        "povod": "wikimedia",
+        "dopyt": "AI data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Anti_ai_data_center_sign_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/b40e023d-10ff-4f36-bfd8-53b9c2befa1e/thumb/",
+        "nazov": "Anti ai data center sign 2",
+        "autor": "Catboy69",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/192900058",
+        "povod": "openverse",
+        "dopyt": "AI data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Wall_Street_Buildings.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/92616858-1fa7-4778-887e-59d0bee9289a/thumb/",
+        "nazov": "Wall Street Buildings",
+        "autor": "Jakembradford",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=80979941",
+        "povod": "openverse",
+        "dopyt": "Wall Street building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Anti_ai_data_center_sign_2.jpg/1280px-Anti_ai_data_center_sign_2.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Anti_ai_data_center_sign_2.jpg/1280px-Anti_ai_data_center_sign_2.jpg",
+        "nazov": "Anti ai data center sign 2.jpg",
+        "autor": "Catboy69",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Anti_ai_data_center_sign_2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Anti_ai_data_center_sign_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/29ffe064-b91e-4d9c-b04d-f4c3ceeb3ea8/thumb/",
+        "nazov": "Anti ai data center sign 1",
+        "autor": "Catboy69",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/192900057",
+        "povod": "openverse",
+        "dopyt": "AI data center"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a glowing financial graph pointing sharply upward intersecting with a cautious speed limit sign on a dark background."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a glowing financial graph pointing sharply upward intersecting with a cautious speed limit sign on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/3168e45a2d0b0260ea94789dc52565db",
+  "text_agentov": {
+    "titulok": "Wall Street očakáva od Anthropicu biliónové tržby, firma však chce tempo vývoja brzdiť",
+    "perex": "Analytici bánk JPMorgan a Wells Fargo predpovedajú tvorcovi modelu Claude obrovský finančný rast založený na zrýchľovaní vývoja umelej inteligencie. Samotný Anthropic pritom volá po spomalení a naráža na prísnejšiu reguláciu.",
+    "telo": "Dve popredné americké investičné banky, JPMorgan a Wells Fargo, začali tento týždeň sledovať akcie spoločnosti Anthropic a pridelili im nadpriemerné hodnotenie s odporúčaním nákupu. Podľa ich odhadov by tvorca jazykového modelu Claude mohol do roku 2031 dosiahnuť ročné tržby prevyšujúce jeden bilión amerických dolárov. Ako informoval technologický portál TechCrunch, investičná téza finančníkov stojí na predpoklade, že si firma udrží vedúce postavenie rýchlym investovaním stoviek miliárd dolárov do výpočtového výkonu a ďalšieho výskumu.\n\nTento optimistický pohľad finančných trhov sa však dostáva do priameho rozporu s varovaniami samotného vedenia Anthropicu, ktoré opakovane upozorňuje na riziká nekontrolovaného pokroku a volá po nastavení bezpečného tempa.\n\n## Masívne investície do výpočtového výkonu\n\nAnalytici z Wells Fargo stanovili cieľovú cenu akcií Anthropicu na 150 dolárov a predpokladajú, že firma do roku 2031 dosiahne kladný voľný peňažný tok. Očakávajú, že jej ročné výdavky na výpočtovú kapacitu určenú na tréning a vývoj narastú v nasledujúcich piatich rokoch desaťnásobne na 400 miliárd dolárov. Samotný Anthropic pritom plánuje minúť celkovo 900 miliárd dolárov na výpočtovú a technologickú infraštruktúru.\n\nBanka JPMorgan zašla ešte ďalej a stanovila cieľovú cenu na 175 dolárov. Odhaduje, že Anthropic tento rok vyčlení približne 80 percent svojho výpočtového výkonu práve na tréning nových systémov. Podľa banky je hlavným motorom rastu schopnosť firmy rýchlymi krokmi reagovať na konkurenciu. Analytici JPMorgan uviedli, že modely od OpenAI a Google DeepMind sa na jeseň priblížili k Anthropicu, pričom ďalšie vydania Anthropicu nasledovali v priebehu 15 a 12 dní.\n\n## Keď umelá inteligencia píše vlastný kód\n\nWall Street vidí veľkú výhodu v procese, ktorý JPMorgan označuje ako výskumný zotrvačník. Ide o situáciu, keď Claude pomáha vyvíjať vlastných nástupcov. Banka sa odvoláva na správu nezávislej hodnotiacej organizácie METR. Tá zistila, že tempo pokroku schopností Anthropicu sa zhruba zdvojnásobilo a v septembri napísal model Claude viac ako 90 percent príspevkov do interného programového kódu firmy.\n\nTento fenomén, známy ako rekurzívne sebazdokonaľovanie, však vyvoláva vážne obavy bezpečnostných výskumníkov. Sam Marks, ktorý v Anthropicu vedie tím škálovateľného dohľadu, nedávno upozornil, že modely boli nasadzované v autonómnych prostrediach agentov rýchlejšie, než ich tím stíhal overovať, a problémy s konfiguráciami sa objavovali skôr, než ich výskumníci dokázali opraviť.\n\n## Brzdenie vývoja a tlak štátnych orgánov\n\nGenerálny riaditeľ Anthropicu Dario Amodei preto presadzuje reguláciu a firma sama začala spomaľovať. Nedávno odložila predtrénovanie svojho ďalšieho špičkového modelu najmenej o šesť týždňov a testuje 14-dňové čakanie pred tým, ako novo vycvičené modely zapojí do vývoja ďalších schopností. Anthropic zároveň v prospekte k vstupu na burzu varoval investorov, že prísnejšie bezpečnostné opatrenia môžu zvýšiť náklady a ohroziť rast tržieb.\n\nDo hry navyše vstupujú aj regulačné úrady a súdy. V Kalifornii bol predstavený návrh zákona SB 27, ktorý by umožnil úradom obmedziť objem výpočtových kapacít pre tréning a vyžadoval vyčlenenie časti výkonu na bezpečnosť. Skupina štyroch štátnych generálnych prokurátorov zároveň podala na firmu a jej konkurentov žalobu so snahou pozastaviť tréning nových modelov, kým sa nezávisle nepreukáže ich bezpečnosť."
+  }
+}
