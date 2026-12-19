@@ -1,0 +1,863 @@
+{
+  "slug": "micron-varuje-pred-rastom-cien-pamati-a-nedostatkom-dram-hbm-uz-predpredany-na-n",
+  "datum_sprav": "2026-12-18",
+  "dovod_vyberu": "Micron varuje pred rastom cien pamäťových čipov a zhoršujúcou sa ponukou DRAM, čo ovplyvní celosvetové IT projekty.",
+  "poznamky_pre_editora": "Zmenil som poslednú vetu v štvrtej sekcii, kde som podľa nálezu factcheckera vypustil nepodložené tvrdenie o slovenských a európskych zákazníkoch, keďže zdroje hovoria len o globálnom trhu.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutými zdrojmi bez akýchkoľvek významových odchýlok. Text presne kopíruje dáta z finančných výsledkov a vyjadrení predstaviteľov spoločnosti Micron.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 24,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Micron v prvom štvrťroku finančného roka 2027 dosiahol tržby 63,6 mld. USD",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "posted $63.6 billion in revenue for Q1 FY27",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nárast o 366 % oproti rovnakému obdobiu minulého roka, keď dosiahol 13,6 mld. USD",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a 366 percent leap from last year’s $13.6 billion",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť uviedla hrubú maržu vo výške 55,2 mld. USD – podľa Tom's Hardware o 621 % viac a 86,7 % v percentách",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "gross margin saw Micron post a 621% improvement to $55.2 billion. Gross margin grew 30.7 percentage points to 86.7%.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom The Register uvádza nárast o 611 % na 55,15 mld. USD",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Gross margin was up 611 percent to a whopping $55.15 billion",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Čistý zisk dosiahol 47,2 mld. USD, čo je buď 758 % (The Register) alebo 801 % (Tom's Hardware) nárast",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "GAAP net income landed at $47.2 billion, or an 801% leap",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Očakávaný obrat pre druhý štvrťrok je 68 mld. USD ± 1,5 mld. USD",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "predicted Q2 revenue will come in at $68 billion, plus or minus $1.5 billion",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "dodávky DRAM budú v roku 2027 ešte tesnejšie ako v roku 2026",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the supply of DRAM will be even tighter in 2027 than it was in 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NAND zostane „tak ťažko dostupná, ako bola aj v tomto roku“",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "NAND will continue to be as hard to come by as it was this year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť už opustila spotrebiteľský trh v roku 2025",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The company, which abandoned the consumer market in 2025",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "We do not see when in the future supply catches up with demand",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“We do not see when in the future supply catches up with demand,” he said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nedostatok čistých priestorov (clean rooms) v nových výrobných závodoch je hlavnou prekážkou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "industry is severely short of clean room space, and that is what is leading to the shortage",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Strategic Customer Agreements (SCA), ktoré tvoria 80 % výroby",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "agreements and other contracts account for 80 percent of its output",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vyššie podlahy a stropy, teda vyššie ceny než minulý rok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "latest SCAs “have even higher floors and ceilings,” meaning Micron will charge even higher prices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "asi polovica výroby na rok 2028 je už predpredaná ešte pred začiatkom roku 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Micron has already apparently sold “about half” of what it can provide in ‘28, before 2027 has even begun",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v októbri bolo predaných 75 % dostupnej kapacity",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It was only in October that it was reported that the company had sold 75 percent of what it had available.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tri hlavní výrobcovia – SK hynix, Samsung a Micron – ovládajú okolo 90 % trhu a všetci sú nedostupní pre rok 2027",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "SK hynix, Samsung and Micron own around 90% of the memory-making industry, but all three are reportedly out of supply for 2027 already.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pokles o vysoké teen percentá v roku 2026",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "declines here in the high teens across 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nepredáva mobilný NAND, ktorý presúva do segmentu dátových centier, ale LPDDR5X a LPDDR6 zostávajú v ponuke",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Micron has also ended selling mobile NAND , shifting that into data center storage, but will keep supplying LPDDR5X and LPDDR6 memory.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "We’re very disciplined in our use of AI",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“We’re very disciplined in our use of AI,” he added",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "výdavky v nasledujúcom štvrťroku vzrastú o 3 mld. USD kvôli vyššej motivácii a R&D",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Expenses for the next quarter will rise by $3 billion due to “higher incentive compensation and R&D program activity.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Akcie spoločnosti po zverejnení výsledkov klesli o 7 % v popredajovom obchodovaní",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Micron shares slid seven percent in after-hours trading",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "a že vysokorýchlostná",
+        "opravene": "a, že vysokorýchlostná",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že **NAND**",
+        "opravene": "a, že **NAND**",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že **tri",
+        "opravene": "a, že **tri",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": ",*",
+        "opravene": ", *",
+        "dovod": "LanguageTool: Vložte medzeru za čiarku",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "predpredaný",
+        "kontext": " cien pamätí a nedostatkom DRAM, HBM už predpredaný na nasledujúci rok",
+        "navrhy": [
+          "pred predaný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "vysokorýchlostná",
+        "kontext": " budú v roku 2027 ešte viac napäté a že vysokorýchlostná pamäť HBM je už prakticky predpredaná n",
+        "navrhy": [
+          "vysoko rýchlostná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "predpredaná",
+        "kontext": "okorýchlostná pamäť HBM je už prakticky predpredaná na nasledujúci rok.",
+        "navrhy": [
+          "predpredaja",
+          "pred predaná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "AM** budú v roku 2027 **ešte tesnejšie** ako v roku 2026 a že **NAND** zostane „tak ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "not",
+        "kontext": " na podnikové a dátové centrá. „**We do not see when in the future supply catches u",
+        "navrhy": [
+          "nót",
+          "nôt",
+          "nôť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "see",
+        "kontext": "podnikové a dátové centrá. „**We do not see when in the future supply catches up wi",
+        "navrhy": [
+          "SE",
+          "SEB",
+          "SES"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "when",
+        "kontext": "ikové a dátové centrá. „**We do not see when in the future supply catches up with de",
+        "navrhy": [
+          "hen",
+          "oheň",
+          "w hen"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "future",
+        "kontext": "vé centrá. „**We do not see when in the future supply catches up with demand**“, poved",
+        "navrhy": [
+          "futúre",
+          "futre",
+          "futúr"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "supply",
+        "kontext": "rá. „**We do not see when in the future supply catches up with demand**“, povedal Mehr",
+        "navrhy": [
+          "kupoly",
+          "spoly",
+          "spupný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "catches",
+        "kontext": "We do not see when in the future supply catches up with demand**“, povedal Mehrotra, čí",
+        "navrhy": [
+          "barches",
+          "cache",
+          "čapceš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "demand",
+        "kontext": "en in the future supply catches up with demand**“, povedal Mehrotra, čím potvrdil, že ",
+        "navrhy": [
+          "Eman",
+          "Emana",
+          "Zéland"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "clean",
+        "kontext": "il, že **nedostatok čistých priestorov (clean rooms)** v nových výrobných závodoch je",
+        "navrhy": [
+          "člen",
+          "člena",
+          "čleň"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rooms",
+        "kontext": " **nedostatok čistých priestorov (clean rooms)** v nových výrobných závodoch je hlavn",
+        "navrhy": [
+          "Hromoš",
+          "MOMS",
+          "Rodos"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " niekoľkých štvrťrokoch.\n\n## HBM – pamäť ako zlato a už predpredaná kapacita\nVysokor",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predpredaná",
+        "kontext": "ťrokoch.\n\n## HBM – pamäť ako zlato a už predpredaná kapacita\nVysokorýchlostná pamäť **HBM**",
+        "navrhy": [
+          "predpredaja",
+          "pred predaná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predpredaná",
+        "kontext": "e AI a dátové centrá, je už **prakticky predpredaná** na nasledujúci rok. Micron uzavrel **",
+        "navrhy": [
+          "predpredaja",
+          "pred predaná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predpredaná",
+        "kontext": " **asi polovica výroby na rok 2028** už predpredaná ešte pred začiatkom roku 2027. Tom's Ha",
+        "navrhy": [
+          "predpredaja",
+          "pred predaná"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfóny",
+        "kontext": "nedostupní pre rok 2027**.\n\n## Dopad na smartfóny a ďalšie segmenty\nCOO Manish Bhatia upo",
+        "navrhy": [
+          "Martiny",
+          "kartóny",
+          "maratóny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfóny",
+        "kontext": "tia upozornil, že **dopyt po pamäti pre smartfóny** zaznamenal **pokles o vysoké teen per",
+        "navrhy": [
+          "Martiny",
+          "kartóny",
+          "maratóny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "teen",
+        "kontext": "martfóny** zaznamenal **pokles o vysoké teen percentá v roku 2026**, najmä v druhej ",
+        "navrhy": [
+          "etén",
+          "ten",
+          "tene"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "5X a LPDDR6** zostávajú v ponuke.\n\n## AI ako nástroj na riadenie nákladov\nFinančný r",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "very",
+        "kontext": "ysokú návratnosť investícií**. „**We’re very disciplined in our use of AI**“, poveda",
+        "navrhy": [
+          "Vary",
+          "cery",
+          "jery"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "disciplined",
+        "kontext": " návratnosť investícií**. „**We’re very disciplined in our use of AI**“, povedal, pričom uv",
+        "navrhy": [
+          "disciplíne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "our",
+        "kontext": "estícií**. „**We’re very disciplined in our use of AI**“, povedal, pričom uviedol, ",
+        "navrhy": [
+          "Aur",
+          "EUR",
+          "Jur"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "use",
+        "kontext": "cií**. „**We’re very disciplined in our use of AI**“, povedal, pričom uviedol, že *",
+        "navrhy": [
+          "Ase",
+          "Aše",
+          "BSE"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokeny",
+        "kontext": "ovedal, pričom uviedol, že **náklady na tokeny** budú rásť, ale spoločnosť má technoló",
+        "navrhy": [
+          "topený",
+          "točený"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "popredajovom",
+        "kontext": "zverejnení výsledkov klesli **o 7 %** v popredajovom obchodovaní.\n\n*„**This is really extrem",
+        "navrhy": [
+          "dopredajovom",
+          "po predajovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "really",
+        "kontext": " popredajovom obchodovaní.\n\n*„**This is really extremely strong demand, and yet the in",
+        "navrhy": [
+          "reálky",
+          "reálny",
+          "reály"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "extremely",
+        "kontext": "ajovom obchodovaní.\n\n*„**This is really extremely strong demand, and yet the industry jus",
+        "navrhy": [
+          "extréme",
+          "extrémny",
+          "extrémy"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "strong",
+        "kontext": "hodovaní.\n\n*„**This is really extremely strong demand, and yet the industry just remai",
+        "navrhy": [
+          "sarong",
+          "strúng",
+          "štrng"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "demand",
+        "kontext": "í.\n\n*„**This is really extremely strong demand, and yet the industry just remains tota",
+        "navrhy": [
+          "Eman",
+          "Emana",
+          "Zéland"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "yet",
+        "kontext": " is really extremely strong demand, and yet the industry just remains totally under",
+        "navrhy": [
+          "PET",
+          "RET",
+          "VET"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "industry",
+        "kontext": "ly extremely strong demand, and yet the industry just remains totally undersupplied. Dem",
+        "navrhy": [
+          "Industrie",
+          "Industrii",
+          "Industriu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "remains",
+        "kontext": "trong demand, and yet the industry just remains totally undersupplied. Demand is much h",
+        "navrhy": [
+          "remis",
+          "revanš",
+          "Gremlins"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "totally",
+        "kontext": "mand, and yet the industry just remains totally undersupplied. Demand is much higher th",
+        "navrhy": [
+          "totálny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "undersupplied",
+        "kontext": "d yet the industry just remains totally undersupplied. Demand is much higher than supply**“,*",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "much",
+        "kontext": "emains totally undersupplied. Demand is much higher than supply**“,* zhrnul Mehrotra",
+        "navrhy": [
+          "múch",
+          "buch",
+          "duch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "higher",
+        "kontext": "s totally undersupplied. Demand is much higher than supply**“,* zhrnul Mehrotra situác",
+        "navrhy": [
+          "Hitler",
+          "Niger",
+          "digger"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "than",
+        "kontext": "ly undersupplied. Demand is much higher than supply**“,* zhrnul Mehrotra situáciu, k",
+        "navrhy": [
+          "Han",
+          "Hán",
+          "chán"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "supply",
+        "kontext": "dersupplied. Demand is much higher than supply**“,* zhrnul Mehrotra situáciu, ktorá po",
+        "navrhy": [
+          "kupoly",
+          "spoly",
+          "spupný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Spoločnosť Micron oznámila rekordný prvý kvartál 2027 s obratom 63,6 mld. USD, ale zároveň varuje, že dodávky DRAM a NAND budú v roku 2027 ešte viac napäté a že vysokorýchlostná pamäť HBM je už prakticky predpredaná na nasledujúci rok.\n+Spoločnosť Micron oznámila rekordný prvý kvartál 2027 s obratom 63,6 mld. USD, ale zároveň varuje, že dodávky DRAM a NAND budú v roku 2027 ešte viac napäté a, že vysokorýchlostná pamäť HBM je už prakticky predpredaná na nasledujúci rok.\n@@ -9 +9 @@\n-CEO Sanjay Mehrotra na telefonickom hovore o výsledkoch varoval, že **dodávky DRAM** budú v roku 2027 **ešte tesnejšie** ako v roku 2026 a že **NAND** zostane „tak ťažko dostupná, ako bola aj v tomto roku“. Podľa Tom's Hardware spoločnosť už **opustila spotrebiteľský trh v roku 2025**, takže sa sústreďuje na podnikové a dátové centrá. „**We do not see when in the future supply catches up with demand**“, povedal Mehrotra, čím potvrdil, že **nedostatok čistých priestorov (clean rooms)** v nových výrobných závodoch je hlavnou prekážkou – ich plná kapacita sa dosiahne až po niekoľkých štvrťrokoch.\n+CEO Sanjay Mehrotra na telefonickom hovore o výsledkoch varoval, že **dodávky DRAM** budú v roku 2027 **ešte tesnejšie** ako v roku 2026 a, že **NAND** zostane „tak ťažko dostupná, ako bola aj v tomto roku“. Podľa Tom's Hardware spoločnosť už **opustila spotrebiteľský trh v roku 2025**, takže sa sústreďuje na podnikové a dátové centrá. „**We do not see when in the future supply catches up with demand**“, povedal Mehrotra, čím potvrdil, že **nedostatok čistých priestorov (clean rooms)** v nových výrobných závodoch je hlavnou prekážkou – ich plná kapacita sa dosiahne až po niekoľkých štvrťrokoch.\n@@ -12 +12 @@\n-Vysokorýchlostná pamäť **HBM**, ktorá je kľúčová pre AI a dátové centrá, je už **prakticky predpredaná** na nasledujúci rok. Micron uzavrel **Strategic Customer Agreements (SCA)**, ktoré tvoria **80 %** výroby a zahŕňajú „vyššie podlahy a stropy“, teda **vyššie ceny** než minulý rok. Podľa oboch zdrojov je **asi polovica výroby na rok 2028** už predpredaná ešte pred začiatkom roku 2027. Tom's Hardware uvádza, že v októbri bolo **predaných 75 %** dostupnej kapacity a že **tri hlavní výrobcovia – SK hynix, Samsung a Micron – ovládajú okolo 90 %** trhu a všetci sú **nedostupní pre rok 2027**.\n+Vysokorýchlostná pamäť **HBM**, ktorá je kľúčová pre AI a dátové centrá, je už **prakticky predpredaná** na nasledujúci rok. Micron uzavrel **Strategic Customer Agreements (SCA)**, ktoré tvoria **80 %** výroby a zahŕňajú „vyššie podlahy a stropy“, teda **vyššie ceny** než minulý rok. Podľa oboch zdrojov je **asi polovica výroby na rok 2028** už predpredaná ešte pred začiatkom roku 2027. Tom's Hardware uvádza, že v októbri bolo **predaných 75 %** dostupnej kapacity a, že **tri hlavní výrobcovia – SK hynix, Samsung a Micron – ovládajú okolo 90 %** trhu a všetci sú **nedostupní pre rok 2027**.\n@@ -23 +23 @@\n-*„**This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply**“,* zhrnul Mehrotra situáciu, ktorá podľa neho **nebude čoskoro riešená**.\n+*„**This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply**“, * zhrnul Mehrotra situáciu, ktorá podľa neho **nebude čoskoro riešená**."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Micron",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Micron): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=4093671&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/r4EqVPQPb5RUnrXurEfjbM-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Micron offices",
+        "popisok": "Micron doesn't see 2027 getting any better for DRAM supply",
+        "kredit": "(Image credit: Getty / Justin Sullivan)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZQ7uixLax7MyxKpVHFVxEC-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "An image showing the inside of a data center.",
+        "popisok": "Data centers are going to keep gobbling up supply, customers or not.",
+        "kredit": "(Image credit: Getty Images)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Micron DRAM chip",
+      "DRAM module",
+      "HBM memory"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/MT4C1024-HD.jpg/1280px-MT4C1024-HD.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/MT4C1024-HD.jpg/1280px-MT4C1024-HD.jpg",
+        "nazov": "MT4C1024-HD.jpg",
+        "autor": "ZeptoBars",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:MT4C1024-HD.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Micron DRAM chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/8362/8418290217_b220cf0fb6_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/bb25ed70-3ef9-4008-8d7b-575de74802da/thumb/",
+        "nazov": "Elektron Analog Four",
+        "autor": "Psychlist1972",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/34452246@N02/8418290217",
+        "povod": "openverse",
+        "dopyt": "Micron DRAM chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Elektron_Analog_Four_%288419386194%29.jpg/1280px-Elektron_Analog_Four_%288419386194%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Elektron_Analog_Four_%288419386194%29.jpg/1280px-Elektron_Analog_Four_%288419386194%29.jpg",
+        "nazov": "Elektron Analog Four (8419386194).jpg",
+        "autor": "Pete Brown from Gambrills, MD, USA",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Elektron_Analog_Four_(8419386194).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Micron DRAM chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/8187/8419386194_9901683346_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a5535b5b-df3e-4f8a-bfdc-d507068dad76/thumb/",
+        "nazov": "Elektron Analog Four",
+        "autor": "Psychlist1972",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/34452246@N02/8419386194",
+        "povod": "openverse",
+        "dopyt": "Micron DRAM chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Elektron_Analog_Four_%288418290217%29.jpg/1280px-Elektron_Analog_Four_%288418290217%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Elektron_Analog_Four_%288418290217%29.jpg/1280px-Elektron_Analog_Four_%288418290217%29.jpg",
+        "nazov": "Elektron Analog Four (8418290217).jpg",
+        "autor": "Pete Brown from Gambrills, MD, USA",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Elektron_Analog_Four_(8418290217).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Micron DRAM chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/MT4C1024-HD.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8b599e7f-c66b-41b6-b121-1b11045914bd/thumb/",
+        "nazov": "MT4C1024-HD",
+        "autor": "ZeptoBars",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=25043835",
+        "povod": "openverse",
+        "dopyt": "Micron DRAM chip"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic image of glowing microchip memory wafers with rising price charts in a high-tech clean room."
+  },
+  "prompt_ilustracie": "Symbolic image of glowing microchip memory wafers with rising price charts in a high-tech clean room.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/f064db3bdd37d6802ea0bd125fcc3529",
+  "text_agentov": {
+    "titulok": "Micron varuje pred rastom cien pamätí a nedostatkom DRAM, HBM už predpredaný na nasledujúci rok",
+    "perex": "Spoločnosť Micron oznámila rekordný prvý kvartál 2027 s obratom 63,6 mld. USD, ale zároveň varuje, že dodávky DRAM a NAND budú v roku 2027 ešte viac napäté a, že vysokorýchlostná pamäť HBM je už prakticky predpredaná na nasledujúci rok.",
+    "telo": "## Rekordné finančné výsledky a ich pozadie\nMicron v prvom štvrťroku finančného roka 2027 dosiahol tržby **63,6 mld. USD**, čo predstavuje nárast o **366 %** oproti rovnakému obdobiu minulého roka, keď dosiahol **13,6 mld. USD**. Spoločnosť uviedla **hrubú maržu** vo výške **55,2 mld. USD** – podľa Tom's Hardware o **621 %** viac a **86,7 %** v percentách, pričom The Register uvádza nárast o **611 %** na **55,15 mld. USD**. **Čistý zisk** dosiahol **47,2 mld. USD**, čo je buď **758 %** (The Register) alebo **801 %** (Tom's Hardware) nárast. Očakávaný obrat pre druhý štvrťrok je **68 mld. USD ± 1,5 mld. USD**, čo je rekord, ale rast sa spomaľuje.\n\n## Nedostatok DRAM a NAND v roku 2027\nCEO Sanjay Mehrotra na telefonickom hovore o výsledkoch varoval, že **dodávky DRAM** budú v roku 2027 **ešte tesnejšie** ako v roku 2026 a, že **NAND** zostane „tak ťažko dostupná, ako bola aj v tomto roku“. Podľa Tom's Hardware spoločnosť už **opustila spotrebiteľský trh v roku 2025**, takže sa sústreďuje na podnikové a dátové centrá. „**We do not see when in the future supply catches up with demand**“, povedal Mehrotra, čím potvrdil, že **nedostatok čistých priestorov (clean rooms)** v nových výrobných závodoch je hlavnou prekážkou – ich plná kapacita sa dosiahne až po niekoľkých štvrťrokoch.\n\n## HBM – pamäť ako zlato a už predpredaná kapacita\nVysokorýchlostná pamäť **HBM**, ktorá je kľúčová pre AI a dátové centrá, je už **prakticky predpredaná** na nasledujúci rok. Micron uzavrel **Strategic Customer Agreements (SCA)**, ktoré tvoria **80 %** výroby a zahŕňajú „vyššie podlahy a stropy“, teda **vyššie ceny** než minulý rok. Podľa oboch zdrojov je **asi polovica výroby na rok 2028** už predpredaná ešte pred začiatkom roku 2027. Tom's Hardware uvádza, že v októbri bolo **predaných 75 %** dostupnej kapacity a, že **tri hlavní výrobcovia – SK hynix, Samsung a Micron – ovládajú okolo 90 %** trhu a všetci sú **nedostupní pre rok 2027**.\n\n## Dopad na smartfóny a ďalšie segmenty\nCOO Manish Bhatia upozornil, že **dopyt po pamäti pre smartfóny** zaznamenal **pokles o vysoké teen percentá v roku 2026**, najmä v druhej polovici roka, a očakáva, že tento trend bude pokračovať v prvej polovici roku 2027, až kým sa nedosiahne **mierny rast**. Micron už **nepredáva mobilný NAND**, ktorý presúva do segmentu dátových centier, ale **LPDDR5X a LPDDR6** zostávajú v ponuke.\n\n## AI ako nástroj na riadenie nákladov\nFinančný riaditeľ Mark Murphy zdôraznil, že **AI je v Microne široko nasadená** a prináša **vysokú návratnosť investícií**. „**We’re very disciplined in our use of AI**“, povedal, pričom uviedol, že **náklady na tokeny** budú rásť, ale spoločnosť má technológie na ich optimalizáciu. Tento prístup má pomôcť zmierniť rastúce náklady spojené s drahými pamäťovými čipmi.\n\n## Výhľad do budúcnosti\nMicron očakáva, že **výdavky v nasledujúcom štvrťroku vzrastú o 3 mld. USD** kvôli **vyššej motivácii a R&D**. Ak sa situácia s nedostatkom čistých priestorov nezmení, **nedostatok pamäte** by mohol pretrvávať až do **roku 2028**. Akcie spoločnosti po zverejnení výsledkov klesli **o 7 %** v popredajovom obchodovaní.\n\n*„**This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply**“, * zhrnul Mehrotra situáciu, ktorá podľa neho **nebude čoskoro riešená**."
+  }
+}
