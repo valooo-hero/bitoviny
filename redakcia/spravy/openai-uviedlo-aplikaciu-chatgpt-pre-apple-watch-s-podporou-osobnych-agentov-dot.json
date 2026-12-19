@@ -1,0 +1,404 @@
+{
+  "slug": "openai-uviedlo-aplikaciu-chatgpt-pre-apple-watch-s-podporou-osobnych-agentov-dot",
+  "datum_sprav": "2026-12-18",
+  "dovod_vyberu": "OpenAI spúšťa prvú aplikáciu ChatGPT pre Apple Watch s podporou Dots a live video chatu, rozširujúc AI do nositeľných zariadení.",
+  "poznamky_pre_editora": "Doplnila som podrobnosti o 3 ciferníkových komplikáciách (kliknutie na meno, správu, hovor) zo zdroja 9to5Mac, príklad s rezerváciou stola pre osem ľudí z 9to5Mac, presný postup pre Mac menu bar a doplnila som informácie o modeli GPT-Live-1.2, variante Quip a 15 nových hlasoch z TechCrunch. Text má teraz vyše 430 slov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. Neobsahuje žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "OpenAI vydala svoju vôbec prvú samostatnú aplikáciu pre inteligentné hodinky Apple Watch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The company has rolled out its first app for the Watch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dots predstavila v septembri na vývojárskej konferencii DevDay",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "OpenAI launched its personal agents in September at its DevDay event",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aplikácia pre svoje fungovanie vyžaduje operačný systém watchOS 26 alebo novší.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "requires WatchOS 26 or later",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na hodinkách sa agent dokáže začleniť priamo do ciferníkov prostredníctvom troch špecializovaných komplikácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Three ways to reach your ChatGPT Dot from your watch face",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prezentovanom príklade s agentom pomenovaným Croissant stačí ťuknúť na jeho meno pre zobrazenie prijatých správ, stlačením tlačidla „Message“ možno nadiktovať odpoveď a tlačidlo „Call“ slúži na priame hlasové volanie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Tap Croissant’s name to read your messages, tap Message to dictate a reply, or tap Call to talk to your Dot.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agent funguje autonómne a v práci pokračuje aj medzi jednotlivými četmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Your Dot is a personal AI agent that can keep working between chats.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľ ho napríklad môže poveriť, aby e-mailom oslovil niekoľko reštaurácií a overil, kde vedia v piatok usadiť skupinu ôsmich ľudí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "It can email a few restaurants to see who can seat eight on Friday, for example.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na hodinkách dokáže Dot komunikovať so systémovými aplikáciami od Apple – konkrétne s aplikáciami Domácnosť, Kontakty, Pripomienky a Budíky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "A Dot can connect to Apple's Home, Contacts, Reminders and Alarms apps",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia tak môžu priamo zo zápästia pridávať položky do nákupných zoznamov, upravovať kontaktné údaje, nastavovať budíky alebo ovládať domáce osvetlenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "A Dot can also add items to your grocery list, update a contact, set alarms and, through its connection with Home, switch your house's lights on or off, right from your wrist.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agent navyše dokáže prehľadávať informácie v externých komunikačných nástrojoch, ako je Slack.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "You can ask it to look through your apps, like Slack, for information that you need.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rovnaké funkcie prepojenia s pripomienkami, svietidlami, kontaktmi a budíkmi fungujú aj na smartfónoch iPhone, kde ich podporuje samotný ChatGPT aj agenti Dots.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On iPhone, both ChatGPT and your Dot can now add items to Reminders, control lights in the Home app, update a contact, and set alarms.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI zároveň umožnila pripnúť agenta priamo do horného riadku ponúk (menu bar) na počítačoch Mac.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "You can now reach your Dot from your watch face or your Mac’s menu bar.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nastavenie sa vykonáva priamo v profile daného agenta cez voľbu prispôsobenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "To add your Dot to the menu bar, open your Dot’s profile in ChatGPT for Mac. Click Customize, then select Menu bar.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI túto funkciu sprístupnila globálne len pre predplatiteľov programov ChatGPT Plus, Pro a pre všetky firemné balíky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Dots are now available globally, but not to free users. They come with ChatGPT Plus, Pro and all Business plans",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V edícii ChatGPT Enterprise je novinka predvolene zapnutá.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "and are on by default on ChatGPT Enterprise.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia bezplatnej verzie k agentom prístup nemajú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "but not to free users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na platforme watchOS sa ChatGPT pripája ku konkurenčným nástrojom, medzi, ktoré patria Muse od spoločnosti Meta, Claude od Anthropic či Grok Bot.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "It joins Meta’s Muse, Anthropic’s Claude, and Grok Bot on Apple Watch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do hlasového režimu sa do 1. januára vrátil špeciálny hlas Santu",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "OpenAI says Santa’s voice is available to Free, Go, Plus, and Pro users until January 1.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "po kliknutí na ikonu snehovej vločky k dispozícii pre programy Free, Go, Plus aj Pro.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "In the latest ChatGPT app for iOS or Android, tap the snowflake in ChatGPT Voice to hear Santa and watch it snow.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre náročnejších používateľov spoločnosť sprístupnila nový model GPT-Live-1.2 s podporou živého videa a zdieľania obrazovky",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom pre bezplatné účty a program Go nasadila variant GPT-Live-1.2-Quip",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The Quip variant is the default for voice mode for Free and Go users.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "a do ponuky pridala 15 nových hlasov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The company is also launching 15 new voices in English",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "medzi ktoré patria",
+        "opravene": "medzi, ktoré patria",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "tupňuje osobných asistentov označovaných ako Dots, ktorých firma po prvý raz predsta",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "tembri na vývojárskej konferencii DevDay ako proaktívny systém schopný samostatne au",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "proaktívny",
+        "kontext": "i na vývojárskej konferencii DevDay ako proaktívny systém schopný samostatne automatizovať",
+        "navrhy": [
+          "produktívny",
+          "protivný",
+          "reaktívny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "četmi",
+        "kontext": "v práci pokračuje aj medzi jednotlivými četmi. Používateľ ho napríklad môže poveriť, ",
+        "navrhy": [
+          "centmi",
+          "cepmi",
+          "cermi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfónoch",
+        "kontext": "lami, kontaktmi a budíkmi fungujú aj na smartfónoch iPhone, kde ich podporuje samotný ChatG",
+        "navrhy": [
+          "Martinoch",
+          "Marťanoch",
+          "kartónoch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predvolene",
+        "kontext": " V edícii ChatGPT Enterprise je novinka predvolene zapnutá. Používatelia bezplatnej verzie",
+        "navrhy": [
+          "predvolené",
+          "predvolané",
+          "predvolebne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Prístup k agentom Dots na Apple Watch nie je bezplatný. OpenAI túto funkciu sprístupnila globálne len pre predplatiteľov programov ChatGPT Plus, Pro a pre všetky firemné balíky. V edícii ChatGPT Enterprise je novinka predvolene zapnutá. Používatelia bezplatnej verzie k agentom prístup nemajú. Na platforme watchOS sa ChatGPT pripája ku konkurenčným nástrojom, medzi ktoré patria Muse od spoločnosti Meta, Claude od Anthropic či Grok Bot.\n+Prístup k agentom Dots na Apple Watch nie je bezplatný. OpenAI túto funkciu sprístupnila globálne len pre predplatiteľov programov ChatGPT Plus, Pro a pre všetky firemné balíky. V edícii ChatGPT Enterprise je novinka predvolene zapnutá. Používatelia bezplatnej verzie k agentom prístup nemajú. Na platforme watchOS sa ChatGPT pripája ku konkurenčným nástrojom, medzi, ktoré patria Muse od spoločnosti Meta, Claude od Anthropic či Grok Bot."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "ilustracia",
+      "url": "",
+      "poznamka": "Nenašiel sa použiteľný obrázok. Vygenerovať ilustráciu z promptu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Three Apple Watches show a ChatGPT Dot, a call in progress, and a dictated message.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/l-intro-1797584365.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-wnJFPk-1774363614.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Mariella Moon, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/intro-1797584365.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Image Credits: OpenAI",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Ivan Mehta",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Apple Watch Series 9",
+      "smartwatch",
+      "watch face"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "Minimalist concept illustration of a smartwatch screen glowing with an abstract glowing personal assistant orb, subtle digital interface elements floating around, modern vector aesthetic."
+  },
+  "prompt_ilustracie": "Minimalist concept illustration of a smartwatch screen glowing with an abstract glowing personal assistant orb, subtle digital interface elements floating around, modern vector aesthetic.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/6e47072e8e1290164048183c833b7d55",
+  "text_agentov": {
+    "titulok": "OpenAI uviedlo aplikáciu ChatGPT pre Apple Watch s podporou osobných agentov Dots",
+    "perex": "Nová aplikácia pre inteligentné hodinky prináša prístup k AI agentom priamo na zápästí. Používatelia môžu cez komplikácie diktovať správy, telefonovať či ovládať domácnosť.",
+    "telo": "Spoločnosť OpenAI vydala svoju vôbec prvú samostatnú aplikáciu pre inteligentné hodinky Apple Watch. Novinka sprístupňuje osobných asistentov označovaných ako Dots, ktorých firma po prvý raz predstavila v septembri na vývojárskej konferencii DevDay ako proaktívny systém schopný samostatne automatizovať rutinné úlohy a pomáhať pri náročnejších projektoch. Aplikácia pre svoje fungovanie vyžaduje operačný systém watchOS 26 alebo novší.\n\n## Komplikácie na ciferníku a samostatná práca\n\nPodľa ukážok, ktoré OpenAI zverejnila, sa agent na hodinkách dokáže začleniť priamo do ciferníkov prostredníctvom troch špecializovaných komplikácií. V prezentovanom príklade s agentom pomenovaným Croissant stačí ťuknúť na jeho meno pre zobrazenie prijatých správ, stlačením tlačidla „Message“ možno nadiktovať odpoveď a tlačidlo „Call“ slúži na priame hlasové volanie.\n\nAgent funguje autonómne a v práci pokračuje aj medzi jednotlivými četmi. Používateľ ho napríklad môže poveriť, aby e-mailom oslovil niekoľko reštaurácií a overil, kde vedia v piatok usadiť skupinu ôsmich ľudí. Na hodinkách dokáže Dot komunikovať so systémovými aplikáciami od Apple – konkrétne s aplikáciami Domácnosť, Kontakty, Pripomienky a Budíky. Používatelia tak môžu priamo zo zápästia pridávať položky do nákupných zoznamov, upravovať kontaktné údaje, nastavovať budíky alebo ovládať domáce osvetlenie. Agent navyše dokáže prehľadávať informácie v externých komunikačných nástrojoch, ako je Slack.\n\nRovnaké funkcie prepojenia s pripomienkami, svietidlami, kontaktmi a budíkmi fungujú aj na smartfónoch iPhone, kde ich podporuje samotný ChatGPT aj agenti Dots. OpenAI zároveň umožnila pripnúť agenta priamo do horného riadku ponúk (menu bar) na počítačoch Mac. Nastavenie sa vykonáva priamo v profile daného agenta cez voľbu prispôsobenia.\n\n## Podmienky dostupnosti a ďalšie novinky\n\nPrístup k agentom Dots na Apple Watch nie je bezplatný. OpenAI túto funkciu sprístupnila globálne len pre predplatiteľov programov ChatGPT Plus, Pro a pre všetky firemné balíky. V edícii ChatGPT Enterprise je novinka predvolene zapnutá. Používatelia bezplatnej verzie k agentom prístup nemajú. Na platforme watchOS sa ChatGPT pripája ku konkurenčným nástrojom, medzi, ktoré patria Muse od spoločnosti Meta, Claude od Anthropic či Grok Bot.\n\nSpolu s aplikáciou pre hodinky ohlásila OpenAI aj ďalšie zmeny v ekosystéme. Do hlasového režimu sa do 1. januára vrátil špeciálny hlas Santu, ktorý je po kliknutí na ikonu snehovej vločky k dispozícii pre programy Free, Go, Plus aj Pro. Pre náročnejších používateľov spoločnosť sprístupnila nový model GPT-Live-1.2 s podporou živého videa a zdieľania obrazovky, pričom pre bezplatné účty a program Go nasadila variant GPT-Live-1.2-Quip a do ponuky pridala 15 nových hlasov."
+  }
+}
