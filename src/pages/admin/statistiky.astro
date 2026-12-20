@@ -14,6 +14,21 @@ import Base from '../../layouts/Base.astro';
       <input id="mesiac" type="month" min="2020-01" required />
       <button type="submit">Zobraziť</button>
     </form>
+    <section aria-labelledby="agenti">
+      <h2 id="agenti">Tokeny a ceny podľa agentov</h2>
+      <p class="meta">Vstupné a výstupné tokeny každého agenta z Langfuse a ich cena podľa tvojich sadzieb v USD za 1 milión tokenov. Deň zahŕňa všetky behy daného dňa, dnešné údaje sú priebežné.</p>
+      <p id="stav-agenti" role="status"></p>
+      <p class="meta" id="agenti-posledny"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Tabuľka tokenov a cien podľa agentov">
+        <table id="agenti-tabula">
+          <thead><tr><th scope="col">Agent</th><th scope="col">Cena vstupu (USD/1M)</th><th scope="col">Cena výstupu (USD/1M)</th><th scope="col">Posledný beh</th><th scope="col">7 dní</th><th scope="col">30 dní</th></tr></thead>
+          <tbody id="agenti-telo"></tbody>
+          <tfoot><tr id="agenti-spolu"></tr></tfoot>
+        </table>
+      </div>
+      <p><button id="uloz-ceny" type="button">Uložiť ceny</button> <span id="stav-cien" role="status"></span></p>
+      <p class="meta" id="agenti-poznamka"></p>
+    </section>
     <section aria-labelledby="mesacne">
       <h2 id="mesacne">Mesačné náklady</h2>
       <p class="meta">Vybraný mesiac a dva predchádzajúce. Pokrytie ukazuje, za koľko celých dní máme uložené údaje.</p>
@@ -59,6 +74,11 @@ import Base from '../../layouts/Base.astro';
   .dashboard :global(th), .dashboard :global(td) { padding: .55rem; text-align: right; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
   .dashboard :global(th:first-child), .dashboard :global(td:first-child) { text-align: left; }
   .dashboard :global(tbody button) { white-space: nowrap; text-decoration: underline; }
+  #agenti-tabula { min-width: 54rem; }
+  #agenti-tabula :global(td), #agenti-tabula :global(th) { vertical-align: top; }
+  #agenti-tabula :global(input) { width: 7.5rem; text-align: right; }
+  #agenti-tabula :global(.tokeny) { display: block; white-space: nowrap; }
+  #agenti-spolu :global(td) { font-weight: 700; border-top: 2px solid color-mix(in srgb, currentColor 35%, transparent); }
   dialog { max-width: min(94vw, 58rem); width: max-content; color: CanvasText; background: Canvas; border: 1px solid currentColor; border-radius: .55rem; }
   dialog::backdrop { background: rgb(0 0 0 / .55); }
   dialog form { text-align: right; }
@@ -69,6 +89,8 @@ import Base from '../../layouts/Base.astro';
   type Model = Sucet & { provider: string; model: string };
   type Den = Sucet & { modely: Model[] };
   type Clanky = { vytvorene: number; zahodene: number; zverejnene: number; koncepty: number };
+  type AgentDen = { volania: number; chyby: number; vstupne: number; vystupne: number };
+  type CenyAgentov = Record<string, { vstupna: number; vystupna: number }>;
   const id = (x: string) => document.getElementById(x)!;
   const vyber = id('mesiac') as HTMLInputElement;
   const dialog = id('detail-ceny') as HTMLDialogElement;
@@ -87,6 +109,155 @@ import Base from '../../layouts/Base.astro';
     if (!x.volania) return 'Bez volaní';
     if (x.bezCeny === x.volania) return 'Cena neznáma';
     return cena.format(x.cena) + (x.bezCeny ? ' *' : '');
+  }
+
+  const agentiDef: [string, string][] = [
+    ['vyber_tem', 'Zberač (výber tém)'], ['kontrola_duplicit', 'Kontrola duplicít'],
+    ['autorka', 'Autorka Klára'], ['factcheck', 'Factcheck Tomáš'],
+    ['korektura', 'Korektúra Čiarka'], ['fotoeditor', 'Fotoeditor'], ['nezname', 'Nezaradené'],
+  ];
+  const pocet = new Intl.NumberFormat('sk-SK');
+  const cenaAgentov = new Intl.NumberFormat('sk-SK', { style: 'currency', currency: 'USD', maximumFractionDigits: 6 });
+  let agentDni: Record<string, { volania: number; agenti: Record<string, AgentDen> }> = {};
+  const vstupyCien = new Map<string, { vstupna: HTMLInputElement; vystupna: HTMLInputElement }>();
+  const bunkyObdobi = new Map<string, HTMLTableCellElement[]>();
+  let bunkySpolu: HTMLTableCellElement[] = [];
+  const posunDna = (d: string, posun: number) =>
+    new Date(Date.parse(d + 'T00:00:00Z') + posun * 86400000).toISOString().slice(0, 10);
+  const posledneDni = (n: number) => Array.from({ length: n }, (_, i) => posunDna(dnes, i - n + 1));
+
+  function obdobiaAgentov(): string[][] {
+    const posledny = Object.keys(agentDni).filter((d) => d <= dnes && agentDni[d].volania > 0).sort().at(-1);
+    id('agenti-posledny').textContent = posledny
+      ? 'Posledný beh: ' + Number(posledny.slice(8)) + '. ' + Number(posledny.slice(5, 7)) + '. ' + posledny.slice(0, 4) + ' (všetky behy tohto dňa).'
+      : 'Zatiaľ nemáme deň s volaniami agentov.';
+    return [posledny ? [posledny] : [], posledneDni(7), posledneDni(30)];
+  }
+
+  function sucetTokenov(rola: string | null, dniZoznam: string[]) {
+    let vstupne = 0, vystupne = 0;
+    for (const d of dniZoznam) {
+      for (const [r, x] of Object.entries(agentDni[d]?.agenti ?? {})) {
+        if (rola && r !== rola) continue;
+        vstupne += x.vstupne || 0;
+        vystupne += x.vystupne || 0;
+      }
+    }
+    return { vstupne, vystupne };
+  }
+
+  function cenaTokenov(rola: string, vstupne: number, vystupne: number) {
+    const v = vstupyCien.get(rola);
+    return (vstupne * (Number(v?.vstupna.value) || 0) + vystupne * (Number(v?.vystupna.value) || 0)) / 1_000_000;
+  }
+
+  function vyplnBunku(td: HTMLTableCellElement, vstupne: number, vystupne: number, sumaCeny: number) {
+    const tokeny = document.createElement('span');
+    tokeny.className = 'tokeny';
+    tokeny.textContent = 'vstup ' + pocet.format(vstupne) + ' · výstup ' + pocet.format(vystupne);
+    const c = document.createElement('strong');
+    c.textContent = cenaAgentov.format(sumaCeny);
+    td.replaceChildren(tokeny, c);
+  }
+
+  function aktualizujAgentov() {
+    const obdobia = obdobiaAgentov();
+    for (const [rola] of agentiDef) {
+      const bunky = bunkyObdobi.get(rola) ?? [];
+      obdobia.forEach((dniZoznam, i) => {
+        const { vstupne, vystupne } = sucetTokenov(rola, dniZoznam);
+        vyplnBunku(bunky[i], vstupne, vystupne, cenaTokenov(rola, vstupne, vystupne));
+      });
+    }
+    obdobia.forEach((dniZoznam, i) => {
+      const { vstupne, vystupne } = sucetTokenov(null, dniZoznam);
+      let sumaCeny = 0;
+      for (const [rola] of agentiDef) {
+        const s = sucetTokenov(rola, dniZoznam);
+        sumaCeny += cenaTokenov(rola, s.vstupne, s.vystupne);
+      }
+      vyplnBunku(bunkySpolu[i], vstupne, vystupne, sumaCeny);
+    });
+  }
+
+  function vytvorRiadkyAgentov() {
+    const telo = id('agenti-telo') as HTMLTableSectionElement;
+    for (const [rola, popis] of agentiDef) {
+      const r = telo.insertRow();
+      bunka(r, popis);
+      const vstupy = {} as { vstupna: HTMLInputElement; vystupna: HTMLInputElement };
+      for (const druh of ['vstupna', 'vystupna'] as const) {
+        const vstup = document.createElement('input');
+        vstup.type = 'number';
+        vstup.min = '0';
+        vstup.max = '10000';
+        vstup.step = 'any';
+        vstup.inputMode = 'decimal';
+        vstup.value = '0';
+        vstup.setAttribute('aria-label', (druh === 'vstupna' ? 'Cena vstupu: ' : 'Cena výstupu: ') + popis);
+        vstup.addEventListener('input', aktualizujAgentov);
+        r.insertCell().append(vstup);
+        vstupy[druh] = vstup;
+      }
+      vstupyCien.set(rola, vstupy);
+      bunkyObdobi.set(rola, [r.insertCell(), r.insertCell(), r.insertCell()]);
+    }
+    const spolu = id('agenti-spolu') as HTMLTableRowElement;
+    bunka(spolu, 'Spolu');
+    bunka(spolu, '');
+    bunka(spolu, '');
+    bunkySpolu = [spolu.insertCell(), spolu.insertCell(), spolu.insertCell()];
+    aktualizujAgentov();
+  }
+
+  async function nacitajAgentov() {
+    const stav = id('stav-agenti');
+    stav.textContent = 'Načítavam…';
+    try {
+      const r = await fetch('/api/statistiky?typ=agenti', { cache: 'no-store' });
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 401) { location.assign('/admin/'); return; }
+      if (!r.ok) throw new Error(j.chyba || 'Údaje agentov sa nepodarilo načítať.');
+      agentDni = j.dni ?? {};
+      for (const [rola] of agentiDef) {
+        const v = vstupyCien.get(rola);
+        const c = (j.ceny as CenyAgentov)?.[rola];
+        if (v && c) { v.vstupna.value = String(c.vstupna); v.vystupna.value = String(c.vystupna); }
+      }
+      stav.textContent = j.dnesNedostupne ? 'Dnešné údaje z Langfuse sa nepodarilo načítať, dnešok v súčtoch chýba.' : '';
+      id('agenti-poznamka').textContent = 'Pokrytie posledných 30 dní: ' + (j.pokrytie30 ?? 0) + '/30 dní v archíve.' +
+        ((j.pokrytie30 ?? 0) < 30 ? ' Chýbajúce dni sa do súčtov nerátajú; archív ich doplní pri najbližšom dennom behu.' : '');
+      aktualizujAgentov();
+    } catch (e) {
+      stav.textContent = e instanceof Error ? e.message : 'Údaje agentov sa nepodarilo načítať.';
+    }
+  }
+
+  async function ulozCenyAgentov() {
+    const stav = id('stav-cien');
+    const ceny: CenyAgentov = {};
+    for (const [rola, popis] of agentiDef) {
+      const v = vstupyCien.get(rola)!;
+      const vstupna = Number(v.vstupna.value), vystupna = Number(v.vystupna.value);
+      const platna = (n: number) => Number.isFinite(n) && n >= 0 && n <= 10000;
+      if (!platna(vstupna) || !platna(vystupna)) {
+        stav.textContent = 'Neplatná cena pri agentovi ' + popis + '. Povolené sú čísla od 0 do 10 000.';
+        return;
+      }
+      ceny[rola] = { vstupna, vystupna };
+    }
+    stav.textContent = 'Ukladám…';
+    try {
+      const r = await fetch('/api/statistiky?typ=ceny', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ceny }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 401) { location.assign('/admin/'); return; }
+      if (!r.ok) throw new Error(j.chyba || 'Ceny sa nepodarilo uložiť.');
+      stav.textContent = 'Ceny uložené.';
+    } catch (e) {
+      stav.textContent = e instanceof Error ? e.message : 'Ceny sa nepodarilo uložiť.';
+    }
   }
 
   function detail(datum: string, den: Den) {
@@ -190,5 +361,8 @@ import Base from '../../layouts/Base.astro';
     }));
   }
   id('obdobie').addEventListener('submit', (e) => { e.preventDefault(); void nacitaj(); });
+  vytvorRiadkyAgentov();
+  id('uloz-ceny').addEventListener('click', () => void ulozCenyAgentov());
+  void nacitajAgentov();
   void nacitaj();
 </script>

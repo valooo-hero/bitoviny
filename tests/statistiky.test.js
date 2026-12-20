@@ -90,3 +90,46 @@ test('neprihlásený používateľ nemá stránku ani údaje; editor dostane nes
   assert.equal(result.status, 503);
   assert.match((await result.json()).chyba, /Chýba pripojenie k Langfuse/);
 });
+
+test('Langfuse: tokeny podľa agentov z metadát, langgraph_node aj názvu trace', async () => {
+  const gen = (id, zmeny = {}) => ({ id, type: 'GENERATION', traceName: null, traceId: 'clanok-1',
+    name: 'ChatGoogleGenerativeAI', startTime: '2026-12-20T04:20:00Z', providedModelName: 'gemini', ...zmeny });
+  const generacie = [
+    // Nový záznam: rola v metadátach; cache je podmnožina hrubého vstupu,
+    // súčet bucketov input + cache dá vstup ako v Langfuse UI.
+    gen('a', { metadata: { bitoviny_rola: 'autorka' },
+      usageDetails: { input: 100, input_cache_read: 20, output: 30, reasoning: 5, total: 155 } }),
+    // Historický záznam v trace clanok: rolu určuje langgraph_node.
+    gen('b', { metadata: { langgraph_node: 'korektura' }, usage: { input: 10, output: 2 } }),
+    gen('c', { metadata: { langgraph_node: 'oprava' }, usageDetails: { input: 7, output: 3 } }),
+    gen('d', { metadata: { langgraph_node: 'rozsirenie' }, inputTokens: 4, outputTokens: 1 }),
+    gen('e', { metadata: { langgraph_node: 'fotoeditor' }, usageDetails: { cached_input: 6, output: 2 } }),
+    // Samostatné traces bez langgraph_node: rola podľa názvu koreňovej trace.
+    gen('f', { traceId: 'vyber-1', usageDetails: { input: 50, output: 5 } }),
+    gen('g', { traceId: 'duplicity-1', usageDetails: { input: 40, output: 4 } }),
+    gen('h', { traceId: 'factcheck-1', usageDetails: { input: 9, output: 9, total: 18 } }),
+    // Bez roly aj uzla v trace clanok: nezaradené, neplatné tokeny ako 0.
+    gen('i', { level: 'ERROR', usageDetails: { input: 'x', output: -1 } }),
+  ];
+  const { dni } = await naklady({ LANGFUSE_PUBLIC_KEY: 'test', LANGFUSE_SECRET_KEY: 'test' },
+    obdobie('2026-12'), async (url) => {
+      if (url.searchParams.get('isRootObservation') === 'true') {
+        return Response.json({ data: [
+          { id: 'r1', traceId: 'clanok-1', name: 'clanok' },
+          { id: 'r2', traceId: 'vyber-1', name: 'vyber-tem' },
+          { id: 'r3', traceId: 'duplicity-1', name: 'kontrola-duplicit' },
+          { id: 'r4', traceId: 'factcheck-1', name: 'factcheck-po-korekture' },
+        ], meta: {} });
+      }
+      return Response.json({ data: generacie, meta: {} });
+    });
+  assert.deepEqual({ ...dni['2026-12-20'].agenti }, {
+    autorka: { volania: 3, chyby: 0, vstupne: 131, vystupne: 39 },
+    korektura: { volania: 1, chyby: 0, vstupne: 10, vystupne: 2 },
+    fotoeditor: { volania: 1, chyby: 0, vstupne: 6, vystupne: 2 },
+    vyber_tem: { volania: 1, chyby: 0, vstupne: 50, vystupne: 5 },
+    kontrola_duplicit: { volania: 1, chyby: 0, vstupne: 40, vystupne: 4 },
+    factcheck: { volania: 1, chyby: 0, vstupne: 9, vystupne: 9 },
+    nezname: { volania: 1, chyby: 1, vstupne: 0, vystupne: 0 },
+  });
+});

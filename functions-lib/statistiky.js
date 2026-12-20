@@ -2,6 +2,10 @@ const zona = 'Europe/Bratislava';
 const datum = new Intl.DateTimeFormat('sv-SE', { timeZone: zona, year: 'numeric', month: '2-digit', day: '2-digit' });
 const hodiny = new Intl.DateTimeFormat('sv-SE', { timeZone: zona, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
 const produkcia = new Set(['vyber-tem', 'clanok', 'factcheck-po-korekture', 'kontrola-duplicit']);
+export const ROLY_AGENTOV = ['vyber_tem', 'kontrola_duplicit', 'autorka', 'factcheck', 'korektura', 'fotoeditor', 'nezname'];
+const znameRoly = new Set(ROLY_AGENTOV);
+// Trace jedného agenta; trace 'clanok' obsahuje viac rolí, preto tu chýba.
+const rolaPodlaTrasy = { 'vyber-tem': 'vyber_tem', 'kontrola-duplicit': 'kontrola_duplicit', 'factcheck-po-korekture': 'factcheck' };
 export const den = (cas) => datum.format(new Date(cas));
 export const mesiac = (cas) => den(cas).slice(0, 7);
 
@@ -66,10 +70,34 @@ export function posunDen(d, posun) {
 
 export const prazdne = () => ({ volania: 0, chyby: 0, bezplatne: 0, bezCeny: 0, cena: 0 });
 const jeCena = (n) => typeof n === 'number' && Number.isFinite(n) && n >= 0;
+const pocetTokenov = (n) => (typeof n === 'number' && Number.isFinite(n) && n > 0 ? n : 0);
 
-export function zaznamenaj(pozorovanie, rozsah, dni, mesiace, redakcneTrasy = new Set()) {
+// Buckety v usageDetails sa neprekrývajú: cache patrí k vstupu, reasoning
+// k výstupu. Kľúč 'total' je súčet, preto sa vynecháva.
+function tokeny(o) {
+  const detaily = o.usageDetails && typeof o.usageDetails === 'object' ? o.usageDetails : null;
+  if (detaily) {
+    let vstupne = 0, vystupne = 0;
+    for (const [kluc, hodnota] of Object.entries(detaily)) {
+      const k = kluc.toLowerCase();
+      if (k.includes('total')) continue;
+      if (k.includes('input') || k.includes('cache') || k.includes('cached')) vstupne += pocetTokenov(hodnota);
+      else if (k.includes('output') || k.includes('reasoning')) vystupne += pocetTokenov(hodnota);
+    }
+    if (vstupne || vystupne) return { vstupne, vystupne };
+  }
+  const usage = o.usage && typeof o.usage === 'object' ? o.usage : {};
+  return {
+    vstupne: pocetTokenov(usage.input ?? usage.promptTokens ?? o.inputTokens),
+    vystupne: pocetTokenov(usage.output ?? usage.completionTokens ?? o.outputTokens),
+  };
+}
+
+export function zaznamenaj(pozorovanie, rozsah, dni, mesiace, redakcneTrasy = new Map()) {
   const o = pozorovanie;
-  if (o.type !== 'GENERATION' || (!produkcia.has(o.traceName) && !redakcneTrasy.has(o.traceId)) || !Number.isFinite(Date.parse(o.startTime))) return;
+  const nazovTrasy = produkcia.has(o.traceName) ? o.traceName
+    : redakcneTrasy instanceof Map ? redakcneTrasy.get(o.traceId) : undefined;
+  if (o.type !== 'GENERATION' || (!nazovTrasy && !redakcneTrasy.has(o.traceId)) || !Number.isFinite(Date.parse(o.startTime))) return;
   const d = den(o.startTime);
   const m = d.slice(0, 7);
   if (m < rozsah.od || m >= rozsah.doM || d < (rozsah.odDen ?? "") || d >= (rozsah.doDen ?? "9999")) return;
@@ -86,7 +114,8 @@ export function zaznamenaj(pozorovanie, rozsah, dni, mesiace, redakcneTrasy = ne
     (jeCena(o.totalCost) && o.totalCost > 0) ? o.totalCost : null;
   const zadarmo = cena === 0;
   const sucty = mesiace[m] ??= prazdne();
-  const denny = dni[d] ??= { ...prazdne(), modely: Object.create(null) };
+  const denny = dni[d] ??= { ...prazdne(), modely: Object.create(null), agenti: Object.create(null) };
+  denny.agenti ??= Object.create(null);
   const key = JSON.stringify([provider, model]);
   const riadok = denny.modely[key] ??= { provider, model, ...prazdne() };
   for (const x of [sucty, denny, riadok]) {
@@ -96,6 +125,20 @@ export function zaznamenaj(pozorovanie, rozsah, dni, mesiace, redakcneTrasy = ne
     x.bezCeny += Number(cena === null && !zadarmo);
     x.cena += cena ?? 0;
   }
+  // Historické záznamy nemajú bitoviny_rola; vnútri trace 'clanok' rolu
+  // určuje langgraph_node (oprava a rozšírenie používajú model autorky),
+  // samostatné traces patria jedinému agentovi podľa názvu.
+  const uzol = { oprava: 'autorka', rozsirenie: 'autorka' }[meta.langgraph_node] ?? meta.langgraph_node;
+  const rola = znameRoly.has(meta.bitoviny_rola) ? meta.bitoviny_rola
+    : znameRoly.has(uzol) ? uzol
+    : znameRoly.has(o.name) ? o.name
+    : rolaPodlaTrasy[nazovTrasy] ?? 'nezname';
+  const agent = denny.agenti[rola] ??= { volania: 0, chyby: 0, vstupne: 0, vystupne: 0 };
+  const { vstupne, vystupne } = tokeny(o);
+  agent.volania++;
+  agent.chyby += Number(chyba);
+  agent.vstupne += vstupne;
+  agent.vystupne += vystupne;
 }
 
 export class ChybaLangfuse extends Error {
@@ -162,11 +205,11 @@ export async function naklady(env, rozsah, nacitaj = fetch, {
 
   // Názov redakčnej úlohy je na koreňovom pozorovaní. Pole traceName
   // v zázname vnoreného GENERATION je v tomto projekte prázdne.
-  const redakcneTrasy = new Set();
+  const redakcneTrasy = new Map();
   await strankuj({
     fromStartTime: new Date(Date.parse(rozsah.odUtc) - 86400_000).toISOString(),
     toStartTime: rozsah.doUtc, isRootObservation: 'true', fields: 'core,basic', limit,
-  }, o => { if (typeof o.traceId === 'string' && produkcia.has(o.name)) redakcneTrasy.add(o.traceId); });
+  }, o => { if (typeof o.traceId === 'string' && produkcia.has(o.name)) redakcneTrasy.set(o.traceId, o.name); });
 
   await strankuj({
     fromStartTime: rozsah.odUtc, toStartTime: rozsah.doUtc, type: 'GENERATION',
