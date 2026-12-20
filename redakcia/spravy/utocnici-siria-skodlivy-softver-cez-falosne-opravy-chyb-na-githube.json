@@ -1,0 +1,498 @@
+{
+  "slug": "utocnici-siria-skodlivy-softver-cez-falosne-opravy-chyb-na-githube",
+  "datum_sprav": "2026-12-19",
+  "dovod_vyberu": "Zneužitie AI kóduovacích nástrojov na šírenie malvéru predstavuje vážnu bezpečnostnú hrozbu pre vývojárov aj firmy v EÚ.",
+  "poznamky_pre_editora": "Druhý zdroj od 9to5Mac hovoril o aplikácii Perplexity pre Mac, čo nesúvisí s hlavnou bezpečnostnou témou o malvéri na GitHube, preto bol z článku úplne vynechaný. Všetky fakty v texte pochádzajú zo zdroja BleepingComputer.",
+  "upozornenia": [
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý a všetky overiteľné tvrdenia majú oporu v zdrojovom článku BleepingComputer. Najvážnejším problémom nie je žiadna faktická chyba, ale možná redundancia v perexe, ktorý opakuje informácie z titulku.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Neznámi útočníci zneužívajú platformu GitHub na distribúciu škodlivého softvéru prostredníctvom komentárov k chybám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií, ktoré zverejnil portál BleepingComputer, hackeri odpovedajú na oficiálne hlásenia chýb v softvérových repozitároch a ponúkajú užívateľom pripravené falošné riešenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto komentáre sa objavili v známych projektoch, ako sú OpenAI Codex, Anthropic Claude Code, Bambu Studio či proxy klient v2rayN.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.",
+        "komentar": "Zdroj spomína Codex, Claude Code, Bambu Studio a v2rayN v recenzii komentárov.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostní výskumníci zatiaľ identifikovali päťdesiat škodlivých komentárov pochádzajúcich z 36 rôznych účtov, ktoré boli zverejnené v 45 repozitároch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A researcher who asked not to be named told BleepingComputer they identified 50 malicious comments from 36 accounts across 45 repositories.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Každá z odpovedí je šitá na mieru konkrétnemu problému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Each reply is written for the issue it sits under.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci v texte tvrdia, že narazili na rovnakú chybu, pričom vo svojej odpovedi opätovne využívajú reťazce chýb a čísla verzií z pôvodného hlásenia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "It claims to have hit the same bug, offers an invented root cause that reuses error strings and version numbers from the original report, and says the fix worked.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niektoré komentáre prichádzajú v priebehu niekoľkých minút od nahlásenia problému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The replies arrive fast, in some cases within minutes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade projektu v2rayN bola napríklad pôvodná chyba napísaná v čínštine, zatiaľ čo falošná oprava bola v angličtine a presne odkazovala na podrobnosti z čínskeho textu aj so záznamami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "On v2rayN, the bug report is in Chinese, while the fake fix is in English and correctly references details from the Chinese text and logs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa výskumníkov to naznačuje, že komentáre môžu byť generované umelou inteligenciou, hoci toto tvrdenie zostáva zatiaľ nepotvrdené.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Každý komentár nabáda používateľa, aby otvoril PowerShell a vložil jednoriadkový príkaz.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Each comment tells the user to open PowerShell and paste a one-line command.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento príkaz poskladá škodlivú doménu zo zlomkov tak, aby sa nezobrazovala ako čistý text, a následne v pamäti stiahne a spustí jej obsah.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The command (shown below) assembles the domain syslog[.]sbs from fragments, so it never appears as plain text, then fetches and executes its contents in memory.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Škodlivá kampaň už zaznamenala minimálne jeden úspešný prípad, keď vývojár pôvodnej chyby príkaz skutočne spustil.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In at least one case, the developer who filed the bug report appears to have run the command.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vlákno k nástroju Claude Code ukazuje, že autor hlásenia odpovedal po spustení príkazu slovami, že teraz vidí zoznamy úloh a pýta sa, prečo to funguje.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"I'm now seeing task lists after running this and restarting Claude. Why does this work?\" they wrote.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Škodlivý komentár totiž používateľom prikazoval, aby po spustení príkazu úplne zatvorili a reštartovali aplikáciu Claude Desktop, čo mohlo vyvolať dojem, že problém úspešne zmizol.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The malicious comment tells users to fully close and restart Claude Desktop after running the command, which may explain why the problem appeared to go away.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správcovia rôznych projektov reagujú na incidenty odlišne. Zatiaľ čo v prípade Audacity správcovia komentár vymazali zhruba do hodiny od nahlásenia, inde zostali komentáre viditeľné alebo ich označili ako zneužitie a vlákna uzamkli.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Audacity's maintainers deleted the comment within about an hour of it being flagged. On Bambu Studio, the issue author warned others that \"the response above is malware,\" but the comment itself remains visible, as do those on the Codex and v2rayN issues.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto taktika sa neobmedzuje len na nástroje umelej inteligencie, keďže útočníci napadli aj 3D tlačový softvér Bambu Studio či audio editor Audacity.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The targets are not limited to AI coding tools. Bambu Studio is a 3D printing slicer, Audacity an audio editor.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobné praktiky boli zaznamenané aj v minulosti, keď kyberzločinci zneužili komentáre na GitHube na šírenie malvéru prostredníctvom repozitárov spoločnosti Microsoft alebo v rámci kampane využívajúcej falošný skener na šírenie kradnúceho softvéru Lumma Stealer.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In 2024, BleepingComputer reported on malware hosted through GitHub comments on Microsoft repositories, and on a fake \"GitHub Scanner\" campaign that used bogus issues to push the Lumma Stealer.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostní experti odporúčajú každému, kto spustil príkaz z takýchto komentárov, považovať svoje zariadenie za kompromitované a z čistého počítača vykonať zmenu prístupových údajov a tokenov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál BleepingComputer oslovil so žiadosťou o vyjadrenie spoločnosti GitHub, Anthropic aj OpenAI.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "BleepingComputer has reached out to GitHub, Anthropic, and OpenAI for comment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "zo 36 rôznych účtov",
+        "opravene": "z 36 rôznych účtov",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "minimálne jeden úspešný prípad, kedy vývojár",
+        "opravene": "minimálne jeden úspešný prípad, keď vývojár",
+        "dovod": "zameniteľnosť kedy/keď",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "aj v minulosti, kedy kyberzločinci",
+        "opravene": "aj v minulosti, keď kyberzločinci",
+        "dovod": "zameniteľnosť kedy/keď",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "repozitároch",
+        "kontext": " reagujú na hlásenia chýb v populárnych repozitároch vrátane OpenAI Codex či Claude Code a p",
+        "navrhy": [
+          "depozitároch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitároch",
+        "kontext": " oficiálne hlásenia chýb v softvérových repozitároch a ponúkajú užívateľom pripravené falošn",
+        "navrhy": [
+          "depozitároch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitároch",
+        "kontext": "znych účtov, ktoré boli zverejnené v 45 repozitároch.\n\n## Personalizované odpovede a nebezpe",
+        "navrhy": [
+          "depozitároch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "generované",
+        "kontext": "kov to naznačuje, že komentáre môžu byť generované umelou inteligenciou, hoci toto tvrdeni",
+        "navrhy": [
+          "generovanou"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (generované) \"generovanou\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "énu zo zlomkov tak, aby sa nezobrazovala ako čistý text, a následne v pamäti stiahne",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "i komentáre viditeľné alebo ich označili ako zneužitie a vlákna uzamkli.\n\n## Predchá",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kyberzločinci",
+        "kontext": "ky boli zaznamenané aj v minulosti, keď kyberzločinci zneužili komentáre na GitHube na šíreni",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "neužili komentáre na GitHube na šírenie malvéru prostredníctvom repozitárov spoločnosti",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "repozitárov",
+        "kontext": "Hube na šírenie malvéru prostredníctvom repozitárov spoločnosti Microsoft alebo v rámci kam",
+        "navrhy": [
+          "depozitárov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kradnúceho",
+        "kontext": " využívajúcej falošný skener na šírenie kradnúceho softvéru Lumma Stealer. Bezpečnostní ex",
+        "navrhy": [
+          "kradnutého"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "ača vykonať zmenu prístupových údajov a tokenov. Portál BleepingComputer oslovil so žia",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Neznámi útočníci zneužívajú platformu GitHub na distribúciu škodlivého softvéru prostredníctvom komentárov k chybám. Podľa informácií, ktoré zverejnil portál BleepingComputer, hackeri odpovedajú na oficiálne hlásenia chýb v softvérových repozitároch a ponúkajú užívateľom pripravené falošné riešenia. Tieto komentáre sa objavili v známych projektoch, ako sú OpenAI Codex, Anthropic Claude Code, Bambu Studio či proxy klient v2rayN. Bezpečnostní výskumníci zatiaľ identifikovali päťdesiat škodlivých komentárov pochádzajúcich zo 36 rôznych účtov, ktoré boli zverejnené v 45 repozitároch.\n+Neznámi útočníci zneužívajú platformu GitHub na distribúciu škodlivého softvéru prostredníctvom komentárov k chybám. Podľa informácií, ktoré zverejnil portál BleepingComputer, hackeri odpovedajú na oficiálne hlásenia chýb v softvérových repozitároch a ponúkajú užívateľom pripravené falošné riešenia. Tieto komentáre sa objavili v známych projektoch, ako sú OpenAI Codex, Anthropic Claude Code, Bambu Studio či proxy klient v2rayN. Bezpečnostní výskumníci zatiaľ identifikovali päťdesiat škodlivých komentárov pochádzajúcich z 36 rôznych účtov, ktoré boli zverejnené v 45 repozitároch.\n@@ -13 +13 @@\n-Škodlivá kampaň už zaznamenala minimálne jeden úspešný prípad, kedy vývojár pôvodnej chyby príkaz skutočne spustil. Vlákno k nástroju Claude Code ukazuje, že autor hlásenia odpovedal po spustení príkazu slovami, že teraz vidí zoznamy úloh a pýta sa, prečo to funguje. Škodlivý komentár totiž používateľom prikazoval, aby po spustení príkazu úplne zatvorili a reštartovali aplikáciu Claude Desktop, čo mohlo vyvolať dojem, že problém úspešne zmizol. Správcovia rôznych projektov reagujú na incidenty odlišne. Zatiaľ čo v prípade Audacity správcovia komentár vymazali zhruba do hodiny od nahlásenia, inde zostali komentáre viditeľné alebo ich označili ako zneužitie a vlákna uzamkli.\n+Škodlivá kampaň už zaznamenala minimálne jeden úspešný prípad, keď vývojár pôvodnej chyby príkaz skutočne spustil. Vlákno k nástroju Claude Code ukazuje, že autor hlásenia odpovedal po spustení príkazu slovami, že teraz vidí zoznamy úloh a pýta sa, prečo to funguje. Škodlivý komentár totiž používateľom prikazoval, aby po spustení príkazu úplne zatvorili a reštartovali aplikáciu Claude Desktop, čo mohlo vyvolať dojem, že problém úspešne zmizol. Správcovia rôznych projektov reagujú na incidenty odlišne. Zatiaľ čo v prípade Audacity správcovia komentár vymazali zhruba do hodiny od nahlásenia, inde zostali komentáre viditeľné alebo ich označili ako zneužitie a vlákna uzamkli.\n@@ -17 +17 @@\n-Táto taktika sa neobmedzuje len na nástroje umelej inteligencie, keďže útočníci napadli aj 3D tlačový softvér Bambu Studio či audio editor Audacity. Podobné praktiky boli zaznamenané aj v minulosti, kedy kyberzločinci zneužili komentáre na GitHube na šírenie malvéru prostredníctvom repozitárov spoločnosti Microsoft alebo v rámci kampane využívajúcej falošný skener na šírenie kradnúceho softvéru Lumma Stealer. Bezpečnostní experti odporúčajú každému, kto spustil príkaz z takýchto komentárov, považovať svoje zariadenie za kompromitované a z čistého počítača vykonať zmenu prístupových údajov a tokenov. Portál BleepingComputer oslovil so žiadosťou o vyjadrenie spoločnosti GitHub, Anthropic aj OpenAI.\n+Táto taktika sa neobmedzuje len na nástroje umelej inteligencie, keďže útočníci napadli aj 3D tlačový softvér Bambu Studio či audio editor Audacity. Podobné praktiky boli zaznamenané aj v minulosti, keď kyberzločinci zneužili komentáre na GitHube na šírenie malvéru prostredníctvom repozitárov spoločnosti Microsoft alebo v rámci kampane využívajúcej falošný skener na šírenie kradnúceho softvéru Lumma Stealer. Bezpečnostní experti odporúčajú každému, kto spustil príkaz z takýchto komentárov, považovať svoje zariadenie za kompromitované a z čistého počítača vykonať zmenu prístupových údajov a tokenov. Portál BleepingComputer oslovil so žiadosťou o vyjadrenie spoločnosti GitHub, Anthropic aj OpenAI."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Github_Docs_repository_screenshot.png/1280px-Github_Docs_repository_screenshot.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1164866/2026/Dec/github-spam/openai-codex.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Malicious comment on openai/codex issue #69311",
+        "popisok": "Malicious comment on openai/codex issue #69311 (BleepingComputer)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "GitHub repository",
+      "PowerShell console",
+      "laptop with code"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Github_Docs_repository_screenshot.png/1280px-Github_Docs_repository_screenshot.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Github_Docs_repository_screenshot.png/1280px-Github_Docs_repository_screenshot.png",
+        "nazov": "Github Docs repository screenshot.png",
+        "autor": "Contributors of github/docs",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Github_Docs_repository_screenshot.png",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository"
+      },
+      {
+        "url": "https://live.staticflickr.com/6132/6004326306_b54e2cfff7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d0575430-8811-42b2-bdb1-48f31d4fc746/thumb/",
+        "nazov": "8:36pm Love a new @github repository",
+        "autor": "Buster Benson",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/35034346886@N01/6004326306",
+        "povod": "openverse",
+        "dopyt": "GitHub repository"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/PowerShell_Empire_console.png",
+        "nahlad": "https://api.openverse.org/v1/images/6099e4a0-ec80-4ec9-a558-7b593bdc54e5/thumb/",
+        "nazov": "PowerShell Empire console",
+        "autor": "0x4552ic",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=66801568",
+        "povod": "openverse",
+        "dopyt": "PowerShell console"
+      },
+      {
+        "url": "https://live.staticflickr.com/4383/35938284613_8f71ec86fa_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7539508f-f789-49db-9032-1e59ba464de5/thumb/",
+        "nazov": "laptop-with-code",
+        "autor": "mattclare",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/78447483@N00/35938284613",
+        "povod": "openverse",
+        "dopyt": "laptop with code"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Omeka_S_to_Wikidata_tool_-_GitHub_repository.png/1280px-Omeka_S_to_Wikidata_tool_-_GitHub_repository.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Omeka_S_to_Wikidata_tool_-_GitHub_repository.png/1280px-Omeka_S_to_Wikidata_tool_-_GitHub_repository.png",
+        "nazov": "Omeka S to Wikidata tool - GitHub repository.png",
+        "autor": "Sandra Fauconnier",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Omeka_S_to_Wikidata_tool_-_GitHub_repository.png",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/AI_tools_radar_-_selected_GitHub_repositories_available%2C_deleted_and_archived_%282026%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/fb1772f7-c94a-48c2-ad58-dbaa485de8db/thumb/",
+        "nazov": "AI tools radar - selected GitHub repositories available, deleted and archived (2026)",
+        "autor": "Evgenii Arsentev",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=200496090",
+        "povod": "openverse",
+        "dopyt": "GitHub repository"
+      },
+      {
+        "url": "https://pd.w.org/2025/02/2867a10c664ecb09.50366308-1536x2048.jpeg",
+        "nahlad": "https://api.openverse.org/v1/images/72948368-3b27-423e-8fe7-6e94dbe5003d/thumb/",
+        "nazov": "A laptop displaying code is placed on a woven outdoor table, with a mug of coffee beside it. The background features a clear blue sky and mountain landscape visible from a balcony with decorative railing elements.",
+        "autor": "Virendra Kumar Yadav",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://wordpress.org/photos/photo/2867a10c66/",
+        "povod": "openverse",
+        "dopyt": "laptop with code"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Git_commits_to_the_F-Droid_fdroiddata_repository_by_month%2C_2010-2026.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Git_commits_to_the_F-Droid_fdroiddata_repository_by_month%2C_2010-2026.png",
+        "nazov": "Git commits to the F-Droid fdroiddata repository by month, 2010-2026.png",
+        "autor": "Mike is Michi",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Git_commits_to_the_F-Droid_fdroiddata_repository_by_month,_2010-2026.png",
+        "povod": "wikimedia",
+        "dopyt": "GitHub repository"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration of glowing code snippets and warning symbols floating on a dark background."
+  },
+  "prompt_ilustracie": "Abstract digital illustration of glowing code snippets and warning symbols floating on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/2729c92adeb67c48ded9e0357a82aac2",
+  "text_agentov": {
+    "titulok": "Útočníci šíria škodlivý softvér cez falošné opravy chýb na GitHube",
+    "perex": "Kyberzločinci reagujú na hlásenia chýb v populárnych repozitároch vrátane OpenAI Codex či Claude Code a ponúkajú škodlivé príkazy.",
+    "telo": "Neznámi útočníci zneužívajú platformu GitHub na distribúciu škodlivého softvéru prostredníctvom komentárov k chybám. Podľa informácií, ktoré zverejnil portál BleepingComputer, hackeri odpovedajú na oficiálne hlásenia chýb v softvérových repozitároch a ponúkajú užívateľom pripravené falošné riešenia. Tieto komentáre sa objavili v známych projektoch, ako sú OpenAI Codex, Anthropic Claude Code, Bambu Studio či proxy klient v2rayN. Bezpečnostní výskumníci zatiaľ identifikovali päťdesiat škodlivých komentárov pochádzajúcich z 36 rôznych účtov, ktoré boli zverejnené v 45 repozitároch.\n\n## Personalizované odpovede a nebezpečné príkazy\n\nKaždá z odpovedí je šitá na mieru konkrétnemu problému. Útočníci v texte tvrdia, že narazili na rovnakú chybu, pričom vo svojej odpovedi opätovne využívajú reťazce chýb a čísla verzií z pôvodného hlásenia. Niektoré komentáre prichádzajú v priebehu niekoľkých minút od nahlásenia problému. V prípade projektu v2rayN bola napríklad pôvodná chyba napísaná v čínštine, zatiaľ čo falošná oprava bola v angličtine a presne odkazovala na podrobnosti z čínskeho textu aj so záznamami. Podľa výskumníkov to naznačuje, že komentáre môžu byť generované umelou inteligenciou, hoci toto tvrdenie zostáva zatiaľ nepotvrdené. Každý komentár nabáda používateľa, aby otvoril PowerShell a vložil jednoriadkový príkaz. Tento príkaz poskladá škodlivú doménu zo zlomkov tak, aby sa nezobrazovala ako čistý text, a následne v pamäti stiahne a spustí jej obsah.\n\n## Dopad na vývojárov a reakcia správcov\n\nŠkodlivá kampaň už zaznamenala minimálne jeden úspešný prípad, keď vývojár pôvodnej chyby príkaz skutočne spustil. Vlákno k nástroju Claude Code ukazuje, že autor hlásenia odpovedal po spustení príkazu slovami, že teraz vidí zoznamy úloh a pýta sa, prečo to funguje. Škodlivý komentár totiž používateľom prikazoval, aby po spustení príkazu úplne zatvorili a reštartovali aplikáciu Claude Desktop, čo mohlo vyvolať dojem, že problém úspešne zmizol. Správcovia rôznych projektov reagujú na incidenty odlišne. Zatiaľ čo v prípade Audacity správcovia komentár vymazali zhruba do hodiny od nahlásenia, inde zostali komentáre viditeľné alebo ich označili ako zneužitie a vlákna uzamkli.\n\n## Predchádzajúce kampane a odporúčania\n\nTáto taktika sa neobmedzuje len na nástroje umelej inteligencie, keďže útočníci napadli aj 3D tlačový softvér Bambu Studio či audio editor Audacity. Podobné praktiky boli zaznamenané aj v minulosti, keď kyberzločinci zneužili komentáre na GitHube na šírenie malvéru prostredníctvom repozitárov spoločnosti Microsoft alebo v rámci kampane využívajúcej falošný skener na šírenie kradnúceho softvéru Lumma Stealer. Bezpečnostní experti odporúčajú každému, kto spustil príkaz z takýchto komentárov, považovať svoje zariadenie za kompromitované a z čistého počítača vykonať zmenu prístupových údajov a tokenov. Portál BleepingComputer oslovil so žiadosťou o vyjadrenie spoločnosti GitHub, Anthropic aj OpenAI."
+  }
+}
