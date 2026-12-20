@@ -3,14 +3,14 @@ title: Nedostatok pamätí núti výrobcov predávať nové herné počítače s
 perex: Rastúce ceny a nedostatok pamäťových čipov viedli k situácii, že niektorí výrobcovia začínajú do nových herných zostáv montovať certifikované repasované RAM moduly.
 sekcia: hardver
 tagy:
-- RAM
-- hardvér
-- herné počítače
-- Unitcom
-publikovane: '2026-12-20T04:33:46+00:00'
+  - RAM
+  - hardvér
+  - herné počítače
+  - Unitcom
+publikovane: 2026-12-20T08:30:50Z
 obrazok:
   src: /obrazky/nedostatok-pamati-nuti-vyrobcov-predavat-nove-herne-pocitace-s-pouzitymi-ram.webp
-  alt: 'Ilustrácia k článku: Nedostatok pamätí núti výrobcov predávať nové herné počítače s použitými RAM'
+  alt: "Ilustrácia k článku: Nedostatok pamätí núti výrobcov predávať nové herné počítače s použitými RAM"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Memory shortage pushes brand-new gaming PCs to ship with used RAM'
-  url: https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112
+  - nazov: "Tom's Hardware: Memory shortage pushes brand-new gaming PCs to ship with used RAM"
+    url: https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112
 ---
 
 Súčasná kríza na trhu s polovodičmi a nedostatok pamätí tlačia ceny operačných pamätí nahor. Analytici dokonca predpovedajú, že kvôli tejto situácii môže trh so základnými počítačmi do roku 2028 úplne zmiznúť. Prvé reálne dopady už vidíme priamo u výrobcov hardvéru, ktorí hľadajú alternatívne riešenia, aby udržali prijateľné ceny pre zákazníkov.
