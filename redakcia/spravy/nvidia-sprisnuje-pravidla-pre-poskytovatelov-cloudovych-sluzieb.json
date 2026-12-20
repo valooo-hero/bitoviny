@@ -1,0 +1,457 @@
+{
+  "slug": "nvidia-sprisnuje-pravidla-pre-poskytovatelov-cloudovych-sluzieb",
+  "datum_sprav": "2026-12-19",
+  "dovod_vyberu": "Nové pravidlá Nvidia vyžadujú transparentnosť pri prenajímaní AI GPU, čo ovplyvní cloudové služby a reguláciu AI v Európe.",
+  "poznamky_pre_editora": "Zdroj bol iba jeden (Tom's Hardware, ktorý cituje CNBC). Všetky fakty vrátane dátumov (19. november a 3. december) a mien (Jensen Huang) sú presne prevzaté z tohto zdroja.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú priamu oporu v poskytnutom zdroji. Text verne a bez chýb preberá všetky dôležité fakty, dátumy aj vyjadrenia predstaviteľov spoločnosti.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 8,
+        "potvrdenych": 8,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 12,
+        "potvrdenych": 12,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nvidia sprísňuje pravidlá pre poskytovateľov cloudových služieb",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia has introduced additional compliance requirements for AI cloud service providers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "dôkladne overovať koncových zákazníkov, ktorí využívajú jej grafické procesory",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "verify the identities of downstream clients of compute capacity",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "subjekty z Číny získavali vzdialený prístup k jej pokročilým akcelerátorom umelej inteligencie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "prevent Chinese entities from remotely accessing its advanced AI accelerators",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "americká vláda 19. novembra predstavila obmedzenia zakazujúce vzdialený prístup k špičkovým americkým akcelerátorom pre určité subjekty sídliace v Číne",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "after the U.S. government introduced the said restrictions on November 19",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vykonávať hĺbkovú kontrolu nielen svojich priamych zákazníkov, ale aj subjektov, ktoré si výpočtovú kapacitu zabezpečujú sprostredkovane",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "must conduct due diligence not only on their direct customers, but also on entities that procure compute capacity through their immediate customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "uchovávať relevantnú dokumentáciu a na požiadanie ju sprístupniť výrobcovi grafických procesorov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "retain relevant documentation, and disclose it to Nvidia upon request",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "informovať spoločnosť Nvidia o akýchkoľvek zistených, ale aj potenciálnych porušeniach najnovších exportných pravidiel",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "inform the GPU developer about both discovered and potential breaches of the latest U.S. export rules",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tieto kroky majú pomôcť firmám zmierniť regulačné riziká",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "could help Nvidia mitigate regulatory risks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "3. decembra na vypočutí vo výbore pre bankovníctvo Senátu, šéf Nvidie Jensen Huang tvrdil, že dodávatelia polovodičov dokážu len ťažko identifikovať konečných spotrebiteľov",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "at a Senate Banking Committee hearing on December 3, Nvidia chief executive Jensen Huang argued that semiconductor suppliers could hardly identify the ultimate consumers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podľa dvoch zdrojov oboznámených s problematikou, na, ktoré sa odvoláva portál CNBC, očakávajú prevádzkovatelia meškania dodávok hardvéru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "two people with knowledge of the matter told CNBC that neoclouds expect delays in Nvidia hardware deliveries",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "plánov Nvidie ponechať si vlastníctvo AI serverov založených na pripravovaných grafických procesoroch Vera Rubin 200",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "plans to retain ownership of AI servers based on its Vera Rubin 200 GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nasadené u vybraných poskytovateľov cloudových služieb na základe viacročných dohôd o podiele na výnosoch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "deployed at select cloud service providers under multiyear revenue-sharing agreements",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "výkonu spoliehajú na sprostredkovateľov.",
+        "opravene": "výkonu sa spoliehajú na sprostredkovateľov.",
+        "dovod": "chybajúce zvratné zámeno",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na ktoré sa",
+        "opravene": "na, ktoré sa",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "cloudových",
+        "kontext": "a sprísňuje pravidlá pre poskytovateľov cloudových služieb",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "cloudových",
+        "kontext": " spoločnosti Nvidia núti poskytovateľov cloudových služieb dôkladne overovať koncových zák",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zakazujúce",
+        "kontext": "áda 19. novembra predstavila obmedzenia zakazujúce vzdialený prístup k špičkovým americkým",
+        "navrhy": [
+          "zakazujúc",
+          "zakazujúc e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sídliace",
+        "kontext": "ickým akcelerátorom pre určité subjekty sídliace v Číne.\n\n## Povinnosti pre cloudových p",
+        "navrhy": [
+          "sídliac",
+          "sídliaca",
+          "sídliaci"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "kty sídliace v Číne.\n\n## Povinnosti pre cloudových poskytovateľov\n\nPodľa revidovaných post",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "idovaných postupov musia poskytovatelia cloudových služieb, označovaní aj ako neocloudy, v",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "atelia cloudových služieb, označovaní aj ako neocloudy, vykonávať hĺbkovú kontrolu n",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neocloudy",
+        "kontext": "a cloudových služieb, označovaní aj ako neocloudy, vykonávať hĺbkovú kontrolu nielen svoj",
+        "navrhy": [
+          "nechudý",
+          "nekľudy",
+          "neoblomný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudov",
+        "kontext": " priamych odberateľov. Prevádzkovatelia cloudov sú povinní uchovávať relevantnú dokumen",
+        "navrhy": [
+          "Chodov",
+          "bludov",
+          "chodov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudoví",
+        "kontext": "rem samotného overovania identity musia cloudoví operátori informovať spoločnosť Nvidia ",
+        "navrhy": [
+          "chodoví",
+          "clonoví",
+          "lordovi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najnovších",
+        "kontext": "ených, ale aj potenciálnych porušeniach najnovších exportných pravidiel Spojených štátov. ",
+        "navrhy": [
+          "nových"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najnovších) \"nových\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": " zákazníkov na samotných poskytovateľov cloudových služieb, ktorí majú lepší prehľad o kom",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neocloudov",
+        "kontext": "šak môžu skomplikovať obchodné operácie neocloudov, najmä tých, ktoré pri predaji výpočtov",
+        "navrhy": [
+          "nekľudov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "byť nasadené u vybraných poskytovateľov cloudových služieb na základe viacročných dohôd o ",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "korporátnej",
+        "kontext": "eto iniciatívy súčasťou jednej ucelenej korporátnej stratégie na dodržiavanie exportných pr",
+        "navrhy": [
+          "korporačnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Tieto dodatočné povinnosti však môžu skomplikovať obchodné operácie neocloudov, najmä tých, ktoré pri predaji výpočtového výkonu spoliehajú na sprostredkovateľov. Podľa dvoch zdrojov oboznámených s problematikou, na ktoré sa odvoláva portál CNBC, očakávajú prevádzkovatelia meškania dodávok hardvéru od Nvidie práve pre nové administratívne a sankčné povinnosti.\n+Tieto dodatočné povinnosti však môžu skomplikovať obchodné operácie neocloudov, najmä tých, ktoré pri predaji výpočtového výkonu sa spoliehajú na sprostredkovateľov. Podľa dvoch zdrojov oboznámených s problematikou, na, ktoré sa odvoláva portál CNBC, očakávajú prevádzkovatelia meškania dodávok hardvéru od Nvidie práve pre nové administratívne a sankčné povinnosti."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Nvidia",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Nvidia): pravdepodobne tlačový materiál."
+      }
+    ],
+    "dopyty": [
+      "Nvidia A100 GPU",
+      "cloud server rack",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/J%C3%BClich_Wizard_for_European_Leadership_Science_%28JUWELS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/1dea0c32-8cba-480d-88a7-512653a04f11/thumb/",
+        "nazov": "Jülich Wizard for European Leadership Science (JUWELS)",
+        "autor": "Forschungszentrum Jülich",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=118173131",
+        "povod": "openverse",
+        "dopyt": "Nvidia A100 GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Devuan_GNU-Linux_-_tty_login_as_root_in_an_ownCloud_instance_-_server_rack.jpg/1280px-Devuan_GNU-Linux_-_tty_login_as_root_in_an_ownCloud_instance_-_server_rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Devuan_GNU-Linux_-_tty_login_as_root_in_an_ownCloud_instance_-_server_rack.jpg/1280px-Devuan_GNU-Linux_-_tty_login_as_root_in_an_ownCloud_instance_-_server_rack.jpg",
+        "nazov": "Devuan GNU-Linux - tty login as root in an ownCloud instance - server rack.jpg",
+        "autor": "Francesco Magno",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Devuan_GNU-Linux_-_tty_login_as_root_in_an_ownCloud_instance_-_server_rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "cloud server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/6214/6313082863_14242a82d4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/76b22047-b31b-4fd4-b477-7c135db7625a/thumb/",
+        "nazov": "The surplus server rack that started it all",
+        "autor": "rexhammock",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/41894170584@N01/6313082863",
+        "povod": "openverse",
+        "dopyt": "cloud server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/GA100_Die_Shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/f9287c29-204f-4ae7-adb3-7b9d60ad5f02/thumb/",
+        "nazov": "GA100 Die Shot",
+        "autor": "Unknown authorUnknown author",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=192809880",
+        "povod": "openverse",
+        "dopyt": "Nvidia A100 GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/GPUYard.png",
+        "nahlad": "https://api.openverse.org/v1/images/eee04afc-ccd4-41e0-803c-b35399b210e4/thumb/",
+        "nazov": "GPUYard",
+        "autor": "Peterchambers-gpuyard",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=190766918",
+        "povod": "openverse",
+        "dopyt": "Nvidia A100 GPU"
+      },
+      {
+        "url": "https://live.staticflickr.com/6165/6205831916_de2983b0f5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/48302b56-3f03-43f5-bbad-f909514eaf3c/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205831916",
+        "povod": "openverse",
+        "dopyt": "data center"
+      }
+    ],
+    "prompt_ilustracie": "An abstract digital representation of server racks with secure verification locks and glowing network streams, symbolizing data compliance and global cloud infrastructure."
+  },
+  "prompt_ilustracie": "An abstract digital representation of server racks with secure verification locks and glowing network streams, symbolizing data compliance and global cloud infrastructure.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/edfab93562e11644f1fc7945328826c2",
+  "text_agentov": {
+    "titulok": "Nvidia sprísňuje pravidlá pre poskytovateľov cloudových služieb",
+    "perex": "Nová politika spoločnosti Nvidia núti poskytovateľov cloudových služieb dôkladne overovať koncových zákazníkov, ktorí využívajú jej grafické procesory.",
+    "telo": "Spoločnosť Nvidia zavedením dodatočných predpisov reaguje na snahy zabrániť tomu, aby subjekty z Číny získavali vzdialený prístup k jej pokročilým akcelerátorom umelej inteligencie. Tieto opatrenia prichádzajú po tom, čo americká vláda 19. novembra predstavila obmedzenia zakazujúce vzdialený prístup k špičkovým americkým akcelerátorom pre určité subjekty sídliace v Číne.\n\n## Povinnosti pre cloudových poskytovateľov\n\nPodľa revidovaných postupov musia poskytovatelia cloudových služieb, označovaní aj ako neocloudy, vykonávať hĺbkovú kontrolu nielen svojich priamych zákazníkov, ale aj subjektov, ktoré si výpočtovú kapacitu zabezpečujú sprostredkovane prostredníctvom ich priamych odberateľov. Prevádzkovatelia cloudov sú povinní uchovávať relevantnú dokumentáciu a na požiadanie ju sprístupniť výrobcovi grafických procesorov.\n\nOkrem samotného overovania identity musia cloudoví operátori informovať spoločnosť Nvidia o akýchkoľvek zistených, ale aj potenciálnych porušeniach najnovších exportných pravidiel Spojených štátov. Tieto kroky majú pomôcť firmám zmierniť regulačné riziká a ukázať americkým úradom, že výrobca podniká konkrétne kroky na zabránenie neoprávnenému používaniu svojho hardvéru.\n\n## Reakcie a komplikácie v podnikaní\n\nEšte začiatkom decembra, konkrétne 3. decembra na vypočutí vo výbore pre bankovníctvo Senátu, šéf Nvidie Jensen Huang tvrdil, že dodávatelia polovodičov dokážu len ťažko identifikovať konečných spotrebiteľov svojich produktov v rámci zložitých distribučných sietí. Spoločnosť sa preto rozhodla tento problém prekonať presunutím zodpovednosti za overovanie zákazníkov na samotných poskytovateľov cloudových služieb, ktorí majú lepší prehľad o komercializácii výpočtového výkonu.\n\nTieto dodatočné povinnosti však môžu skomplikovať obchodné operácie neocloudov, najmä tých, ktoré pri predaji výpočtového výkonu sa spoliehajú na sprostredkovateľov. Podľa dvoch zdrojov oboznámených s problematikou, na, ktoré sa odvoláva portál CNBC, očakávajú prevádzkovatelia meškania dodávok hardvéru od Nvidie práve pre nové administratívne a sankčné povinnosti.\n\n## Širšie súvislosti a stratégia\n\nNové pravidlá zaujmú aj v kontexte plánov Nvidie ponechať si vlastníctvo AI serverov založených na pripravovaných grafických procesoroch Vera Rubin 200, ktoré majú byť nasadené u vybraných poskytovateľov cloudových služieb na základe viacročných dohôd o podiele na výnosoch. Zatiaľ čo priame vlastníctvo hardvéru má zabrániť neoprávnenému opätovnému predaju a fyzickému presunu do Číny, komplexné procedúry overovania zákazníkov majú eliminovať nelegálny vzdialený prístup.\n\nZatiaľ nie je isté, či sú tieto iniciatívy súčasťou jednej ucelenej korporátnej stratégie na dodržiavanie exportných predpisov. Je však zrejmé, že Nvidia rozširuje svoju kontrolu nielen nad distribúciou samotných procesorov, ale aj nad výpočtovým výkonom, ktorý tieto zariadenia poskytujú svojim koncovým používateľom."
+  }
+}
