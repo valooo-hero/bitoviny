@@ -3,15 +3,15 @@ title: ChatGPT získava prepojenie hlasu s kamerou a zdieľaním obrazovky
 perex: Spoločnosť OpenAI vydáva aktualizáciu pre model GPT-Live-1.2, ktorá prináša živé video a zdieľanie obrazovky priamo do hlasového režimu na iPhonoch.
 sekcia: ai
 tagy:
-- ChatGPT
-- OpenAI
-- umelá inteligencia
-- iPhone
-- GPT-Live
-publikovane: '2026-12-19T04:36:58+00:00'
+  - ChatGPT
+  - OpenAI
+  - umelá inteligencia
+  - iPhone
+  - GPT-Live
+publikovane: 2026-12-20T08:31:02Z
 obrazok:
   src: /obrazky/chatgpt-ziskava-prepojenie-hlasu-s-kamerou-a-zdielanim-obrazovky.webp
-  alt: 'Ilustrácia k článku: ChatGPT získava prepojenie hlasu s kamerou a zdieľaním obrazovky'
+  alt: "Ilustrácia k článku: ChatGPT získava prepojenie hlasu s kamerou a zdieľaním obrazovky"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: '9to5Mac: ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch'
-  url: https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/
-- nazov: 'Engadget: ChatGPT''s voice mode can see now too'
-  url: https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/
+  - nazov: "9to5Mac: ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch"
+    url: https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/
+  - nazov: "Engadget: ChatGPT's voice mode can see now too"
+    url: https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/
 ---
 
 Hlasový režim umelej inteligencie od spoločnosti OpenAI dostáva dôležitú aktualizáciu. Nový model označený ako GPT-Live-1.2 prináša na zariadenia iPhone funkcie, ktoré doteraz chýbali, a to živé video spolu so zdieľaním obrazovky. Zlepšuje sa tým schopnosť četbota reagovať na to, čo sa práve nachádza pred kamerou používateľa alebo na jeho displeji.
