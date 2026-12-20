@@ -3,15 +3,15 @@ title: Anthropic zavádza obmedzenia výskumu AI s cieľom bezpečnosti alebo po
 perex: Spoluzakladateľ Anthropic Sam McCandlish oznámil, že nová verzia modelu Opus bude blokovať výskum predtrénovania, čo vyvolalo na sociálnych sieťach viac než 300 reakcií, pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné.
 sekcia: ai
 tagy:
-- Anthropic
-- AI safety
-- Claude Opus
-- competition
-- pretraining
-publikovane: '2026-12-20T04:35:35+00:00'
+  - Anthropic
+  - AI safety
+  - Claude Opus
+  - competition
+  - pretraining
+publikovane: 2026-12-20T08:30:38Z
 obrazok:
   src: /obrazky/anthropic-zavadza-obmedzenia-vyskumu-ai-s-cielom-bezpecnosti-alebo-potlacania-ko.webp
-  alt: 'Ilustrácia k článku: Anthropic zavádza obmedzenia výskumu AI s cieľom bezpečnosti alebo potláčania konkurencie'
+  alt: "Ilustrácia k článku: Anthropic zavádza obmedzenia výskumu AI s cieľom bezpečnosti alebo potláčania konkurencie"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'TechCrunch: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?'
-  url: https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+  - nazov: "TechCrunch: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+    url: https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
 ---
 
 ## Nové obmedzenia pre model Opus
