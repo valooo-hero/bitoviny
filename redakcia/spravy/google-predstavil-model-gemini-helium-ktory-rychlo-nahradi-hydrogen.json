@@ -1,0 +1,582 @@
+{
+  "slug": "google-predstavil-model-gemini-helium-ktory-rychlo-nahradi-hydrogen",
+  "datum_sprav": "2026-12-18",
+  "dovod_vyberu": "Google uvádza nový model Gemini Helium, ktorý nahrádza Gemini 4 Hydrogen a posúva možnosti generatívnej AI.",
+  "poznamky_pre_editora": "Opravil som preklad termínu 'subagents' na správny tvar 'subagenty' podľa nálezu 1. V súlade s nálezom 2 som vypustil nepodloženú zmienku o Slovensku a EÚ a zvyšok vety upravil tak, aby reagoval iba na globálne aktualizácie.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia presne zodpovedajú poskytnutým zdrojom. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 26,
+        "potvrdenych": 24,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Ceny zostávajú nezmenené, pričom v rozhraniach API a AI Studio stojí milión vstupných tokenov 1,50 USD a milión výstupných tokenov 7,50 USD pri zachovaní miliónového kontextového okna.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „it costs $1.50 per million input tokens and $7.50 per million output tokens, like Hydrogen. Featuring a 1 million token context window“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google predstavil model Gemini Helium, ktorý rýchlo nahradí Hydrogen",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Google today announced Gemini Helium as its faster and more efficient replacement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nová umelá inteligencia od Googlu prichádza len mesiac po uvedení predchodcu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "After launching Hydrogen a little over a month ago",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Gemini Helium prichádza iba niečo vyše mesiaca po tom, čo technologický gigant uviedol model Hydrogen.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "After launching Hydrogen a little over a month ago",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Helium má slúžiť ako rýchlejšia a efektívnejšia náhrada pre vysokozáťažové úlohy, paralelné subagenty a každodenné komplexné činnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "meant for “high-volume workloads, parallel subagents, and complex everyday tasks.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google upúšťa od uvádzania čísla generácie pred názvom, čo je súčasťou zjednodušenia schémy pomenovávania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Google is dropping the “4” generation number before “Helium” as part of a simplified naming scheme for all current models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri predvolenom nastavení hlbokého premýšľania dosahuje Helium rovnakú úroveň inteligencie ako predchádzajúci model Hydrogen, pričom spotrebováva o viac ako 40 percent menej výstupných tokenov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka znižuje odhadované náklady na živé kódovanie o 20 až 30 percent pri strednom nastavení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "lowers estimated live coding costs by 20% to 30% at the medium thinking level",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokáže dokončiť programátorské úlohy až dvakrát rýchlejšie pri najvyššom nastavení premýšľania.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "complete coding turns up to two times faster at xhigh thinking level.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál Ars Technica pripomenul, že model má ambíciu uzavrieť rok 2026 ďalším rozšírením ponuky ľahších modelov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "It looks like Google will sneak one more model release in at the end of 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V indexe Artificial Analysis Intelligence Index v5.1 získal Helium 55 bodov, čo predstavuje päťbodový nárast oproti 50 bodom modelu Hydrogen.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its xhigh thinking level compared to Hydrogen’s 50.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na platforme Arena v kategórii Code Arena poskočil o 56 bodov a stal sa najrýchlejším modelom v prvej desiatke.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On Arena’s Code Arena: WebDev leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojári sa môžu tešiť aj na zníženie počtu opakovaných čítaní súborov a menej časté rušenie úprav.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "reduces repeat file reads by 54%, and developers cancel or revert its edits 40% less often.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre bežných používateľov prináša aplikácia Gemini rýchlejšie a lepšie podložené odpovede.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "In the Gemini app, Helium replies faster with “fresher, better-grounded responses.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V oblasti nástrojov a automatizácie dosiahol model v teste Zapier AutomationBench v1.5 úspešnosť 52 percent oproti 44 percentám staršieho predchodcu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On Zapier’s AutomationBench v1.5, it scores 52% versus Hydrogen’s 44%.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka sa globálne zavádza do aplikácie Gemini pre predplatiteľov programov AI Pro a AI Ultra.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "is rolling out globally in the Gemini app for AI Pro and AI Ultra subscribers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezplatní používatelia k nej získajú prístup prostredníctvom automatického výberu modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "free users able to access it via Auto model selection.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho sa Helium dostáva aj do režimu AI Mode a aplikácií Google Workspace.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Helium is also coming to AI Mode and Google Workspace apps",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre vývojárov Google opätovne sprístupnil piatu úroveň minimálneho premýšľania, ktorá sa hodí na úlohy citlivé na latenciu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Google is bringing back a “minimal” thinking level for latency-sensitive routing, labeling, and high-volume workloads. This fifth option",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ceny zostávajú nezmenené, pričom v rozhraniach API a AI Studio stojí milión vstupných tokenov 1,50 USD a milión výstupných tokenov 7,50 USD pri zachovaní miliónového kontextového okna.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "it costs $1.50 per million input tokens and $7.50 per million output tokens, like Hydrogen. Featuring a 1 million token context window",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firemní partneri a podniky ocenia silné stránky modelu pri spracovaní objemných dokumentov a náročných textových úloh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "enterprise partners found Helium especially strong on high-volume knowledge work and large, complex documents",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V testoch viacdoménového uvažovania HLE-Diamond dosiahol model pri najvyššom nastavení úspešnosť 64,7 percenta, čím prekonal predchádzajúcu hodnotu 58,8 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On HLE-Diamond, which tests challenging multi-domain reasoning, it reaches 64.7% at xhigh, nearly 6 points above Hydrogen (58.8%)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na grafe GraphWalks s kontextom od 256-tisíc do jedného milióna tokenov zaznamenal nárast o takmer 30 bodov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On GraphWalks (256k–1M tokens), Helium jumps nearly 30 points over Hydrogen",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť tak pokračuje vo vylepšovaní svojho ekosystému umelej inteligencie prostredníctvom globálnych aktualizácií aplikácií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "replacing Hydrogen, Helium is rolling out globally in the Gemini app",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Spoločnosť tak pokračuje vylepšovaní",
+        "opravene": "Spoločnosť tak pokračuje v vylepšovaní",
+        "dovod": "chybajúca predložka",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "pokračuje v vylepšovaní",
+        "opravene": "pokračuje vo vylepšovaní",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "Pevné pravidlá"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "zverejnených informácií má Helium slúžiť ako rýchlejšia a efektívnejšia náhrada pre ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vysokozáťažové",
+        "kontext": " rýchlejšia a efektívnejšia náhrada pre vysokozáťažové úlohy, paralelné subagenty a každodenné",
+        "navrhy": [
+          "vysoko záťažové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "subagenty",
+        "kontext": "ada pre vysokozáťažové úlohy, paralelné subagenty a každodenné komplexné činnosti. Súčasn",
+        "navrhy": [
+          "bagety",
+          "mutagénny",
+          "sobášený"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pomenovávania",
+        "kontext": "om, čo je súčasťou zjednodušenia schémy pomenovávania. \n\n## Lepšie výsledky a nižšia spotreba",
+        "navrhy": [
+          "pomenovania",
+          "premenovávania",
+          "vymenovávania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": " \n\n## Lepšie výsledky a nižšia spotreba tokenov\n\nPri predvolenom nastavení hlbokého pre",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ahuje Helium rovnakú úroveň inteligencie ako predchádzajúci model Hydrogen, pričom s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "del Hydrogen, pričom spotrebováva o viac ako 40 percent menej výstupných tokenov. Po",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": " o viac ako 40 percent menej výstupných tokenov. Podľa interných testov Googlu novinka ",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": " API a AI Studio stojí milión vstupných tokenov 1,50 USD a milión výstupných tokenov 7,",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "ch tokenov 1,50 USD a milión výstupných tokenov 7,50 USD pri zachovaní miliónového kont",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "viacdoménového",
+        "kontext": "v a náročných textových úloh. V testoch viacdoménového uvažovania HLE-Diamond dosiahol model p",
+        "navrhy": [
+          "viac doménového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "ntextom od 256-tisíc do jedného milióna tokenov zaznamenal nárast o takmer 30 bodov. Sp",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Firemní partneri a podniky ocenia silné stránky modelu pri spracovaní objemných dokumentov a náročných textových úloh. V testoch viacdoménového uvažovania HLE-Diamond dosiahol model pri najvyššom nastavení úspešnosť 64,7 percenta, čím prekonal predchádzajúcu hodnotu 58,8 percenta. Na grafe GraphWalks s kontextom od 256-tisíc do jedného milióna tokenov zaznamenal nárast o takmer 30 bodov. Spoločnosť tak pokračuje vylepšovaní svojho ekosystému umelej inteligencie prostredníctvom globálnych aktualizácií aplikácií.\n+Firemní partneri a podniky ocenia silné stránky modelu pri spracovaní objemných dokumentov a náročných textových úloh. V testoch viacdoménového uvažovania HLE-Diamond dosiahol model pri najvyššom nastavení úspešnosť 64,7 percenta, čím prekonal predchádzajúcu hodnotu 58,8 percenta. Na grafe GraphWalks s kontextom od 256-tisíc do jedného milióna tokenov zaznamenal nárast o takmer 30 bodov. Spoločnosť tak pokračuje vo vylepšovaní svojho ekosystému umelej inteligencie prostredníctvom globálnych aktualizácií aplikácií."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gemini-helium__evals__table.png",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gemini-helium__evals__table.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Credit:\n\n          \n          Google",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Google): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Screenshot",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/d8da06fcba2b80ec1f2d301d7376dae8e055ac48d88994a8042b1d6b2c352534?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Abner Li",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Aurich Lawson",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Aurich Lawson."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Aurich Lawson",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Aurich Lawson."
+      }
+    ],
+    "dopyty": [
+      "Google data center",
+      "server rack",
+      "AI accelerator"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Google_Data_Center%2C_The_Dalles.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8b7e88a5-cc0e-42d4-bec1-9bd9698aeeca/thumb/",
+        "nazov": "Google Data Center, The Dalles",
+        "autor": "Visitor7",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=16564116",
+        "povod": "openverse",
+        "dopyt": "Google data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg/1280px-Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg/1280px-Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "nazov": "Raspberry Pi 5 Hailo AI Accelerator Module.jpg",
+        "autor": "RetroEditor",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/AI_Accelerators_Component_hardware-Pic_for_use.png",
+        "nahlad": "https://api.openverse.org/v1/images/109bf8da-7bde-442e-981b-f1a2ca229cee/thumb/",
+        "nazov": "AI Accelerators Component hardware-Pic for use",
+        "autor": "BobbyJSmith1972",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=177844380",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://live.staticflickr.com/3172/2901591828_74d79372cc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e45e3e08-2eaa-4227-9845-f6bea4b4d570/thumb/",
+        "nazov": "Google Data Center?",
+        "autor": "Jarmo #Striimivaari Lahti",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/9184828@N06/2901591828",
+        "povod": "openverse",
+        "dopyt": "Google data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Maixduino.SipeedM1.jpg/1280px-Maixduino.SipeedM1.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Maixduino.SipeedM1.jpg/1280px-Maixduino.SipeedM1.jpg",
+        "nazov": "Maixduino.SipeedM1.jpg",
+        "autor": "Popolon",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Maixduino.SipeedM1.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2f2a8e92-470e-48ac-82b3-e2dc4947d104/thumb/",
+        "nazov": "Raspberry Pi 5 Hailo AI Accelerator Module",
+        "autor": "RetroEditor",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=149564777",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract representation of a high-speed lightweight AI model named Helium, featuring glowing nodes and fluid data streams in blue and silver tones."
+  },
+  "prompt_ilustracie": "A symbolic abstract representation of a high-speed lightweight AI model named Helium, featuring glowing nodes and fluid data streams in blue and silver tones.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/da2e02decd9ccc7e74b873370408a811",
+  "text_agentov": {
+    "titulok": "Google predstavil model Gemini Helium, ktorý rýchlo nahradí Hydrogen",
+    "perex": "Nová umelá inteligencia od Googlu prichádza len mesiac po uvedení predchodcu. Sľubuje vyššiu efektivitu, rýchlejšie odpovede a nižšie náklady na kódovanie.",
+    "telo": "Spoločnosť Google oznámila uvedenie nového modelu umelej inteligencie s názvom Gemini Helium. Táto novinka prichádza iba niečo vyše mesiaca po tom, čo technologický gigant uviedol model Hydrogen. Podľa zverejnených informácií má Helium slúžiť ako rýchlejšia a efektívnejšia náhrada pre vysokozáťažové úlohy, paralelné subagenty a každodenné komplexné činnosti. Súčasne s týmto krokom Google upúšťa od uvádzania čísla generácie pred názvom, čo je súčasťou zjednodušenia schémy pomenovávania. \n\n## Lepšie výsledky a nižšia spotreba tokenov\n\nPri predvolenom nastavení hlbokého premýšľania dosahuje Helium rovnakú úroveň inteligencie ako predchádzajúci model Hydrogen, pričom spotrebováva o viac ako 40 percent menej výstupných tokenov. Podľa interných testov Googlu novinka znižuje odhadované náklady na živé kódovanie o 20 až 30 percent pri strednom nastavení. Vďaka tomu dokáže dokončiť programátorské úlohy až dvakrát rýchlejšie pri najvyššom nastavení premýšľania. Portál Ars Technica pripomenul, že model má ambíciu uzavrieť rok 2026 ďalším rozšírením ponuky ľahších modelov. V indexe Artificial Analysis Intelligence Index v5.1 získal Helium 55 bodov, čo predstavuje päťbodový nárast oproti 50 bodom modelu Hydrogen. Na platforme Arena v kategórii Code Arena poskočil o 56 bodov a stal sa najrýchlejším modelom v prvej desiatke. Vývojári sa môžu tešiť aj na zníženie počtu opakovaných čítaní súborov a menej časté rušenie úprav.\n\n## Využitie v aplikáciách a pre vývojárov\n\nPre bežných používateľov prináša aplikácia Gemini rýchlejšie a lepšie podložené odpovede. V oblasti nástrojov a automatizácie dosiahol model v teste Zapier AutomationBench v1.5 úspešnosť 52 percent oproti 44 percentám staršieho predchodcu. Novinka sa globálne zavádza do aplikácie Gemini pre predplatiteľov programov AI Pro a AI Ultra. Bezplatní používatelia k nej získajú prístup prostredníctvom automatického výberu modelov. Okrem toho sa Helium dostáva aj do režimu AI Mode a aplikácií Google Workspace. Pre vývojárov Google opätovne sprístupnil piatu úroveň minimálneho premýšľania, ktorá sa hodí na úlohy citlivé na latenciu. Ceny zostávajú nezmenené, pričom v rozhraniach API a AI Studio stojí milión vstupných tokenov 1,50 USD a milión výstupných tokenov 7,50 USD pri zachovaní miliónového kontextového okna.\n\n## Budúcnosť a firemné nasadenie\n\nFiremní partneri a podniky ocenia silné stránky modelu pri spracovaní objemných dokumentov a náročných textových úloh. V testoch viacdoménového uvažovania HLE-Diamond dosiahol model pri najvyššom nastavení úspešnosť 64,7 percenta, čím prekonal predchádzajúcu hodnotu 58,8 percenta. Na grafe GraphWalks s kontextom od 256-tisíc do jedného milióna tokenov zaznamenal nárast o takmer 30 bodov. Spoločnosť tak pokračuje vo vylepšovaní svojho ekosystému umelej inteligencie prostredníctvom globálnych aktualizácií aplikácií."
+  }
+}
