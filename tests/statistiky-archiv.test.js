@@ -28,8 +28,13 @@ test('D1 preserves past windows and distinguishes recorded zero from missing dat
   // Simulate rows written before trace matching was fixed.
   STATISTIKY_DB.local.exec("UPDATE langfuse_den SET statistika=json_remove(statistika,'$.verziaZberu')");
   assert.equal((await citajArchiv(env, obdobie('2026-12', 3), datum, stub)).dni['2026-12-07'], undefined);
+  // Jedno volanie doplní najviac 7 dní, workflow endpoint volá opakovane.
   assert.deepEqual(await obnovArchiv(env, datum, stub),
-    { ulozeneDni: 28, od: '2026-11-10', do: '2026-12-07', uspesneSparovane: true });
+    { ulozeneDni: 7, od: '2026-11-10', do: '2026-11-16', zostava: true, uspesneSparovane: false });
+  let vysledok;
+  do { vysledok = await obnovArchiv(env, datum, stub); } while (vysledok.zostava);
+  assert.deepEqual(vysledok,
+    { ulozeneDni: 7, od: '2026-12-01', do: '2026-12-07', zostava: false, uspesneSparovane: true });
   assert.equal((await obnovArchiv(env, datum, stub)).ulozeneDni, 7);
   await assert.rejects(obnovArchiv(env, datum, async () => { throw Error('timeout'); }));
   const r = await citajArchiv(env, obdobie('2026-12', 3), datum, async () => { throw Error('timeout'); });
@@ -114,9 +119,12 @@ test('Agenti: archív 30 dní, živý dnešok, pokrytie a ceny v D1', async () =
   const env = { STATISTIKY_DB };
   const datum = Date.parse('2026-12-20T10:00:00Z');
   const agenti = { autorka: { volania: 2, chyby: 0, vstupne: 1000, vystupne: 200 } };
-  await obnovArchiv(env, datum, async () => ({
-    dni: { '2026-12-19': { ...prazdne(), volania: 2, modely: [], agenti } },
-  }));
+  let vysledok;
+  do {
+    vysledok = await obnovArchiv(env, datum, async () => ({
+      dni: { '2026-12-19': { ...prazdne(), volania: 2, modely: [], agenti } },
+    }));
+  } while (vysledok.zostava);
   // Starý záznam bez rozpisu agentov na okraji 30-dňového okna sa vynechá.
   STATISTIKY_DB.local.prepare('INSERT INTO langfuse_den (den, statistika, obnovene) VALUES (?, ?, ?)')
     .run('2026-11-21', JSON.stringify({ ...prazdne(), volania: 5, modely: [], verziaZberu: 2 }), '2026-12-01T00:00:00Z');

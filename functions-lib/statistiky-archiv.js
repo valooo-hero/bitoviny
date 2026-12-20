@@ -21,14 +21,24 @@ export async function obnovArchiv(env, teraz = Date.now(), nacitaj = naklady) {
   // Zostávame v 30-dňovom okne Hobby aj pri prechode letného času.
   const najstarsi = posunDen(dnes, -28);
   await db.prepare(TABULKA).run();
-  const posledny = (await db.prepare(
-    "SELECT max(den) AS den FROM langfuse_den WHERE den < ?1 AND json_extract(statistika, '$.verziaZberu') = ?2")
-    .bind(dnes, VERZIA_ZBERU).first())?.den;
-  const od = posledny ? [najstarsi, posunDen(posledny, -6)].sort().at(-1) : najstarsi;
+  const { results } = await db.prepare(
+    "SELECT den FROM langfuse_den WHERE den >= ? AND den < ? AND json_extract(statistika, '$.verziaZberu') = ?")
+    .bind(najstarsi, dnes, VERZIA_ZBERU).all();
+  const hotove = new Set(results.map((r) => r.den));
+  const chybajuce = [];
+  for (let d = najstarsi; d < dnes; d = posunDen(d, 1)) {
+    if (!hotove.has(d)) chybajuce.push(d);
+  }
+  // Jedno volanie spracuje najviac 7 dní: načítanie celých 28 dní z Langfuse
+  // prekročilo rozpočet stránkovania (langfuse_strankovanie). Workflow volá
+  // endpoint opakovane, kým zostava nie je false; bez chýbajúcich dní sa
+  // ako doteraz opakovane overí posledný týždeň.
+  const od = chybajuce[0] ?? [najstarsi, posunDen(dnes, -7)].sort().at(-1);
+  const koniec = [dnes, posunDen(od, 7)].sort()[0];
   // Pri chybe Langfuse sa nič neprepíše. Ukladáme len uzavreté celé dni.
-  const { dni } = await nacitaj(env, rozsahDni(od, dnes), undefined, { opakujPriLimite: true });
+  const { dni } = await nacitaj(env, rozsahDni(od, koniec), undefined, { opakujPriLimite: true });
   const hodnoty = [];
-  for (let d = od; d < dnes; d = posunDen(d, 1)) {
+  for (let d = od; d < koniec; d = posunDen(d, 1)) {
     hodnoty.push([d, { ...(dni[d] ?? { ...prazdne(), modely: [], agenti: {} }), verziaZberu: VERZIA_ZBERU }]);
   }
   await db.prepare(`INSERT INTO langfuse_den (den, statistika, obnovene)
@@ -36,7 +46,11 @@ export async function obnovArchiv(env, teraz = Date.now(), nacitaj = naklady) {
     ON CONFLICT(den) DO UPDATE SET statistika=excluded.statistika, obnovene=excluded.obnovene
     WHERE excluded.obnovene >= langfuse_den.obnovene`)
     .bind(JSON.stringify(hodnoty), new Date(teraz).toISOString()).run();
-  return { ulozeneDni: hodnoty.length, od, do: posunDen(dnes, -1), uspesneSparovane: hodnoty.some(([, x]) => x.volania > 0) };
+  return {
+    ulozeneDni: hodnoty.length, od, do: posunDen(koniec, -1),
+    zostava: chybajuce.some((d) => d >= koniec),
+    uspesneSparovane: hodnoty.some(([, x]) => x.volania > 0),
+  };
 }
 
 export async function citajArchiv(env, rozsah, teraz = Date.now(), nacitaj = naklady) {
