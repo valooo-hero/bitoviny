@@ -3,14 +3,14 @@ title: Google predstavil model Gemini Helium, ktorý rýchlo nahradí Hydrogen
 perex: Nová umelá inteligencia od Googlu prichádza len mesiac po uvedení predchodcu. Sľubuje vyššiu efektivitu, rýchlejšie odpovede a nižšie náklady na kódovanie.
 sekcia: ai
 tagy:
-- Google
-- Gemini
-- Umelá inteligencia
-- Technológie
-publikovane: '2026-12-19T04:28:33+00:00'
+  - Google
+  - Gemini
+  - Umelá inteligencia
+  - Technológie
+publikovane: 2026-12-20T08:31:14Z
 obrazok:
   src: /obrazky/google-predstavil-model-gemini-helium-ktory-rychlo-nahradi-hydrogen.webp
-  alt: 'Ilustrácia k článku: Google predstavil model Gemini Helium, ktorý rýchlo nahradí Hydrogen'
+  alt: "Ilustrácia k článku: Google predstavil model Gemini Helium, ktorý rýchlo nahradí Hydrogen"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: '9to5Mac: Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen'
-  url: https://9to5google.com/2026/12/18/gemini-helium/
-- nazov: 'Ars Technica: Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen'
-  url: https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+  - nazov: "9to5Mac: Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen"
+    url: https://9to5google.com/2026/12/18/gemini-helium/
+  - nazov: "Ars Technica: Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+    url: https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
 ---
 
 Spoločnosť Google oznámila uvedenie nového modelu umelej inteligencie s názvom Gemini Helium. Táto novinka prichádza iba niečo vyše mesiaca po tom, čo technologický gigant uviedol model Hydrogen. Podľa zverejnených informácií má Helium slúžiť ako rýchlejšia a efektívnejšia náhrada pre vysokozáťažové úlohy, paralelné subagenty a každodenné komplexné činnosti. Súčasne s týmto krokom Google upúšťa od uvádzania čísla generácie pred názvom, čo je súčasťou zjednodušenia schémy pomenovávania. 
