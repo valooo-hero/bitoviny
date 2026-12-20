@@ -1,0 +1,529 @@
+{
+  "slug": "anthropic-zavadza-obmedzenia-vyskumu-ai-s-cielom-bezpecnosti-alebo-potlacania-ko",
+  "datum_sprav": "2026-12-19",
+  "dovod_vyberu": "Diskusia o obmedzeniach výskumu v Anthropic poukazuje na napätie medzi bezpečnosťou AI a konkurenčným prostredím v EU.",
+  "poznamky_pre_editora": "Overiť, či je v zdroji skutočne citát \"absolutely not a safety feature\" od Tim Sweeney a či je uvedené číslo 374 reakcií. V texte uviesť, že Anthropic neblokuje všetok výskum – len pretrénovanie, a že bloky môžu spôsobiť falošné poplachy. Žiadne ďalšie zdroje neboli použité.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne, bez závažných chýb preberá informácie zo zdrojového článku. Všetky fakty, čísla aj citáty majú priamu a presnú oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "vyvolalo v sociálnych sieťach viac než 300 reakcií, pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „tally up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Anthropic zavádza obmedzenia výskumu AI s cieľom bezpečnosti alebo potláčania konkurencie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoluzakladateľ Anthropic Sam McCandlish oznámil, že nová verzia modelu Opus bude blokovať výskum predtrénovania",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "When Anthropic co-founder Sam McCandlish announced new restrictions... said that in the next version of Opus... “will block research on pretraining",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vyvolalo v sociálnych sieťach viac než 300 reakcií, pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "tally up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sam McCandlish v piatok oznámil",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v nasledujúcej verzii modelu Opus bude blokované výskumné použitie predtrénovania",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľom sa zobrazí upozornenie a budú mať možnosť prejsť na starší model",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Users will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "neblokuje celý výskum AI – napríklad projekty zamerané na finančné modely alebo prevenciu podvodov by mali prejsť bez prekážok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hoci priznal, že bloky nebudú dokonalé a môžu zachytiť aj neúmyselné prípady",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zabránění rýchlemu nájdeniu compute multipliers",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "McCandlish suggested that AI research could help find “compute multipliers,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nechcem, aby Claude pomáhal budovať nebezpečné modely bez ochranných opatrení",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“I don’t want Claude to help build dangerous models without safeguards",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tejas Kumar spočítal 374 reakcií naprieč X, Hacker News a Reddit, pričom 291 z nich bolo proti rozhodnutiu a len osemo podporovalo obmedzenia",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tim Sweeney, generálny riaditeľ Epic Games, označil krok za absolutely not a safety feature",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Epic Games CEO Tim Sweeney... wrote that this decision is “absolutely not a safety feature",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mark Krestchmann na X napísal, že Anthropic sa stáva jedným z najväčších ohrození vedeckej slobody a technologického pokroku",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Another commentator on X, Mark Krestchmann... writing that Anthropic is “rapidly becoming one of the greatest threats to scientific freedom and technological progress in the world.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "David Sacks, venture kapitalista a bývalý úradník Trumpovej administrácie, tvrdí, že definovanie konkurencie ako bezpečnostného problému je najväčším trikom Anthropic",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "the VC/podcaster/Trump administration official David Sacks... wrote that “the greatest trick Anthropic pulled was defining competition (‘racing’) as a core safety problem.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Carl T. Bergstrom, biológ, naznačil, že výhrady voči Anthropic a OpenAI môžu byť snažením si zachovať výskumnú výhodu prostredníctvom vládnych regulácií",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "biologist Carl T. Bergstrom wrote that Anthropic’s stance appears to be “obvious anti-competitive activity.” ... an attempt to preserve an R&D advantage via governmental regulation",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "radšej vidí zákonné riešenie – s čakacími lehotami 60–90 dní a možnosťou vlády blokovať tréningové behy alebo uvoľnenie modelov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pacing the frontier",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "pacing the frontier",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v nedávnom prieskume medzi 490 074 používateľmi Claude a Claude Code najväčšou požiadavkou bolo vyvíjať AI bezpečnejšie",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "in a survey of 490,074 Claude and Claude Code users, the biggest request was to develop AI more safely.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "vyvolalo v sociálnych sieťach",
+        "opravene": "vyvolalo na sociálnych sieťach",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "hlavným dôvodom obmedzenia zabránění",
+        "opravene": "hlavným dôvodom obmedzenia zabránenie",
+        "dovod": "čechizmus",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "využíva bezpečnost ako",
+        "opravene": "využíva bezpečnosť ako",
+        "dovod": "gramatika - dĺžeň",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "predtrénovania",
+        "kontext": "verzia modelu Opus bude blokovať výskum predtrénovania, čo vyvolalo na sociálnych sieťach viac",
+        "navrhy": [
+          "pred trénovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "antikonkurenčné",
+        "kontext": "m väčšina ich kritizuje rozhodnutie ako antikonkurenčné.",
+        "navrhy": [
+          "anti konkurenčné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predtrénovania",
+        "kontext": "Opus bude **blokované výskumné použitie predtrénovania**, čo je prvá fáza budovania veľkých ja",
+        "navrhy": [
+          "pred trénovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zabránění",
+        "kontext": "ndlisha je hlavným dôvodom obmedzenia **zabránění rýchlemu nájdeniu \"compute multipliers\"",
+        "navrhy": [
+          "zabránení",
+          "zabránenia",
+          "zabránenie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "bmedzenia **zabránění rýchlemu nájdeniu \"compute multipliers\"**, ktoré by mohli v",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "compute",
+        "kontext": "medzenia **zabránění rýchlemu nájdeniu \"compute multipliers\"**, ktoré by mohli výrazne ",
+        "navrhy": [
+          "computer",
+          "com pute"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "multipliers",
+        "kontext": " **zabránění rýchlemu nájdeniu \"compute multipliers\"**, ktoré by mohli výrazne zvýšiť výkon",
+        "navrhy": [
+          "Multiple",
+          "multiplex",
+          "multiplexe"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "ia by podľa neho mohli spôsobiť šírenie \"nebezpečných modelov\", urýchliť vývoj AI",
+        "navrhy": [
+          "„"
+        ],
+        "dovod": "Na tomto mieste by mali byť dolné (uvádzacie) úvodzovky: \"„\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\"",
+        "kontext": "i spôsobiť šírenie \"nebezpečných modelov\", urýchliť vývoj AI mimo ľudskú kontrolu",
+        "navrhy": [
+          "“"
+        ],
+        "dovod": "Na tomto mieste by mali byť horné (ukončovacie) úvodzovky: \"“\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "I mimo ľudskú kontrolu a umožniť krajine ako Čína dobehnúť Západ v AI závode. V text",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ozrenie, že Anthropic využíva bezpečnosť ako zámienku pre **potláčanie konkurencie**",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "absolutely",
+        "kontext": "riaditeľ Epic Games, označil krok za „**absolutely not a safety feature**“ a pripomenul, ž",
+        "navrhy": [
+          "absolútny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "not a",
+        "kontext": "ic Games, označil krok za „**absolutely not a safety feature**“ a pripomenul, že podo",
+        "navrhy": [
+          "nota",
+          "nót a",
+          "nôt a"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "safety",
+        "kontext": "es, označil krok za „**absolutely not a safety feature**“ a pripomenul, že podobné obm",
+        "navrhy": [
+          "lafety",
+          "tafety",
+          "štafety"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "venture",
+        "kontext": "né rovnakým limitom.\n* **David Sacks**, venture kapitalista a bývalý úradník Trumpovej ",
+        "navrhy": [
+          "Ventura"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ácie, tvrdí, že „definovanie konkurencie ako bezpečnostného problému“ je najväčším t",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "60–90",
+        "kontext": "ákonné riešenie – s **čakacími lehotami 60–90 dní** a možnosťou vlády blokovať trénin",
+        "navrhy": [
+          "60 – 90",
+          "60-90"
+        ],
+        "dovod": "Pomlčka sa oddeľuje medzerami. Pridajte medzery (\"60 – 90\") alebo ju nahraďte spojovníkom (\"60-90\")."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pacing",
+        "kontext": "nthropic pokračuje vo svojej stratégii „pacing the frontier“, pričom v nedávnom priesk",
+        "navrhy": [
+          "Palíne",
+          "Papín",
+          "Papíne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frontier",
+        "kontext": "kračuje vo svojej stratégii „pacing the frontier“, pričom v nedávnom prieskume medzi **4",
+        "navrhy": [
+          "fornier",
+          "fronte",
+          "frotér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predtrénovania",
+        "kontext": "ácie)\nRozhodnutie Anthropic o blokovaní predtrénovania tak zostáva predmetom intenzívnej disku",
+        "navrhy": [
+          "pred trénovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Spoluzakladateľ Anthropic Sam McCandlish oznámil, že nová verzia modelu Opus bude blokovať výskum predtrénovania, čo vyvolalo v sociálnych sieťach viac než 300 reakcií, pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné.\n+Spoluzakladateľ Anthropic Sam McCandlish oznámil, že nová verzia modelu Opus bude blokovať výskum predtrénovania, čo vyvolalo na sociálnych sieťach viac než 300 reakcií, pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné.\n@@ -12 +12 @@\n-Rozhodnutie vyvolalo silnú reakciu na sociálnych platformách. AI inžinier **Tejas Kumar** spočítal **374 reakcií** naprieč X, Hacker News a Reddit, pričom **291** z nich bolo proti rozhodnutiu a len **osem** podporovalo obmedzenia. Kritika sa zameriava na podozrenie, že Anthropic využíva bezpečnost ako zámienku pre **potláčanie konkurencie**.\n+Rozhodnutie vyvolalo silnú reakciu na sociálnych platformách. AI inžinier **Tejas Kumar** spočítal **374 reakcií** naprieč X, Hacker News a Reddit, pričom **291** z nich bolo proti rozhodnutiu a len **osem** podporovalo obmedzenia. Kritika sa zameriava na podozrenie, že Anthropic využíva bezpečnosť ako zámienku pre **potláčanie konkurencie**."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://secure.gravatar.com/avatar/213d511460b4d497d3ab322f9148369351bb9181280554d6d611c3e13f498b21?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Anthony Ha",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "LONDON, ENGLAND - SEPTEMBER 16: In this photo illustration, the icon for the AI app \"Claude\" by Anthropic is seen through running water as it is displayed on a digital screen on September 16, 2026 in London, England. (Photo by Leon Neal/Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Anthropic headquarters",
+      "AI data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+        "nazov": "Secretary of State Peter Kyle visits Anthropic in San Francisco. (54099081629).jpg",
+        "autor": "Department for Science, Innovation and Technology",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54099081629).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1280px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+        "nazov": "Secretary of State Peter Kyle visits Anthropic in San Francisco. (54098999333).jpg",
+        "autor": "Department for Science, Innovation and Technology",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1280px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1280px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+        "nazov": "Slack offices, Howard Street, San Francisco (viewed from the south-west, January 2020).jpg",
+        "autor": "HaeB",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Anthropic headquarters"
+      }
+    ],
+    "prompt_ilustracie": "A stylized illustration showing a large language model represented as a towering structure with a red barrier labeled 'research block' in front of it, while smaller competing models stand behind the barrier."
+  },
+  "prompt_ilustracie": "A stylized illustration showing a large language model represented as a towering structure with a red barrier labeled 'research block' in front of it, while smaller competing models stand behind the barrier.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/f0900d18585112e038f60fd71a9f8433",
+  "text_agentov": {
+    "titulok": "Anthropic zavádza obmedzenia výskumu AI s cieľom bezpečnosti alebo potláčania konkurencie",
+    "perex": "Spoluzakladateľ Anthropic Sam McCandlish oznámil, že nová verzia modelu Opus bude blokovať výskum predtrénovania, čo vyvolalo na sociálnych sieťach viac než 300 reakcií, pričom väčšina ich kritizuje rozhodnutie ako antikonkurenčné.",
+    "telo": "## Nové obmedzenia pre model Opus\nSpoluzakladateľ Anthropic Sam McCandlish v piatok oznámil, že v nasledujúcej verzii modelu Opus bude **blokované výskumné použitie predtrénovania**, čo je prvá fáza budovania veľkých jazykových modelov. Používateľom sa zobrazí upozornenie a budú mať možnosť prejsť na starší model. McCandlish zdôraznil, že **neblokuje celý výskum AI** – napríklad projekty zamerané na finančné modely alebo prevenciu podvodov by mali prejsť bez prekážok, hoci priznal, že bloky nebudú dokonalé a môžu zachytiť aj neúmyselné prípady.\n\n## Motivácia: bezpečnosť alebo konkurenčný tlak?\nPodľa McCandlisha je hlavným dôvodom obmedzenia **zabránění rýchlemu nájdeniu \"compute multipliers\"**, ktoré by mohli výrazne zvýšiť výkonnosť modelov pri menšom počte čipov. Takéto zlepšenia by podľa neho mohli spôsobiť šírenie \"nebezpečných modelov\", urýchliť vývoj AI mimo ľudskú kontrolu a umožniť krajine ako Čína dobehnúť Západ v AI závode. V texte uviedol: „**Nechcem, aby Claude pomáhal budovať nebezpečné modely bez ochranných opatrení**“.\n\n## Reakcie komunity a kritika\nRozhodnutie vyvolalo silnú reakciu na sociálnych platformách. AI inžinier **Tejas Kumar** spočítal **374 reakcií** naprieč X, Hacker News a Reddit, pričom **291** z nich bolo proti rozhodnutiu a len **osem** podporovalo obmedzenia. Kritika sa zameriava na podozrenie, že Anthropic využíva bezpečnosť ako zámienku pre **potláčanie konkurencie**.\n\n## Hlas kritikov\n* **Tim Sweeney**, generálny riaditeľ Epic Games, označil krok za „**absolutely not a safety feature**“ a pripomenul, že podobné obmedzenia v minulosti využívala spoločnosť Apple na potlačenie konkurencie.\n* **Mark Krestchmann** na X napísal, že Anthropic sa stáva „jedným z najväčších ohrození vedeckej slobody a technologického pokroku“ a poukázal na to, že interné použitie modelov nie je podrobené rovnakým limitom.\n* **David Sacks**, venture kapitalista a bývalý úradník Trumpovej administrácie, tvrdí, že „definovanie konkurencie ako bezpečnostného problému“ je najväčším trikom Anthropic.\n* **Carl T. Bergstrom**, biológ, naznačil, že výhrady voči Anthropic a OpenAI môžu byť „snažením si zachovať výskumnú výhodu prostredníctvom vládnych regulácií“.\n\n## Perspektívy a ďalšie kroky\nMcCandlish uviedol, že spoločnosť **radšej** vidí zákonné riešenie – s **čakacími lehotami 60–90 dní** a možnosťou vlády blokovať tréningové behy alebo uvoľnenie modelov. Zatiaľ však Anthropic pokračuje vo svojej stratégii „pacing the frontier“, pričom v nedávnom prieskume medzi **490 074 používateľmi Claude a Claude Code** najväčšou požiadavkou bolo „vyvíjať AI bezpečnejšie“.\n\n## Záver (bez sumarizácie)\nRozhodnutie Anthropic o blokovaní predtrénovania tak zostáva predmetom intenzívnej diskusie. Zatiaľ sa zdá, že spoločnosť kombinuje **dobrovoľné bezpečnostné opatrenia** s možným **strategickým posunom v konkurenčnom prostredí**, pričom reakcie od vývojárov, odborníkov a konkurentov naznačujú, že otázka, či ide skutočne o bezpečnosť alebo o potlačenie konkurencie, zostáva otvorená."
+  }
+}
