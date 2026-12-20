@@ -140,6 +140,7 @@ def model_pre(rola: str, schema: Any | None = None, *, so_zdrojom: bool = False,
         # pred odpoveďou, keď poskytovateľ nevráti názov modelu ani tokeny.
         bezplatni = {p.strip() for p in os.getenv("BITOVINY_FREE_LLM_PROVIDERS", "").split(",")}
         m = m.with_config(metadata={
+            "bitoviny_rola": rola,
             "bitoviny_provider": s["provider"],
             "bitoviny_model": s["model"],
             "bitoviny_free": "1" if (s["provider"] in bezplatni or

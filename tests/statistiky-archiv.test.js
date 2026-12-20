@@ -106,3 +106,48 @@ test('Langfuse archive honors Retry-After and retries the same cursor only once'
   assert.equal(requests, 2);
   assert.equal(pauses, 1);
 });
+
+test('Agenti: archív 30 dní, živý dnešok, pokrytie a ceny v D1', async () => {
+  const { citajAgentov, citajCeny, ulozCeny, overCeny } = await import('../functions-lib/statistiky-archiv.js');
+  const { onRequestPost } = await import('../functions/api/statistiky.js');
+  const STATISTIKY_DB = databaza();
+  const env = { STATISTIKY_DB };
+  const datum = Date.parse('2026-12-20T10:00:00Z');
+  const agenti = { autorka: { volania: 2, chyby: 0, vstupne: 1000, vystupne: 200 } };
+  await obnovArchiv(env, datum, async () => ({
+    dni: { '2026-12-19': { ...prazdne(), volania: 2, modely: [], agenti } },
+  }));
+  // Starý záznam bez rozpisu agentov na okraji 30-dňového okna sa vynechá.
+  STATISTIKY_DB.local.prepare('INSERT INTO langfuse_den (den, statistika, obnovene) VALUES (?, ?, ?)')
+    .run('2026-11-21', JSON.stringify({ ...prazdne(), volania: 5, modely: [], verziaZberu: 2 }), '2026-12-01T00:00:00Z');
+  const zive = async () => ({ dni: { '2026-12-20': { ...prazdne(), volania: 1, modely: [],
+    agenti: { factcheck: { volania: 1, chyby: 0, vstupne: 50, vystupne: 5 } } } } });
+  const r = await citajAgentov(env, datum, zive);
+  assert.equal(r.pokrytie30, 29);
+  assert.equal(r.dnesNedostupne, false);
+  assert.equal(r.dni['2026-11-21'], undefined);
+  assert.deepEqual(r.dni['2026-12-19'], { volania: 2, agenti });
+  assert.equal(r.dni['2026-12-20'].agenti.factcheck.vstupne, 50);
+  assert.deepEqual(r.ceny.autorka, { vstupna: 0, vystupna: 0 });
+  const bezDneska = await citajAgentov(env, datum, async () => { throw Error('timeout'); });
+  assert.equal(bezDneska.dnesNedostupne, true);
+  assert.equal(bezDneska.dni['2026-12-20'], undefined);
+  assert.equal(bezDneska.pokrytie30, 28);
+
+  assert.equal(overCeny({ autorka: { vstupna: -1, vystupna: 1 } }), null);
+  assert.equal(overCeny({ cudzi: { vstupna: 1, vystupna: 1 } }), null);
+  assert.equal(overCeny({ autorka: { vstupna: '1', vystupna: 1 } }), null);
+  assert.equal(overCeny({ autorka: { vstupna: 10001, vystupna: 1 } }), null);
+  await assert.rejects(ulozCeny(env, { autorka: { vstupna: NaN, vystupna: 1 } }));
+  const ulozene = await ulozCeny(env, { autorka: { vstupna: 0.1, vystupna: 0.4 } });
+  assert.deepEqual(ulozene.autorka, { vstupna: 0.1, vystupna: 0.4 });
+  assert.deepEqual((await citajCeny(env)).factcheck, { vstupna: 0, vystupna: 0 });
+
+  const post = (telo) => onRequestPost({ env, request: new Request('https://bitoviny.pages.dev/api/statistiky?typ=ceny',
+    { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(telo) }) });
+  assert.equal((await post({ ceny: { autorka: { vstupna: -5, vystupna: 1 } } })).status, 400);
+  const ok = await post({ ceny: { korektura: { vstupna: 0.05, vystupna: 0.2 } } });
+  assert.equal(ok.status, 200);
+  assert.deepEqual((await ok.json()).ceny.korektura, { vstupna: 0.05, vystupna: 0.2 });
+  STATISTIKY_DB.local.close();
+});

@@ -144,6 +144,17 @@ Historické záznamy môžu byť neúplné a SDK môže v rámci jednej generác
 zopakovať požiadavku. Obrazové API a lokálne embeddingy sa do ceny LLM nerátajú.
 Mesačný prehľad ukazuje vybraný kalendárny mesiac a dva predchádzajúce.
 
+Sekcia **Tokeny a ceny podľa agentov** ukazuje vstupné a výstupné tokeny
+jednotlivých agentov (Zberač, kontrola duplicít, Autorka, Factcheck,
+Korektúra, Fotoeditor a nezaradené volania) za posledný deň s behom,
+posledných 7 a posledných 30 kalendárnych dní vrátane dnešných priebežných
+údajov; deň zahŕňa všetky behy daného dňa. Cenu vstupu a výstupu v USD za
+1 milión tokenov nastavuje editor pre každého agenta zvlášť, ukladá sa
+serverovo do D1 tabuľky `agent_ceny` a ceny období sa z nej prepočítavajú
+okamžite pri úprave. Rola volania sa berie z metadát `bitoviny_rola`,
+pri starších záznamoch z `langgraph_node` (oprava a rozšírenie patria
+Autorke) alebo z názvu samostatnej trace.
+
 Po nasadení v privátnom okne skontrolujte presmerovanie na `/admin/`.
 Po prihlásení vyberte mesiac s reálnym behom, porovnajte denný počet s PR a
 kliknutím na cenu overte modely a nulové ceny oproti projektu v Langfuse.
@@ -152,13 +163,15 @@ kliknutím na cenu overte modely a nulové ceny oproti projektu v Langfuse.
 
 Databáza Cloudflare D1 `bitoviny-statistiky` (EÚ, väzba `STATISTIKY_DB`)
 uchováva po jednom súhrne na ukončený kalendárny deň: cenu, počty volaní,
-chýbajúce ceny, chyby a rovnaké ukazovatele po modeloch. Neobsahuje prompty,
+chýbajúce ceny, chyby, rovnaké ukazovatele po modeloch a tokeny podľa
+agentov. Neobsahuje prompty,
 výstupy ani kľúče. Články ďalej čítame z trvalej histórie GitHubu.
 
 Workflow **Archív štatistík** beží denne (07:41 UTC) a dá sa spustiť ručne
 z hlavnej vetvy. Podpísaným GitHub OIDC tokenom zavolá interný endpoint.
 Cloudflare použije existujúce Viewer kľúče, načíta pri prvom behu posledných
-28 celých dní a potom dopĺňa chýbajúce dni v tomto okne a opakovane overí
+28 celých dní (po nasadení rozpisu podľa agentov takto spätne doplní aj
+historické dni) a potom dopĺňa chýbajúce dni v tomto okne a opakovane overí
 posledný týždeň. Nevyžaduje nové trvalé tajomstvo ani volania LLM.
 Existujúci deň sa aktualizuje, staré dni sa nemažú. Neúplný mesiac sa
 označí počtom dostupných dní. Dnešné priebežné údaje sa načítavajú živo
