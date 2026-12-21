@@ -1,0 +1,395 @@
+{
+  "slug": "pocitacovy-zdroj-so-zabudovanou-bateriou-udrzi-zostavu-v-chode-aj-pri-vypadku-el",
+  "datum_sprav": "2026-12-20",
+  "dovod_vyberu": "Nové napájacie zdroje s integrovanou batériou umožňujú PC fungovať počas výpadkov, čo je relevantné pre domácnosti a firmy v EÚ.",
+  "poznamky_pre_editora": "Vypustila som zmienku o Slovensku a EÚ, keďže sa v zdrojoch nenachádzala. Upravila som tiež označenie USB portu z USB-C na presnejšie USB PD podľa zdroja.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý a všetky tvrdenia v ňom majú priamu oporu v poskytnutom zdrojovom článku. Žiadne vecné chyby ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 15,
+        "potvrdenych": 14,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 13,
+        "potvrdenych": 13,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť FSP predstavila napájacie zdroje radu EnerXCube s integrovanou batériou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Taiwanese power supply specialist FSP has released a new range of PC PSUs designed to keep your desktop running after a power outage or blackout. The EnerXCube 450-M and EnerXCube 550-M look like traditional ATX PSUs but include a 15.2Wh LiFePO4 battery backup.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové napájacie zdroje z radu EnerXCube 450-M a EnerXCube 550-M vyzerajú ako bežné ATX jednotky, no ukrývajú záložnú batériu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The EnerXCube 450-M and EnerXCube 550-M look like traditional ATX PSUs but include a 15.2Wh LiFePO4 battery backup.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "EnerXCube využíva priamu jednosmernú zálohu DC/DC",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "offer efficient pure DC backup. FPS claims its DC/DC tech also works",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrobca tvrdí, že táto technológia dosahuje prepnutie s nulovým oneskorením",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "achieving zero-millisecond, zero-interruption switching",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Produktové listy uvádzajú, že batéria udrží počítač so spotrebou 550 wattov v chode približne 10 minút, pričom pri nižšom zaťažení môže byť tento čas podstatne dlhší",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Product data sheets indicate these battery cells could keep a PC system consuming 550W running for another 10 minutes (or for much longer in lighter workloads).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do tela zdroja zakomponovali napájací port typu USB PD s výkonom 65 wattov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "features a 65W USB PD power port",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cez tento konektor možno počas výpadku prúdu priamo napájať monitor",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "That’s been integrated to simultaneously drive a display during power outages.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Záložné riešenia sú čoraz potrebnejšie pre rýchly rozvoj výpočtového výkonu umelej inteligencie, časté extrémne výkyvy počasia a čoraz náročnejšie výzvy spojené s odolnosťou rozvodných sietí v rôznych krajinách",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the rapid development of artificial intelligence computing power, frequent extreme weather events, and increasingly severe challenges from insufficient power grid resilience in various countries",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vo vnútri napájacieho zdroja sa nachádzajú dobíjateľné lítium-železo-fosfátové články (LiFePO4)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "FSP chose LiFePO4 rechargable cells",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa odhadov výrobcu články zvládnu viac než 2 000 nabíjacích cyklov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It reckons that they have a life exceeding 2,000 cycles.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér FSP Guardian umožňuje skontrolovať zdravie jednotlivých batériových článkov, zobrazuje varovanie pri nízkej úrovni energie a zaznamenáva aj celkový počet zachytených výpadkov napájania",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "FPS’s Guardian PSU monitoring software includes support for EnerXCube tech. Thus, via this software status window, you’ll be able to check the battery health of all the constituent cells, and there’s even a low battery alert, and outages tally.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrobca zatiaľ nespresnil termín uvedenia na trh ani príplatok oproti bežným napájacím zdrojom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "FSP hasn’t yet revealed when they will arrive and what kind of price premium the technology will involve.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšie podrobnosti by mohli byť zverejnené na nadchádzajúcom veľtrhu CES",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Perhaps we'll find out at CES 2027 shortly.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "výpočtového výkonu umelej inteligencije, časté",
+        "opravene": "výpočtového výkonu umelej inteligencie, časté",
+        "dovod": "gramatika - tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " EnerXCube 550-M na prvý pohľad vyzerajú ako bežné ATX jednotky, no vo svojom vnútri",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-millisecond",
+        "kontext": "ahuje prepnutie s nulovým oneskorením („zero-millisecond, zero-interruption switching“). Zostava",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-interruption",
+        "kontext": "nulovým oneskorením („zero-millisecond, zero-interruption switching“). Zostava tak nepocíti ani k",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "switching",
+        "kontext": "m („zero-millisecond, zero-interruption switching“). Zostava tak nepocíti ani krátky výpa",
+        "navrhy": [
+          "switch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dobíjateľné",
+        "kontext": "vnútri napájacieho zdroja sa nachádzajú dobíjateľné lítium-železo-fosfátové články (LiFePO4",
+        "navrhy": [
+          "dobíja teľné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "lítium-železo-fosfátové",
+        "kontext": "acieho zdroja sa nachádzajú dobíjateľné lítium-železo-fosfátové články (LiFePO4). FSP tento typ akumulá",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -17 +17 @@\n-Spoločnosť FSP vysvetľuje príchod nového radu potrebami modernej doby. Ako uviedla vo svojej správe, záložné riešenia sú čoraz potrebnejšie pre „rýchly rozvoj výpočtového výkonu umelej inteligencije, časté extrémne výkyvy počasia a čoraz náročnejšie výzvy spojené s odolnosťou rozvodných sietí v rôznych krajinách“.\n+Spoločnosť FSP vysvetľuje príchod nového radu potrebami modernej doby. Ako uviedla vo svojej správe, záložné riešenia sú čoraz potrebnejšie pre „rýchly rozvoj výpočtového výkonu umelej inteligencie, časté extrémne výkyvy počasia a čoraz náročnejšie výzvy spojené s odolnosťou rozvodných sietí v rôznych krajinách“."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/zzDLSp2c7yBWL9FuKocWEA-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/zzDLSp2c7yBWL9FuKocWEA-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "FSP BBU PSUs",
+        "popisok": "FSP BBU PSUs",
+        "kredit": "FSP",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (FSP): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/zzDLSp2c7yBWL9FuKocWEA.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "FSP BBU PSUs",
+        "popisok": "FSP BBU PSUs",
+        "kredit": "(Image credit: FSP )",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (FSP): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/EXzgFMoXqFkyKExUioTiBA.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "FSP BBU PSUs",
+        "popisok": "FSP BBU PSUs",
+        "kredit": "(Image credit: FSP )",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (FSP): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/EXzgFMoXqFkyKExUioTiBA-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "FSP BBU PSUs",
+        "popisok": "",
+        "kredit": "(Image credit: FSP )",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (FSP): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/zzDLSp2c7yBWL9FuKocWEA.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "FSP BBU PSUs",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zzDLSp2c7yBWL9FuKocWEA.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "FSP BBU PSUs",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/56vqMYLDaKRHPhHZgbADFR.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Mark Tyson",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "FSP power supply",
+      "computer power supply",
+      "server battery backup"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FSP_PC_Power_Supply_IMG_8106.JPG/1280px-FSP_PC_Power_Supply_IMG_8106.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FSP_PC_Power_Supply_IMG_8106.JPG/1280px-FSP_PC_Power_Supply_IMG_8106.JPG",
+        "nazov": "FSP PC Power Supply IMG 8106.JPG",
+        "autor": "Hans Haase",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:FSP_PC_Power_Supply_IMG_8106.JPG",
+        "povod": "wikimedia",
+        "dopyt": "FSP power supply"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Server_room_backup_power_generator_%282%29_-_IMG_0449.jpg/1280px-Server_room_backup_power_generator_%282%29_-_IMG_0449.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Server_room_backup_power_generator_%282%29_-_IMG_0449.jpg/1280px-Server_room_backup_power_generator_%282%29_-_IMG_0449.jpg",
+        "nazov": "Server room backup power generator (2) - IMG 0449.jpg",
+        "autor": "Jemimus",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Server_room_backup_power_generator_(2)_-_IMG_0449.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server battery backup"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Power_Supply_ATX-450PNF.jpg/1280px-Power_Supply_ATX-450PNF.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Power_Supply_ATX-450PNF.jpg/1280px-Power_Supply_ATX-450PNF.jpg",
+        "nazov": "Power Supply ATX-450PNF.jpg",
+        "autor": "Victor Korniyenko",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Power_Supply_ATX-450PNF.jpg",
+        "povod": "wikimedia",
+        "dopyt": "FSP power supply"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/MCLI_Server_%22Farm%22_%284055376%29.jpg/1280px-MCLI_Server_%22Farm%22_%284055376%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/MCLI_Server_%22Farm%22_%284055376%29.jpg/1280px-MCLI_Server_%22Farm%22_%284055376%29.jpg",
+        "nazov": "MCLI Server \"Farm\" (4055376).jpg",
+        "autor": "cogdogblog",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:MCLI_Server_%22Farm%22_(4055376).jpg",
+        "povod": "wikimedia",
+        "dopyt": "server battery backup"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/PC_Netzteil_FSP350-60MDN_Rev._A_Ansicht_1.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/f/f9/PC_Netzteil_FSP350-60MDN_Rev._A_Ansicht_1.jpg",
+        "nazov": "PC Netzteil FSP350-60MDN Rev. A Ansicht 1.jpg",
+        "autor": "Thiemo Schuff",
+        "licencia": "CC BY-SA 3.0 de",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:PC_Netzteil_FSP350-60MDN_Rev._A_Ansicht_1.jpg",
+        "povod": "wikimedia",
+        "dopyt": "FSP power supply"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/PC_Netzteil_FSP350-60MDN_Rev._A_2.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/b/ba/PC_Netzteil_FSP350-60MDN_Rev._A_2.jpg",
+        "nazov": "PC Netzteil FSP350-60MDN Rev. A 2.jpg",
+        "autor": "Thiemo Schuff",
+        "licencia": "CC BY-SA 3.0 de",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:PC_Netzteil_FSP350-60MDN_Rev._A_2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "FSP power supply"
+      }
+    ],
+    "prompt_ilustracie": "A modern computer power supply unit glowing with a subtle internal battery light, technical schematic background, studio lighting."
+  },
+  "prompt_ilustracie": "A modern computer power supply unit glowing with a subtle internal battery light, technical schematic background, studio lighting.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/c46137daa085426cc9f5a51372fa1510",
+  "text_agentov": {
+    "titulok": "Počítačový zdroj so zabudovanou batériou udrží zostavu v chode aj pri výpadku elektriny",
+    "perex": "Spoločnosť FSP predstavila napájacie zdroje radu EnerXCube s integrovanou batériou, ktoré pri výpadku prúdu poskytnú počítaču čas na bezpečné vypnutie.",
+    "telo": "Taiwanský špecialista na napájacie komponenty FSP predstavil netradičné riešenie pre stolné počítače. Nové napájacie zdroje z radu EnerXCube 450-M a EnerXCube 550-M na prvý pohľad vyzerajú ako bežné ATX jednotky, no vo svojom vnútri ukrývajú záložnú batériu. Tá zabezpečí chod počítača aj vo chvíli, keď v sieti náhle vypadne elektrický prúd, takže používateľ získa dostatok času na uloženie rozpracovanej práce a korektné vypnutie operačného systému.\n\n## Priame napájanie bez oneskorenia\n\nBežným spôsobom ochrany pred výpadkami elektrickej siete bývajú externé záložné zdroje (UPS). FSP však argumentuje, že integrované riešenie šetrí priestor na pracovisku a zjednodušuje celú inštaláciu. Kým klasické externé stanice bežne prevádzajú striedavý prúd na jednosmerný a pri napájaní z batérie opäť späť na striedavý, EnerXCube využíva priamu jednosmernú zálohu DC/DC.\n\nPodľa výrobcu táto technológia dosahuje prepnutie s nulovým oneskorením („zero-millisecond, zero-interruption switching“). Zostava tak nepocíti ani krátky výpadok napätia, ktorý by inak viedol k okamžitému reštartu počítača. Produktové listy uvádzajú, že batéria udrží počítač so spotrebou 550 wattov v chode približne 10 minút, pričom pri nižšom zaťažení môže byť tento čas podstatne dlhší.\n\n## Myslelo sa aj na monitor\n\nZáchrana údajov pri náhlom výpadku vyžaduje okrem bežiaceho počítača aj funkčný displej. Inžinieri preto do tela zdroja zakomponovali napájací port typu USB PD s výkonom 65 wattov. Cez tento konektor možno počas výpadku prúdu priamo napájať monitor, aby používateľ nezostal pred čiernou obrazovkou.\n\nSpoločnosť FSP vysvetľuje príchod nového radu potrebami modernej doby. Ako uviedla vo svojej správe, záložné riešenia sú čoraz potrebnejšie pre „rýchly rozvoj výpočtového výkonu umelej inteligencie, časté extrémne výkyvy počasia a čoraz náročnejšie výzvy spojené s odolnosťou rozvodných sietí v rôznych krajinách“.\n\n## Dlhšia životnosť a prehľad v softvéri\n\nVo vnútri napájacieho zdroja sa nachádzajú dobíjateľné lítium-železo-fosfátové články (LiFePO4). FSP tento typ akumulátora zvolilo pre jeho kompaktnosť, nízku hmotnosť a dlhú výdrž. Podľa odhadov výrobcu články zvládnu viac než 2 000 nabíjacích cyklov.\n\nPrehľad o stave článkov sprostredkúva softvér FSP Guardian. Monitorovacia aplikácia v počítači umožňuje skontrolovať zdravie jednotlivých batériových článkov, zobrazuje varovanie pri nízkej úrovni energie a zaznamenáva aj celkový počet zachytených výpadkov napájania.\n\nVýrobca zatiaľ nespresnil termín uvedenia na trh ani príplatok oproti bežným napájacím zdrojom. Ako však poznamenal portál Tom's Hardware, ďalšie podrobnosti by mohli byť zverejnené na nadchádzajúcom veľtrhu CES."
+  }
+}
