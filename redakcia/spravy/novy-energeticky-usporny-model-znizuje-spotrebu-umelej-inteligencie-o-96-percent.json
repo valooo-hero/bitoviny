@@ -1,0 +1,401 @@
+{
+  "slug": "novy-energeticky-usporny-model-znizuje-spotrebu-umelej-inteligencie-o-96-percent",
+  "datum_sprav": "2026-12-20",
+  "dovod_vyberu": "Výskumníci vytvorili energeticky úsporný LLM, ktorý spotrebuje o 96 % menej energie – prelom pre udržateľný AI vývoj.",
+  "poznamky_pre_editora": "Zdroj obsahuje jediný článok z Tom's Hardware. Overil som všetky mená, počty parametrov a percentá presnosti. Článok presne dodržiava rozsah a fakty zo zdroja.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, nakoľko všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutom zdrojovom článku. Žiadne zásadné problémy ani nepresnosti sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 14,
+        "potvrdenych": 14,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 12,
+        "potvrdenych": 12,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nový energeticky úsporný model znižuje spotrebu umelej inteligencie o 96 percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "researchers develop an energy-efficient LLM that cuts energy use 96%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Inžinierom sa podarilo vyvinúť jazykový model, ktorý nahradil tradičné náročné výpočty jednoduchšou aritmetikou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "approach ditches matrix multiplication for simpler arithmetic without AI GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Inžinieri z University of California v Santa Cruz teraz predstavili novú technológiu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "engineers at the University of California, Santa Cruz , are working on a new technique",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napríklad model s 2,7 miliardy parametrov musí pri generovaní jediného tokenu vykonať približne 2,7 miliardy násobení.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "a 2.7-billion-parameter LLM would run about 2.7 billion multiplications to generate one token",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v novom modeli sú jednotlivé váhy obmedzené na tri možné hodnoty: mínus jeden, nula a plus jeden.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The team instead limited each weight to just three possible values: -1, 0, and +1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto neho použili rekurzívny mechanizmus s názvom MatMul-free Linear Gated Recurrent Unit, teda MLGRU.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "recurrent mechanism called MatMul-free Linear Gated Recurrent Unit (MLGRU)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "konkrétne na neuromorfných čipoch Intel Loihi 2.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Intel Loihi 2 neuromorphic chips that the team used for their research",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Naše mozgy nepotrebujú datacentrá na vytváranie jazyka...“ uviedol vedúci tímu a odborný asistent elektrotechniky a počítačového inžinierstva Jason Eshraghian.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "“Our brains don’t need data centers to generate language... team lead and Assistant Professor of Electrical and Computer Engineering Jason Eshraghian said",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa jeho slov model dosiahol viac ako 96-percentnú úsporu energie v porovnaní s bežnými transformátorovými modelmi na grafických kartách.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "where they used over 96% less energy than comparable transformers on GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tím úspešne vytvoril tri rôzne verzie modelu s počtom parametrov 370 miliónov, 1,3 miliardy a 2,7 miliardy.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The researchers have built three models with 370 million, 1.3 billion, and 2.7 billion parameters",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Priemerne dosiahli presnosť 49,9 percenta naprieč šiestimi benchmarkmi, zatiaľ čo bežné modely dosiahli 50,7 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "getting an average accuracy of 49.9% across six benchmarks, compared to 50.7% for the latter",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V niektorých testoch, ako napríklad ARC-Challenge a OpenBookQA, dokonca novinka skórovala vyššie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In fact, it even scored higher on ARC-Challenge and OpenBookQA",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "na smartfónoch a nositeľných zariadení bez",
+        "opravene": "na smartfónoch a nositeľných zariadeniach bez",
+        "dovod": "zhoda v páde",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "menšie",
+        "kontext": "i a sprístupniť pokročilé modely aj pre menšie prenosné zariadenia.\n\n## Náhrada matico",
+        "navrhy": [
+          "malé"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (menšie) \"malé\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenu",
+        "kontext": "parametrov musí pri generovaní jediného tokenu vykonať približne 2,7 miliardy násobení",
+        "navrhy": [
+          "topenú",
+          "točenú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neuromorfných",
+        "kontext": "anie a základné násobenie.\n\n## Využitie neuromorfných čipov\n\nOkrem samotných výpočtov vedci n",
+        "navrhy": [
+          "neteomorfných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neuromorfných",
+        "kontext": "zgom inšpirovaných čipoch, konkrétne na neuromorfných čipoch Intel Loihi 2.\n\n„Naše mozgy nepo",
+        "navrhy": [
+          "neteomorfných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "datacentrá",
+        "kontext": "Intel Loihi 2.\n\n„Naše mozgy nepotrebujú datacentrá na vytváranie jazyka, takže čo nám brán",
+        "navrhy": [
+          "fitcentra",
+          "fitcentrá"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ian. Podľa jeho slov model dosiahol viac ako 96-percentnú úsporu energie v porovnaní",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "tektúra dosahuje takmer rovnakú presnosť ako tradičné jazykové modely. Priemerne dos",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "benchmarkmi",
+        "kontext": "presnosť 49,9 percenta naprieč šiestimi benchmarkmi, zatiaľ čo bežné modely dosiahli 50,7 p",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfónoch",
+        "kontext": " by v budúcnosti mohli bežať lokálne na smartfónoch a nositeľných zariadeniach bez nutnosti",
+        "navrhy": [
+          "Martinoch",
+          "Marťanoch",
+          "kartónoch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nositeľných",
+        "kontext": "ti mohli bežať lokálne na smartfónoch a nositeľných zariadeniach bez nutnosti spoliehať sa ",
+        "navrhy": [
+          "nositeľ ných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudové",
+        "kontext": "riadeniach bez nutnosti spoliehať sa na cloudové služby. V gigawattových dátových centrá",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gigawattových",
+        "kontext": "osti spoliehať sa na cloudové služby. V gigawattových dátových centrách by zase mohli pomôcť ",
+        "navrhy": [
+          "kilowattových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -23 +23 @@\n-Okrem nižšej spotreby energie vyžaduje nová architektúra aj menej pamäte, čo uľahčuje kompresiu informácií do kompaktnejšieho priestoru. Takéto modely by v budúcnosti mohli bežať lokálne na smartfónoch a nositeľných zariadení bez nutnosti spoliehať sa na cloudové služby. V gigawattových dátových centrách by zase mohli pomôcť spracovávať viac úloh naraz a znížiť tlak na dodávky energie aj pamäťových čipov.\n+Okrem nižšej spotreby energie vyžaduje nová architektúra aj menej pamäte, čo uľahčuje kompresiu informácií do kompaktnejšieho priestoru. Takéto modely by v budúcnosti mohli bežať lokálne na smartfónoch a nositeľných zariadeniach bez nutnosti spoliehať sa na cloudové služby. V gigawattových dátových centrách by zase mohli pomôcť spracovávať viac úloh naraz a znížiť tlak na dodávky energie aj pamäťových čipov."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Intel_4004_Microprocessor_1971.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/T6XFraUQWtJWGr3ZneeERk-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Intel AI chip",
+      "AI accelerator",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Intel_4004_Microprocessor_1971.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/58/Intel_4004_Microprocessor_1971.jpg",
+        "nazov": "Intel 4004 Microprocessor 1971.jpg",
+        "autor": "OpenAI ChatGPT (GPT-6)",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Intel_4004_Microprocessor_1971.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Intel AI chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/7594/28799579322_f9e3ce8511_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b52e7dfb-5b36-417b-8387-f8d7fd8c07e3/thumb/",
+        "nazov": "Intelligence Inside: the future of AI and computation",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/28799579322",
+        "povod": "openverse",
+        "dopyt": "Intel AI chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg/1280px-Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg/1280px-Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "nazov": "Raspberry Pi 5 Hailo AI Accelerator Module.jpg",
+        "autor": "RetroEditor",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/AI_Accelerators_Component_hardware-Pic_for_use.png",
+        "nahlad": "https://api.openverse.org/v1/images/109bf8da-7bde-442e-981b-f1a2ca229cee/thumb/",
+        "nazov": "AI Accelerators Component hardware-Pic for use",
+        "autor": "BobbyJSmith1972",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=177844380",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Moore%27s_Law_Update_%E2%80%94_for_128_years_-_54181414828.jpg/1280px-The_Moore%27s_Law_Update_%E2%80%94_for_128_years_-_54181414828.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Moore%27s_Law_Update_%E2%80%94_for_128_years_-_54181414828.jpg/1280px-The_Moore%27s_Law_Update_%E2%80%94_for_128_years_-_54181414828.jpg",
+        "nazov": "The Moore's Law Update — for 128 years - 54181414828.jpg",
+        "autor": "Steve Jurvetson",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:The_Moore%27s_Law_Update_%E2%80%94_for_128_years_-_54181414828.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Intel AI chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/805/26052003087_45d0e6ef85_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/825a7415-c0f9-43ba-8515-cf4622621804/thumb/",
+        "nazov": "Congrats to Mythic on their $40M Series B, led by Softbank",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/26052003087",
+        "povod": "openverse",
+        "dopyt": "Intel AI chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Maixduino.SipeedM1.jpg/1280px-Maixduino.SipeedM1.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Maixduino.SipeedM1.jpg/1280px-Maixduino.SipeedM1.jpg",
+        "nazov": "Maixduino.SipeedM1.jpg",
+        "autor": "Popolon",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Maixduino.SipeedM1.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI accelerator"
+      }
+    ],
+    "prompt_ilustracie": "An abstract digital visualization of an energy-efficient neural network chip glowing with low power green lines and binary code."
+  },
+  "prompt_ilustracie": "An abstract digital visualization of an energy-efficient neural network chip glowing with low power green lines and binary code.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/532eba163dc4686833027914c404ba3d",
+  "text_agentov": {
+    "titulok": "Nový energeticky úsporný model znižuje spotrebu umelej inteligencie o 96 percent",
+    "perex": "Inžinierom sa podarilo vyvinúť jazykový model, ktorý nahradil tradičné náročné výpočty jednoduchšou aritmetikou. Na generovanie textu spotrebuje len minimum energie.",
+    "telo": "Prevádzka a inferencia umelej inteligencie si vyžadujú značné množstvo elektrickej energie, čo vedie vývojárov k hľadaniu nových spôsobov, ako znížiť energetickú náročnosť týchto systémov. Hoci tréning modelov je náročnejší, samotná prevádzka pri veľkom rozsahu predstavuje obrovskú záťaž. Inžinieri z University of California v Santa Cruz teraz predstavili novú technológiu, ktorá dokáže výrazne znížiť spotrebu energie pri inferencii a sprístupniť pokročilé modely aj pre menšie prenosné zariadenia.\n\n## Náhrada maticového násobenia\n\nTradičné jazykové modely sa spoliehajú na maticové násobenie, ktoré je mimoriadne náročné na zdroje. Napríklad model s 2,7 miliardy parametrov musí pri generovaní jediného tokenu vykonať približne 2,7 miliardy násobení. Výskumný tím tento prístup nahradil metódou nazývanou jazykové modelovanie bez maticového násobenia alebo skrátene MatMul-free LM.\n\nV novom modeli sú jednotlivé váhy obmedzené na tri možné hodnoty: mínus jeden, nula a plus jeden. To znamená, že systém namiesto zložitých operácií iba odčítava, preskakuje alebo pripočítava vstup. Tieto zmeny zjednodušujú aritmetickú zložitosť a presúvajú hlavnú záťaž na sčítavanie, odčítavanie a základné násobenie.\n\n## Využitie neuromorfných čipov\n\nOkrem samotných výpočtov vedci nahradili aj tradičný mechanizmus pozornosti. Namiesto neho použili rekurzívny mechanizmus s názvom MatMul-free Linear Gated Recurrent Unit, teda MLGRU. Tento systém vytvára priebežný súhrn doteraz spracovaných informácií a aktualizuje ho pri príchode nových údajov. Vďaka týmto inováciám dokázali model spustiť na mozgom inšpirovaných čipoch, konkrétne na neuromorfných čipoch Intel Loihi 2.\n\n„Naše mozgy nepotrebujú datacentrá na vytváranie jazyka, takže čo nám bráni používať jazykové modely, ktoré by vám pomáhali celý deň na jediné nabitie batérie?“ uviedol vedúci tímu a odborný asistent elektrotechniky a počítačového inžinierstva Jason Eshraghian. Podľa jeho slov model dosiahol viac ako 96-percentnú úsporu energie v porovnaní s bežnými transformátorovými modelmi na grafických kartách.\n\n## Presnosť a budúcnosť technológie\n\nTím úspešne vytvoril tri rôzne verzie modelu s počtom parametrov 370 miliónov, 1,3 miliardy a 2,7 miliardy. Testovania ukázali, že nová architektúra dosahuje takmer rovnakú presnosť ako tradičné jazykové modely. Priemerne dosiahli presnosť 49,9 percenta naprieč šiestimi benchmarkmi, zatiaľ čo bežné modely dosiahli 50,7 percenta. V niektorých testoch, ako napríklad ARC-Challenge a OpenBookQA, dokonca novinka skórovala vyššie.\n\nOkrem nižšej spotreby energie vyžaduje nová architektúra aj menej pamäte, čo uľahčuje kompresiu informácií do kompaktnejšieho priestoru. Takéto modely by v budúcnosti mohli bežať lokálne na smartfónoch a nositeľných zariadeniach bez nutnosti spoliehať sa na cloudové služby. V gigawattových dátových centrách by zase mohli pomôcť spracovávať viac úloh naraz a znížiť tlak na dodávky energie aj pamäťových čipov."
+  }
+}
