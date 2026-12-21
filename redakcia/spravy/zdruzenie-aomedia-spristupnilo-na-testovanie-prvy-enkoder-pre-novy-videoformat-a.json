@@ -1,0 +1,582 @@
+{
+  "slug": "zdruzenie-aomedia-spristupnilo-na-testovanie-prvy-enkoder-pre-novy-videoformat-a",
+  "datum_sprav": "2026-12-20",
+  "dovod_vyberu": "Intel‑podporovaný open‑source AV2 enkodér je dostupný na testovanie a môže zlepšiť video kompresiu pre vývojárov.",
+  "poznamky_pre_editora": "Podľa nálezu factchestera som odstránila nepodloženú zmienku o Slovensku a Európskej únii.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je stopercentne spoľahlivý a všetky tvrdenia verne a presne vychádzajú zo zdrojového článku. Žiadne vecné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 10,
+        "potvrdenych": 9,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Združenie AOMedia sprístupnilo na testovanie prvý enkodér pre nový videoformát AV2",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Alliance for Open Media has released the first preliminary open-source AV2 encoder designed for practical applications and public testing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Open-source projekt SVT-AV2, na ktorom spolupracuje aj Intel, prináša prvý softvér na kódovanie formátu AV2.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Intel-backed SVT-AV2 project aims to enable computationally efficient video compression",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa tvorcov má ponúknuť o 30 % vyššiu efektivitu než AV1.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AOMedia claimed that AV2 is typically 30% more efficient than AV1 which is significant.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Konzorcium Alliance for Open Media (AOMedia) vydalo prvú predbežnú verziu open-source enkodéra SVT-AV2",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Alliance for Open Media has released the first preliminary open-source AV2 encoder",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O vydaní softvéru informoval portál Phoronix, na, ktorý sa odvoláva Tom's Hardware.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "reports Phoronix",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt vyvíjaný s podporou spoločnosti Intel a ďalších prispievateľov predstavuje významný krok smerom k budúcemu komerčnému nasadeniu formátu AV2.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The development of SVT-AV2 (Scalable Video Technology for AV2) by Intel and other contributors was confirmed several months ago",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Formát AV2 nadväzuje na svojho predchodcu AV1.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AV2 is the successor to AV1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobne ako on vzniká ako bezplatná alternatíva k proprietárnym štandardom, ktoré vyžadujú licenčné poplatky, akými sú HEVC (H.265) alebo novší VVC (H.266).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AV2 is the successor to AV1, a royalty-free video compression format developed by AOMedia as an alternative to standards that involve patent licensing fees, such as HEVC (H.265) and VVC (H.266).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Špecifikáciu verzie AV2 1.0 predstavilo konzorcium AOMedia už skôr v tomto roku.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "after the Alliance for Open Media (AOMedia) released the AV2 1.0 specification earlier this year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový štandard prináša pokročilejšie kompresné mechanizmy zamerané na zníženie dátového toku pri zachovaní rovnakej vizuálnej kvality.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AV2 introduces more sophisticated compression mechanisms to reduce the bitrate required to deliver video of comparable visual quality.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Združenie AOMedia uvádza, že AV2 dosahuje zvyčajne o 30 % vyššiu efektivitu v porovnaní s formátom AV1.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AOMedia claimed that AV2 is typically 30% more efficient than AV1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre veľkých prevádzkovateľov streamovacích služieb, ako je Netflix, či cloudové platformy typu AWS by takéto zlepšenie v budúcnosti znamenalo citeľné zníženie nárokov na šírku sieťového pásma a objem úložného priestoru.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "For video streaming companies like Netflix or their partners AWS, that distribute vast amounts of video content, such improvements could translate into substantial reductions in network bandwidth and ultimately storage requirements.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotný enkodér nesie názov SVT-AV2 (Scalable Video Technology for AV2) a je oficiálnym projektom konzorcia AOMedia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The development of SVT-AV2 (Scalable Video Technology for AV2) ... The encoder, which is currently at version 0.1-rc2, is an official AOMedia project",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K dispozícii je pod licenciou BSD-3-Clause-Clear vo verzii 0.1-rc2.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The encoder, which is currently at version 0.1-rc2, is an official AOMedia project distributed under the BSD-3-Clause-Clear license.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Záujemcovia o experimentovanie s novou technológiou už majú k dispozícii aj nástroj s príkazovým riadkom nazvaný svtav2.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The software already features a command-line encoder dubbed svtav2, which enables interested parties to experiment with the technology.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom vývojárov je vyvážiť kompresnú efektivitu, výpočtové nároky a schopnosť škálovania naprieč viacerými procesorovými jadrami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the new encoder is designed to balance compression efficiency, compute requirements, and scalability across multiple CPU cores.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér má v budúcnosti obsluhovať streamovacie služby, živé televízne vysielanie, komunikáciu v reálnom čase aj kompresiu statických fotografií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The developers intend to address a variety of workloads, including video streaming services, live broadcasts, real-time communications, and still-image compression",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do produkčného nasadenia však softvér ešte čaká dlhá cesta.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Although the software is far from production-ready, its release represents an important milestone",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasné vydanie totiž postráda množstvo zásadných funkcií. Chýba syntéza filmového zrna, podpora metadát pre HDR, signalizácia farebných profilov, bezstratová kompresia, zmena veľkosti snímok či referenčné škálovanie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "For now, SVT-AV2 lacks numerous capabilities, including film grain synthesis, HDR metadata, color description signaling, frame resizing, reference scaling, switch frames, lossless compression , and segmentation",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre tieto obmedzenia nie je softvér zatiaľ vhodný pre komerčnú distribúciu ani profesionálnu video produkciu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "which means that it can already compress video, but it cannot yet adequately address many requirements of commercial video distribution and professional video production.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dostupnosť prvotného softvéru neznamená okamžitý prechod trhu na nový formát.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "availability of a video compression specification and reference software does not automatically make a format economically viable or ready for commercial deployment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Veľkí poskytovatelia videa musia najskôr overiť ekonomickú stránku veci a zistiť, či vyššie kompresné zisky vyvážia výpočtové náklady pri kódovaní.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Large video streaming providers need encoders that can deliver desired compression ratios at reasonable computational costs... potential adopters will need to assess the economics of AV2 relative to mature AV1 implementations",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ nie je jasné, aké nároky na hardvér bude mať plne odladený enkodér AV2 v porovnaní s vyspelými nástrojmi pre AV1.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it remains to be seen how compute requirements of mature AV2 encoders will compare to those of their AV1 counterparts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rozhodujúcim faktorom pre masové rozšírenie medzi spotrebiteľov bude dostupnosť hardvérovo akcelerovaných dekodérov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "widespread adoption of AV2 for consumer applications will largely depend on the availability of hardware-accelerated decoders",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým sa podpora nového štandardu objaví v bežných počítačových procesoroch, samostatných grafických kartách, mobilných čipoch a televízoroch, môže to trvať niekoľko rokov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "in client processors, GPUs , mobile SoCs, and television processors, a transition that could take years.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "pre nový video formát",
+        "opravene": "pre nový videoformát",
+        "dovod": "spojove psanie slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "perex",
+        "povodne": "o 30 percent",
+        "opravene": "o 30 %",
+        "dovod": "typografia percent",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "o 30 percent",
+        "opravene": "o 30 %",
+        "dovod": "typografia percent",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na ktorý sa",
+        "opravene": "na, ktorý sa",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktorý\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "enkodér",
+        "kontext": "AOMedia sprístupnilo na testovanie prvý enkodér pre nový videoformát AV2",
+        "navrhy": [
+          "en kodér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "videoformát",
+        "kontext": "ilo na testovanie prvý enkodér pre nový videoformát AV2",
+        "navrhy": [
+          "video formát"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": " (AOMedia) vydalo prvú predbežnú verziu open-source enkodéra SVT-AV2, ktorý je určený na ve",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "enkodéra",
+        "kontext": "ydalo prvú predbežnú verziu open-source enkodéra SVT-AV2, ktorý je určený na verejné tes",
+        "navrhy": [
+          "en kodéra"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "väzuje na svojho predchodcu AV1. Podobne ako on vzniká ako bezplatná alternatíva k p",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ho predchodcu AV1. Podobne ako on vzniká ako bezplatná alternatíva k proprietárnym š",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pokročilejšie",
+        "kontext": "ôr v tomto roku.\n\nNový štandard prináša pokročilejšie kompresné mechanizmy zamerané na znížen",
+        "navrhy": [
+          "pokročilé"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (pokročilejšie) \"pokročilé\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "streamovacích",
+        "kontext": "mátom AV1. Pre veľkých prevádzkovateľov streamovacích služieb, ako je Netflix, či cloudové pl",
+        "navrhy": [
+          "stravovacích"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudové",
+        "kontext": "reamovacích služieb, ako je Netflix, či cloudové platformy typu AWS by takéto zlepšenie ",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "enkodér",
+        "kontext": "softvér s mnohými obmedzeniami\n\nSamotný enkodér nesie názov SVT-AV2 (Scalable Video Tec",
+        "navrhy": [
+          "en kodér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "škálovania",
+        "kontext": "fektivitu, výpočtové nároky a schopnosť škálovania naprieč viacerými procesorovými jadrami",
+        "navrhy": [
+          "spaľovania",
+          "šalovania",
+          "škárovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "streamovacie",
+        "kontext": "ami. Softvér má v budúcnosti obsluhovať streamovacie služby, živé televízne vysielanie, komu",
+        "navrhy": [
+          "stravovacie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "metadát",
+        "kontext": ". Chýba syntéza filmového zrna, podpora metadát pre HDR, signalizácia farebných profilo",
+        "navrhy": [
+          "metadáta"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "škálovanie",
+        "kontext": "ia, zmena veľkosti snímok či referenčné škálovanie. Pre tieto obmedzenia nie je softvér za",
+        "navrhy": [
+          "spaľovanie",
+          "šalovanie",
+          "škárovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyššie",
+        "kontext": "iť ekonomickú stránku veci a zistiť, či vyššie kompresné zisky vyvážia výpočtové nákla",
+        "navrhy": [
+          "vysoké"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (vyššie) \"vysoké\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "enkodér",
+        "kontext": "ároky na hardvér bude mať plne odladený enkodér AV2 v porovnaní s vyspelými nástrojmi p",
+        "navrhy": [
+          "en kodér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hardvérovo",
+        "kontext": "nie medzi spotrebiteľov bude dostupnosť hardvérovo akcelerovaných dekodérov. Kým sa podpor",
+        "navrhy": [
+          "hardvérov",
+          "hardvérovom",
+          "hardvérovou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "akcelerovaných",
+        "kontext": "potrebiteľov bude dostupnosť hardvérovo akcelerovaných dekodérov. Kým sa podpora nového štanda",
+        "navrhy": [
+          "akceleračných",
+          "akceptovaných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Združenie AOMedia sprístupnilo na testovanie prvý enkodér pre nový video formát AV2\n+# Združenie AOMedia sprístupnilo na testovanie prvý enkodér pre nový videoformát AV2\n@@ -3 +3 @@\n-Open-source projekt SVT-AV2, na ktorom spolupracuje aj Intel, prináša prvý softvér na kódovanie formátu AV2. Podľa tvorcov má ponúknuť o 30 percent vyššiu efektivitu než AV1.\n+Open-source projekt SVT-AV2, na ktorom spolupracuje aj Intel, prináša prvý softvér na kódovanie formátu AV2. Podľa tvorcov má ponúknuť o 30 % vyššiu efektivitu než AV1.\n@@ -5 +5 @@\n-Konzorcium Alliance for Open Media (AOMedia) vydalo prvú predbežnú verziu open-source enkodéra SVT-AV2, ktorý je určený na verejné testovanie a overovanie novej generácie kompresie videa v praxi. O vydaní softvéru informoval portál Phoronix, na ktorý sa odvoláva Tom's Hardware. Projekt vyvíjaný s podporou spoločnosti Intel a ďalších prispievateľov predstavuje významný krok smerom k budúcemu komerčnému nasadeniu formátu AV2.\n+Konzorcium Alliance for Open Media (AOMedia) vydalo prvú predbežnú verziu open-source enkodéra SVT-AV2, ktorý je určený na verejné testovanie a overovanie novej generácie kompresie videa v praxi. O vydaní softvéru informoval portál Phoronix, na, ktorý sa odvoláva Tom's Hardware. Projekt vyvíjaný s podporou spoločnosti Intel a ďalších prispievateľov predstavuje významný krok smerom k budúcemu komerčnému nasadeniu formátu AV2.\n@@ -11 +11 @@\n-Nový štandard prináša pokročilejšie kompresné mechanizmy zamerané na zníženie dátového toku pri zachovaní rovnakej vizuálnej kvality. Združenie AOMedia uvádza, že AV2 dosahuje zvyčajne o 30 percent vyššiu efektivitu v porovnaní s formátom AV1. Pre veľkých prevádzkovateľov streamovacích služieb, ako je Netflix, či cloudové platformy typu AWS by takéto zlepšenie v budúcnosti znamenalo citeľné zníženie nárokov na šírku sieťového pásma a objem úložného priestoru.\n+Nový štandard prináša pokročilejšie kompresné mechanizmy zamerané na zníženie dátového toku pri zachovaní rovnakej vizuálnej kvality. Združenie AOMedia uvádza, že AV2 dosahuje zvyčajne o 30 % vyššiu efektivitu v porovnaní s formátom AV1. Pre veľkých prevádzkovateľov streamovacích služieb, ako je Netflix, či cloudové platformy typu AWS by takéto zlepšenie v budúcnosti znamenalo citeľné zníženie nárokov na šírku sieťového pásma a objem úložného priestoru."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/U.S._Department_of_Energy_-_Science_-_419_001_009_%289951392055%29.jpg/1280px-U.S._Department_of_Energy_-_Science_-_419_001_009_%289951392055%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Alliance for Open Media",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Alliance for Open Media."
+      }
+    ],
+    "dopyty": [
+      "SVT-AV2 encoder",
+      "video encoding hardware",
+      "data center server"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/U.S._Department_of_Energy_-_Science_-_419_001_009_%289951392055%29.jpg/1280px-U.S._Department_of_Energy_-_Science_-_419_001_009_%289951392055%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/U.S._Department_of_Energy_-_Science_-_419_001_009_%289951392055%29.jpg/1280px-U.S._Department_of_Energy_-_Science_-_419_001_009_%289951392055%29.jpg",
+        "nazov": "U.S. Department of Energy - Science - 419 001 009 (9951392055).jpg",
+        "autor": "U.S. Department of Energy from United States",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_419_001_009_(9951392055).jpg",
+        "povod": "wikimedia",
+        "dopyt": "video encoding hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+        "nazov": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg",
+        "autor": "Lapalmauz",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+        "nazov": "BalticServers data center.jpg",
+        "autor": "BalticServers.com",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nazov": "DALL·E 2025-01-31 21.58.22 - A realistic image of the interior of a modern data center. The scene features long rows of tall, sleek server racks filled with blinking LED lights. T.webp",
+        "autor": "Cbrasil0",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall,_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "povod": "wikimedia",
+        "dopyt": "data center server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Open_Compute_Server_Front.jpg/1280px-Open_Compute_Server_Front.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Open_Compute_Server_Front.jpg/1280px-Open_Compute_Server_Front.jpg",
+        "nazov": "Open Compute Server Front.jpg",
+        "autor": "Robert.Harker",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Open_Compute_Server_Front.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center server"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract digital illustration of video compression technology with glowing data streams and open-source code elements on a dark background."
+  },
+  "prompt_ilustracie": "A symbolic abstract digital illustration of video compression technology with glowing data streams and open-source code elements on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/a63e0e1ded88398b21639d37fdb625c3",
+  "text_agentov": {
+    "titulok": "Združenie AOMedia sprístupnilo na testovanie prvý enkodér pre nový videoformát AV2",
+    "perex": "Open-source projekt SVT-AV2, na ktorom spolupracuje aj Intel, prináša prvý softvér na kódovanie formátu AV2. Podľa tvorcov má ponúknuť o 30 % vyššiu efektivitu než AV1.",
+    "telo": "Konzorcium Alliance for Open Media (AOMedia) vydalo prvú predbežnú verziu open-source enkodéra SVT-AV2, ktorý je určený na verejné testovanie a overovanie novej generácie kompresie videa v praxi. O vydaní softvéru informoval portál Phoronix, na, ktorý sa odvoláva Tom's Hardware. Projekt vyvíjaný s podporou spoločnosti Intel a ďalších prispievateľov predstavuje významný krok smerom k budúcemu komerčnému nasadeniu formátu AV2.\n\n## Vyššia efektivita bez licenčných poplatkov\n\nFormát AV2 nadväzuje na svojho predchodcu AV1. Podobne ako on vzniká ako bezplatná alternatíva k proprietárnym štandardom, ktoré vyžadujú licenčné poplatky, akými sú HEVC (H.265) alebo novší VVC (H.266). Špecifikáciu verzie AV2 1.0 predstavilo konzorcium AOMedia už skôr v tomto roku.\n\nNový štandard prináša pokročilejšie kompresné mechanizmy zamerané na zníženie dátového toku pri zachovaní rovnakej vizuálnej kvality. Združenie AOMedia uvádza, že AV2 dosahuje zvyčajne o 30 % vyššiu efektivitu v porovnaní s formátom AV1. Pre veľkých prevádzkovateľov streamovacích služieb, ako je Netflix, či cloudové platformy typu AWS by takéto zlepšenie v budúcnosti znamenalo citeľné zníženie nárokov na šírku sieťového pásma a objem úložného priestoru.\n\n## Experimentálny softvér s mnohými obmedzeniami\n\nSamotný enkodér nesie názov SVT-AV2 (Scalable Video Technology for AV2) a je oficiálnym projektom konzorcia AOMedia. K dispozícii je pod licenciou BSD-3-Clause-Clear vo verzii 0.1-rc2. Záujemcovia o experimentovanie s novou technológiou už majú k dispozícii aj nástroj s príkazovým riadkom nazvaný svtav2.\n\nCieľom vývojárov je vyvážiť kompresnú efektivitu, výpočtové nároky a schopnosť škálovania naprieč viacerými procesorovými jadrami. Softvér má v budúcnosti obsluhovať streamovacie služby, živé televízne vysielanie, komunikáciu v reálnom čase aj kompresiu statických fotografií. Do produkčného nasadenia však softvér ešte čaká dlhá cesta. Súčasné vydanie totiž postráda množstvo zásadných funkcií. Chýba syntéza filmového zrna, podpora metadát pre HDR, signalizácia farebných profilov, bezstratová kompresia, zmena veľkosti snímok či referenčné škálovanie. Pre tieto obmedzenia nie je softvér zatiaľ vhodný pre komerčnú distribúciu ani profesionálnu video produkciu.\n\n## Hardvérová podpora potrvá roky\n\nDostupnosť prvotného softvéru neznamená okamžitý prechod trhu na nový formát. Veľkí poskytovatelia videa musia najskôr overiť ekonomickú stránku veci a zistiť, či vyššie kompresné zisky vyvážia výpočtové náklady pri kódovaní. Zatiaľ nie je jasné, aké nároky na hardvér bude mať plne odladený enkodér AV2 v porovnaní s vyspelými nástrojmi pre AV1.\n\nRozhodujúcim faktorom pre masové rozšírenie medzi spotrebiteľov bude dostupnosť hardvérovo akcelerovaných dekodérov. Kým sa podpora nového štandardu objaví v bežných počítačových procesoroch, samostatných grafických kartách, mobilných čipoch a televízoroch, môže to trvať niekoľko rokov."
+  }
+}
