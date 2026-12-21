@@ -1,0 +1,398 @@
+{
+  "slug": "usa-zaradili-na-ciernu-listinu-tri-japonske-ai-firmy-spajane-s-nvidiou-pre-podoz",
+  "datum_sprav": "2026-12-20",
+  "dovod_vyberu": "USA zaradili tri japonské AI firmy na zoznam entít, čo má dopad na globálny AI ekosystém a európsku reguláciu.",
+  "poznamky_pre_editora": "Na základe pripomienky factcheckera som z posledného odseku vypustila nepodloženú vetu o dopadoch na európsky a slovenský IT sektor, ktorá nebola uvedená v zdrojovom článku. Ostatné časti textu a štruktúra zostali zachované.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v úplnom súlade so zdrojovým článkom. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "USA zaradili na čiernu listinu tri japonské AI firmy spájané s Nvidiou pre podozrenia z pašovania",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké ministerstvo obchodu rozšírilo sankčný zoznam o desiatky subjektov vrátane troch tokijských firiem s väzbami na Nvidiu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ubitus, Visual Technology, and NHP Solution, Japanese AI firms based in Tokyo, have just been added by the U.S. Department of Commerce to its Entity List",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zaradilo na sankčnú čiernu listinu (Entity List) 47 nových subjektov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The three companies are part of the larger batch of 47 entities added to the Washington blacklist",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firmy Ubitus, Visual Technology a NHP Solution so sídlom v Tokiu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ubitus, Visual Technology, and NHP Solution, Japanese AI firms based in Tokyo",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "znamená výrazné obmedzenie až zákaz prístupu ku kontrolovaným technológiám, ako sú vysoko žiadané akcelerátory Nvidia B300",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "meaning they could no longer easily acquire controlled technologies like the highly coveted Nvidia B300 chips",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedla japonská televízia NHK World-Japan, americké úrady krok odôvodnili zapojením týchto firiem do nelegálneho odkláňania a prepravy AI čipov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "reports NHK World-Japan . The agency says that the companies have been involved in AI chip diversion",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ministerstvo obchodu však nespresnilo, o aké konkrétne transakcie išlo, ani to, kde mali kontrolované dodávky skončiť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "although it did not disclose which transactions or where the alleged AI chip shipments eventually ended up",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Visual Technology a NHP Solution sa špecializujú na výrobu hardvéru, serverov pre umelú inteligenciu a vysoko výkonných počítačových systémov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Visual Technology and NHP Solution build AI servers, HPC systems and their underlying infrastructure",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ubitus, poskytuje cloudové služby, najmä spracovanie úloh pre generatívnu AI a infraštruktúru postavenú na grafických procesoroch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ubitus offers cloud services such as AI processing and GPU infrastructure",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V roku 2024 do nej Nvidia priamo investovala",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ubitus received an investment from Nvidia in 2024",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť získala aj štátny grant od japonského ministerstva hospodárstva, obchodu a priemyslu. Dotácia bola určená na vybudovanie dátového centra v meste Maizuru v prefektúre Kjóto",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "was also awarded a grant by the Japanese Ministry of Economy, Trade, and Industry to build a data center in Maizuru, Kyoto Prefecture",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rozhodnutie ministerstva obchodu prišlo bezprostredne po trojhodinovom vypočúvaní ministra obchodu Howarda Lutnicka pred bankovým výborom Senátu USA",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The move comes a day after Commerce Sec. Howard Lutnick’s intense three-hour session in front of the Senate Banking Committee",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Lutnick na pôde výboru čelil ostrej kritike za to, že rezort nepridal žiadne subjekty na sankčný zoznam počas 13 mesiacov, čo predstavovalo najdlhšiu prestávku od roku 2008",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "where he was accused of not adding companies to the Entity List for 13 months — the longest time that it wasn’t updated since 2008",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Senátny výbor zároveň vyzval viacerých členov správnej rady Nvidie, aby do konca roka potvrdili účasť a verejne svedčili",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It also called on several Nvidia board members to testify publicly, asking them to confirm their appearance before committee by the end of the year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "šéf Nvidie Jensen Huang a bývalá manažérka spoločnosti Megaspeed Alice Huang",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "scandal involving Nvidia CEO Jensen Huang and former Megaspeed executive Alice Huang",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "obvinená zo zohratia kľúčovej úlohy pri pašovaní čipov Nvidia v hodnote 7,5 miliardy dolárov do Číny",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "accused of being instrumental in the smuggling of $7.5 billion worth of Nvidia AI GPUs into China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sám Jensen Huang už musel čeliť otázkam v oboch komorách Kongresu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with Mr. Huang getting questioned by both chambers of Congress across multiple hearings",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Taiwanská prokuratúra v obžalobe voči deviatim osobám uviedla, že cez Japonsko malo do Číny prejsť 64 serverov Nvidia B300",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with Taiwanese prosecutors revealing in their indictments against nine individuals that 64 Nvidia B300 servers being smuggled into China were intended to pass through the country",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo osem kusov kontrolami prešlo, zvyšných 56 colníci zadržali pre nezrovnalosti v colných dokladoch",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Eight of the servers slipped through the authorities, but customs officials intercepted 56 units due to documentation issues",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "odkláňanie",
+        "kontext": " s väzbami na Nvidiu. Dôvodom je údajné odkláňanie pokročilých čipov do nepovolených desti",
+        "navrhy": [
+          "odkladanie",
+          "odkláňaniu",
+          "odkláňaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\nAko",
+        "kontext": "ysoko žiadané akcelerátory Nvidia B300.\n\nAko uviedla japonská televízia NHK World-Ja",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "odkláňania",
+        "kontext": " zapojením týchto firiem do nelegálneho odkláňania a prepravy AI čipov. Ministerstvo obcho",
+        "navrhy": [
+          "odkladania",
+          "odklápania",
+          "odkláňaniu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudové",
+        "kontext": "). Tretia spoločnosť, Ubitus, poskytuje cloudové služby, najmä spracovanie úloh pre gene",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "trojhodinovom",
+        "kontext": "terstva obchodu prišlo bezprostredne po trojhodinovom vypočúvaní ministra obchodu Howarda Lut",
+        "navrhy": [
+          "troj hodinovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zohratia",
+        "kontext": "egaspeed Alice Huang. Tá je obvinená zo zohratia kľúčovej úlohy pri pašovaní čipov Nvidi",
+        "navrhy": [
+          "zobratia",
+          "zohratá",
+          "zohratí"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/P9KFeX4ogx3XHFrEKoAYLC-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Shutterstock",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Shutterstock)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia graphics card",
+      "AI chip",
+      "customs container"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG/1280px-ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "nazov": "ASUS NVIDIA GeForce 210 silent graphics card with HDMI.JPG",
+        "autor": "Joydeep",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/3340/3610579095_202a4e6903_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e3c6a517-605b-4a52-9c43-f2b4c2566599/thumb/",
+        "nazov": "Do you have an NVIDIA graphics card and your videos play too dark?",
+        "autor": "▓▒░ TORLEY ░▒▓",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/70285332@N00/3610579095",
+        "povod": "openverse",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/AI_Designed_Customized_Cookies.jpg/1280px-AI_Designed_Customized_Cookies.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/AI_Designed_Customized_Cookies.jpg/1280px-AI_Designed_Customized_Cookies.jpg",
+        "nazov": "AI Designed Customized Cookies.jpg",
+        "autor": "Stilfehler",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:AI_Designed_Customized_Cookies.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jeff_Fryer_fractional_CMO_for_AI_chip_and_semiconductor_companies_headshot_2025.png",
+        "nahlad": "https://api.openverse.org/v1/images/b1b252f5-dc33-4449-a5a7-6b7c2f4255ab/thumb/",
+        "nazov": "Jeff Fryer fractional CMO for AI chip and semiconductor companies headshot 2025",
+        "autor": "JeffFryer",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=163434192",
+        "povod": "openverse",
+        "dopyt": "AI chip"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ocean_Network_Express_container_at_Birgunj_Customs_Office%2C_Nepal.jpg/1280px-Ocean_Network_Express_container_at_Birgunj_Customs_Office%2C_Nepal.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ocean_Network_Express_container_at_Birgunj_Customs_Office%2C_Nepal.jpg/1280px-Ocean_Network_Express_container_at_Birgunj_Customs_Office%2C_Nepal.jpg",
+        "nazov": "Ocean Network Express container at Birgunj Customs Office, Nepal.jpg",
+        "autor": "Muhammad Saddam Hussein",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Ocean_Network_Express_container_at_Birgunj_Customs_Office,_Nepal.jpg",
+        "povod": "wikimedia",
+        "dopyt": "customs container"
+      },
+      {
+        "url": "https://live.staticflickr.com/6155/6149595606_3ee81af95f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/38d95599-bc8e-42a0-84a1-beebc02d1684/thumb/",
+        "nazov": "Custom Container",
+        "autor": "Shathen",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/30970600@N08/6149595606",
+        "povod": "openverse",
+        "dopyt": "customs container"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG/1280px-Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "nazov": "Asus C501PS Nvidia Geforce 7600 graphics card 1.JPG",
+        "autor": "MKFI",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Asus_C501PS_Nvidia_Geforce_7600_graphics_card_1.JPG",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/820/26055257427_c6027b18d8_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b6f9e7c9-6f07-4e4b-9259-44135c359903/thumb/",
+        "nazov": "Keychain_first_try___DSC10024",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/26055257427",
+        "povod": "openverse",
+        "dopyt": "Nvidia graphics card"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration depicting advanced AI microchips glowing in transit across a dark world map with illuminated trade routes and strict security barriers."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration depicting advanced AI microchips glowing in transit across a dark world map with illuminated trade routes and strict security barriers.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/8333bc4a20d4d68c7ec3fbd99522bca0",
+  "text_agentov": {
+    "titulok": "USA zaradili na čiernu listinu tri japonské AI firmy spájané s Nvidiou pre podozrenia z pašovania",
+    "perex": "Americké ministerstvo obchodu rozšírilo sankčný zoznam o desiatky subjektov vrátane troch tokijských firiem s väzbami na Nvidiu. Dôvodom je údajné odkláňanie pokročilých čipov do nepovolených destinácií.",
+    "telo": "Americké ministerstvo obchodu zaradilo na sankčnú čiernu listinu (Entity List) 47 nových subjektov, medzi ktorými sa ocitli aj tri japonské technologické spoločnosti zamerané na umelú inteligenciu. Firmy Ubitus, Visual Technology a NHP Solution so sídlom v Tokiu majú technologické či finančné väzby na amerického výrobcu Nvidia. Zaradenie na zoznam pre ne znamená výrazné obmedzenie až zákaz prístupu ku kontrolovaným technológiám, ako sú vysoko žiadané akcelerátory Nvidia B300.\n\nAko uviedla japonská televízia NHK World-Japan, americké úrady krok odôvodnili zapojením týchto firiem do nelegálneho odkláňania a prepravy AI čipov. Ministerstvo obchodu však nespresnilo, o aké konkrétne transakcie išlo, ani to, kde mali kontrolované dodávky skončiť.\n\n## Zameranie sankcionovaných firiem\n\nDotknuté japonské spoločnosti podnikajú v oblasti stavby a prevádzky výpočtovej infraštruktúry. Visual Technology a NHP Solution sa špecializujú na výrobu hardvéru, serverov pre umelú inteligenciu a vysoko výkonných počítačových systémov (HPC). Tretia spoločnosť, Ubitus, poskytuje cloudové služby, najmä spracovanie úloh pre generatívnu AI a infraštruktúru postavenú na grafických procesoroch.\n\nFirma Ubitus mala s Nvidiou úzke prepojenie. V roku 2024 do nej Nvidia priamo investovala a spoločnosť získala aj štátny grant od japonského ministerstva hospodárstva, obchodu a priemyslu. Dotácia bola určená na vybudovanie dátového centra v meste Maizuru v prefektúre Kjóto, ktoré malo využívať práve čipy od amerického výrobcu.\n\n## Tlak Senátu a vyšetrovanie exportu\n\nRozhodnutie ministerstva obchodu prišlo bezprostredne po trojhodinovom vypočúvaní ministra obchodu Howarda Lutnicka pred bankovým výborom Senátu USA. Lutnick na pôde výboru čelil ostrej kritike za to, že rezort nepridal žiadne subjekty na sankčný zoznam počas 13 mesiacov, čo predstavovalo najdlhšiu prestávku od roku 2008. Senátny výbor zároveň vyzval viacerých členov správnej rady Nvidie, aby do konca roka potvrdili účasť a verejne svedčili.\n\nVývozné obmedzenia sú v USA pod drobnohľadom po odhalení škandálu, do ktorého je zapletený šéf Nvidie Jensen Huang a bývalá manažérka spoločnosti Megaspeed Alice Huang. Tá je obvinená zo zohratia kľúčovej úlohy pri pašovaní čipov Nvidia v hodnote 7,5 miliardy dolárov do Číny. Sám Jensen Huang už musel čeliť otázkam v oboch komorách Kongresu.\n\n## Tranzit cez spojeneckú krajinu\n\nJaponsko nie je v prípadoch podozrení z obchádzania exportných pravidiel spomenuté po prvý raz, hoci je kľúčovým spojencom Washingtonu v Tichomorí. Taiwanská prokuratúra v obžalobe voči deviatim osobám uviedla, že cez Japonsko malo do Číny prejsť 64 serverov Nvidia B300. Zatiaľ čo osem kusov kontrolami prešlo, zvyšných 56 colníci zadržali pre nezrovnalosti v colných dokladoch.\n\nKroky Washingtonu potvrdzujú, že kontrola šírenia kľúčových AI čipov neobchádza ani partnerské štáty."
+  }
+}
