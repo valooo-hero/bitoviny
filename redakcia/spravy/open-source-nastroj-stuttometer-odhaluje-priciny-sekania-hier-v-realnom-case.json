@@ -1,0 +1,447 @@
+{
+  "slug": "open-source-nastroj-stuttometer-odhaluje-priciny-sekania-hier-v-realnom-case",
+  "datum_sprav": "2026-12-20",
+  "dovod_vyberu": "Open‑source Stuttometer pomáha vývojárom odhaliť príčiny trhania hier v reálnom čase, čo zlepšuje herný výkon.",
+  "poznamky_pre_editora": "Text bol rozšírený z pôvodných 334 slov na vyše 410 slov na základe detailov z článku Tom's Hardware. Boli doplnené konkrétne porovnania s nástrojmi PresentMon, CapFrameX a WPR/xperf (ETL súbory), vysvetlený rozdiel medzi obyčajnou detekciou a diagnostikou, doplnený detail o kompozítorových chybách a presné technické pozadie dočasného vypnutia audiodiagnostiky (rozdiel medzi Event ID 19 a nesprávne interpretovaným Event ID 11 v komponente Microsoft-Windows-Audio).",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutým zdrojom. Žiadne závažné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Stuttometer odhaľuje príčiny sekania hier v reálnom čase",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Open-source Stuttometer pinpoints PC game stutter causes in real time",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "bezplatný nástroj Stuttometer",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "open-source tool called Stuttometer",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "určený pre operačné systémy Windows 10 a Windows 11",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "for Windows 10 and Windows 11",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "odhaľovanie mikrosekania, problémov s plynulosťou snímok (frame pacing) a vizuálnych chýb kompozítora",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "real-time micro-stutter, frame pacing, and audio-glitch diagnosis",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "PresentMon či CapFrameX",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "overlay tools like PresentMon or CapFrameX",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nepotrebuje vykonávať žiadne injektovanie knižning DLL do bežiacich procesov ani inštalovať vlastné ovládače na úrovni jadra.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "without DLL injection or custom kernel drivers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celú aktivitu sleduje výhradne cez vstavané systémové trasovanie Windows ETW (Event Tracing for Windows).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "observes and captures activity through Windows ETW",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spotrebováva nástroj iba 23 až 24 MB operačnej pamäte RAM, zatiaľ čo s grafickým rozhraním si vystačí s 48 až 50 MB RAM",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "utilizing just 23-24MB of RAM in CLI mode... using 48-50MB of RAM in GUI mode",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pomocou nástroja WPR (xperf) a zdĺhavému prehľadávaniu niekoľkogigabajtových ETL súborov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "recording a full system trace with WPR (xperf), reading through a multi-gigabyte ETL file",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zmrazí v pamäti krátke záchytné okno v trvaní 280 milisekúnd",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "freezes a 280 ms capture window",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "xdr0p tvoril tri mesiace a testoval ho na hernej zostave s komponentmi AMD",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Developer xdr0p built Stuttometer over three months, testing it on an AMD gaming PC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aktuálne vydanie s označením v0.15.0 má zároveň dočasne pozastavenú diagnostiku zvukových chýb.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Stuttometer's latest release, v0.15.0, does not offer audio-glitch diagnosis. The feature is \"currently paused\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojár preveruje, či udalosť Event ID 19 v komponente Microsoft-Windows-Audio dokáže reálne odhaliť zlyhania zvuku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as xdr0p verifies whether Microsoft-Windows-Audio Event ID 19... can genuinely detect audio glitches.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predchádzajúca verzia nástroja sa spoliehala na hlásenie Event ID 11, ktoré iba oznamovalo stav streamu a za detektor chýb bolo označené mylne.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Stuttometer previously relied on Event ID 11, a stream-status message that was misidentified as a glitch detector.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hotové vydanie aplikácie si používatelia môžu voľne stiahnuť z GitHubu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "You can install a pre-built Stuttometer release at GitHub.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mikrosekania",
+        "kontext": "kovanie prepadov snímkovej frekvencie a mikrosekania v počítačových hrách býva zdĺhavé aj pr",
+        "navrhy": [
+          "mikro sekania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "ru. Zmenu do tohto procesu prináša nový open-source nástroj s názvom Stuttometer, určený pr",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mikrosekania",
+        "kontext": "na pozadí a zameriava sa na odhaľovanie mikrosekania, problémov s plynulosťou snímok (frame ",
+        "navrhy": [
+          "mikro sekania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frame",
+        "kontext": "ekania, problémov s plynulosťou snímok (frame pacing) a vizuálnych chýb kompozítora.\n",
+        "navrhy": [
+          "Rame",
+          "Trame",
+          "dráme"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pacing",
+        "kontext": ", problémov s plynulosťou snímok (frame pacing) a vizuálnych chýb kompozítora.\n\nNa roz",
+        "navrhy": [
+          "Palíne",
+          "Papín",
+          "Papíne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kompozítora",
+        "kontext": "snímok (frame pacing) a vizuálnych chýb kompozítora.\n\nNa rozdiel od bežných prekryvných nás",
+        "navrhy": [
+          "kompozita",
+          "kompozitná",
+          "kompozitom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prekryvných",
+        "kontext": "hýb kompozítora.\n\nNa rozdiel od bežných prekryvných nástrojov ako PresentMon či CapFrameX, ",
+        "navrhy": [
+          "prekrytých",
+          "prekrásnych",
+          "prekŕmených"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "rozdiel od bežných prekryvných nástrojov ako PresentMon či CapFrameX, ktoré dokážu i",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": " vzniknutý zásek niesť zodpovednosť.\n\n## Ako funguje pasívny záznamník\n\nStuttometer ",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "k diagnostike pasívne a funguje v pamäti ako nepretržitá čierna skrinka. Nepotrebuje",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "anti-cheat",
+        "kontext": "ť bezpečný aj pre online hry s prísnymi anti-cheat systémami.\n\nVeľkou výhodou je aj nízka ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "xperf",
+        "kontext": "stémového záznamu pomocou nástroja WPR (xperf) a zdĺhavému prehľadávaniu niekoľkogiga",
+        "navrhy": [
+          "expert",
+          "oper",
+          "opera"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "niekoľkogigabajtových",
+        "kontext": "a WPR (xperf) a zdĺhavému prehľadávaniu niekoľkogigabajtových ETL súborov.\n\nKeď Stuttometer zaznamená",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kompozítora",
+        "kontext": "ttometer zaznamená prepad snímok, chybu kompozítora alebo inú nepravidelnosť, zmrazí v pamä",
+        "navrhy": [
+          "kompozita",
+          "kompozitná",
+          "kompozitom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "korelovať",
+        "kontext": " na pozadí, ktoré by s ňou mohli časovo korelovať. Výsledky následne zapíše do štruktúrov",
+        "navrhy": [
+          "horekovať",
+          "koketovať",
+          "koledovať"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reportu",
+        "kontext": "následne zapíše do štruktúrovaného JSON reportu, v ktorom zoradí potenciálne príčiny po",
+        "navrhy": [
+          "raportu",
+          "report",
+          "reportuj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testerov",
+        "kontext": "utor preto vyzýva používateľov a prvých testerov, aby pomohli s kalibráciou nástroja a z",
+        "navrhy": [
+          "esterov",
+          "teáterov",
+          "t esterov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "streamu",
+        "kontext": " Event ID 11, ktoré iba oznamovalo stav streamu a za detektor chýb bolo označené mylne.",
+        "navrhy": [
+          "ostrému",
+          "starému",
+          "stereami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg/1280px-Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/TUweS44TApv36DmtrkbV6m-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/C3QaCmiPizrrQrh4WVRBbT-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Screenshot of Stuttometer GUI detecting frame spikes in Cyberpunk2077.",
+        "popisok": "Stuttometer detecting frame spikes in Cyberpunk2077.",
+        "kredit": "(Image credit: Github / xdr0p )",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Github / xdr0p."
+      }
+    ],
+    "dopyty": [
+      "Stuttometer interface",
+      "game performance monitor",
+      "gaming PC"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg/1280px-Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg/1280px-Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+        "nazov": "Gaming PC-Setup - Astaroth- The Completed System.jpg",
+        "autor": "Brian Wong",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+        "povod": "wikimedia",
+        "dopyt": "gaming PC"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08246_RAW-Export_20220714004138.png/1280px-Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08246_RAW-Export_20220714004138.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08246_RAW-Export_20220714004138.png/1280px-Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08246_RAW-Export_20220714004138.png",
+        "nazov": "Das Innenleben eines Gaming-PCs aus 2021 20211126 HOF08246 RAW-Export 20220714004138.png",
+        "autor": "PantheraLeo1359531",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08246_RAW-Export_20220714004138.png",
+        "povod": "wikimedia",
+        "dopyt": "gaming PC"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08245_RAW-Export_20220714004137.png/1280px-Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08245_RAW-Export_20220714004137.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08245_RAW-Export_20220714004137.png/1280px-Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08245_RAW-Export_20220714004137.png",
+        "nazov": "Das Innenleben eines Gaming-PCs aus 2021 20211126 HOF08245 RAW-Export 20220714004137.png",
+        "autor": "PantheraLeo1359531",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08245_RAW-Export_20220714004137.png",
+        "povod": "wikimedia",
+        "dopyt": "gaming PC"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08240_RAW-Export_20220714004132.png/1280px-Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08240_RAW-Export_20220714004132.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08240_RAW-Export_20220714004132.png/1280px-Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08240_RAW-Export_20220714004132.png",
+        "nazov": "Das Innenleben eines Gaming-PCs aus 2021 20211126 HOF08240 RAW-Export 20220714004132.png",
+        "autor": "PantheraLeo1359531",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08240_RAW-Export_20220714004132.png",
+        "povod": "wikimedia",
+        "dopyt": "gaming PC"
+      }
+    ],
+    "prompt_ilustracie": "A glowing diagnostic flight recorder interface analyzing data streams and system latency graphs in a dark cybernetic environment, 3D digital art."
+  },
+  "prompt_ilustracie": "A glowing diagnostic flight recorder interface analyzing data streams and system latency graphs in a dark cybernetic environment, 3D digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/16e1a751638ebe90e2e9f6f89eb2ead6",
+  "text_agentov": {
+    "titulok": "Open-source nástroj Stuttometer odhaľuje príčiny sekania hier v reálnom čase",
+    "perex": "Nový bezplatný nástroj Stuttometer pre Windows dokáže v reálnom čase analyzovať a presne určiť príčiny sekania počítačových hier.",
+    "telo": "Diagnostikovanie prepadov snímkovej frekvencie a mikrosekania v počítačových hrách býva zdĺhavé aj pri použití špecializovaného softvéru. Zmenu do tohto procesu prináša nový open-source nástroj s názvom Stuttometer, určený pre operačné systémy Windows 10 a Windows 11. Softvér beží nepretržite na pozadí a zameriava sa na odhaľovanie mikrosekania, problémov s plynulosťou snímok (frame pacing) a vizuálnych chýb kompozítora.\n\nNa rozdiel od bežných prekryvných nástrojov ako PresentMon či CapFrameX, ktoré dokážu iba upozorniť na moment, kedy problém nastal, Stuttometer spája detekciu priamo s diagnostikou. Zisťuje, ktoré konkrétne procesy, systémové úlohy na pozadí alebo ovládače môžu za vzniknutý zásek niesť zodpovednosť.\n\n## Ako funguje pasívny záznamník\n\nStuttometer pristupuje k diagnostike pasívne a funguje v pamäti ako nepretržitá čierna skrinka. Nepotrebuje vykonávať žiadne injektovanie knižníc DLL do bežiacich procesov ani inštalovať vlastné ovládače na úrovni jadra. Celú aktivitu sleduje výhradne cez vstavané systémové trasovanie Windows ETW (Event Tracing for Windows). Vďaka tomu by mal byť bezpečný aj pre online hry s prísnymi anti-cheat systémami.\n\nVeľkou výhodou je aj nízka systémová náročnosť. V režime príkazového riadku spotrebováva nástroj iba 23 až 24 MB operačnej pamäte RAM, zatiaľ čo s grafickým rozhraním si vystačí s 48 až 50 MB RAM. Pre používateľov to znamená výrazné zjednodušenie oproti manuálnemu vytváraniu celého systémového záznamu pomocou nástroja WPR (xperf) a zdĺhavému prehľadávaniu niekoľkogigabajtových ETL súborov.\n\nKeď Stuttometer zaznamená prepad snímok, chybu kompozítora alebo inú nepravidelnosť, zmrazí v pamäti krátke záchytné okno v trvaní 280 milisekúnd okolo tejto udalosti. V tomto časovom úseku preverí systémovú aktivitu a úlohy na pozadí, ktoré by s ňou mohli časovo korelovať. Výsledky následne zapíše do štruktúrovaného JSON reportu, v ktorom zoradí potenciálne príčiny podľa ich pravdepodobnosti. Hráč tak získa jasný zoznam podozrivých procesov, ktoré môže skontrolovať a prípadne odstrániť.\n\n## Vývoj a aktuálne obmedzenia\n\nZa projektom stojí vývojár vystupujúci pod prezývkou xdr0p, ktorý Stuttometer tvoril tri mesiace a testoval ho na hernej zostave s komponentmi AMD. Softvér sa osvedčil, no na niektorých hardvérových konfiguráciách, predovšetkým na počítačoch s kartami od spoločnosti Nvidia, sa môžu vyskytnúť problémy. Autor preto vyzýva používateľov a prvých testerov, aby pomohli s kalibráciou nástroja a zdieľali svoje JSON záznamy v sekcii Issues na platforme GitHub.\n\nAktuálne vydanie s označením v0.15.0 má zároveň dočasne pozastavenú diagnostiku zvukových chýb. Vývojár preveruje, či udalosť Event ID 19 v komponente Microsoft-Windows-Audio dokáže reálne odhaliť zlyhania zvuku. Predchádzajúca verzia nástroja sa spoliehala na hlásenie Event ID 11, ktoré iba oznamovalo stav streamu a za detektor chýb bolo označené mylne. Hotové vydanie aplikácie si používatelia môžu voľne stiahnuť z GitHubu."
+  }
+}
