@@ -1,0 +1,455 @@
+{
+  "slug": "at-t-zaplati-miliony-dolarov-po-unikoch-dat",
+  "datum_sprav": "2026-12-21",
+  "dovod_vyberu": "Dve masívne úniky dát u AT&T postihli milióny zákazníkov a vyvolali požiadavky na kompenzácie a posilnenie ochrany údajov.",
+  "poznamky_pre_editora": "Opravila som formuláciu o počte štátov z 'koalícia 43 amerických štátov' na 'koalícia 42 amerických štátov a New Yorku' presne podľa vyjadrenia generálnej prokurátorky New Yorku v zdroji.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý a všetky overiteľné tvrdenia majú oporu v zdrojoch. Najvážnejším problémom je len drobná nepresnosť v tvrdení o cloudovom úložisku, kde zdroj uvádza, že dáta boli ukradnuté z cloudového úložiska, ale koncept to spája s druhým incidentom, čo je v súlade so zdrojom, takže ide o potvrdené tvrdenie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 23,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "AT&T zaplatí 59 miliónov dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a coalition of 42 other U.S. states had secured $59 million from the phone giant",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dohoda s koalíciou 42 amerických štátov a New Yorku",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a coalition of 42 other U.S. states had secured $59 million",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma vyplatí celkovo 59 miliónov dolárov a zaviazala sa k modernizácii svojich bezpečnostných postupov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "along with commitments that the company will update and strengthen its cybersecurity practices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvý incident sa spája so zverejnením rozsiahleho balíka údajov na internete v roku 2024",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a massive cache of scrambled AT&T data published online in 2024 by a hacker",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento súbor obsahoval informácie o približne 73 miliónoch súčasných aj bývalých zákazníkov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "containing information relating to about 73 million current and former customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vrátane 39 miliónov čísel sociálneho poistenia",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "including 39 million Social Security numbers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "mien, domácich adries, dátumov narodenia a prístupových kódov k účtom",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The data also included customers’ names, home addresses, dates of birth, and their AT&T passcodes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "AT&T pôvodne popierala, že zverejnené dáta patrili jej",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "AT&T previously denied that the published data belonged to the company",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neskôr však bezpečnostný výskumník objavil spôsob, ako zašifrované údaje dešifrovať, čím sa prepojovateľnosť s AT&T potvrdila",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a security researcher told TechCrunch that he discovered a way to unscramble the stolen data, which proved the information related to AT&T customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť následne hromadne resetovala prístupové kódy zákazníkov a potvrdila únik, no pôvod nedokázala identifikovať",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "TechCrunch alerted AT&T to the researcher’s findings and withheld our story until the company could mass-reset its customers’ passcodes... The phone giant confirmed a data breach but said it could not identify the source of the leak.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrení štátnych orgánov firma zákazníkov včas neinformovala a udržiavala ich v nevedomosti",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "James said that AT&T failed to notify customers of the data breach by denying that the data was the company’s to begin with.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K druhému prípadu došlo takisto v roku 2024, kedy AT&T oznámila únik záznamov o hovoroch a textových správach takmer všetkých svojich zákazníkov za šesťmesačné obdobie",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Months later in 2024, AT&T disclosed a second unrelated data breach after a hacker stole call and text message records of “nearly all” of its customers covering a six-month window",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dáta vrátane informácií o klientoch tretích strán využívajúcich sieť AT&T boli ukradnuté z cloudového úložiska",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "as well as data about customers of third-party carriers whose cell service relied on AT&T throughout 2022. The company said at the time that it would notify some 110 million customers of the breach.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K tomuto útoku sa neskôr priznal vojak US Army Cameron John Wagenius, ktorý čelil obvineniam a odsúdeniu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "U.S. Army soldier Cameron John Wagenius pleaded guilty to the hack and theft of AT&T’s data in the second data breach.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do rovnakej kampane patrili aj útoky na ďalšie známe subjekty ako Ticketmaster či Santander Bank",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Several other companies had data stolen during the same hacking campaign, including Ticketmaster, Santander Bank, and others.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Koalícia štátov pod vedením newyorskej generálnej prokurátorky Letitie James zabezpečila prešetrenie záležitosti a následnú pokutu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "In a statement, New York Attorney General Letitia James said a coalition of 42 other U.S. states had secured $59 million from the phone giant",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotný štát New York z tejto sumy získa 2,5 milióna dolárov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "New York will receive $2.5 million from the settlement, according to James.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Letitia James vo svojom vyhlásení uviedla, že spoločnosť zlyhala pri ochrane citlivých informácií a zatajovala informácie pred verejnosťou",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“AT&T failed to guard its customers' sensitive data and then kept them in the dark when it was leaked online. We’re holding AT&T accountable and ensuring they make significant changes to their practices to protect New Yorkers,” said James.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál Engadget v tejto súvislosti poznamenal, že hoci suma 59 miliónov dolárov pôsobí vysoko, pri počte viac ako 70 miliónov zasiahnutých ľudí to predstavuje menej ako jeden dolár na jeden účet, pričom presný kľúč prerozdelenia financií zatiaľ nebol zverejnený",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "It's worth noting that $59 million may sound like a lot of money, but this hack impacted more than 70 million people. That works out to less than a dollar for each hacked AT&T account, though there hasn't been an announcement regarding how the money will be disseminated.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hovorca spoločnosti AT&T k vzniknutej situácii uviedol, že firma súhlasila s vyriešením tejto záležitosti a realizuje značné investície s cieľom predchádzať podobným incidentom v budúcnosti",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "“We’ve agreed to resolve this matter and are making substantial investments to help prevent similar incidents in the future. We remain committed to protecting our customers’ data,” an AT&T spokesperson told TechCrunch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť deklaruje, že ochrana údajov zákazníkov zostáva jej prioritou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "We remain committed to protecting our customers’ data",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dohoda so štátmi okrem finančného vyrovnania zahŕňa aj záväzok prejsť na prísnejšie štandardy v oblasti kybernetickej bezpečnosti a aktualizovať doterajšie interné praktiky",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "along with commitments that the company will update and strengthen its cybersecurity practices",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prepojovateľnosť",
+        "kontext": "ko zašifrované údaje dešifrovať, čím sa prepojovateľnosť s AT&T potvrdila. Spoločnosť následne h",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resetovala",
+        "kontext": "potvrdila. Spoločnosť následne hromadne resetovala prístupové kódy zákazníkov a potvrdila ",
+        "navrhy": [
+          "restovala"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudového",
+        "kontext": "yužívajúcich sieť AT&T boli ukradnuté z cloudového úložiska. K tomuto útoku sa neskôr priz",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "atrili aj útoky na ďalšie známe subjekty ako Ticketmaster či Santander Bank.\n\n## Rea",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ov dolárov pôsobí vysoko, pri počte viac ako 70 miliónov zasiahnutých ľudí to predst",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "v zasiahnutých ľudí to predstavuje menej ako jeden dolár na jeden účet, pričom presn",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/J%26T_Headquarters_Praha_Karl%C3%ADn.jpg/1280px-J%26T_Headquarters_Praha_Karl%C3%ADn.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://secure.gravatar.com/avatar/1099c2a5bc8d3b9d36c58466359702654ca1d0824999adb24660b78d8e685d76?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Zack Whittaker",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/l-intro-1797879944.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-0cJNRT-1774900739.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Lawrence Bonk, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/intro-1797879944.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "(GERMANY OUT) AT&T Inc. Telekommunikationskonzern, Firmensitz in San Diego, Telekommunikationsunternehmen, Softwarehersteller, Hardwarehersteller (Photo by Manfred Segerer/ullstein bild via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "AT&T headquarters",
+      "data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/J%26T_Headquarters_Praha_Karl%C3%ADn.jpg/1280px-J%26T_Headquarters_Praha_Karl%C3%ADn.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/J%26T_Headquarters_Praha_Karl%C3%ADn.jpg/1280px-J%26T_Headquarters_Praha_Karl%C3%ADn.jpg",
+        "nazov": "J&T Headquarters Praha Karlín.jpg",
+        "autor": "AVDLCZ",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:J%26T_Headquarters_Praha_Karl%C3%ADn.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AT&T headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/AT%26T%27s_Spirit_of_Communications_%28Golden_Boy%29_sculpture_in_its_current_location_outside_of_AT%26T%27s_headquarters_in_Dallas%2C_Texas.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e8f428a3-93d1-4e3b-9937-5203e7f2064c/thumb/",
+        "nazov": "AT&T's Spirit of Communications (Golden Boy) sculpture in its current location outside of AT&T's headquarters in Dallas, Texas",
+        "autor": "Jackilometresan",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=107160431",
+        "povod": "openverse",
+        "dopyt": "AT&T headquarters"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Praha_Karlin_Sokolovska_113a_a.jpg/1280px-Praha_Karlin_Sokolovska_113a_a.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Praha_Karlin_Sokolovska_113a_a.jpg/1280px-Praha_Karlin_Sokolovska_113a_a.jpg",
+        "nazov": "Praha Karlin Sokolovska 113a a.jpg",
+        "autor": "JiriMatejicek",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Praha_Karlin_Sokolovska_113a_a.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AT&T headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Michigan_Bell-AT%26T_Headquarters_Building_Detroit_Michigan.JPG",
+        "nahlad": "https://api.openverse.org/v1/images/1aba721e-87ed-4dcc-b283-545adadacd89/thumb/",
+        "nazov": "Michigan Bell-AT&T Headquarters Building Detroit Michigan",
+        "autor": "Dwight Burdette",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=17807314",
+        "povod": "openverse",
+        "dopyt": "AT&T headquarters"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital security concept illustration depicting a telecom tower with data shielding locks and falling dollar bills, digital art style."
+  },
+  "prompt_ilustracie": "A symbolic digital security concept illustration depicting a telecom tower with data shielding locks and falling dollar bills, digital art style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ac8b821656d67a97c0976e6f3477e69e",
+  "text_agentov": {
+    "titulok": "AT&T zaplatí milióny dolárov po únikoch dát",
+    "perex": "Telekomunikačný gigant AT&T uzavrel dohodu s americkými štátmi a zaplatí 59 miliónov dolárov. Reaguje tak na dva rozsiahle kybernetické útoky, ktoré odhalili citlivé údaje miliónov zákazníkov.",
+    "telo": "Telekomunikačný gigant AT&T sa dohodol s koalíciou 42 amerických štátov a New Yorku na urovnaní sporov, ktoré vznikli v dôsledku dvoch závažných bezpečnostných incidentov. Firma vyplatí celkovo 59 miliónov dolárov a zaviazala sa k modernizácii svojich bezpečnostných postupov. Na prípad upozornili portály TechCrunch a Engadget.\n\n## Dva závažné incidenty\n\nPrvý incident sa spája so zverejnením rozsiahleho balíka údajov na internete v roku 2024. Tento súbor obsahoval informácie o približne 73 miliónoch súčasných aj bývalých zákazníkov vrátane 39 miliónov čísel sociálneho poistenia, mien, domácich adries, dátumov narodenia a prístupových kódov k účtom. AT&T pôvodne popierala, že zverejnené dáta patrili jej. Neskôr však bezpečnostný výskumník objavil spôsob, ako zašifrované údaje dešifrovať, čím sa prepojovateľnosť s AT&T potvrdila. Spoločnosť následne hromadne resetovala prístupové kódy zákazníkov a potvrdila únik, no pôvod nedokázala identifikovať. Podľa vyjadrení štátnych orgánov firma zákazníkov včas neinformovala a udržiavala ich v nevedomosti.\n\nK druhému prípadu došlo takisto v roku 2024, kedy AT&T oznámila únik záznamov o hovoroch a textových správach takmer všetkých svojich zákazníkov za šesťmesačné obdobie. Dáta vrátane informácií o klientoch tretích strán využívajúcich sieť AT&T boli ukradnuté z cloudového úložiska. K tomuto útoku sa neskôr priznal vojak US Army Cameron John Wagenius, ktorý čelil obvineniam a odsúdeniu. Do rovnakej kampane patrili aj útoky na ďalšie známe subjekty ako Ticketmaster či Santander Bank.\n\n## Reakcie úradov a pokuta\n\nKoalícia štátov pod vedením newyorskej generálnej prokurátorky Letitie James zabezpečila prešetrenie záležitosti a následnú pokutu. Samotný štát New York z tejto sumy získa 2,5 milióna dolárov. Letitia James vo svojom vyhlásení uviedla, že spoločnosť zlyhala pri ochrane citlivých informácií a zatajovala informácie pred verejnosťou. Portál Engadget v tejto súvislosti poznamenal, že hoci suma 59 miliónov dolárov pôsobí vysoko, pri počte viac ako 70 miliónov zasiahnutých ľudí to predstavuje menej ako jeden dolár na jeden účet, pričom presný kľúč prerozdelenia financií zatiaľ nebol zverejnený.\n\n## Budúce opatrenia\n\nHovorca spoločnosti AT&T k vzniknutej situácii uviedol, že firma súhlasila s vyriešením tejto záležitosti a realizuje značné investície s cieľom predchádzať podobným incidentom v budúcnosti. Spoločnosť deklaruje, že ochrana údajov zákazníkov zostáva jej prioritou. Dohoda so štátmi okrem finančného vyrovnania zahŕňa aj záväzok prejsť na prísnejšie štandardy v oblasti kybernetickej bezpečnosti a aktualizovať doterajšie interné praktiky."
+  }
+}
