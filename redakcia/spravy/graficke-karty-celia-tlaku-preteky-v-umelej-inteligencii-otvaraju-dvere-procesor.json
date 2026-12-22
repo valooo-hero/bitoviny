@@ -1,0 +1,593 @@
+{
+  "slug": "graficke-karty-celia-tlaku-preteky-v-umelej-inteligencii-otvaraju-dvere-procesor",
+  "datum_sprav": "2026-12-21",
+  "dovod_vyberu": "Konkurencia medzi Huawei a Nvidia a legislatívny zásah USA v AI čipovom konflikte ovplyvňujú globálny trh a európsku technologickú stratégiu.",
+  "poznamky_pre_editora": "Opravila som záver článku podľa nálezu factchestera: odstránila som nepodložené tvrdenie o vplyve na európskych odberateľov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. Nevyskytujú sa v ňom žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 21,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Satoši Macuoka z japonského výskumného inštitútu RIKEN uviedol, že procesory triedy LineShine dokážu pri niektorých úlohách odvodzovania (inferencie) dosahovať 60 až 70 percent výkonu akcelerátorov Nvidia B200.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Satoshi Matsuoka's analysis suggests that LineShine-class CPUs can approach 60% – 70% of the performance of Nvidia's B200 accelerators in certain AI inference w“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Dominancia Nvidie v dátových centrách naráža na limity spotreby a prenosu dát.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Speaking about clocks and data access, all panelists generally agreed that memory access, data transfer, and power consumption represent fundamental obstacles",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Konkurenti preto stavajú na výkonné procesory, celooblátkové čipy aj vlastné čínske systémy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "We explored how the role of GPUs is being challenged by specialized accelerators, ASICs, and more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na odbornej konferencii SC26 sa výskumníci aj zástupcovia popredných technologických firiem zhodli, že éra bezvýhradnej nadvlády akcelerátorov od trhového lídra Nvidia sa postupne mení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "During a discussion at the SC26 conference, researchers and executives from AMD, Cerebras, ETH Zurich, Microsoft, Nvidia, and national laboratories discussed how alternative architectures could reshape AI infrastructure",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa profesora Torstena Hoeflera zo švajčiarskej univerzity ETH Zürich a výskumníka v Microsofte spočíva úspech moderných AI akcelerátorov v troch základných prvkoch: maticových jednotkách, vektorových jadrách a pamätiach s vysokou priepustnosťou (HBM).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The key essential elements of modern AI accelerators are matrix engines, vector units, and high-bandwidth memory (HBM). [...] according to Torsten Hoefler, a professor at ETH Zurich and researcher at Microsoft.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Všetky tieto súčasti je pritom možné integrovať priamo do bežných centrálnych procesorov (CPU), čo odstraňuje réžiu spojenú s presunom dát medzi samostatnými komponentmi a zjednodušuje návrh celého systému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "All three can be incorporated into CPUs, which could eliminate some of the data movement overhead associated with discrete accelerators and simplify system architecture",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Príkladom tohto prístupu je čínsky superpočítač LineShine postavený na architektúre Arm.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "One example is, of course, China's LineShine , an Arm-based supercomputer equipped with matrix-capable CPU cores and HBM.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Satoši Macuoka z japonského výskumného inštitútu RIKEN uviedol, že procesory triedy LineShine dokážu pri niektorých úlohách odvodzovania (inferencie) dosahovať 60 až 70 percent výkonu akcelerátorov Nvidia B200.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Satoshi Matsuoka's analysis suggests that LineShine-class CPUs can approach 60% – 70% of the performance of Nvidia's B200 accelerators in certain AI inference workloads",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri trénovaní modelov však pre zameranie na vedecké výpočty s plnou presnosťou FP64 zaostávajú za GPU 4,5- až 8,5-násobne.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In particular, the researchers estimate a 4.5X – 8.5X disadvantage for training workloads at a comparable BF16 precision.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Macuoka načrtol aj teoretický koncept procesora AI-One, kde by zostava 22 016 čipov poskytla výkon 264 exaflops pri spotrebe 85 megawattov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A supercomputer with 22,016 such processors would theoretically provide 264 exaFLOPS of FP8 performance, consume approximately 85 MW",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Posilňovanie procesorov očakáva aj Steve Scott zo spoločnosti AMD.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Interestingly, AMD's Steve Scott agreed that CPUs could capture a larger proportion of AI workloads",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Poukázal na pripravované čipy AMD Venice s podporou dátových formátov FP16 a BF16 aj na novú inštrukčnú sadu AI Compute Extensions (ACE), ktorú AMD vyvíja v spolupráci s Intelom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "He pointed to AMD's Venice processors, which support FP16 and BF16, as well as the company's joint work with Intel on AI Compute Extensions (ACE), a new x86 instruction set architecture jointly developed by AMD and ⁠Intel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto rozšírenia umožnia procesorom x86 spracovávať úlohy strojového učenia priamo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "to accelerate AI workloads directly on CPUs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Scott však pripomenul, že jednoúčelové grafické akcelerátory si udržia výhodu pri trénovaní masívnych modelov, pretože na jeden socket dokážu vtesnať oveľa viac maticových jednotiek bez réžie bežných jadier.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nonetheless, Steve Scott believes that dedicated GPUs are set to retain substantial advantages for large-scale AI workloads because they can accommodate more matrix engines and HBM stacks per socket without the fundamental architectural overheads of general-purpose CPUs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Úplne odlišný prístup reprezentuje spoločnosť Cerebras so svojimi procesormi vyrábanými na úrovni celej kremíkovej dosky (wafer-scale).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cerebras proposes wafer-scale processing, a completely different approach to highly parallel compute workloads",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zástupca firmy Rob Schreiber vysvetlil, že umiestnenie výpočtových jednotiek a pamäte SRAM na jediný kus kremíka radikálne znižuje spotrebu energie pri presune dát – na približne 0,1 pikodžaulu na bit oproti 4 až 7 pikodžaulom pri pamätiach HBM.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "On-wafer SRAM can require approximately 0.1 picojoules per bit for data transfers, which is dramatically lower compared to 4 – 7 picojoules per bit for HBM access, according to Schreiber.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento systém obchádza zbernice PCIe aj operačný systém priamo na úrovni inštrukcií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There is no context switch. There is no PCIe. There is no MPI. There is no operating system. It is all built into the instruction set.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Významnú úlohu v narúšaní monopolu Nvidie zohráva aj geopolitika.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Because US sanctions have limited China’s ability to make or buy advanced chips [...] But Huawei is hoping to sidestep that wrinkle through the power of multiplication.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Čínska spoločnosť Huawei vyvíja systémy Atlas 950 s čipmi Ascend.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "an Atlas 950 system sits in one showroom [...] the Ascend chips inside are made using an older manufacturing process",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci americké sankcie obmedzujú prístup čínskych firiem k najmodernejším litografickým linkám, Huawei podľa výskumnej firmy Bernstein ovláda už 50 percent čínskeho trhu s AI čipmi, pričom v roku 2025 to bolo 40 percent.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "According to equity research firm Bernstein, Huawei is now estimated to account for 50 percent of China’s AI chip market—a larger share than Nvidia, and up from 40 percent in 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na hardvéri od Huawei už trénujú svoje modely čínske laboratóriá ako DeepSeek či Z.ai.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "In January, Z.ai, one of China’s top AI companies, said that its then-newest open-weight image generation model, GLM-Image, was trained on Huawei hardware. DeepSeek [...] said that it had trained its newest model on both Huawei’s Ascend 950DT and Nvidia hardware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma zároveň buduje softvérovú platformu CANN, ktorá tvorí priamu alternatívu k ekosystému CUDA od Nvidie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "Huawei offers an alternative to Nvidia’s CUDA (Compute Unified Device Architecture) software for programming its chips, called CANN (Compute Architecture for Neural Networks).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým americký Kongres reaguje sprísňovaním exportných kontrol a požiadavkami na sledovanie predaných čipov, čínske snahy o sebestačnosť urýchľujú vývoj alternatívnych architektúr.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Wired",
+        "dokaz": "On Monday, Congress passed sweeping legislation that would reduce the Trump administration’s power to decide what AI chips companies like Nvidia can sell to China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "celooblátkové",
+        "kontext": "nti preto stavajú na výkonné procesory, celooblátkové čipy aj vlastné čínske systémy.",
+        "navrhy": [
+          "celo oblátkové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inferencie",
+        "kontext": "žu pri niektorých úlohách odvodzovania (inferencie) dosahovať 60 až 70 percent výkonu akce",
+        "navrhy": [
+          "inferencia",
+          "inferencii",
+          "inferenčné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "5- až",
+        "kontext": "nou presnosťou FP64 zaostávajú za GPU 4,5- až 8,5-násobne. Macuoka načrtol aj teoreti",
+        "navrhy": [
+          "5-až",
+          "5 – až"
+        ],
+        "dovod": "Spojovník nemá byť oddelený medzerou. Odstráňte medzeru (\"5-až\") alebo ho nahraďte medzerou a pomlčkou (\"5 – až\") alebo "
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exaflops",
+        "kontext": "zostava 22 016 čipov poskytla výkon 264 exaflops pri spotrebe 85 megawattov.\n\n## Proceso",
+        "navrhy": [
+          "megaflops"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "socket",
+        "kontext": "aní masívnych modelov, pretože na jeden socket dokážu vtesnať oveľa viac maticových je",
+        "navrhy": [
+          "societ",
+          "Pocket"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "wafer-scale",
+        "kontext": "anými na úrovni celej kremíkovej dosky (wafer-scale). Zástupca firmy Rob Schreiber vysvetli",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pikodžaulu",
+        "kontext": "rgie pri presune dát – na približne 0,1 pikodžaulu na bit oproti 4 až 7 pikodžaulom pri pa",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pikodžaulom",
+        "kontext": "žne 0,1 pikodžaulu na bit oproti 4 až 7 pikodžaulom pri pamätiach HBM. Tento systém obchádz",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najmodernejším",
+        "kontext": "cie obmedzujú prístup čínskych firiem k najmodernejším litografickým linkám, Huawei podľa výsk",
+        "navrhy": [
+          "moderným"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najmodernejším) \"moderným\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " trénujú svoje modely čínske laboratóriá ako DeepSeek či Z.ai. Firma zároveň buduje ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ai",
+        "kontext": "ly čínske laboratóriá ako DeepSeek či Z.ai. Firma zároveň buduje softvérovú platfo",
+        "navrhy": [
+          "A",
+          "AC",
+          "AD"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/191:100/w_1280,c_limit/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/191:100/w_1280,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+        "zdroj_clanku": "Wired",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/HbQHcrfHqrMg5kcRqtLTXR-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Future",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Future."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/f3JDymxNxxBV9xDKmbGwrA-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "SC26",
+        "popisok": "",
+        "kredit": "(Image credit: SC26 Presentation)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: SC26 Presentation."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/mrBfmWCNMyMYxjrUEeBNbA-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "SC26",
+        "popisok": "",
+        "kredit": "(Image credit: SC26 Presentation)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: SC26 Presentation."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/9sYNfVwWVsXBQgZNACXHhA-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "SC26",
+        "popisok": "",
+        "kredit": "(Image credit: SC26 Presentation)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: SC26 Presentation."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/BXYUPyHjYUV9kbzqAMc8Hg-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Instinct MI300A",
+        "popisok": "",
+        "kredit": "(Image credit: AMD)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: AMD."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/YTBWqyCGE3EjtEapfN4gX8-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Cerebras",
+        "popisok": "",
+        "kredit": "(Image credit: Cerebras)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Cerebras."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/XD3GADCKzBQcyPjW3WwLVA-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "SC26",
+        "popisok": "",
+        "kredit": "(Image credit: SC26 Presentation)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: SC26 Presentation."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/F3jHL6YjuDLA9RbCGk8FdA-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "SC26",
+        "popisok": "",
+        "kredit": "(Image credit: SC26 Presentation)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: SC26 Presentation."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/tFbrK2NphdEeyRFAQQeMvG-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "SC26",
+        "popisok": "",
+        "kredit": "(Image credit: SC26 Presentation)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: SC26 Presentation."
+      }
+    ],
+    "dopyty": [
+      "Nvidia GPU",
+      "graphics card",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nazov": "黑神话：悟空性能测试！需要什么显卡才能玩？(极客湾Geekerwan) (2160p 60fps VP9-160kbit Opus)-00.00.18.325.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_(2160p_60fps_VP9-160kbit_Opus)-00.00.18.325.png",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg/1280px-H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg/1280px-H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg",
+        "nazov": "Håkan Lans computer color graphics card Datacolor.jpg",
+        "autor": "Agnes Andersson",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg/1280px-2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg/1280px-2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg",
+        "nazov": "2023 MSI GeForce RTX 2080 Gaming X Trio (3).jpg",
+        "autor": "Jacek Halicki",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nazov": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment.jpg",
+        "autor": "Federal Bureau of Investigation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract digital illustration showing computer processors and specialized chips challenging a massive glowing GPU symbol in a high-tech data center."
+  },
+  "prompt_ilustracie": "A symbolic abstract digital illustration showing computer processors and specialized chips challenging a massive glowing GPU symbol in a high-tech data center.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/b84fcd96b0447fb3aa771102f9ba024c",
+  "text_agentov": {
+    "titulok": "Grafické karty čelia tlaku. Preteky v umelej inteligencii otvárajú dvere procesorom a špeciálnym čipom",
+    "perex": "Dominancia Nvidie v dátových centrách naráža na limity spotreby a prenosu dát. Konkurenti preto stavajú na výkonné procesory, celooblátkové čipy aj vlastné čínske systémy.",
+    "telo": "Dlhoročná dominancia grafických procesorov (GPU) v oblasti umelej inteligencie a superpočítačov čelí rastúcemu tlaku. Narastajúca zložitosť výpočtových úloh, energetické limity a prekážky pri prenose dát nútia technologický sektor hľadať nové prístupy. Na odbornej konferencii SC26 sa výskumníci aj zástupcovia popredných technologických firiem zhodli, že éra bezvýhradnej nadvlády akcelerátorov od trhového lídra Nvidia sa postupne mení.\n\n## Z akých stavebných prvkov vzniká akcelerátor\n\nPodľa profesora Torstena Hoeflera zo švajčiarskej univerzity ETH Zürich a výskumníka v Microsofte spočíva úspech moderných AI akcelerátorov v troch základných prvkoch: maticových jednotkách, vektorových jadrách a pamätiach s vysokou priepustnosťou (HBM). Všetky tieto súčasti je pritom možné integrovať priamo do bežných centrálnych procesorov (CPU), čo odstraňuje réžiu spojenú s presunom dát medzi samostatnými komponentmi a zjednodušuje návrh celého systému.\n\nPríkladom tohto prístupu je čínsky superpočítač LineShine postavený na architektúre Arm. Satoši Macuoka z japonského výskumného inštitútu RIKEN uviedol, že procesory triedy LineShine dokážu pri niektorých úlohách odvodzovania (inferencie) dosahovať 60 až 70 percent výkonu akcelerátorov Nvidia B200. Pri trénovaní modelov však pre zameranie na vedecké výpočty s plnou presnosťou FP64 zaostávajú za GPU 4,5- až 8,5-násobne. Macuoka načrtol aj teoretický koncept procesora AI-One, kde by zostava 22 016 čipov poskytla výkon 264 exaflops pri spotrebe 85 megawattov.\n\n## Procesory získavajú špecializované inštrukcie\n\nPosilňovanie procesorov očakáva aj Steve Scott zo spoločnosti AMD. Poukázal na pripravované čipy AMD Venice s podporou dátových formátov FP16 a BF16 aj na novú inštrukčnú sadu AI Compute Extensions (ACE), ktorú AMD vyvíja v spolupráci s Intelom. Tieto rozšírenia umožnia procesorom x86 spracovávať úlohy strojového učenia priamo. Scott však pripomenul, že jednoúčelové grafické akcelerátory si udržia výhodu pri trénovaní masívnych modelov, pretože na jeden socket dokážu vtesnať oveľa viac maticových jednotiek bez réžie bežných jadier.\n\nÚplne odlišný prístup reprezentuje spoločnosť Cerebras so svojimi procesormi vyrábanými na úrovni celej kremíkovej dosky (wafer-scale). Zástupca firmy Rob Schreiber vysvetlil, že umiestnenie výpočtových jednotiek a pamäte SRAM na jediný kus kremíka radikálne znižuje spotrebu energie pri presune dát – na približne 0,1 pikodžaulu na bit oproti 4 až 7 pikodžaulom pri pamätiach HBM. Tento systém obchádza zbernice PCIe aj operačný systém priamo na úrovni inštrukcií.\n\n## Tlak sankcií posilňuje alternatívy v Číne\n\nVýznamnú úlohu v narúšaní monopolu Nvidie zohráva aj geopolitika. Čínska spoločnosť Huawei vyvíja systémy Atlas 950 s čipmi Ascend. Hoci americké sankcie obmedzujú prístup čínskych firiem k najmodernejším litografickým linkám, Huawei podľa výskumnej firmy Bernstein ovláda už 50 percent čínskeho trhu s AI čipmi, pričom v roku 2025 to bolo 40 percent.\n\nNa hardvéri od Huawei už trénujú svoje modely čínske laboratóriá ako DeepSeek či Z.ai. Firma zároveň buduje softvérovú platformu CANN, ktorá tvorí priamu alternatívu k ekosystému CUDA od Nvidie. Kým americký Kongres reaguje sprísňovaním exportných kontrol a požiadavkami na sledovanie predaných čipov, čínske snahy o sebestačnosť urýchľujú vývoj alternatívnych architektúr."
+  }
+}
