@@ -1,0 +1,697 @@
+{
+  "slug": "anthropic-vydal-modely-claude-opus-5-6-a-sonnet-5-6-zvladaju-pokrocily-kod-aj-3d",
+  "datum_sprav": "2026-12-21",
+  "dovod_vyberu": "Anthropic uviedla nové modely Sonnet a Opus s vylepšenými 3D schopnosťami, čo rozširuje možnosti generatívnej AI pre vývojárov.",
+  "poznamky_pre_editora": "Zodpovedne podla nálezu factchestera: veta o dostupnosti na Slovensku a v celej EÚ bola vypustená, pretože ju zdroje neobsahovali.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky uvedené tvrdenia majú presnú a priamu oporu v poskytnutých zdrojoch. Neobsahuje žiadne závažné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Približne tri mesiace po vydaní verzií 5.5 prichádza spoločnosť Anthropic s ďalšou aktualizáciou",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Modely sa zameriavajú najmä na programovanie, vizuálny dizajn a firemné úlohy, napríklad v oblasti práva",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Focused on business skills like coding and legal work, the two models achieved significantly higher benchmark scores",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sonnet 5.6 sa zároveň stáva predvoleným modelom pre neplatiacich používateľov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Sonnet 5.6 is now the default model for free Claude users",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "FrontierCode 2.0 Sonnet 5.6 úspešnosť 52,1 percenta",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Sonnet 5.6 scored 52.1%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sonnet 5.5 42,2 percenta",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "That’s up from 42.2% for Sonnet 5.5",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Opus 5.5 47,3 percenta",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "and ahead of Opus 5.5 at 47.3%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový Opus 5.6 výsledok 57,6 percenta",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Opus 5.6 tops the list at 57.6%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Terminal-Bench 4.1 Opus 5.6 z 69,2 percenta na 73 percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Opus improved from 69.2% to 73%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sonnet 5.6 pokles zo 68,8 percenta na 67,9 percenta",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "while Sonnet slipped from 68.8% to 67.9%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Za desať minút vytvoriť virtuálny počítač schopný spustiť linuxové prostredie v okne prehliadača",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "build a virtual computer that could run a Linux desktop in a browser tab",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Starší Opus 5.5 to nestihol, Opus 5.6 uspel v troch z piatich pokusov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Opus 5.5 said it needed more time. Opus 5.6 pulled it off three out of five times.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri dvanásťhodinovom limite uspeli oba, no nová verzia nabiehala za 35 sekúnd, zatiaľ čo staršej to trvalo dve minúty",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Given 12 hours, both succeeded. The difference then was how long it took to boot up. Just 35 seconds for the Opus 5.6 version compared to two minutes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sonnet 5.6 dokáže porovnať kód s grafickým návrhom a upraviť odchýlky na úrovni dvoch pixelov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "comparing an app to the original design and changing the code to match. Some of the differences are as small as two pixels.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Opravil o 34 percent viac dizajnových chýb než jeho predchodca",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Claude 3D Builds",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "a new kind of artifact called a “3D build.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Umožní ho exportovať pre 3D tlačiareň alebo do samostatných CAD aplikácií",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "exported to a stand-alone CAD program",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Návrh mechanického chodiaceho jednorožca s ozubenými kolesami určeného na domácu tlač",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Unity Technologies vytvorila pomocou modelu Opus 5.6 interaktívny model svojej montrealskej kancelárie",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "used a prerelease version of Opus 5.6 to build a real-time model of their Montreal office.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Opus dokázal pracovať aj v softvéri Blender, kde animoval most Golden Gate z úsvitu do noci pomocou virtuálnej myši a klávesnice bez priamych programovacích nástrojov",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Anthropic also put both versions of Opus to work in Blender animating the Golden Gate Bridge from dawn to night. The catch? Claude had to use a mouse and keyboard for this one. No coding tools allowed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa portálu TechCrunch môže rozvoj týchto zručností časom predstavovať konkurenciu pre zavedených vývojárov softvéru pre projektantov, ako je Autodesk",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "It’s a potentially alarming development for CAD software companies like Autodesk",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "API Opus 4 doláre za milión vstupných a 20 dolárov za milión výstupných tokenov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "$4 per million input tokens and $20 per million output tokens for Opus",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sonnet sadzby 2 doláre za vstup a 10 dolárov za výstup",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "$2 and $10, respectively, for Sonnet",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia nástroja Claude Code pri modeli Sonnet 5.6 zaplatia zhruba o 10 percent viac z dôvodu, že systém automaticky využíva viac nástrojov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "If you use Claude Code, however, Anthropic says Sonnet 5.6 costs about 10% more to use at the default settings because it brings in more tools",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic zaviedol prísnejšie bezpečnostné pravidlá pre oblasti kybernetickej bezpečnosti, biológie, kryptografie a trénovania ďalších modelov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "Enhanced safeguards are also in place for tasks related to cybersecurity, biology, cryptography research, and LLM pretraining.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia s platenými účtami zároveň získavajú do 3. januára dvojnásobné limity na používanie",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Eligible paid accounts get up to twice the usual usage through January 3",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6, zvládajú pokročilý kód aj 3D objekty",
+        "opravene": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6, zvládajú pokročilý kód aj 3D objekty",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "perex",
+        "povodne": "Prinášajú výrazný posun v programovaní a tvorbu 3D grafiky.",
+        "opravene": "Prinášajú výrazný posun v programovaní a v tvorbe 3D grafiky.",
+        "dovod": "Predložková väzba: „v programovaní a v tvorbe“",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "V benchmarku FrontierCode 2.0, ktorý meria schopnosť umelej inteligencie pripraviť kód priamo na zlúčenie bez zásahu človeka, dosiahol Sonnet 5.6 úspešnosť 52,1 percenta.",
+        "opravene": "V benchmarku FrontierCode 2.0, ktorý meria schopnosť umelej inteligencie pripraviť kód priamo na zlúčenie bez zásahu človeka, dosiahol Sonnet 5.6 úspešnosť 52,1 percenta.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "V teste práce s príkazovým riadkom Terminal-Bench 4.1 sa situácia mierne líši.",
+        "opravene": "V teste práce s príkazovým riadkom Terminal-Bench 4.1 sa situácia mierne líši.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Kým Opus 5.6 si polepšil zo 69,2 percenta na 73 percent, Sonnet 5.6 zaznamenal mierny pokles zo 68,8 percenta na 67,9 percenta.",
+        "opravene": "Kým Opus 5.6 si polepšil zo 69,2 percenta na 73 percent, Sonnet 5.6 zaznamenal mierny pokles zo 68,8 percenta na 67,9 percenta.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Schopnosti v praxi ilustroval pokus, pri ktorom mali modely za desať minút vytvoriť virtuálny počítač schopný spustiť linuxové prostredie v okne prehliadača.",
+        "opravene": "Schopnosti v praxi ilustroval pokus, pri ktorom mali modely za desať minút vytvoriť virtuálny počítač schopný spustiť linuxové prostredie v okne prehliadača.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Kým starší Opus 5.5 to nestihol, Opus 5.6 uspel v troch z piatich pokusov.",
+        "opravene": "Kým starší Opus 5.5 to nestihol, Opus 5.6 uspel v troch z piatich pokusov.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Pri dvanásťhodinovom limite uspeli oba, no nová verzia nabiehala za 35 sekúnd, zatiaľ čo staršej to trvalo dve minúty.",
+        "opravene": "Pri dvanásťhodinovom limite uspeli oba, no nová verzia nabiehala za 35 sekúnd, zatiaľ čo staršej to trvalo dve minúty.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Pre vývojárov aplikácií prináša Sonnet 5.6 lepšie ladenie vzhľadu.",
+        "opravene": "Pre vývojárov aplikácií prináša Sonnet 5.6 lepšie ladenie vzhľadu.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Model dokáže porovnať kód s grafickým návrhom a upraviť odchýlky na úrovni dvoch pixelov, pričom podľa zverejnených testov opravil o 34 percent viac dizajnových chýb než jeho predchodca.",
+        "opravene": "Model dokáže porovnať kód s grafickým návrhom a upraviť odchýlky na úrovni dvoch pixelov, pričom podľa zverejnených testov opravil o 34 percent viac dizajnových chýb než jeho predchodca.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Veľkou novinkou je typ artefaktu s názvom Claude 3D Builds.",
+        "opravene": "Veľkou novinkou je typ artefaktu s názvom Claude 3D Builds.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Používatelia môžu zadať textový opis požadovaného predmetu, model vytvorí trojrozmerný návrh a umožní ho exportovať pre 3D tlačiareň alebo do samostatných CAD aplikácií.",
+        "opravene": "Používatelia môžu zadať textový opis požadovaného predmetu, model vytvorí trojrozmerný návrh a umožní ho exportovať pre 3D tlačiareň alebo do samostatných CAD aplikácií.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "V ukážke Anthropic demonštroval napríklad návrh mechanického chodiaceho jednorožca s ozubenými kolesami určeného na domácu tlač.",
+        "opravene": "V ukážke Anthropic demonštroval napríklad návrh mechanického chodiaceho jednorožca s ozubenými kolesami určeného na domácu tlač.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Novú funkciu pred oficiálnym uvedením testovala spoločnosť Unity Technologies, ktorá pomocou modelu Opus 5.6 vytvorila interaktívny model svojej montrealskej kancelárie.",
+        "opravene": "Novú funkciu pred oficiálnym uvedením testovala spoločnosť Unity Technologies, ktorá pomocou modelu Opus 5.6 vytvorila interaktívny model svojej montrealskej kancelárie.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Opus dokázal pracovať aj v softvéri Blender, kde animoval most Golden Gate z úsvitu do noci pomocou virtuálnej myši a klávesnice bez priamych programovacích nástrojov.",
+        "opravene": "Opus dokázal pracovať aj v softvéri Blender, kde animoval most Golden Gate z úsvitu do noci pomocou virtuálnej myši a klávesnice bez priamych programovacích nástrojov.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Podľa portálu TechCrunch môže rozvoj týchto zručností časom predstavovať konkurenciu pre zavedených vývojárov softvéru pre projektantov, ako je Autodesk.",
+        "opravene": "Podľa portálu TechCrunch môže rozvoj týchto zručností časom predstavovať konkurenciu pre zavedených vývojárov softvéru pre projektantov, ako je Autodesk.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Ceny za využitie programátorského rozhrania (API) zostávajú rovnaké.",
+        "opravene": "Ceny za využitie programátorského rozhrania (API) zostávajú rovnaké.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Pri modeli Opus ide o 4 doláre za milión vstupných a 20 dolárov za milión výstupných tokenov, pri modeli Sonnet sú sadzby 2 doláre za vstup a 10 dolárov za výstup.",
+        "opravene": "Pri modeli Opus ide o 4 doláre za milión vstupných a 20 dolárov za milión výstupných tokenov, pri modeli Sonnet sú sadzby 2 doláre za vstup a 10 dolárov za výstup.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Používatelia nástroja Claude Code však pri modeli Sonnet 5.6 zaplatят zhruba o 10 percent viac z dôvodu, že systém automaticky využíva viac nástrojov na priebežnú kontrolu výsledkov.",
+        "opravene": "Používatelia nástroja Claude Code však pri modeli Sonnet 5.6 zaplatia zhruba o 10 percent viac z dôvodu, že systém automaticky využíva viac nástrojov na priebežnú kontrolu výsledkov.",
+        "dovod": "Oprava preklepu: „zaplatят“ → „zaplatia“",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Anthropic zaviedol prísnejšie bezpečnostné pravidlá pre oblasti kybernetickej bezpečnosti, biológie, kryptografie a trénovania ďalších modelov.",
+        "opravene": "Anthropic zaviedol prísnejšie bezpečnostné pravidlá pre oblasti kybernetickej bezpečnosti, biológie, kryptografie a trénovania ďalších modelov.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Používatelia s platenými účtami zároveň získavajú do 3. januára dvojnásobné limity na používanie.",
+        "opravene": "Používatelia s platenými účtami zároveň získavajú do 3. januára dvojnásobné limity na používanie.",
+        "dovod": "Žiadna zmena",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "deepseek-ai/DeepSeek-V4-Flash-0731 (deepinfra)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neplatiacich",
+        "kontext": "a zároveň stáva predvoleným modelom pre neplatiacich používateľov.\n\n## Výrazný posun v progr",
+        "navrhy": [
+          "nemlátiacich",
+          "ne platiacich",
+          "neplatiac ich"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "benchmarku",
+        "kontext": "osun v programovaní a oprave dizajnu\n\nV benchmarku FrontierCode 2.0, ktorý meria schopnosť",
+        "navrhy": [
+          "bench marku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pixelov",
+        "kontext": "rhom a upraviť odchýlky na úrovni dvoch pixelov, pričom podľa zverejnených testov oprav",
+        "navrhy": [
+          "pixlov",
+          "pixel ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dizajnových",
+        "kontext": "nených testov opravil o 34 percent viac dizajnových chýb než jeho predchodca.\n\n## Generovan",
+        "navrhy": [
+          "divánových",
+          "dizajnoch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "jednorožca",
+        "kontext": "napríklad návrh mechanického chodiaceho jednorožca s ozubenými kolesami určeného na domácu",
+        "navrhy": [
+          "jednorezná",
+          "jednoročná",
+          "jednorožec"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "animoval",
+        "kontext": "zal pracovať aj v softvéri Blender, kde animoval most Golden Gate z úsvitu do noci pomoc",
+        "navrhy": [
+          "animovať",
+          "animo val"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "myši a",
+        "kontext": "ate z úsvitu do noci pomocou virtuálnej myši a klávesnice bez priamych programovacích ",
+        "navrhy": [
+          "myšia",
+          "myší a",
+          "kýsi a"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "pných a 20 dolárov za milión výstupných tokenov, pri modeli Sonnet sú sadzby 2 doláre z",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prísnejšie",
+        "kontext": "kontrolu výsledkov.\n\nAnthropic zaviedol prísnejšie bezpečnostné pravidlá pre oblasti kyber",
+        "navrhy": [
+          "prísne"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (prísnejšie) \"prísne\""
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -3 +3 @@\n-Spoločnosť Anthropic predstavila novú generáciu svojich modelov umelej inteligencie Claude Opus 5.6 a Sonnet 5.6. Prinášajú výrazný posun v programovaní a tvorbu 3D grafiky.\n+Spoločnosť Anthropic predstavila novú generáciu svojich modelov umelej inteligencie Claude Opus 5.6 a Sonnet 5.6. Prinášajú výrazný posun v programovaní a v tvorbe 3D grafiky.\n@@ -23 +23 @@\n-Ceny za využitie programátorského rozhrania (API) zostávajú rovnaké. Pri modeli Opus ide o 4 doláre za milión vstupných a 20 dolárov za milión výstupných tokenov, pri modeli Sonnet sú sadzby 2 doláre za vstup a 10 dolárov za výstup. Používatelia nástroja Claude Code však pri modeli Sonnet 5.6 zaplatят zhruba o 10 percent viac z dôvodu, že systém automaticky využíva viac nástrojov na priebežnú kontrolu výsledkov.\n+Ceny za využitie programátorského rozhrania (API) zostávajú rovnaké. Pri modeli Opus ide o 4 doláre za milión vstupných a 20 dolárov za milión výstupných tokenov, pri modeli Sonnet sú sadzby 2 doláre za vstup a 10 dolárov za výstup. Používatelia nástroja Claude Code však pri modeli Sonnet 5.6 zaplatia zhruba o 10 percent viac z dôvodu, že systém automaticky využíva viac nástrojov na priebežnú kontrolu výsledkov."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/65535/48518132747_bf1ecb7dd6_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "The Claude logo is displayed on a smartphone screen placed on a reflective surface onto which a multitude of Claude logos are projected.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=110",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Russell Brandom",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-opus-5-6-sonnet-5-6.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Anthropic’s launch graphic for Claude Opus 5.6 in green and Claude Sonnet 5.6 in blue.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Anthropic office building",
+      "AI server rack",
+      "3D printer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/65535/48518132747_bf1ecb7dd6_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e541caef-83f1-4bf3-ac04-dffb50f39a34/thumb/",
+        "nazov": "Untitled",
+        "autor": "skua47",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/64268289@N03/48518132747",
+        "povod": "openverse",
+        "dopyt": "Anthropic office building"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sparkles_Beckett_LeClair_Better_Images_of_AI.png/1280px-Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "nazov": "Sparkles Beckett LeClair Better Images of AI.png",
+        "autor": "Beckett LeClair",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Sparkles_Beckett_LeClair_Better_Images_of_AI.png",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/48518133517_9310ef0b8d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/6d735b06-ca89-42a3-994f-5f1b529ceb65/thumb/",
+        "nazov": "Untitled",
+        "autor": "skua47",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/64268289@N03/48518133517",
+        "povod": "openverse",
+        "dopyt": "Anthropic office building"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/49/DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall%2C_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "nazov": "DALL·E 2025-01-31 21.58.22 - A realistic image of the interior of a modern data center. The scene features long rows of tall, sleek server racks filled with blinking LED lights. T.webp",
+        "autor": "Cbrasil0",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E_2025-01-31_21.58.22_-_A_realistic_image_of_the_interior_of_a_modern_data_center._The_scene_features_long_rows_of_tall,_sleek_server_racks_filled_with_blinking_LED_lights._T.webp",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New_customer_for_the_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik%29_04.jpg/1280px-New_customer_for_the_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik%29_04.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New_customer_for_the_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik%29_04.jpg/1280px-New_customer_for_the_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik%29_04.jpg",
+        "nazov": "New customer for the \"Beloved Brethren Moratorium\", subsidiary of theoLife Industries (Ubik) 04.jpg",
+        "autor": "Prototyperspective",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:New_customer_for_the_%22Beloved_Brethren_Moratorium%22,_subsidiary_of_theoLife_Industries_(Ubik)_04.jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Upper_floor_of_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik_fan_art%29.jpg/1280px-Upper_floor_of_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik_fan_art%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Upper_floor_of_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik_fan_art%29.jpg/1280px-Upper_floor_of_%22Beloved_Brethren_Moratorium%22%2C_subsidiary_of_theoLife_Industries_%28Ubik_fan_art%29.jpg",
+        "nazov": "Upper floor of \"Beloved Brethren Moratorium\", subsidiary of theoLife Industries (Ubik fan art).jpg",
+        "autor": "Prototyperspective",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Upper_floor_of_%22Beloved_Brethren_Moratorium%22,_subsidiary_of_theoLife_Industries_(Ubik_fan_art).jpg",
+        "povod": "wikimedia",
+        "dopyt": "AI server rack"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic digital artwork showing an advanced AI interface building 3D wireframe models and writing code lines on a dark blue background."
+  },
+  "prompt_ilustracie": "A futuristic digital artwork showing an advanced AI interface building 3D wireframe models and writing code lines on a dark blue background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/248d5d0bd1bed895679c82ae1d3f18d8",
+  "text_agentov": {
+    "titulok": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6, zvládajú pokročilý kód aj 3D objekty",
+    "perex": "Spoločnosť Anthropic predstavila novú generáciu svojich modelov umelej inteligencie Claude Opus 5.6 a Sonnet 5.6. Prinášajú výrazný posun v programovaní a v tvorbe 3D grafiky.",
+    "telo": "Približne tri mesiace po vydaní verzií 5.5 prichádza spoločnosť Anthropic s ďalšou aktualizáciou svojich kľúčových modelov umelej inteligencie. Novinky Claude Opus 5.6 a Claude Sonnet 5.6 sa zameriavajú najmä na programovanie, vizuálny dizajn a firemné úlohy, napríklad v oblasti práva. Sonnet 5.6 sa zároveň stáva predvoleným modelom pre neplatiacich používateľov.\n\n## Výrazný posun v programovaní a oprave dizajnu\n\nV benchmarku FrontierCode 2.0, ktorý meria schopnosť umelej inteligencie pripraviť kód priamo na zlúčenie bez zásahu človeka, dosiahol Sonnet 5.6 úspešnosť 52,1 percenta. Prekonal tak nielen svojho predchodcu Sonnet 5.5 so 42,2 percenta, ale aj doterajší najvýkonnejší model Opus 5.5, ktorý mal 47,3 percenta. Nový Opus 5.6 v tomto teste vedie s výsledkom 57,6 percenta.\n\nV teste práce s príkazovým riadkom Terminal-Bench 4.1 sa situácia mierne líši. Kým Opus 5.6 si polepšil zo 69,2 percenta na 73 percent, Sonnet 5.6 zaznamenal mierny pokles zo 68,8 percenta na 67,9 percenta. Schopnosti v praxi ilustroval pokus, pri ktorom mali modely za desať minút vytvoriť virtuálny počítač schopný spustiť linuxové prostredie v okne prehliadača. Kým starší Opus 5.5 to nestihol, Opus 5.6 uspel v troch z piatich pokusov. Pri dvanásťhodinovom limite uspeli oba, no nová verzia nabiehala za 35 sekúnd, zatiaľ čo staršej to trvalo dve minúty.\n\nPre vývojárov aplikácií prináša Sonnet 5.6 lepšie ladenie vzhľadu. Model dokáže porovnať kód s grafickým návrhom a upraviť odchýlky na úrovni dvoch pixelov, pričom podľa zverejnených testov opravil o 34 percent viac dizajnových chýb než jeho predchodca.\n\n## Generovanie 3D objektov s možnosťou tlače\n\nVeľkou novinkou je typ artefaktu s názvom Claude 3D Builds. Používatelia môžu zadať textový opis požadovaného predmetu, model vytvorí trojrozmerný návrh a umožní ho exportovať pre 3D tlačiareň alebo do samostatných CAD aplikácií. V ukážke Anthropic demonštroval napríklad návrh mechanického chodiaceho jednorožca s ozubenými kolesami určeného na domácu tlač.\n\nNovú funkciu pred oficiálnym uvedením testovala spoločnosť Unity Technologies, ktorá pomocou modelu Opus 5.6 vytvorila interaktívny model svojej montrealskej kancelárie. Opus dokázal pracovať aj v softvéri Blender, kde animoval most Golden Gate z úsvitu do noci pomocou virtuálnej myši a klávesnice bez priamych programovacích nástrojov. Podľa portálu TechCrunch môže rozvoj týchto zručností časom predstavovať konkurenciu pre zavedených vývojárov softvéru pre projektantov, ako je Autodesk.\n\n## Ceny, limity a bezpečnosť\n\nCeny za využitie programátorského rozhrania (API) zostávajú rovnaké. Pri modeli Opus ide o 4 doláre za milión vstupných a 20 dolárov za milión výstupných tokenov, pri modeli Sonnet sú sadzby 2 doláre za vstup a 10 dolárov za výstup. Používatelia nástroja Claude Code však pri modeli Sonnet 5.6 zaplatia zhruba o 10 percent viac z dôvodu, že systém automaticky využíva viac nástrojov na priebežnú kontrolu výsledkov.\n\nAnthropic zaviedol prísnejšie bezpečnostné pravidlá pre oblasti kybernetickej bezpečnosti, biológie, kryptografie a trénovania ďalších modelov. Používatelia s platenými účtami zároveň získavajú do 3. januára dvojnásobné limity na používanie."
+  }
+}
