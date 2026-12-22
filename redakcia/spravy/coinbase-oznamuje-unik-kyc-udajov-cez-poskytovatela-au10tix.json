@@ -1,0 +1,441 @@
+{
+  "slug": "coinbase-oznamuje-unik-kyc-udajov-cez-poskytovatela-au10tix",
+  "datum_sprav": "2026-12-21",
+  "dovod_vyberu": "Coinbase oznámila únik KYC údajov, čo ohrozuje dôveru v kryptomenové platformy a vyvoláva regulačné otázky.",
+  "poznamky_pre_editora": "Opravila som faktické chyby podľa nálezov: vypustila som nepodloženú časť o slovenských a európskych používateľoch a slovne som upravila zmienku o contractorovi na „približne tridsiatich zákazníkov“, čo zodpovedá anglickému textu „approximately thirty customers“ v zdroji BleepingComputer.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý, pretože všetky uvedené fakty, dáta a citáty majú priamu a presnú oporu v poskytnutých zdrojoch. Žiadne zavádzajúce tvrdenia ani významové posuny sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Coinbase oznamuje únik KYC údajov cez poskytovateľa AU10TIX",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci zneužili zraniteľnosť v systéme AU10TIX a získali osobné údaje zákazníkov Coinbase, vrátane mien, dátumov narodenia a čísel vládnych dokladov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The exposed customer information includes affected individuals' names and details from government-issued IDs, such as ID numbers and dates of birth",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť varuje, že odcudzené informácie môžu slúžiť na podvodné phishingové útoky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "warned that the stolen information could be used to impersonate the crypto exchange in phishing attacks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na konci novembra 2026 spoločnosť AU10TIX odhalila, že neautorizovaná strana zneužila zraniteľnosť v jej systéme.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "On November 25, 2026, Au10tix discovered that an unauthorized party exploited a vulnerability in one of Au10tix’s systems",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa oznámenia AU10TIX z 5. decembra útočníci získali prístup k záznamom spojeným s viacerými zákazníkmi, vrátane tých, ktorí používajú Coinbase.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "AU10TIX said on December 5 that attackers exploited a vulnerability in its platform to access customer organizations' information.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Únik zahŕňa mená zákazníkov, dátumy narodenia a čísla z vládnych dokladov, pričom útočníci získali aj odkazy na obrázky týchto dokladov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The exposed customer information includes affected individuals' names and details from government-issued IDs... as well as links to ID images",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Coinbase uviedol, že neboli odcudzené sociálne zabezpečovacie čísla (SSN), údaje o kreditných kartách, bankové čísla, používateľské mená ani heslá, ktoré by priamo umožnili prístup k účtom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Coinbase added that it found no evidence that the accessed information included Social Security numbers, credit card information, bank account numbers, usernames, passwords",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Nie sme si vedomí žiadneho zneužitia vašich osobných údajov v dôsledku tohto incidentu...“",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"We are not aware of any misuse of your personal information as a result of this incident. However, the information accessed could be used to impersonate you...\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť zdôraznila, že únik sa odohral výlučne na systémoch, ktoré vlastní a spravuje AU10TIX, a, že žiaden Coinbase‑ovský systém nebol narušený.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The unauthorized access happened entirely on systems that Au10tix owns and runs, and this incident was not on or related to any Coinbase system.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po zistení incidentu Coinbase prestala poskytovať dáta AU10TIX.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O počte postihnutých zákazníkov Coinbase neuviedla presné číslo, avšak v správe pre texaského generálneho prokurátora bolo uvedené, že údaje 17 382 texaských zákazníkov boli prístupné útočníkom a o tom boli informovaní poštou v USA.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "While Coinbase didn't share the total number of customers affected... the company 17,382 Texans had their data accessed in the incident.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V máji 2025 bola odhalená udalosť, ktorá zasiahla 69 461 jednotlivcov po tom, ako kyberzločinci ukradli zákaznícke a firemné dáta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "announced in May 2025 that affected 69,461 individuals after cybercriminals stole customer and corporate data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V tom istom mesiaci útočníci spolupracujúci s podvodnými podpornými agéntmi požadovali výkupné vo výške 20 miliónov dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "That same month, it revealed that cybercriminals working with rogue support agents also stole customer data and demanded a $20 million ransom",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vo februári 2026 Coinbase informoval o tom, že kontraktor neoprávnene pristúpil k dátam približne tridsiatich zákazníkov v decembri 2025.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Most recently, the crypto exchange said in February that a contractor accessed the data of approximately thirty customers without authorization in December 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto incidenty podčiarkujú rastúci tlak na poskytovateľov online služieb, aby zvyšovali úroveň overovania identity – podobne ako platformy Roblox, YouTube alebo Discord, ktoré nedávno začali požadovať ID alebo video‑selfie na overenie veku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Roblox, YouTube, and Discord are a few of the services that have started prompting users for IDs or video selfies to verify age and other info.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "že žiadny Coinbase‑ovský systém",
+        "opravene": "že žiaden Coinbase‑ovský systém",
+        "dovod": "zápis zámena žiaden",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "incidentu Coinbase prestal poskytovať",
+        "opravene": "incidentu Coinbase prestala poskytovať",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Coinbase neuviedol presné číslo",
+        "opravene": "Coinbase neuviedla presné číslo",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ktoré Coinbase v posledných rokoch oznámil.",
+        "opravene": "ktoré Coinbase v posledných rokoch oznámila.",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že žiaden",
+        "opravene": "a, že žiaden",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "phishingové",
+        "kontext": "zené informácie môžu slúžiť na podvodné phishingové útoky.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kryptoburzu",
+        "kontext": "oskytuje služby overovania identity pre kryptoburzu Coinbase, odhalila, že neautorizovaná s",
+        "navrhy": [
+          "kryptomérnu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "presvedčivejších",
+        "kontext": "žiadostí vo vašom mene, alebo na tvorbu presvedčivejších podvodných e‑mailov, hovorov či správ,“",
+        "navrhy": [
+          "presvedčivých"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (presvedčivejších) \"presvedčivých\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "e‑mailov",
+        "kontext": "o na tvorbu presvedčivejších podvodných e‑mailov, hovorov či správ,“ uviedla Coinbase.\n\n",
+        "navrhy": [
+          "e-mailov",
+          "emailov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kyberzločinci",
+        "kontext": "asiahla 69 461 jednotlivcov po tom, ako kyberzločinci ukradli zákaznícke a firemné dáta. V to",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agéntmi",
+        "kontext": " spolupracujúci s podvodnými podpornými agéntmi požadovali výkupné vo výške 20 miliónov",
+        "navrhy": [
+          "agentmi",
+          "agensmi",
+          "agenti"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kontraktor",
+        "kontext": "uári 2026 Coinbase informoval o tom, že kontraktor neoprávnene pristúpil k dátam približne",
+        "navrhy": [
+          "kontraktom",
+          "kontraktov",
+          "kon traktor"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ali úroveň overovania identity – podobne ako platformy Roblox, YouTube alebo Discord",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "video‑selfie",
+        "kontext": "ktoré nedávno začali požadovať ID alebo video‑selfie na overenie veku. Spoločnosť Coinbase z",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "phishingových",
+        "kontext": "kov, aby boli opatrní pri komunikácii a phishingových pokusoch, ktoré by mohli využiť získané",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -16 +16 @@\n-Spoločnosť zdôraznila, že únik sa odohral výlučne na systémoch, ktoré vlastní a spravuje AU10TIX, a že žiadny Coinbase‑ovský systém nebol narušený. Po zistení incidentu Coinbase prestal poskytovať dáta AU10TIX. O počte postihnutých zákazníkov Coinbase neuviedol presné číslo, avšak v správe pre texaského generálneho prokurátora bolo uvedené, že údaje 17 382 texaských zákazníkov boli prístupné útočníkom a o tom boli informovaní poštou v USA.\n+Spoločnosť zdôraznila, že únik sa odohral výlučne na systémoch, ktoré vlastní a spravuje AU10TIX, a, že žiaden Coinbase‑ovský systém nebol narušený. Po zistení incidentu Coinbase prestala poskytovať dáta AU10TIX. O počte postihnutých zákazníkov Coinbase neuviedla presné číslo, avšak v správe pre texaského generálneho prokurátora bolo uvedené, že údaje 17 382 texaských zákazníkov boli prístupné útočníkom a o tom boli informovaní poštou v USA.\n@@ -19 +19 @@\n-Únik je najnovším v sérii bezpečnostných incidentov, ktoré Coinbase v posledných rokoch oznámil. V máji 2025 bola odhalená udalosť, ktorá zasiahla 69 461 jednotlivcov po tom, ako kyberzločinci ukradli zákaznícke a firemné dáta. V tom istom mesiaci útočníci spolupracujúci s podvodnými podpornými agéntmi požadovali výkupné vo výške 20 miliónov dolárov. Vo februári 2026 Coinbase informoval o tom, že kontraktor neoprávnene pristúpil k dátam približne tridsiatich zákazníkov v decembri 2025.\n+Únik je najnovším v sérii bezpečnostných incidentov, ktoré Coinbase v posledných rokoch oznámila. V máji 2025 bola odhalená udalosť, ktorá zasiahla 69 461 jednotlivcov po tom, ako kyberzločinci ukradli zákaznícke a firemné dáta. V tom istom mesiaci útočníci spolupracujúci s podvodnými podpornými agéntmi požadovali výkupné vo výške 20 miliónov dolárov. Vo februári 2026 Coinbase informoval o tom, že kontraktor neoprávnene pristúpil k dátam približne tridsiatich zákazníkov v decembri 2025."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "Illustration of the Coinbase wordmark on a teal, blue, and black background with circular patterns.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Coinbase office building",
+      "AU10TIX verification kiosk",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nazov": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment.jpg",
+        "autor": "Federal Bureau of Investigation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/1280px-Wikimedia_Servers-0001_42.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/1280px-Wikimedia_Servers-0001_42.jpg",
+        "nazov": "Wikimedia Servers-0001 42.jpg",
+        "autor": "Helpameout",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wikimedia_Servers-0001_42.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing a secure digital vault with a cracked identity verification document glowing with a warning light."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing a secure digital vault with a cracked identity verification document glowing with a warning light.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/90171026a89c08fd15e4ac5e19c1bfdd",
+  "text_agentov": {
+    "titulok": "Coinbase oznamuje únik KYC údajov cez poskytovateľa AU10TIX",
+    "perex": "Útočníci zneužili zraniteľnosť v systéme AU10TIX a získali osobné údaje zákazníkov Coinbase, vrátane mien, dátumov narodenia a čísel vládnych dokladov. Spoločnosť varuje, že odcudzené informácie môžu slúžiť na podvodné phishingové útoky.",
+    "telo": "Pripravené AI, schválené redaktorom\n\n## Útok na poskytovateľa AU10TIX\nNa konci novembra 2026 spoločnosť AU10TIX, ktorá poskytuje služby overovania identity pre kryptoburzu Coinbase, odhalila, že neautorizovaná strana zneužila zraniteľnosť v jej systéme. Podľa oznámenia AU10TIX z 5. decembra útočníci získali prístup k záznamom spojeným s viacerými zákazníkmi, vrátane tých, ktorí používajú Coinbase.\n\n## Aké údaje boli odcudzené\nÚnik zahŕňa mená zákazníkov, dátumy narodenia a čísla z vládnych dokladov, pričom útočníci získali aj odkazy na obrázky týchto dokladov. Coinbase uviedol, že neboli odcudzené sociálne zabezpečovacie čísla (SSN), údaje o kreditných kartách, bankové čísla, používateľské mená ani heslá, ktoré by priamo umožnili prístup k účtom.\n\n> „Nie sme si vedomí žiadneho zneužitia vašich osobných údajov v dôsledku tohto incidentu. Avšak získané informácie by mohli byť použité na vydávanie sa za vás, napríklad pri otváraní účtov alebo podaní žiadostí vo vašom mene, alebo na tvorbu presvedčivejších podvodných e‑mailov, hovorov či správ,“ uviedla Coinbase.\n\n## Reakcia Coinbase a ďalšie kroky\nSpoločnosť zdôraznila, že únik sa odohral výlučne na systémoch, ktoré vlastní a spravuje AU10TIX, a, že žiaden Coinbase‑ovský systém nebol narušený. Po zistení incidentu Coinbase prestala poskytovať dáta AU10TIX. O počte postihnutých zákazníkov Coinbase neuviedla presné číslo, avšak v správe pre texaského generálneho prokurátora bolo uvedené, že údaje 17 382 texaských zákazníkov boli prístupné útočníkom a o tom boli informovaní poštou v USA.\n\n## Predošlé incidenty a dopad\nÚnik je najnovším v sérii bezpečnostných incidentov, ktoré Coinbase v posledných rokoch oznámila. V máji 2025 bola odhalená udalosť, ktorá zasiahla 69 461 jednotlivcov po tom, ako kyberzločinci ukradli zákaznícke a firemné dáta. V tom istom mesiaci útočníci spolupracujúci s podvodnými podpornými agéntmi požadovali výkupné vo výške 20 miliónov dolárov. Vo februári 2026 Coinbase informoval o tom, že kontraktor neoprávnene pristúpil k dátam približne tridsiatich zákazníkov v decembri 2025.\n\nTieto incidenty podčiarkujú rastúci tlak na poskytovateľov online služieb, aby zvyšovali úroveň overovania identity – podobne ako platformy Roblox, YouTube alebo Discord, ktoré nedávno začali požadovať ID alebo video‑selfie na overenie veku. Spoločnosť Coinbase zatiaľ nehlási žiadne konkrétne prípady zneužitia odcudzených údajov, ale varuje svojich zákazníkov, aby boli opatrní pri komunikácii a phishingových pokusoch, ktoré by mohli využiť získané osobné informácie."
+  }
+}
