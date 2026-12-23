@@ -3,15 +3,15 @@ title: Grafické karty čelia tlaku. Preteky v umelej inteligencii otvárajú dv
 perex: Dominancia Nvidie v dátových centrách naráža na limity spotreby a prenosu dát. Konkurenti preto stavajú na výkonné procesory, celooblátkové čipy aj vlastné čínske systémy.
 sekcia: biznis
 tagy:
-- Nvidia
-- umelej inteligencie
-- procesory
-- čipy
-- akcelerátory
-publikovane: '2026-12-22T04:45:16+00:00'
+  - Nvidia
+  - umelej inteligencie
+  - procesory
+  - čipy
+  - akcelerátory
+publikovane: 2026-12-23T19:10:48Z
 obrazok:
   src: /obrazky/graficke-karty-celia-tlaku-preteky-v-umelej-inteligencii-otvaraju-dvere-procesor.webp
-  alt: 'Ilustrácia k článku: Grafické karty čelia tlaku. Preteky v umelej inteligencii otvárajú dvere procesorom a špeciálnym čipom'
+  alt: "Ilustrácia k článku: Grafické karty čelia tlaku. Preteky v umelej inteligencii otvárajú dvere procesorom a špeciálnym čipom"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,13 +20,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia''s dominance'
-  url: https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance
-- nazov: 'Wired: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work'
-  url: https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/
-- nazov: 'Wired: Congress Just Took the AI Chip War Against China Into Its Own Hands'
-  url: https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
+  - nazov: "Tom's Hardware: Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance"
+    url: https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance
+  - nazov: "Wired: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
+    url: https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/
+  - nazov: "Wired: Congress Just Took the AI Chip War Against China Into Its Own Hands"
+    url: https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
 ---
 
 Dlhoročná dominancia grafických procesorov (GPU) v oblasti umelej inteligencie a superpočítačov čelí rastúcemu tlaku. Narastajúca zložitosť výpočtových úloh, energetické limity a prekážky pri prenose dát nútia technologický sektor hľadať nové prístupy. Na odbornej konferencii SC26 sa výskumníci aj zástupcovia popredných technologických firiem zhodli, že éra bezvýhradnej nadvlády akcelerátorov od trhového lídra Nvidia sa postupne mení.
