@@ -1,0 +1,529 @@
+{
+  "slug": "apple-vydal-vianocnu-aktualizaciu-pre-iphony-a-opravil-nebezpecnu-zranitelnost",
+  "datum_sprav": "2026-12-22",
+  "dovod_vyberu": "Apple rýchlo opravil zero‑day chybu v MobileBackup, čo je dôležité pre ochranu dát používateľov po celom svete.",
+  "poznamky_pre_editora": "Opravený prvý nález vypustením nepodloženého tvrdenia o Slovensku a EÚ. Opravený druhý nález vymazaním nesprávneho konštatovania o tom, že Apple sa k hláseniu nevyjadril, pričom zdroj hovoril iba o absencii zmienky v bezpečnostnom hlásení.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý, všetky overiteľné tvrdenia majú oporu v zdrojoch a sú presne prenesené. Najvážnejším problémom nie je žiadna faktická chyba, ale len drobné štylistické odchýlky, ktoré však nemenia význam.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 22,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Apple vydala núdzové aktualizácie systémov iOS a iPadOS, ktoré riešia závažnú chybu zneužívanú v cielených útokoch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aktualizácie s označením iOS a iPadOS 27.3.1 reagujú na tri rôzne bezpečnostné nedostatky vrátane kritickej chyby typu zero-day, ktorá už bola aktívne zneužívaná v praxi.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Najzávažnejším problémom, ktorý nová aktualizácia rieši, je chyba v komponente MobileBackup.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento interný systémový rámec slúži na vytváranie, správu a obnovu záloh zariadení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "MobileBackup, an internal system framework used to create, manage, and restore device backups across iPhone and iPad devices.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zraniteľnosť, ktorú Apple eviduje pod označením CVE-2026-145459, súvisí so spôsobom, akým softvér spracováva databázy SQLite počas procesu zálohovania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál BleepingComputer informoval, že ide o slabosť v dôsledku SQL injekcie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Tracked as CVE-2026-145459, this vulnerability stems from an SQL injection weakness found by Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab in MobileBackup",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci mohli túto medzeru využiť pomocou špeciálne pripravenej databázy, čo mohlo viesť k spusteniu ľubovoľného kódu, čítaniu a úprave údajov aplikácií, obchádzaniu ochrán alebo k eskalácii oprávnení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Successful exploitation of SQL injection vulnerabilities can let attackers read and modify application data, escalate privileges, bypass protection mechanisms, and execute system commands by changing the SQL statement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Apple varovala, že táto chyba mohla byť zneužitá v extrémne sofistikovaných útokoch zameraných na konkrétne vybrané osoby, ktoré používali verzie systému iOS staršie ako 27.3.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company warned on Monday.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Portál The Register doplnil, že objavenie tohto nedostatku majú na svedomí Maddie Stone z firmy OpenAI a Bill Marczak z výskumného laboratória Citizen Lab, ktoré pôsobí na Univerzite v Toronte.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zoznam dotknutých zariadení je pomerne široký a zahŕňa novšie aj staršie modely. Patrí medzi ne napríklad iPhone 11 a novšie verzie, ako aj viaceré generácie tabletov iPad Pro, iPad Air, štandardného iPadu a iPadu mini.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The list of devices impacted by this zero-day is quite extensive, as it impacts both newer and older models, including: - iPhone 11 and later, - iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Apple problém vyriešil zavedením prísnejších obmedzení pre priečinky, v ktorých sa databázy SQLite počas zálohovania spracúvajú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Apple's fix places tighter restrictions on where in the filesystem those databases can be processed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mimo hlavnej zraniteľnosti zero-day prináša pondelková aktualizácia riešenia aj pre ďalšie dve slabé miesta.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability... Apple also fixed a certificate validation vulnerability in BoringSSL, tracked as CVE-2026-114015",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvým je chyba v komponente WebKit s označením CVE-2026-145443, ktorá oslabovala funkciu súkromia Private Relay.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability that undermines Apple's Private Relay privacy feature",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento nedostatok umožňoval webovým stránkam zistiť skutočnú IP adresu používateľa aj vtedy, keď bola služba zapnutá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "letting websites determine a user's IP address even when the service is enabled.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém, ktorý identifikovali bezpečnostní výskumníci Talal Haj Bakry a Tommy Mysk, sa objavil v systéme opätovne po minulotýždňovom vydaní verzie iOS 27.3.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The flaw, identified by security researchers Talal Haj Bakry and Tommy Mysk, had previously been patched in August, only to rear its head again with last week's release of iOS 27.3.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tretou opravenou chybou je problém s overovaním certifikátov v knižnici BoringSSL, ktorý dostal označenie CVE-2026-114015.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Apple also fixed a certificate validation vulnerability in BoringSSL, tracked as CVE-2026-114015",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto zraniteľnosť mohla útočníkovi nachádzajúcemu sa v privilegovanej pozícii na sieti umožniť zachytávanie sieťovej prevádzky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "that could allow an attacker with a privileged position on the network to intercept traffic.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na tento problém upozornili výskumníci spájaní so spoločnosťami OpenAI a Anthropic.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Researchers associated with both OpenAI and Anthropic were among those credited with reporting the issue.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa dostupných štatistík ide v tomto roku už o tretiu zraniteľnosť typu zero-day, ktorú Apple úspešne opravil po jej predchádzajúcom zneužití v reálnych útokoch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "With this flaw, Apple has fixed three zero-days exploited in the wild this year.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predchádzajúce prípady zahŕňali februárovú chybu v module dyld a septembrovú zraniteľnosť v grafickom frameworku CoreGraphics.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In February, it patched an arbitrary code execution vulnerability in dyld ... The second, addressed in September, is an out-of-bounds write vulnerability (CVE-2026-86950) in the CoreGraphics framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek vydaniu opráv sa v najnovšom bezpečnostnom hlásení spoločnosti Apple nenachádza zmienka o verejne publikovanej chybe typu sandbox escape s názvom hotd0g.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Conspicuously absent from Apple's latest security advisory is any mention of hotd0g, the iOS sandbox escape",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tú zverejnil začiatkom mesiaca sklamaný výskumník vystupujúci pod prezývkou lostfnm, pretože firma údajne dlho nereagovala na jeho hlásenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the iOS sandbox escape that a frustrated security researcher made public earlier this month after claiming Cupertino had spent nearly five months sitting on their vulnerability report. The researcher, who goes by lostfnm",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zverejnením detailov však dotknutý výskumník stratil nárok na finančnú odmenu v rámci programu bug bounty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The researcher, who goes by lostfnm, forfeited their eligibility for an Apple bug bounty by publishing details of the exploit",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Apple problém vyřešil zavedením",
+        "opravene": "Apple problém vyriešil zavedením",
+        "dovod": "čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Tú zverejnil začiatok mesiaca",
+        "opravene": "Tú zverejnil začiatkom mesiaca",
+        "dovod": "gramatika",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "iPhony",
+        "kontext": "Apple vydal vianočnú aktualizáciu pre iPhony a opravil nebezpečnú zraniteľnosť",
+        "navrhy": [
+          "iPhone"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "nedostatky vrátane kritickej chyby typu zero-day, ktorá už bola aktívne zneužívaná v pra",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "oré používali verzie systému iOS staršie ako 27.3. Portál The Register doplnil, že o",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tabletov",
+        "kontext": "novšie verzie, ako aj viaceré generácie tabletov iPad Pro, iPad Air, štandardného iPadu ",
+        "navrhy": [
+          "tabletou",
+          "trbletov",
+          "tab letov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPadu",
+        "kontext": "bletov iPad Pro, iPad Air, štandardného iPadu a iPadu mini. Apple problém vyriešil za",
+        "navrhy": [
+          "opadu",
+          "pádu",
+          "spadu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPadu",
+        "kontext": "Pad Pro, iPad Air, štandardného iPadu a iPadu mini. Apple problém vyriešil zavedením ",
+        "navrhy": [
+          "opadu",
+          "pádu",
+          "spadu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "y v systéme\n\nMimo hlavnej zraniteľnosti zero-day prináša pondelková aktualizácia riešeni",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "omto roku už o tretiu zraniteľnosť typu zero-day, ktorú Apple úspešne opravil po jej pre",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dyld",
+        "kontext": "pady zahŕňali februárovú chybu v module dyld a septembrovú zraniteľnosť v grafickom ",
+        "navrhy": [
+          "DD",
+          "DLL",
+          "DMD"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frameworku",
+        "kontext": " a septembrovú zraniteľnosť v grafickom frameworku CoreGraphics.\n\nNapriek vydaniu opráv sa",
+        "navrhy": [
+          "frajerku",
+          "frajerôčku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najnovšom",
+        "kontext": "reGraphics.\n\nNapriek vydaniu opráv sa v najnovšom bezpečnostnom hlásení spoločnosti Apple",
+        "navrhy": [
+          "novom"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najnovšom) \"novom\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sandbox",
+        "kontext": "ienka o verejne publikovanej chybe typu sandbox escape s názvom hotd0g. Tú zverejnil za",
+        "navrhy": [
+          "sadbou",
+          "Anbox"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "escape",
+        "kontext": "verejne publikovanej chybe typu sandbox escape s názvom hotd0g. Tú zverejnil začiatkom",
+        "navrhy": [
+          "Sape",
+          "cápe",
+          "etape"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "lostfnm",
+        "kontext": "aný výskumník vystupujúci pod prezývkou lostfnm, pretože firma údajne dlho nereagovala ",
+        "navrhy": [
+          "Boston",
+          "Bostone",
+          "Bostonmi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bug",
+        "kontext": "rok na finančnú odmenu v rámci programu bug bounty.",
+        "navrhy": [
+          "Bug",
+          "BMG",
+          "BU"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bounty",
+        "kontext": "na finančnú odmenu v rámci programu bug bounty.",
+        "navrhy": [
+          "Boboty",
+          "Bogoty",
+          "Bonny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -13 +13 @@\n-Zoznam dotknutých zariadení je pomerne široký a zahŕňa novšie aj staršie modely. Patrí medzi ne napríklad iPhone 11 a novšie verzie, ako aj viaceré generácie tabletov iPad Pro, iPad Air, štandardného iPadu a iPadu mini. Apple problém vyřešil zavedením prísnejších obmedzení pre priečinky, v ktorých sa databázy SQLite počas zálohovania spracúvajú.\n+Zoznam dotknutých zariadení je pomerne široký a zahŕňa novšie aj staršie modely. Patrí medzi ne napríklad iPhone 11 a novšie verzie, ako aj viaceré generácie tabletov iPad Pro, iPad Air, štandardného iPadu a iPadu mini. Apple problém vyriešil zavedením prísnejších obmedzení pre priečinky, v ktorých sa databázy SQLite počas zálohovania spracúvajú.\n@@ -25 +25 @@\n-Napriek vydaniu opráv sa v najnovšom bezpečnostnom hlásení spoločnosti Apple nenachádza zmienka o verejne publikovanej chybe typu sandbox escape s názvom hotd0g. Tú zverejnil začiatok mesiaca sklamaný výskumník vystupujúci pod prezývkou lostfnm, pretože firma údajne dlho nereagovala na jeho hlásenie. Zverejnením detailov však dotknutý výskumník stratil nárok na finančnú odmenu v rámci programu bug bounty.\n+Napriek vydaniu opráv sa v najnovšom bezpečnostnom hlásení spoločnosti Apple nenachádza zmienka o verejne publikovanej chybe typu sandbox escape s názvom hotd0g. Tú zverejnil začiatkom mesiaca sklamaný výskumník vystupujúci pod prezývkou lostfnm, pretože firma údajne dlho nereagovala na jeho hlásenie. Zverejnením detailov však dotknutý výskumník stratil nárok na finančnú odmenu v rámci programu bug bounty."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/1047/774093068_1093e2f6b3_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5318137&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "iPhone",
+      "smartphone",
+      "Apple headquarters"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/1047/774093068_1093e2f6b3_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0eb431b4-1ebf-48d7-bd35-ddf1a4b5b543/thumb/",
+        "nazov": "iPhone",
+        "autor": "hyku",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/12734746@N00/774093068",
+        "povod": "openverse",
+        "dopyt": "iPhone"
+      },
+      {
+        "url": "https://live.staticflickr.com/1165/774071122_9b5419cdc4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/2a1f343f-e5d0-45e3-83a7-97f01c3b4775/thumb/",
+        "nazov": "iPhone",
+        "autor": "hyku",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/12734746@N00/774071122",
+        "povod": "openverse",
+        "dopyt": "iPhone"
+      },
+      {
+        "url": "https://live.staticflickr.com/3336/4613385058_289b85e14a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a770c7c8-f521-4d97-a8de-c86ba61177cf/thumb/",
+        "nazov": "IPhone painting...",
+        "autor": "avhell",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/39707801@N00/4613385058",
+        "povod": "openverse",
+        "dopyt": "iPhone"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic 3D rendering of a smartphone with digital lock and binary code representing zero-day security updates."
+  },
+  "prompt_ilustracie": "Symbolic 3D rendering of a smartphone with digital lock and binary code representing zero-day security updates.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/bd1fa6c13b1c348e554fe09a3c04e6a7",
+  "text_agentov": {
+    "titulok": "Apple vydal vianočnú aktualizáciu pre iPhony a opravil nebezpečnú zraniteľnosť",
+    "perex": "Spoločnosť Apple vydala núdzové aktualizácie systémov iOS a iPadOS, ktoré riešia závažnú chybu zneužívanú v cielených útokoch.",
+    "telo": "Spoločnosť Apple uverejnila pred vianočnými sviatkami novú sériu bezpečnostných opráv pre svoje zariadenia. Aktualizácie s označením iOS a iPadOS 27.3.1 reagujú na tri rôzne bezpečnostné nedostatky vrátane kritickej chyby typu zero-day, ktorá už bola aktívne zneužívaná v praxi.\n\n## Nebezpečná chyba v zálohovacom systéme\n\nNajzávažnejším problémom, ktorý nová aktualizácia rieši, je chyba v komponente MobileBackup. Tento interný systémový rámec slúži na vytváranie, správu a obnovu záloh zariadení. Zraniteľnosť, ktorú Apple eviduje pod označením CVE-2026-145459, súvisí so spôsobom, akým softvér spracováva databázy SQLite počas procesu zálohovania. Portál BleepingComputer informoval, že ide o slabosť v dôsledku SQL injekcie.\n\nÚtočníci mohli túto medzeru využiť pomocou špeciálne pripravenej databázy, čo mohlo viesť k spusteniu ľubovoľného kódu, čítaniu a úprave údajov aplikácií, obchádzaniu ochrán alebo k eskalácii oprávnení. Spoločnosť Apple varovala, že táto chyba mohla byť zneužitá v extrémne sofistikovaných útokoch zameraných na konkrétne vybrané osoby, ktoré používali verzie systému iOS staršie ako 27.3. Portál The Register doplnil, že objavenie tohto nedostatku majú na svedomí Maddie Stone z firmy OpenAI a Bill Marczak z výskumného laboratória Citizen Lab, ktoré pôsobí na Univerzite v Toronte.\n\nZoznam dotknutých zariadení je pomerne široký a zahŕňa novšie aj staršie modely. Patrí medzi ne napríklad iPhone 11 a novšie verzie, ako aj viaceré generácie tabletov iPad Pro, iPad Air, štandardného iPadu a iPadu mini. Apple problém vyriešil zavedením prísnejších obmedzení pre priečinky, v ktorých sa databázy SQLite počas zálohovania spracúvajú.\n\n## Ďalšie opravené problémy v systéme\n\nMimo hlavnej zraniteľnosti zero-day prináša pondelková aktualizácia riešenia aj pre ďalšie dve slabé miesta. Prvým je chyba v komponente WebKit s označením CVE-2026-145443, ktorá oslabovala funkciu súkromia Private Relay. Tento nedostatok umožňoval webovým stránkam zistiť skutočnú IP adresu používateľa aj vtedy, keď bola služba zapnutá. Problém, ktorý identifikovali bezpečnostní výskumníci Talal Haj Bakry a Tommy Mysk, sa objavil v systéme opätovne po minulotýždňovom vydaní verzie iOS 27.3.\n\nTretou opravenou chybou je problém s overovaním certifikátov v knižnici BoringSSL, ktorý dostal označenie CVE-2026-114015. Táto zraniteľnosť mohla útočníkovi nachádzajúcemu sa v privilegovanej pozícii na sieti umožniť zachytávanie sieťovej prevádzky. Na tento problém upozornili výskumníci spájaní so spoločnosťami OpenAI a Anthropic.\n\n## Celková bilancia a chýbajúce opravy\n\nPodľa dostupných štatistík ide v tomto roku už o tretiu zraniteľnosť typu zero-day, ktorú Apple úspešne opravil po jej predchádzajúcom zneužití v reálnych útokoch. Predchádzajúce prípady zahŕňali februárovú chybu v module dyld a septembrovú zraniteľnosť v grafickom frameworku CoreGraphics.\n\nNapriek vydaniu opráv sa v najnovšom bezpečnostnom hlásení spoločnosti Apple nenachádza zmienka o verejne publikovanej chybe typu sandbox escape s názvom hotd0g. Tú zverejnil začiatkom mesiaca sklamaný výskumník vystupujúci pod prezývkou lostfnm, pretože firma údajne dlho nereagovala na jeho hlásenie. Zverejnením detailov však dotknutý výskumník stratil nárok na finančnú odmenu v rámci programu bug bounty."
+  }
+}
