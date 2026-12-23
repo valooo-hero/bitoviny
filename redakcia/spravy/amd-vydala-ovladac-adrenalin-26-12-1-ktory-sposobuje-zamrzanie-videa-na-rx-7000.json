@@ -1,0 +1,492 @@
+{
+  "slug": "amd-vydala-ovladac-adrenalin-26-12-1-ktory-sposobuje-zamrzanie-videa-na-rx-7000",
+  "datum_sprav": "2026-12-21",
+  "dovod_vyberu": "Nový driver pre AMD Radeon spôsobil problémy s prehrávaním videa na populárnych GPU, čo postihuje širokú používateľskú základňu.",
+  "poznamky_pre_editora": "Opravila som dátumové nezrovnalosti v prvom bode (odstránený vymyslený rok 2026), vypustila som nesúvisiacu časť o Linuxe, ktorá nepatrila k problému s ovládačom, a upravila som trvanie minulej opravy SSD na základe zdroja (viac ako tri týždne namiesto niekoľkých mesiacov, odstránený rok 2025).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý, pretože všetky overiteľné tvrdenia majú presnú a priamu oporu v poskytnutých zdrojoch. Žiadne zásadné problémy ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 16,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 10,
+        "potvrdenych": 10,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "ovládač Radeon Adrenalin verzie 26.12.1",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Radeon Adrenalin 26.12.1 driver“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "AMD vydala ovládač Adrenalin 26.12.1",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AMD’s Adrenalin 26.12.1 driver, released Wednesday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ovládač Radeon Adrenalin verzie 26.12.1",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Radeon Adrenalin 26.12.1 driver",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v stredu AMD uviedla do verejnosti ovládač Radeon Adrenalin verzie 26.12.1",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "released Wednesday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "RX 7000 a niektorých RX 6000",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "on RX 7000 and some RX 6000 GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "od RX 7600 po najvyšší model RX 7900 XTX",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "from the RX 7600 up to the RX 7900 XTX",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "RX 6600, RX 6600 XT, RX 6700 XT a RX 6750 XT",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "including owners of an RX 6600, 6600 XT, 6700 XT, and 6750 XT",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "starší problém, ktorý sa vyskytuje od verzie 26.1.1 vydanej v januári",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "on every driver after January’s 26.1.1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "AMD_Vik",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AMD_Vik, an AMD representative, replied directly",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "predchádzajúcu verziu ovládača 26.11.2",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "previous 26.11.2 version",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "bug spôsobujúci nadmerné zápisy na SSD v novembri si vyžiadal opravu trvajúcu viac ako tri týždne",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "a Radeon bug we covered in November caused an unnecessarily high amount of writes to SSDs, and a fix took more than three weeks to arrive",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "AMD vydal ovládač",
+        "opravene": "AMD vydala ovládač",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "perex",
+        "povodne": "pri hardwarovej akcelerácii",
+        "opravene": "pri hardvérovej akcelerácii",
+        "dovod": "slovenský výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "V stredu AMD uviedol",
+        "opravene": "V stredu AMD uviedla",
+        "dovod": "zhoda podmetu s prísudkom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "že video prehrávanie",
+        "opravene": "že videoprehrávanie",
+        "dovod": "pravopis slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "YouTube videí, pričom",
+        "opravene": "videí z YouTube, pričom",
+        "dovod": "slovosled",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Niekoľko používateľov uviedlo, že po vypnutí **hardware acceleration**",
+        "opravene": "Niekoľko používateľov uviedlo, že po vypnutí **hardvérovej akcelerácie**",
+        "dovod": "cudzojazyčný výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Zatiaľ AMD oficiálne chybu nepotvrdila",
+        "opravene": "Zatiaľ AMD chybu oficiálne nepotvrdila",
+        "dovod": "slovosled",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Na fóre r/Amd sa užívateľ",
+        "opravene": "Na fóre r/Amd sa používateľ",
+        "dovod": "čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Pre používateľov, ktorí sú postihnutí, sú",
+        "opravene": "Pre postihnutých používateľov sú",
+        "dovod": "stylistika",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "– niektorí užívatelia",
+        "opravene": "– niektorí používatelia",
+        "dovod": "čechizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "- **Vypnutie hardware acceleration**",
+        "opravene": "- **Vypnutie hardvérovej akcelerácie**",
+        "dovod": "cudzojazyčný výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "(Chrome, Firefox, VLC, atď.).",
+        "opravene": "(Chrome, Firefox, VLC a ďalšie).",
+        "dovod": "nevhodná skratka",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na RX 7000 sérii,",
+        "opravene": "na sérii RX 7000,",
+        "dovod": "slovosled",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "alebo vypnutie hardwarovej akcelerácie",
+        "opravene": "alebo vypnutie hardvérovej akcelerácie",
+        "dovod": "slovenský výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": " Ktoré",
+        "opravene": ", Ktoré",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", Ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "videoprehrávanie",
+        "kontext": "ách sa objavili správy používateľov, že videoprehrávanie v prehliadačoch a multimediálnych aplik",
+        "navrhy": [
+          "video prehrávanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": " od verzie 26.1.1 vydanej v januári.\n\n## Ako sa chyba prejavuje\nTypickým spúšťačom j",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najúčinnejšie",
+        "kontext": "e používateľov, ktorí sú postihnutí, sú najúčinnejšie dočasné riešenia:\n- **Rollback** na pre",
+        "navrhy": [
+          "účinné"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najúčinnejšie) \"účinné\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stále",
+        "kontext": "ajúcu verziu ovládača 26.11.2, ktorá je stále dostupná na stránke AMD – niektorí použ",
+        "navrhy": [
+          "stála"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (stále) \"stála\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zamŕzania",
+        "kontext": "e zastavilo slučkovanie, ale nie všetky zamŕzania.\n\n## Čo očakávať ďalej\nAMD zatiaľ neozn",
+        "navrhy": [
+          "zadržania",
+          "zamŕzanie",
+          "zamŕzaniu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bug",
+        "kontext": "blémy riešilo o niečo dlhšie (napríklad bug spôsobujúci nadmerné zápisy na SSD v no",
+        "navrhy": [
+          "Bug",
+          "BMG",
+          "BU"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ovembri si vyžiadal opravu trvajúcu viac ako tri týždne). Používatelia, ktorí potreb",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hotfix",
+        "kontext": "j akcelerácie, kým AMD nevydá oficiálny hotfix.",
+        "navrhy": [
+          "hot fix"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# AMD vydal ovládač Adrenalin 26.12.1, ktorý spôsobuje zamŕzanie videa na RX 7000 a niektorých RX 6000\n+# AMD vydala ovládač Adrenalin 26.12.1, ktorý spôsobuje zamŕzanie videa na RX 7000 a niektorých RX 6000\n@@ -3 +3 @@\n-Nový ovládač Radeon Adrenalin 26.12.1 spôsobuje pri hardwarovej akcelerácii videa výpadky a opakovanie snímok, čo postihuje hlavne karty RX 7000 a niekoľko modelov z radu RX 6000.\n+Nový ovládač Radeon Adrenalin 26.12.1 spôsobuje pri hardvérovej akcelerácii videa výpadky a opakovanie snímok, čo postihuje hlavne karty RX 7000 a niekoľko modelov z radu RX 6000.\n@@ -6 +6 @@\n-V stredu AMD uviedol do verejnosti ovládač Radeon Adrenalin verzie **26.12.1**. Už po niekoľkých hodinách sa objavili správy používateľov, že video prehrávanie v prehliadačoch a multimediálnych aplikáciách začína trhať, zamŕzať alebo sa slučkovať. Najčastejšie sa to prejavuje pri sledovaní YouTube videí, pričom zvuk pokračuje normálne.\n+V stredu AMD uviedla do verejnosti ovládač Radeon Adrenalin verzie **26.12.1**. Už po niekoľkých hodinách sa objavili správy používateľov, že videoprehrávanie v prehliadačoch a multimediálnych aplikáciách začína trhať, zamŕzať alebo sa slučkovať. Najčastejšie sa to prejavuje pri sledovaní videí z YouTube, pričom zvuk pokračuje normálne.\n@@ -8 +8 @@\n-## Ktoré karty sú postihnuté\n+##, Ktoré karty sú postihnuté\n@@ -12 +12 @@\n-Typickým spúšťačom je prehrávanie dvoch alebo viacerých videí súčasne – napríklad otvorenie dvoch YouTube kariet alebo prepínanie medzi nimi. Niekoľko používateľov uviedlo, že po vypnutí **hardware acceleration** v nastaveniach aplikácie sa problém zastaví, čo naznačuje, že chyba je v ovládači, nie v konkrétnej aplikácii.\n+Typickým spúšťačom je prehrávanie dvoch alebo viacerých videí súčasne – napríklad otvorenie dvoch YouTube kariet alebo prepínanie medzi nimi. Niekoľko používateľov uviedlo, že po vypnutí **hardvérovej akcelerácie** v nastaveniach aplikácie sa problém zastaví, čo naznačuje, že chyba je v ovládači, nie v konkrétnej aplikácii.\n@@ -15 +15 @@\n-Zatiaľ AMD oficiálne chybu nepotvrdila a nie je zahrnutá v zozname šiestich známych problémov v poznámkach k verzii. Na fóre r/Amd sa užívateľ pokúsil kontaktovať zástupcu AMD (AMD_Vik), ktorý uviedol, že tím pre video/DAL a multimédiá situáciu skúma, ale zatiaľ nepozná presný spúšťač.\n+Zatiaľ AMD chybu oficiálne nepotvrdila a nie je zahrnutá v zozname šiestich známych problémov v poznámkach k verzii. Na fóre r/Amd sa používateľ pokúsil kontaktovať zástupcu AMD (AMD_Vik), ktorý uviedol, že tím pre video/DAL a multimédiá situáciu skúma, ale zatiaľ nepozná presný spúšťač.\n@@ -18,3 +18,3 @@\n-- **Rollback** na predchádzajúcu verziu ovládača 26.11.2, ktorá je stále dostupná na stránke AMD – niektorí užívatelia uviedli, že po návrate k tejto verzii problém zmizol, hoci jeden vlastník RX 7800 XT tvrdí, že ťažkosti pretrvávajú.\n-- **Vypnutie hardware acceleration** v jednotlivých aplikáciách (Chrome, Firefox, VLC, atď.). Toto presunie dekódovanie videa na CPU a zvýši jeho zaťaženie.\n-- **Zakázanie HAGS (Hardware‑Accelerated GPU Scheduling)** v nastaveniach Windows 11 – funguje na RX 7000 sérii, ale nie je dostupné pre RX 6000. Toto riešenie zastavilo slučkovanie, ale nie všetky zamŕzania.\n+- **Rollback** na predchádzajúcu verziu ovládača 26.11.2, ktorá je stále dostupná na stránke AMD – niektorí používatelia uviedli, že po návrate k tejto verzii problém zmizol, hoci jeden vlastník RX 7800 XT tvrdí, že ťažkosti pretrvávajú.\n+- **Vypnutie hardvérovej akcelerácie** v jednotlivých aplikáciách (Chrome, Firefox, VLC a ďalšie). Toto presunie dekódovanie videa na CPU a zvýši jeho zaťaženie.\n+- **Zakázanie HAGS (Hardware‑Accelerated GPU Scheduling)** v nastaveniach Windows 11 – funguje na sérii RX 7000, ale nie je dostupné pre RX 6000. Toto riešenie zastavilo slučkovanie, ale nie všetky zamŕzania.\n@@ -23 +23 @@\n-AMD zatiaľ neoznámilo termín opravy. V minulosti podobné problémy riešilo o niečo dlhšie (napríklad bug spôsobujúci nadmerné zápisy na SSD v novembri si vyžiadal opravu trvajúcu viac ako tri týždne). Používatelia, ktorí potrebujú stabilné prehrávanie videa, by mali zvážiť buď návrat k verzii 26.11.2, alebo vypnutie hardwarovej akcelerácie, kým AMD nevydá oficiálny hotfix.\n+AMD zatiaľ neoznámilo termín opravy. V minulosti podobné problémy riešilo o niečo dlhšie (napríklad bug spôsobujúci nadmerné zápisy na SSD v novembri si vyžiadal opravu trvajúcu viac ako tri týždne). Používatelia, ktorí potrebujú stabilné prehrávanie videa, by mali zvážiť buď návrat k verzii 26.11.2, alebo vypnutie hardvérovej akcelerácie, kým AMD nevydá oficiálny hotfix."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/StWiMSHeYQnEaMn2Ghaw5H-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/StWiMSHeYQnEaMn2Ghaw5H-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "AMD",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (AMD): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "268581_Steam_Machine_AKrales_0443",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Radeon RX 7000",
+      "Radeon RX 6000",
+      "graphics card"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/AMD_Radeon_RX_7000_Series_Logo.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/e/e4/AMD_Radeon_RX_7000_Series_Logo.png",
+        "nazov": "AMD Radeon RX 7000 Series Logo.png",
+        "autor": "Advanced Micro Devices, Inc.",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:AMD_Radeon_RX_7000_Series_Logo.png",
+        "povod": "wikimedia",
+        "dopyt": "Radeon RX 7000"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png/1280px-%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_%282160p_60fps_VP9-160kbit_Opus%29-00.00.18.325.png",
+        "nazov": "黑神话：悟空性能测试！需要什么显卡才能玩？(极客湾Geekerwan) (2160p 60fps VP9-160kbit Opus)-00.00.18.325.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%EF%BC%81%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%98%BE%E5%8D%A1%E6%89%8D%E8%83%BD%E7%8E%A9%EF%BC%9F(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_(2160p_60fps_VP9-160kbit_Opus)-00.00.18.325.png",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/7900XT_2.jpg/1280px-7900XT_2.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/7900XT_2.jpg/1280px-7900XT_2.jpg",
+        "nazov": "7900XT 2.jpg",
+        "autor": "Shinobara",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:7900XT_2.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Radeon RX 7000"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg/1280px-H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg/1280px-H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg",
+        "nazov": "Håkan Lans computer color graphics card Datacolor.jpg",
+        "autor": "Agnes Andersson",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:H%C3%A5kan_Lans_computer_color_graphics_card_Datacolor.jpg",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/7900XT_4.jpg/1280px-7900XT_4.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/7900XT_4.jpg/1280px-7900XT_4.jpg",
+        "nazov": "7900XT 4.jpg",
+        "autor": "Shinobara",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:7900XT_4.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Radeon RX 7000"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg/1280px-2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg/1280px-2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg",
+        "nazov": "2023 MSI GeForce RTX 2080 Gaming X Trio (3).jpg",
+        "autor": "Jacek Halicki",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/RX7900XT_crop.jpg/1280px-RX7900XT_crop.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/RX7900XT_crop.jpg/1280px-RX7900XT_crop.jpg",
+        "nazov": "RX7900XT crop.jpg",
+        "autor": "Shinobara",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:RX7900XT_crop.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Radeon RX 7000"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Appian_Graphics_Jeronimo_J2N-3480.jpg/1280px-Appian_Graphics_Jeronimo_J2N-3480.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Appian_Graphics_Jeronimo_J2N-3480.jpg/1280px-Appian_Graphics_Jeronimo_J2N-3480.jpg",
+        "nazov": "Appian Graphics Jeronimo J2N-3480.jpg",
+        "autor": "Raimond Spekking",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Appian_Graphics_Jeronimo_J2N-3480.jpg",
+        "povod": "wikimedia",
+        "dopyt": "graphics card"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration of computer graphics card overheating or showing digital video streaming glitches on screen, cinematic lighting, corporate style."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration of computer graphics card overheating or showing digital video streaming glitches on screen, cinematic lighting, corporate style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/4183783977a694d67486c99fe7bb22d8",
+  "text_agentov": {
+    "titulok": "AMD vydala ovládač Adrenalin 26.12.1, ktorý spôsobuje zamŕzanie videa na RX 7000 a niektorých RX 6000",
+    "perex": "Nový ovládač Radeon Adrenalin 26.12.1 spôsobuje pri hardvérovej akcelerácii videa výpadky a opakovanie snímok, čo postihuje hlavne karty RX 7000 a niekoľko modelov z radu RX 6000.",
+    "telo": "## Problém s najnovším ovládačom\nV stredu AMD uviedla do verejnosti ovládač Radeon Adrenalin verzie **26.12.1**. Už po niekoľkých hodinách sa objavili správy používateľov, že videoprehrávanie v prehliadačoch a multimediálnych aplikáciách začína trhať, zamŕzať alebo sa slučkovať. Najčastejšie sa to prejavuje pri sledovaní videí z YouTube, pričom zvuk pokračuje normálne.\n\n##, Ktoré karty sú postihnuté\nPodľa zhromaždených hlásení ide hlavne o grafické karty z radu **RX 7000** – od RX 7600 po najvyšší model RX 7900 XTX. Niektorí vlastníci kariet **RX 6000** (RX 6600, RX 6600 XT, RX 6700 XT a RX 6750 XT) taktiež hlásia podobné problémy, pričom u niektorých z nich sa zdá, že ide o starší problém, ktorý sa vyskytuje od verzie 26.1.1 vydanej v januári.\n\n## Ako sa chyba prejavuje\nTypickým spúšťačom je prehrávanie dvoch alebo viacerých videí súčasne – napríklad otvorenie dvoch YouTube kariet alebo prepínanie medzi nimi. Niekoľko používateľov uviedlo, že po vypnutí **hardvérovej akcelerácie** v nastaveniach aplikácie sa problém zastaví, čo naznačuje, že chyba je v ovládači, nie v konkrétnej aplikácii.\n\n## Reakcia AMD a dostupné riešenia\nZatiaľ AMD chybu oficiálne nepotvrdila a nie je zahrnutá v zozname šiestich známych problémov v poznámkach k verzii. Na fóre r/Amd sa používateľ pokúsil kontaktovať zástupcu AMD (AMD_Vik), ktorý uviedol, že tím pre video/DAL a multimédiá situáciu skúma, ale zatiaľ nepozná presný spúšťač.\n\nPre používateľov, ktorí sú postihnutí, sú najúčinnejšie dočasné riešenia:\n- **Rollback** na predchádzajúcu verziu ovládača 26.11.2, ktorá je stále dostupná na stránke AMD – niektorí používatelia uviedli, že po návrate k tejto verzii problém zmizol, hoci jeden vlastník RX 7800 XT tvrdí, že ťažkosti pretrvávajú.\n- **Vypnutie hardvérovej akcelerácie** v jednotlivých aplikáciách (Chrome, Firefox, VLC a ďalšie). Toto presunie dekódovanie videa na CPU a zvýši jeho zaťaženie.\n- **Zakázanie HAGS (Hardware‑Accelerated GPU Scheduling)** v nastaveniach Windows 11 – funguje na sérii RX 7000, ale nie je dostupné pre RX 6000. Toto riešenie zastavilo slučkovanie, ale nie všetky zamŕzania.\n\n## Čo očakávať ďalej\nAMD zatiaľ neoznámilo termín opravy. V minulosti podobné problémy riešilo o niečo dlhšie (napríklad bug spôsobujúci nadmerné zápisy na SSD v novembri si vyžiadal opravu trvajúcu viac ako tri týždne). Používatelia, ktorí potrebujú stabilné prehrávanie videa, by mali zvážiť buď návrat k verzii 26.11.2, alebo vypnutie hardvérovej akcelerácie, kým AMD nevydá oficiálny hotfix."
+  }
+}
