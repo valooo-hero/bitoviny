@@ -3,14 +3,14 @@ title: Google omylom priznal, že AI vyhľadávanie výrazne znižuje návštevn
 perex: Spoločnosť Google v nedávno zverejnenom a neskôr vymazanom blogovom príspevku priznala, že funkcie umelej inteligencie odkláňajú používateľov od zdrojových odkazov.
 sekcia: softver
 tagy:
-- Google
-- AI Overviews
-- SEO
-- vyhľadávanie
-publikovane: '2026-12-23T04:26:13+00:00'
+  - Google
+  - AI Overviews
+  - SEO
+  - vyhľadávanie
+publikovane: 2026-12-23T19:10:22Z
 obrazok:
   src: /obrazky/google-omylom-priznal-ze-ai-vyhladavanie-vyrazne-znizuje-navstevnost-webov.webp
-  alt: 'Ilustrácia k článku: Google omylom priznal, že AI vyhľadávanie výrazne znižuje návštevnosť webov'
+  alt: "Ilustrácia k článku: Google omylom priznal, že AI vyhľadávanie výrazne znižuje návštevnosť webov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: Google admits that ''far fewer people click through to see the source'' in search thanks to AI'
-  url: https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/
-- nazov: 'The Verge: Google admits AI search is making ‘far fewer people’ visit websites'
-  url: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+  - nazov: "Engadget: Google admits that 'far fewer people click through to see the source' in search thanks to AI"
+    url: https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/
+  - nazov: "The Verge: Google admits AI search is making ‘far fewer people’ visit websites"
+    url: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
 ---
 
 Spoločnosť Google neúmyselne zverejnila a následne rýchlo vymazala blogový príspevok, v ktorom oficiálne potvrdila obavy vydavateľov a prevádzkovateľov webových stránok. Tému ako prvý zachytil portál SEO Roundtable a neskôr o nej informovali viaceré zahraničné médiá vrátane portálov Engadget a The Verge. V pôvodnom texte zástupcovia firmy uviedli, že v dôsledku nástupu umelej inteligencie kliká na pôvodné zdroje oveľa menej ľudí. Podľa zistení portálu Engadget príspevok priamo varoval, že dlhoročná dohoda medzi vyhľadávačom a partnerskými webmi sa začína rozpadávať.
