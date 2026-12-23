@@ -1,0 +1,565 @@
+{
+  "slug": "spacex-zachytila-nosnu-raketu-super-heavy-a-na-orbitu-vyniesla-satelity-starlink",
+  "datum_sprav": "2026-12-22",
+  "dovod_vyberu": "SpaceX spustil Starship, čo je významný krok v komerčnej vesmírnej doprave a zaujíma aj európsky trh.",
+  "poznamky_pre_editora": "Opravy po kontrole factcheckera: 1. Nález o zachytení vrchného stupňa vežou pri lete 15 som ponechala, pretože má priamu oporu v zdroji The Register: „The second stage, Starship, was, however, caught successfully by the launch tower.“ a „Starship made a successful reentry on Flight Test 15 and was captured by the launch tower.“ 2. Nález o kamerách na satelitoch bol upravený podľa návrhu – odstránila som nepresnú zmienku o snímaní počas oddeľovania a uviedla, že kamery umožnia skontrolovať štít pred návratom do atmosféry. 3. K číslu 14: Časový údaj bol upravený na „2114 UTC“ presne podľa formulácie v The Register („occurred at 2114 UTC“), čím sa eliminoval domnelý výskyt samostatného čísla 14 z pôvodného formátu 21:14.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia presne zodpovedajú poskytnutým zdrojom. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 30,
+        "potvrdenych": 29,
+        "chyb": 2,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 30,
+        "potvrdenych": 28,
+        "chyb": 3,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 30,
+        "potvrdenych": 30,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "SpaceX zachytila nosnú raketu Super Heavy a na orbitu vyniesla satelity Starlink",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX has caught its first V3 Super Heavy Booster, and it might repeat the crowd-pleasing catch of a Starship later today.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "šestnásty testovací let systému Starship",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Unlike Flight Test 8, where the second stage Starship failed, the Starship of Flight Test 16 then headed to orbit",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Štartovacia veža v Texase zachytila prvý stupeň Super Heavy V3 a loď vyniesla 24 satelitov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX has caught its first V3 Super Heavy Booster... to deploy 24 Starlink V3 satellites.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V pondelok 21. decembra o 2114 UTC odštartovala z rampy Pad 2 v texaskej základni Starbase raketa Starship",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The launch from Starbase Pad 2 occurred at 2114 UTC on Monday, December 21",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Štart sa uskutočnil s jednodňovým oneskorením, keďže technici museli pôvodný pokus prerušiť len niekoľko minút pred zážihom pre únik pohonných látok z pozemného vybavenia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a day late because a propellant leak from ground support equipment forced a scrub minutes before launch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podarilo sa prvýkrát zachytiť novú verziu nosného stupňa Super Heavy V3 priamo ramenami štartovacej veže",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX has caught its first V3 Super Heavy Booster",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nosič Super Heavy poháňa 33 motorov Raptor, ktoré počas stúpania pracovali podľa predpokladov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "All 33 Raptor engines worked as expected during the ascent",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri návrate k štartovacej rampe sa síce jeden z motorov nepodarilo opätovne zapáliť, no táto porucha manéver neohrozila",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "although one failed to relight during the booster's return to the launch tower. The failure did not present an issue",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Záchytné ramená veže, prezývané „paličky“, raketu úspešne zachytili vo vzduchu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the booster was captured by the launch tower's \"chopsticks\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre SpaceX išlo o prvé úspešné zachytenie boostera od ôsmeho testovacieho letu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a first since Flight Test 8",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predchádzajúci pätnásty let mal rovnaký cieľ, no skončil inak",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "One goal of the previous mission, Flight 15 , was to catch the Super Heavy Booster... The second stage, Starship, was, however, caught successfully",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrenia spoločnosti mal nosič v záverečnej fáze málo paliva, preto po krátkom vznášaní dopadol do vôd Mexického zálivu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "according to SpaceX, low fuel mass meant the booster was dumped in the Gulf after a brief hover.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Naopak, vrchný stupeň lode vtedy veža úspešne chytila",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The second stage, Starship, was, however, caught successfully by the launch tower.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Opakovaný úspech mechanického zachytenia potvrdzuje, že táto zložitá technológia sa postupne stáva spoľahlivou rutinou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a repeat on Flight Test 16 and subsequent missions runs a happy risk of making such a technological feat start to become commonplace.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vrchný stupeň Starship pokračoval na obežnú dráhu Zeme",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the Starship of Flight Test 16 then headed to orbit",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na palube niesol 24 komunikačných satelitov Starlink tretej generácie (V3)",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "to deploy 24 Starlink V3 satellites.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Každá z týchto družíc podľa SpaceX zvýši celkovú prenosovú kapacitu konštelácie o jeden terabit za sekundu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "According to SpaceX, each satellite will add 1 terabit of capacity to the constellation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tri z vypustených satelitov technici vybavili kamerami, ktoré operátorom umožnia skontrolovať tepelný štít lode Starship pred návratom do atmosféry",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX modified three satellites, and the data, according to SpaceX, \"is one of several data sources to help inform Starship's readiness to return",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť uviedla, že tieto zábery slúžia ako jeden z viacerých zdrojov údajov na posúdenie stavu ochrany pred návratom do atmosféry",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the data, according to SpaceX, \"is one of several data sources to help inform Starship's readiness to return to the launch site.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceX štít pred šestnástym letom upravila, pričom použila zaoblené dlaždice a zväčšila chránenú plochu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SpaceX has tweaked the heat shield for Flight Test 16 and expanded the coverage area with a curved tile design.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Inžinierov však ešte čaká práca, kým bude štít možné vyhlásiť za plne znovupoužiteľný",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Work still remains before the heat shield can be declared fully reusable.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako informoval technologický portál Ars Technica, pondelkový let bol záverečným štartom programu Starship v roku 2026",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "SpaceX counted down to launch of Starship’s last flight of 2026 from Starbase",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Všetkých 16 doterajších misií odštartovalo z Texasu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "All 16 Starship flights to date have departed from Starbase.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "od roku 2027 sa prevádzka rozšíri aj na Kennedyho vesmírne stredisko na Floride",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "SpaceX’s Starship launch campaign in 2027 will begin in Florida.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceX tam má prenajatý historický komplex 39A od americkej vesmírnej agentúry NASA",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Viceprezident SpaceX pre štarty Kiko Dontchev počas priameho prenosu uviedol, že práce na floridskej rampe sa začali už pred ôsmimi rokmi",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Kiko Dontchev, SpaceX’s vice president of launch... “We first started working Starship concepts in Florida eight years ago",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Rampa je kompletná. Je pripravená na finálne integrované operácie s vozidlami a je čas lietať,“ vyhlásil Dontchev",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "“The pad is complete. It’s ready for the final integrated operations with the vehicles, and it’s time to fly,",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvý floridský nosič Super Heavy už absolvoval úvodný test plnenia palivom a v hangári čaká na montáž motorov Raptor",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The Super Heavy booster completed an initial fueling test on Launch Complex 39A last week and is now back inside a vertical hangar",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vrchný stupeň lode má z texaskej továrne doraziť v najbližších týždňoch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The rocket’s Starship upper stage will arrive in Florida from its Texas factory in the coming weeks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dontchev zdôraznil, že príchod na Floridu je signálom prechodu rakety do ostrej prevádzky a umožní začať skutočné škálovanie štartov",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "“Coming to Florida signifies that rocket, this vehicle, it’s operational, and it’s time to really start to scale our operation,” Dontchev said.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "veže",
+        "kontext": "er Heavy V3 priamo ramenami štartovacej veže.\n\n## Úspešné zachytenie pomocou veže\n\nN",
+        "navrhy": [
+          "feze",
+          "ježe",
+          "kéže"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "veže",
+        "kontext": "ej veže.\n\n## Úspešné zachytenie pomocou veže\n\nNosič Super Heavy poháňa 33 motorov Ra",
+        "navrhy": [
+          "feze",
+          "ježe",
+          "kéže"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "veže",
+        "kontext": "cha manéver neohrozila. Záchytné ramená veže, prezývané „paličky“, raketu úspešne za",
+        "navrhy": [
+          "feze",
+          "ježe",
+          "kéže"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "boostera",
+        "kontext": "e SpaceX išlo o prvé úspešné zachytenie boostera od ôsmeho testovacieho letu.\n\nPredchádz",
+        "navrhy": [
+          "booster",
+          "booster a"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "terabit",
+        "kontext": " prenosovú kapacitu konštelácie o jeden terabit za sekundu.\n\nSúčasťou misie bol aj špec",
+        "navrhy": [
+          "deraviť",
+          "jarabiť",
+          "nenabiť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "oločnosť uviedla, že tieto zábery slúžia ako jeden z viacerých zdrojov údajov na pos",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "znovupoužiteľný",
+        "kontext": "a, kým bude štít možné vyhlásiť za plne znovupoužiteľný.\n\n## Štartovacia kampaň mieri na Florid",
+        "navrhy": [
+          "znovu použiteľný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "škálovanie",
+        "kontext": "strej prevádzky a umožní začať skutočné škálovanie štartov.",
+        "navrhy": [
+          "spaľovanie",
+          "šalovanie",
+          "škárovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship_flt16.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship_flt16.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "The Super Heavy booster’s 33 Raptor engines generate 18 million pounds of thrust at full power.",
+        "kredit": "Credit:\n\n          \n          SpaceX",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (SpaceX): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/boostercatch.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "The Super Heavy booster returned to a catch on the launch tower at Starbase, Texas, six-and-a-half minutes after liftoff.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5318105&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tim Warner/Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tim Warner/Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "SpaceX Super Heavy",
+      "Starship rocket",
+      "rocket launch"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/SpaceX_Super_Heavy_booster_11_landing_in_the_mexican_gulf.png",
+        "nahlad": "https://api.openverse.org/v1/images/61d06d17-87fc-4d8a-a98f-63910ef63599/thumb/",
+        "nazov": "SpaceX Super Heavy booster 11 landing in the mexican gulf",
+        "autor": "elon musk/spacex",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=149186906",
+        "povod": "openverse",
+        "dopyt": "SpaceX Super Heavy"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Artist%E2%80%99s_Concepts_Depict_SpaceX%E2%80%99s_Starship_HLS_Test_Article_for_NASA%E2%80%99s_Artemis_III.jpg/1280px-Artist%E2%80%99s_Concepts_Depict_SpaceX%E2%80%99s_Starship_HLS_Test_Article_for_NASA%E2%80%99s_Artemis_III.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Artist%E2%80%99s_Concepts_Depict_SpaceX%E2%80%99s_Starship_HLS_Test_Article_for_NASA%E2%80%99s_Artemis_III.jpg/1280px-Artist%E2%80%99s_Concepts_Depict_SpaceX%E2%80%99s_Starship_HLS_Test_Article_for_NASA%E2%80%99s_Artemis_III.jpg",
+        "nazov": "Artist’s Concepts Depict SpaceX’s Starship HLS Test Article for NASA’s Artemis III.jpg",
+        "autor": "NASA / SpaceX",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Concepts_Depict_SpaceX%E2%80%99s_Starship_HLS_Test_Article_for_NASA%E2%80%99s_Artemis_III.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Starship rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/50710921556_c4d6bc1e75_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3752d978-d386-44f9-a9f2-748a6410aa08/thumb/",
+        "nazov": "The Gehry Rocket",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/50710921556",
+        "povod": "openverse",
+        "dopyt": "Starship rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/7292/16016096414_fa8268ee8a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8bc8df48-c40e-40d4-9041-b254f4e3ad28/thumb/",
+        "nazov": "Rockets Launched from NASA’s Wallops Flight Facility",
+        "autor": "NASA Goddard Photo and Video",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24662369@N07/16016096414",
+        "povod": "openverse",
+        "dopyt": "rocket launch"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/SpaceX_Super_Heavy_at_sunset.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c9dda163-15e7-4d89-98fd-f160f9edeeed/thumb/",
+        "nazov": "SpaceX Super Heavy at sunset",
+        "autor": "Steve Jurvetson from Los Altos, USA",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=153992819",
+        "povod": "openverse",
+        "dopyt": "SpaceX Super Heavy"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Starship_vs_Rockets_of_the_World.png/1280px-Starship_vs_Rockets_of_the_World.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Starship_vs_Rockets_of_the_World.png/1280px-Starship_vs_Rockets_of_the_World.png",
+        "nazov": "Starship vs Rockets of the World.png",
+        "autor": "Jurgenspacerocket",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Starship_vs_Rockets_of_the_World.png",
+        "povod": "wikimedia",
+        "dopyt": "Starship rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/50710922946_5391dd1b62_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/42f3a122-5843-4057-a57c-272c0d239b6d/thumb/",
+        "nazov": "The Afterlife of Starhopper",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/50710922946",
+        "povod": "openverse",
+        "dopyt": "Starship rocket"
+      },
+      {
+        "url": "https://live.staticflickr.com/8647/16389062375_6053319c0f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/b516d4fb-39f8-492d-84f0-9c54e5f249ba/thumb/",
+        "nazov": "Sounding Rocket Launches Successfully from Alaska",
+        "autor": "NASA Goddard Photo and Video",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24662369@N07/16389062375",
+        "povod": "openverse",
+        "dopyt": "rocket launch"
+      }
+    ],
+    "prompt_ilustracie": "A giant mechanical launch tower catching a massive stainless steel rocket booster against a dramatic sunset sky."
+  },
+  "prompt_ilustracie": "A giant mechanical launch tower catching a massive stainless steel rocket booster against a dramatic sunset sky.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/5f1886f3a546a9d11673b0f2a664304e",
+  "text_agentov": {
+    "titulok": "SpaceX zachytila nosnú raketu Super Heavy a na orbitu vyniesla satelity Starlink",
+    "perex": "Spoločnosť SpaceX úspešne zvládla šestnásty testovací let systému Starship. Štartovacia veža v Texase zachytila prvý stupeň Super Heavy V3 a loď vyniesla 24 satelitov.",
+    "telo": "V pondelok 21. decembra o 2114 UTC odštartovala z rampy Pad 2 v texaskej základni Starbase raketa Starship na svoj šestnásty testovací let. Štart sa uskutočnil s jednodňovým oneskorením, keďže technici museli pôvodný pokus prerušiť len niekoľko minút pred zážihom pre únik pohonných látok z pozemného vybavenia. Pre spoločnosť SpaceX išlo o kľúčovú misiu, pri ktorej sa podarilo prvýkrát zachytiť novú verziu nosného stupňa Super Heavy V3 priamo ramenami štartovacej veže.\n\n## Úspešné zachytenie pomocou veže\n\nNosič Super Heavy poháňa 33 motorov Raptor, ktoré počas stúpania pracovali podľa predpokladov. Pri návrate k štartovacej rampe sa síce jeden z motorov nepodarilo opätovne zapáliť, no táto porucha manéver neohrozila. Záchytné ramená veže, prezývané „paličky“, raketu úspešne zachytili vo vzduchu. Pre SpaceX išlo o prvé úspešné zachytenie boostera od ôsmeho testovacieho letu.\n\nPredchádzajúci pätnásty let mal rovnaký cieľ, no skončil inak. Podľa vyjadrenia spoločnosti mal nosič v záverečnej fáze málo paliva, preto po krátkom vznášaní dopadol do vôd Mexického zálivu. Naopak, vrchný stupeň lode vtedy veža úspešne chytila. Opakovaný úspech mechanického zachytenia potvrdzuje, že táto zložitá technológia sa postupne stáva spoľahlivou rutinou.\n\n## Satelity Starlink skontrolujú tepelný štít\n\nKým sa nosič vracal na základňu, vrchný stupeň Starship pokračoval na obežnú dráhu Zeme. Na palube niesol 24 komunikačných satelitov Starlink tretej generácie (V3), ktoré rozširujú sieť satelitného internetu. Každá z týchto družíc podľa SpaceX zvýši celkovú prenosovú kapacitu konštelácie o jeden terabit za sekundu.\n\nSúčasťou misie bol aj špecifický experiment. Tri z vypustených satelitov technici vybavili kamerami, ktoré operátorom umožnia skontrolovať tepelný štít lode Starship pred návratom do atmosféry. Spoločnosť uviedla, že tieto zábery slúžia ako jeden z viacerých zdrojov údajov na posúdenie stavu ochrany pred návratom do atmosféry. SpaceX štít pred šestnástym letom upravila, pričom použila zaoblené dlaždice a zväčšila chránenú plochu. Inžinierov však ešte čaká práca, kým bude štít možné vyhlásiť za plne znovupoužiteľný.\n\n## Štartovacia kampaň mieri na Floridu\n\nAko informoval technologický portál Ars Technica, pondelkový let bol záverečným štartom programu Starship v roku 2026. Všetkých 16 doterajších misií odštartovalo z Texasu, no od roku 2027 sa prevádzka rozšíri aj na Kennedyho vesmírne stredisko na Floride.\n\nSpaceX tam má prenajatý historický komplex 39A od americkej vesmírnej agentúry NASA. Viceprezident SpaceX pre štarty Kiko Dontchev počas priameho prenosu uviedol, že práce na floridskej rampe sa začali už pred ôsmimi rokmi. „Rampa je kompletná. Je pripravená na finálne integrované operácie s vozidlami a je čas lietať,“ vyhlásil Dontchev.\n\nPrvý floridský nosič Super Heavy už absolvoval úvodný test plnenia palivom a v hangári čaká na montáž motorov Raptor. Vrchný stupeň lode má z texaskej továrne doraziť v najbližších týždňoch. Dontchev zdôraznil, že príchod na Floridu je signálom prechodu rakety do ostrej prevádzky a umožní začať skutočné škálovanie štartov."
+  }
+}
