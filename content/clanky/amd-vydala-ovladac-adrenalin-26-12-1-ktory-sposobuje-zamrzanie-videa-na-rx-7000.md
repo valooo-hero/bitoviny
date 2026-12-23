@@ -3,15 +3,15 @@ title: AMD vydala ovládač Adrenalin 26.12.1, ktorý spôsobuje zamŕzanie vide
 perex: Nový ovládač Radeon Adrenalin 26.12.1 spôsobuje pri hardvérovej akcelerácii videa výpadky a opakovanie snímok, čo postihuje hlavne karty RX 7000 a niekoľko modelov z radu RX 6000.
 sekcia: hardver
 tagy:
-- AMD
-- Radeon
-- GPU
-- ovladače
-- hardvér
-publikovane: '2026-12-22T04:48:53+00:00'
+  - AMD
+  - Radeon
+  - GPU
+  - ovladače
+  - hardvér
+publikovane: 2026-12-23T19:10:34Z
 obrazok:
   src: /obrazky/amd-vydala-ovladac-adrenalin-26-12-1-ktory-sposobuje-zamrzanie-videa-na-rx-7000.webp
-  alt: 'Ilustrácia k článku: AMD vydala ovládač Adrenalin 26.12.1, ktorý spôsobuje zamŕzanie videa na RX 7000 a niektorých RX 6000'
+  alt: "Ilustrácia k článku: AMD vydala ovládač Adrenalin 26.12.1, ktorý spôsobuje zamŕzanie videa na RX 7000 a niektorých RX 6000"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs'
-  url: https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch
-- nazov: 'The Verge: Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards'
-  url: https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+  - nazov: "Tom's Hardware: AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs"
+    url: https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch
+  - nazov: "The Verge: Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards"
+    url: https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
 ---
 
 ## Problém s najnovším ovládačom
