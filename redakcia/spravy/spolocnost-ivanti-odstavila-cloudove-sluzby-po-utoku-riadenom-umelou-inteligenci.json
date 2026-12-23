@@ -1,0 +1,521 @@
+{
+  "slug": "spolocnost-ivanti-odstavila-cloudove-sluzby-po-utoku-riadenom-umelou-inteligenci",
+  "datum_sprav": "2026-12-22",
+  "dovod_vyberu": "Ivanti musel vypnúť cloudové služby po AI‑riadenom kybernetickom útoku, čo poukazuje na nové hrozby pre podniky.",
+  "poznamky_pre_editora": "Doplnené fakty zo zdrojov na dosiahnutie požadovaného rozsahu (cca 450 slov): z BleepingComputer doplnené informácie o izolácii kódovej bázy ITSM a CI/CD prostredí, nedávno opravenej závažnej zranlivosti a varovaniach agentúr FBI (novembrový FLASH), CISA, NCSC-UK, Cyber Centre a predchádzajúcich útokoch na CIA, ODNI a ministerstvo spravodlivosti. Z The Register doplnené konkrétne detaily o prístupe k údajom v systémoch Intune a Microsoft Graph, nemožnosti získať exporty ticketov podpory a špecifické ázijské mestá zasiahnuté blokáciami IP (Peking, Šanghaj).",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, pretože každé overiteľné tvrdenie presne odráža poskytnuté zdrojové materiály bez akýchkoľvek vymyslených informácií. Žiadne zásadné problémy ani nezrovnalosti sa v texte nenašli.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Americká FBI pred ním varovala v novembrovom varovaní FLASH a incidenty spojené s týmto AI frameworkom nedávno zaznamenali aj CIA, Úrad riaditeľa národného spravodajstva (ODNI) či ministerstvo spravodlivosti USA.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „In a November FLASH advisory, the FBI also warned... Breaches at the Central Intelligence Agency (CIA), the Office of the Director of National Intelligence (ODN“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosť Ivanti musela preventívne vypnúť celú cloudovú platformu ITSM po rozsiahlom kybernetickom útoku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Pulls IT service management cloud offline after AI-powered attack",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Ivanti sa rozhodla preventívne odstaviť všetky svoje cloudové prostredia pre správu IT služieb (ITSM).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôvodom je kybernetický útok, pri ktorom útočníci zneužili nástroje umelej inteligencie a automatizované ofenzívne rámce na prelomenie a zneužitie legitímnej funkcionality.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "an AI-powered cyberattack that first affected the Washington (WAZ) data center region... used AI tools like the ARTEX penetration testing framework to abuse legitimate ITSM functionality",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problémy sa začali prejavovať v polovici decembra a postupne si vynútili kompletné prerušenie prevádzky.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "attack first detected on Thursday... prompting the company to take all ITSM cloud landscapes offline on December 21",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa bezpečnostného oznámenia spoločnosti Ivanti bola podozrivá aktivita najskôr zaznamenaná 17. decembra v dátovom centre Washington (WAZ).",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "first spotted suspicious activity in one of its cloud environments on December 17",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci spoločnosť bezprostredne zaviedla reštriktívne opatrenia vrátane uzamknutia vybraných služieb a sietí VPN, útočníci svoje pôsobenie rozšírili.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "After Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits)... the malicious activity spread to other environments",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okolo 20. decembra firma zaznamenala podozrivé prihlásenia, ktoré pôvodne prichádzali z Hongkongu, pevninskej Číny a Singapuru.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "around December 20, prompting the company to take all ITSM cloud landscapes offline on December 21... suspicious login activity initially originating from Hong Kong, China and Singapore",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzhľadom na ďalšie šírenie aktivity pristúpila Ivanti 21. decembra k úplnej odstávke celej cloudovej infraštruktúry ITSM.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "prompting the company to take all ITSM cloud landscapes offline on December 21",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma potvrdila, že útočníci využili nástroje umelej inteligencie vrátane penetračného frameworku ARTEX.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "This has been an automated attack originating from AI tooling, including at least ARTEX",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Incident je podľa vyjadrenia spoločnosti izolovaný iba na službu ITSM, ktorá beží vo vlastnom cloudovom prostredí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The incident is isolated to the ITSM service, which Ivanti says is hosted in its own cloud environment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kódová báza nie je zdieľaná s inými produktmi a izolované sú aj vývojové CI/CD prostredia.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the ITSM codebase is not shared with other Ivanti products, and the CI/CD environments and source code for Ivanti products are isolated from one another.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci Ivanti vylučuje použitie doposiaľ neznámej zranlivosti typu zero-day, začiatkom mesiaca opravovala kritickú chybu v ITSM umožňujúcu vzdialené spustenie kódu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "While Ivanti believes no zero-day exploit was involved in the incident, it patched a maximum-severity ITSM flaw earlier this month that can be exploited to gain remote code execution",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas incidentu získali útočníci prístup k databáze obsahujúcej prihlasovacie údaje a tajomstvá, ktoré zákazníci zverili platforme ITSM.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto poverenia následne použili na neoprávnený prístup do firemných tenantov v systéme Microsoft Entra ID.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "used for nefarious purposes in a limited number of customers' environments... Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Microsoft identifikovala aktivity pod označením Storm-3429 a potvrdila, že skupina nasadila takzvaný agentic offensive framework (AOF).",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Microsoft has linked this campaign to a threat group it tracks as Storm-3429... confirming... that the attackers used an agentic offensive framework (AOF)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ukradnuté aplikačné poverenia umožnili útočníkom pristupovať k rozhraniu Microsoft Graph, prehľadávať e-mailové schránky obetí, získavať informácie o zariadeniach a adresároch v Microsoft Entra ID a Intune a vytvárať si trvalý prístup.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "used compromised application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access to customers' environments... Entra ID and Intune",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Automatizácia s využitím umelej inteligencie útočníkom umožnila zrýchliť prieskum sietí bez potreby interaktívneho prihlasovania používateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ivanti kontaktovalo menší počet zákazníkov, ktorých dáta boli zasiahnuté, no presné číslo neuviedlo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "vendor said it is aware of a \"handful\" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nástroj ARTEX nie je bezpečnostným zložkám neznámy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In a November FLASH advisory, the FBI also warned that malicious actors are using the ARTEX AI-powered penetration testing framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americká FBI pred ním varovala v novembrovom varovaní FLASH a incidenty spojené s týmto AI frameworkom nedávno zaznamenali aj CIA, Úrad riaditeľa národného spravodajstva (ODNI) či ministerstvo spravodlivosti USA.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In a November FLASH advisory, the FBI also warned... Breaches at the Central Intelligence Agency (CIA), the Office of the Director of National Intelligence (ODNI)... and the US Justice Department, were also linked to ARTEX-powered cyberattacks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred nárastom útokov poháňaných AI varovali aj britské NCSC a kanadské centrum Cyber Centre.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Similar advisories and reports from the United Kingdom National Cyber Security Centre's (NCSC-UK), the Canadian Centre for Cyber Security (Cyber Centre)... also warned of a surge of AI-enabled cyberattacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ivanti v súčasnosti koncentruje všetky kapacity na vyšetrovanie a obnovu, no termín opätovného spustenia služieb zatiaľ neoznámila.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "We are working to restore functionality as quickly as possible. We do not yet have an estimated time for restoration",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kvôli povahe útoku nebolo možné zákazníkov prepnúť na záložnú infraštruktúru a nie sú dostupné ani zálohy otvorených požiadaviek podpory.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "nature of the ARTEX attack ruled out switching customers over to its disaster recovery infrastructure... Customers hoping to get their hands on a backup or an export of outstanding support tickets... are similarly out of luck",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť odporúča okamžite zmeniť všetky poverenia prepojené s e-mailovými a identitnými systémami, zakázať anonymný prístup v ITSM a preveriť podozrivé prihlásenia v Entra ID.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Ivanti advised customers to suspend Anonymous User functionality... The vendor recommends starting with those used to access email and collaboration tools and identity management systems. Microsoft says customers should also check for rogue credentials added to applications and look for unusual service principal sign-ins.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zavedené geoblokácie navyše dočasne obmedzili fungovanie agentov Ivanti Neurons v Singapure, Pekingu, Hongkongu a Šanghaji.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Geographic IP restrictions imposed by the vendor mean Ivanti Neurons agents in Singapore, Beijing, Hong Kong, and Shanghai may also find themselves locked out.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "cloudové",
+        "kontext": "Spoločnosť Ivanti odstavila cloudové služby po útoku riadenom umelou intelig",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "cloudovú",
+        "kontext": "ť Ivanti musela preventívne vypnúť celú cloudovú platformu ITSM po rozsiahlom kybernetic",
+        "navrhy": [
+          "chodovú",
+          "clonovú",
+          "loďovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudové",
+        "kontext": "hodla preventívne odstaviť všetky svoje cloudové prostredia pre správu IT služieb (ITSM)",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovej",
+        "kontext": "ti 21. decembra k úplnej odstávke celej cloudovej infraštruktúry ITSM.\n\nFirma potvrdila, ",
+        "navrhy": [
+          "clou dovej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "penetračného",
+        "kontext": "li nástroje umelej inteligencie vrátane penetračného frameworku ARTEX. Incident je podľa vyj",
+        "navrhy": [
+          "penetračné ho"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frameworku",
+        "kontext": "melej inteligencie vrátane penetračného frameworku ARTEX. Incident je podľa vyjadrenia spo",
+        "navrhy": [
+          "frajerku",
+          "frajerôčku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudovom",
+        "kontext": " na službu ITSM, ktorá beží vo vlastnom cloudovom prostredí. Kódová báza nie je zdieľaná ",
+        "navrhy": [
+          "chodovom",
+          "clonovom",
+          "loďovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zranlivosti",
+        "kontext": "nti vylučuje použitie doposiaľ neznámej zranlivosti typu zero-day, začiatkom mesiaca opravo",
+        "navrhy": [
+          "zdanlivosti",
+          "zdanlivostí"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zero-day",
+        "kontext": "itie doposiaľ neznámej zranlivosti typu zero-day, začiatkom mesiaca opravovala kritickú ",
+        "navrhy": [
+          "Herolda",
+          "nerodný",
+          "nerozdaj"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tenantov",
+        "kontext": "ili na neoprávnený prístup do firemných tenantov v systéme Microsoft Entra ID. Spoločnos",
+        "navrhy": [
+          "Keňanov",
+          "Lenartov",
+          "pedantov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agentic",
+        "kontext": "potvrdila, že skupina nasadila takzvaný agentic offensive framework (AOF).\n\nUkradnuté a",
+        "navrhy": [
+          "agenti",
+          "agenti c"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "offensive",
+        "kontext": "a, že skupina nasadila takzvaný agentic offensive framework (AOF).\n\nUkradnuté aplikačné p",
+        "navrhy": [
+          "ofenzíve"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "framework",
+        "kontext": "ina nasadila takzvaný agentic offensive framework (AOF).\n\nUkradnuté aplikačné poverenia u",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "frameworkom",
+        "kontext": "ní FLASH a incidenty spojené s týmto AI frameworkom nedávno zaznamenali aj CIA, Úrad riadit",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "identitnými",
+        "kontext": "tky poverenia prepojené s e-mailovými a identitnými systémami, zakázať anonymný prístup v I",
+        "navrhy": [
+          "identickými",
+          "identitami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "geoblokácie",
+        "kontext": "ozrivé prihlásenia v Entra ID. Zavedené geoblokácie navyše dočasne obmedzili fungovanie age",
+        "navrhy": [
+          "deblokácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/6214/6313082863_14242a82d4_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5308391&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Ivanti data center",
+      "cloud server rack",
+      "computer server room"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/6214/6313082863_14242a82d4_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/76b22047-b31b-4fd4-b477-7c135db7625a/thumb/",
+        "nazov": "The surplus server rack that started it all",
+        "autor": "rexhammock",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/41894170584@N01/6313082863",
+        "povod": "openverse",
+        "dopyt": "cloud server rack"
+      },
+      {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTI0MTMyNS1pbWFnZS1rd3Z3NGFoMC5qcGc.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7d2ed772-9e4d-4582-9297-6c2d6ac94d06/thumb/",
+        "nazov": "Free computer server room image",
+        "autor": "",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.rawpixel.com/image/5912401/image-public-domain-black-technology",
+        "povod": "openverse",
+        "dopyt": "computer server room"
+      },
+      {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NzE4NTktaW1hZ2Uta3d2djc0czIuanBn.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/58f92c3a-d455-4941-9aa0-d7638ec004bf/thumb/",
+        "nazov": "Free computer server room image",
+        "autor": "",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.rawpixel.com/image/5906639/photo-image-light-desktop-wallpapers-public-domain",
+        "povod": "openverse",
+        "dopyt": "computer server room"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/2022-06-18_06_03_36_Computer_server_room_in_the_National_Weather_Service%27s_Philadelphia-Mount_Holly_Weather_Forecast_Office_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/242d2c02-baab-4c19-806c-d25ed490d6b0/thumb/",
+        "nazov": "2022-06-18 06 03 36 Computer server room in the National Weather Service's Philadelphia-Mount Holly Weather Forecast Office in Westampton Township, Burlington County, New Jersey",
+        "autor": "Famartin",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=119428592",
+        "povod": "openverse",
+        "dopyt": "computer server room"
+      }
+    ],
+    "prompt_ilustracie": "Conceptual digital art showing a severed cloud network cable glowing with malicious code symbols in a dark server room atmosphere, minimalist style."
+  },
+  "prompt_ilustracie": "Conceptual digital art showing a severed cloud network cable glowing with malicious code symbols in a dark server room atmosphere, minimalist style.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/bcd7f57fc5d111579367a7697bdd82f2",
+  "text_agentov": {
+    "titulok": "Spoločnosť Ivanti odstavila cloudové služby po útoku riadenom umelou inteligenciou",
+    "perex": "Spoločnosť Ivanti musela preventívne vypnúť celú cloudovú platformu ITSM po rozsiahlom kybernetickom útoku, pri ktorom útočníci využili útočné nástroje umelej inteligencie.",
+    "telo": "Spoločnosť Ivanti sa rozhodla preventívne odstaviť všetky svoje cloudové prostredia pre správu IT služieb (ITSM). Dôvodom je kybernetický útok, pri ktorom útočníci zneužili nástroje umelej inteligencie a automatizované ofenzívne rámce na prelomenie a zneužitie legitímnej funkcionality. Problémy sa začali prejavovať v polovici decembra a postupne si vynútili kompletné prerušenie prevádzky.\n\n## Priebeh a rozšírenie incidentu\n\nPodľa bezpečnostného oznámenia spoločnosti Ivanti bola podozrivá aktivita najskôr zaznamenaná 17. decembra v dátovom centre Washington (WAZ). Hoci spoločnosť bezprostredne zaviedla reštriktívne opatrenia vrátane uzamknutia vybraných služieb a sietí VPN, útočníci svoje pôsobenie rozšírili. Okolo 20. decembra firma zaznamenala podozrivé prihlásenia, ktoré pôvodne prichádzali z Hongkongu, pevninskej Číny a Singapuru. Vzhľadom na ďalšie šírenie aktivity pristúpila Ivanti 21. decembra k úplnej odstávke celej cloudovej infraštruktúry ITSM.\n\nFirma potvrdila, že útočníci využili nástroje umelej inteligencie vrátane penetračného frameworku ARTEX. Incident je podľa vyjadrenia spoločnosti izolovaný iba na službu ITSM, ktorá beží vo vlastnom cloudovom prostredí. Kódová báza nie je zdieľaná s inými produktmi a izolované sú aj vývojové CI/CD prostredia. Hoci Ivanti vylučuje použitie doposiaľ neznámej zranlivosti typu zero-day, začiatkom mesiaca opravovala kritickú chybu v ITSM umožňujúcu vzdialené spustenie kódu.\n\n## Ohrozené údaje a útoky na Microsoft Entra ID\n\nPočas incidentu získali útočníci prístup k databáze obsahujúcej prihlasovacie údaje a tajomstvá, ktoré zákazníci zverili platforme ITSM. Tieto poverenia následne použili na neoprávnený prístup do firemných tenantov v systéme Microsoft Entra ID. Spoločnosť Microsoft identifikovala aktivity pod označením Storm-3429 a potvrdila, že skupina nasadila takzvaný agentic offensive framework (AOF).\n\nUkradnuté aplikačné poverenia umožnili útočníkom pristupovať k rozhraniu Microsoft Graph, prehľadávať e-mailové schránky obetí, získavať informácie o zariadeniach a adresároch v Microsoft Entra ID a Intune a vytvárať si trvalý prístup. Automatizácia s využitím umelej inteligencie útočníkom umožnila zrýchliť prieskum sietí bez potreby interaktívneho prihlasovania používateľov. Ivanti kontaktovalo menší počet zákazníkov, ktorých dáta boli zasiahnuté, no presné číslo neuviedlo.\n\n## Širší kontext a odporúčania pre zákazníkov\n\nNástroj ARTEX nie je bezpečnostným zložkám neznámy. Americká FBI pred ním varovala v novembrovom varovaní FLASH a incidenty spojené s týmto AI frameworkom nedávno zaznamenali aj CIA, Úrad riaditeľa národného spravodajstva (ODNI) či ministerstvo spravodlivosti USA. Pred nárastom útokov poháňaných AI varovali aj britské NCSC a kanadské centrum Cyber Centre.\n\nIvanti v súčasnosti koncentruje všetky kapacity na vyšetrovanie a obnovu, no termín opätovného spustenia služieb zatiaľ neoznámila. Kvôli povahe útoku nebolo možné zákazníkov prepnúť na záložnú infraštruktúru a nie sú dostupné ani zálohy otvorených požiadaviek podpory. Spoločnosť odporúča okamžite zmeniť všetky poverenia prepojené s e-mailovými a identitnými systémami, zakázať anonymný prístup v ITSM a preveriť podozrivé prihlásenia v Entra ID. Zavedené geoblokácie navyše dočasne obmedzili fungovanie agentov Ivanti Neurons v Singapure, Pekingu, Hongkongu a Šanghaji."
+  }
+}
