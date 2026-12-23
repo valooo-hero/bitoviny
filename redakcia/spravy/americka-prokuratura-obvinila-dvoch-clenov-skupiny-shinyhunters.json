@@ -1,0 +1,492 @@
+{
+  "slug": "americka-prokuratura-obvinila-dvoch-clenov-skupiny-shinyhunters",
+  "datum_sprav": "2026-12-22",
+  "dovod_vyberu": "Indiktment proti členom ShinyHunters odhaľuje rozsiahlu hackerovú sieť a upozorňuje na potrebu lepšej ochrany infraštruktúry.",
+  "poznamky_pre_editora": "K nálezu ohľadom čísla 292: Číslo 292-tisíc (292,000 členov) je uvedené priamo v prvom zdroji (BleepingComputer) v časti BreachForums v2: 'which reached more than 292,000 members by March 2025'. Tvrdenie je v poriadku a má plnú oporu v zdroji.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom obsiahnuté majú priamu oporu v poskytnutých zdrojoch. Neobsahuje žiadne vecné chyby ani vymyslené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 23,
+        "potvrdenych": 22,
+        "chyb": 2,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 292",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Americká prokuratúra obvinila dvoch členov skupiny ShinyHunters",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americký súd odpečatil obžalobu, ktorá spája dvoch francúzskych občanov s vydieraním a prevádzkovaním hackerského fóra BreachForums.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americké ministerstvo spravodlivosti oznámilo vznesenie obvinenia voči dvom francúzskym štátnym príslušníkom",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The US Department of Justice announced charges against two French nationals",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obaja muži, 23-ročný Adel Zohair El Mainy a 27-ročný Rafael Lenoir, boli zatknutí vo Francúzsku v priebehu roka 2025, kde taktiež čelia trestnému stíhaniu.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Both defendants, 23-year-old Adel Zohair El Mainy... and 27-year-old Rafael Lenoir..., were arrested in France in 2025, where they also face prosecution.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "veľká porota oboch obžalovala zo sprisahania a sprisahania s cieľom spáchať podvod.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "charges El Mainy and Lenoir with conspiracy and conspiracy to commit wire fraud.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "obvinení v období od januára 2020 do júna 2021 spolupracovali s ďalšími komplicmi na prekonávaní systémov obetí pomocou prihlasovacích údajov získaných prostredníctvom phishingových útokov",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Between January 2020 and June 2021, the defendants allegedly worked with other ShinyHunters accomplices to breach victim companies' systems using credentials stolen in phishing attacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi napadnutými organizáciami figurovali aj americké platformy na hostovanie kódu či cloudové služby.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Among other victims, they were involved in hacking a code hosting and development platform, a business communication platform, and a cloud computing service provider, all based in the United States.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V priebehu rokov 2020 a 2021 mala skupina ShinyHunters ukradnúť údaje a požadovať výkupné od viac ako 60 spoločností.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "in 2020 and 2021, these two defendants were key participants in the ShinyHunters hacking group, which stole data and demanded ransoms from more than 60 companies",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "El Mainy neskôr prevzal identitu ShinyHunters a v aktivitách pokračoval.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Then, El Mainy adopted ShinyHunters as his individual moniker and continued extorting hacking victims between 2023 and 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pomohli obvinení v júni 2023 založiť druhú verziu fóra BreachForums, ktorá do marca 2025 dosiahla viac ako 292-tisíc členov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The defendants also helped establish BreachForums v2 in June 2023, which reached more than 292,000 members by March 2025",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "El Mainy vystupoval ako vlastník fóra pod prezývkou „ShinyHunters“, zatiaľ čo Lenoir pôsobil ako administrátor s menom „Hollow“.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "El Mainy used the name \"ShinyHunters\" and presented himself as the forum's owner, while Lenoir acted as an administrator using the \"Hollow\" online handle.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi júlom 2023 a júnom 2025 sa El Mainy zameral na najmenej 30 organizácií, od ktorých požadoval na výkupnom sumu presahujúcu 30 miliónov dolárov a inkasoval viac ako 6,9 milióna dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Between July 2023 and June 2025, El Mainy allegedly targeted at least 30 victim organizations, demanded more than $30 million in ransom payments... and received more than $6.9 million",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V októbri 2025 federálny úrad FBI zabavil doménu fóra a databázové zálohy.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In October 2025, the FBI took down the BreachForums domain... and seized the domain and database backups",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obvinenia zo sprisahania nesú maximálnu sadzbu do 10 rokov väzenia, zatiaľ čo sprisahanie s cieľom spáchať podvod môže priniesť až 27 rokov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "conspiracy and conspiracy to commit wire fraud (which come with maximum sentences of up to 10 years and 27 years in prison, respectively)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "El Mainy čelí navyše obvineniam z obzvlášť závažného krádeže identity s povinnou sadzbu dva roky natvrdo a samotným podvodom s trestom do 20 rokov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "El Mainy also faces charges of aggravated identity theft (mandatory 2 years in prison) and wire fraud (up to 20 years).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdroje ako Ars Technica pripomínajú, že americké orgány v minulosti vydali už iného člena tejto skupiny, Sebastien Raoult si v roku 2024 vypočul rozsudok troch rokov väzenia.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Previously, the US extradited a member of ShinyHunters, Sebastien Raoult, who was sentenced to three years in prison in 2024.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "prostredníctvom phishingových útokov, krádeži dôverných",
+        "opravene": "prostredníctvom phishingových útokov, krádeží dôverných",
+        "dovod": "gramatický pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "transakcií so ukradnutými údajmi.",
+        "opravene": "transakcií s ukradnutými údajmi.",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "obvineniam z obzvlášť závažného krádeže identity",
+        "opravene": "obvineniam z obzvlášť závažnej krádeže identity",
+        "dovod": "zhoda prívlastku so substantívom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "v2  Podľa",
+        "opravene": "v2 Podľa",
+        "dovod": "LanguageTool: Možný preklep: zopakovali ste \"biely znak\" (whitespace)",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      },
+      {
+        "pole": "telo",
+        "povodne": "tresty  Ak",
+        "opravene": "tresty Ak",
+        "dovod": "LanguageTool: Možný preklep: zopakovali ste \"biely znak\" (whitespace)",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "hackerského",
+        "kontext": "h občanov s vydieraním a prevádzkovaním hackerského fóra BreachForums.",
+        "navrhy": [
+          "hračkárskeho",
+          "maskérskeho",
+          "áčkarského"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kyberzločineckého",
+        "kontext": "ú skupinu ShinyHunters a prevádzkovanie kyberzločineckého fóra BreachForums. Obaja muži, 23-ročný",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "komplicmi",
+        "kontext": "20 do júna 2021 spolupracovať s ďalšími komplicmi na prekonávaní systémov obetí pomocou p",
+        "navrhy": [
+          "komplic mi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "phishingových",
+        "kontext": "vacích údajov získaných prostredníctvom phishingových útokov, krádeží dôverných dát a v niekt",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeží",
+        "kontext": "h prostredníctvom phishingových útokov, krádeží dôverných dát a v niektorých prípadoch ",
+        "navrhy": [
+          "krádež",
+          "krádež í"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hostovanie",
+        "kontext": "ami figurovali aj americké platformy na hostovanie kódu či cloudové služby. Nelegálne získ",
+        "navrhy": [
+          "hosťovanie",
+          "hosťovania",
+          "hosťovaniu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudové",
+        "kontext": "merické platformy na hostovanie kódu či cloudové služby. Nelegálne získané dáta následne",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dark",
+        "kontext": "ne ponúkali na predaj na trhoviskách na dark webe. V priebehu rokov 2020 a 2021 mala",
+        "navrhy": [
+          "Bark",
+          "Dara",
+          "Darke"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "radnúť údaje a požadovať výkupné od viac ako 60 spoločností. El Mainy neskôr prevzal",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "orums, ktorá do marca 2025 dosiahla viac ako 292-tisíc členov. Platforma slúžila na ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "malvéru",
+        "kontext": "dnutých databáz, prihlasovacích údajov, malvéru či hackerských nástrojov. El Mainy vyst",
+        "navrhy": [
+          "maléru"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hackerských",
+        "kontext": "abáz, prihlasovacích údajov, malvéru či hackerských nástrojov. El Mainy vystupoval ako vlas",
+        "navrhy": [
+          "hračkárskych",
+          "maskérskych",
+          "áčkarských"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ckerských nástrojov. El Mainy vystupoval ako vlastník fóra pod prezývkou „ShinyHunte",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "„ShinyHunters“, zatiaľ čo Lenoir pôsobil ako administrátor s menom „Hollow“. Zločinc",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "úcu 30 miliónov dolárov a inkasoval viac ako 6,9 milióna dolárov. Údajne sľuboval zn",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeže",
+        "kontext": "í navyše obvineniam z obzvlášť závažnej krádeže identity s povinnou sadzbou dva roky na",
+        "navrhy": [
+          "kadeže",
+          "krádež",
+          "krádež e"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "m podvodom s trestom do 20 rokov. Zdroje ako Ars Technica pripomínajú, že americké o",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Americké ministerstvo spravodlivosti oznámilo vznesenie obvinenia voči dvom francúzskym štátnym príslušníkom pre ich údajné prepojenie na vydieračskú skupinu ShinyHunters a prevádzkovanie kyberzločineckého fóra BreachForums. Obaja muži, 23-ročný Adel Zohair El Mainy a 27-ročný Rafael Lenoir, boli zatknutí vo Francúzsku v priebehu roka 2025, kde taktiež čelia trestnému stíhaniu. Ako uviedol portál BleepingComputer, veľká porota oboch obžalovala zo sprisahania a sprisahania s cieľom spáchať podvod. Podľa súdnych dokumentov mali obvinení v období od januára 2020 do júna 2021 spolupracovať s ďalšími komplicmi na prekonávaní systémov obetí pomocou prihlasovacích údajov získaných prostredníctvom phishingových útokov, krádeži dôverných dát a v niektorých prípadoch aj na poškodzovaní webových stránok spoločností. Medzi napadnutými organizáciami figurovali aj americké platformy na hostovanie kódu či cloudové služby. Nelegálne získané dáta následne ponúkali na predaj na trhoviskách na dark webe. V priebehu rokov 2020 a 2021 mala skupina ShinyHunters ukradnúť údaje a požadovať výkupné od viac ako 60 spoločností. El Mainy neskôr prevzal identitu ShinyHunters a v aktivitách pokračoval.  ## Prevádzka BreachForums v2  Podľa obžaloby pomohli obvinení v júni 2023 založiť druhú verziu fóra BreachForums, ktorá do marca 2025 dosiahla viac ako 292-tisíc členov. Platforma slúžila na nákup a predaj ukradnutých databáz, prihlasovacích údajov, malvéru či hackerských nástrojov. El Mainy vystupoval ako vlastník fóra pod prezývkou „ShinyHunters“, zatiaľ čo Lenoir pôsobil ako administrátor s menom „Hollow“. Zločinci profitovali z členských poplatkov a transakcií so ukradnutými údajmi. Medzi júlom 2023 a júnom 2025 sa El Mainy zameral na najmenej 30 organizácií, od ktorých požadoval na výkupnom sumu presahujúcu 30 miliónov dolárov a inkasoval viac ako 6,9 milióna dolárov. Údajne sľuboval zničenie alebo vrátenie ukradnutých dát, no sľuby nedodržiaval, dáta si ponechával a klamal aj svojich spolupáchateľov o výške získaných peňazí. V októbri 2025 federálny úrad FBI zabavil doménu fóra a databázové zálohy.  ## Súdne konanie a hroziace tresty  Ak budú obaja obžalovaní odsúdení v Spojených štátoch, hrozia im mimoriadne dlhé tresty odňatia slobody. Obvinenia zo sprisahania nesú maximálnu sadzbu do 10 rokov väzenia, zatiaľ čo sprisahanie s cieľom spáchať podvod môže priniesť až 27 rokov. El Mainy čelí navyše obvineniam z obzvlášť závažného krádeže identity s povinnou sadzbou dva roky natvrdo a samotným podvodom s trestom do 20 rokov. Zdroje ako Ars Technica pripomínajú, že americké orgány v minulosti vydali už iného člena tejto skupiny, Sebastien Raoult si v roku 2024 vypočul rozsudok troch rokov väzenia. Súčasné vyšetrovanie súvisí aj s ďalšími zatknutiami údajných členov v iných krajinách.\n+Americké ministerstvo spravodlivosti oznámilo vznesenie obvinenia voči dvom francúzskym štátnym príslušníkom pre ich údajné prepojenie na vydieračskú skupinu ShinyHunters a prevádzkovanie kyberzločineckého fóra BreachForums. Obaja muži, 23-ročný Adel Zohair El Mainy a 27-ročný Rafael Lenoir, boli zatknutí vo Francúzsku v priebehu roka 2025, kde taktiež čelia trestnému stíhaniu. Ako uviedol portál BleepingComputer, veľká porota oboch obžalovala zo sprisahania a sprisahania s cieľom spáchať podvod. Podľa súdnych dokumentov mali obvinení v období od januára 2020 do júna 2021 spolupracovať s ďalšími komplicmi na prekonávaní systémov obetí pomocou prihlasovacích údajov získaných prostredníctvom phishingových útokov, krádeží dôverných dát a v niektorých prípadoch aj na poškodzovaní webových stránok spoločností. Medzi napadnutými organizáciami figurovali aj americké platformy na hostovanie kódu či cloudové služby. Nelegálne získané dáta následne ponúkali na predaj na trhoviskách na dark webe. V priebehu rokov 2020 a 2021 mala skupina ShinyHunters ukradnúť údaje a požadovať výkupné od viac ako 60 spoločností. El Mainy neskôr prevzal identitu ShinyHunters a v aktivitách pokračoval.  ## Prevádzka BreachForums v2 Podľa obžaloby pomohli obvinení v júni 2023 založiť druhú verziu fóra BreachForums, ktorá do marca 2025 dosiahla viac ako 292-tisíc členov. Platforma slúžila na nákup a predaj ukradnutých databáz, prihlasovacích údajov, malvéru či hackerských nástrojov. El Mainy vystupoval ako vlastník fóra pod prezývkou „ShinyHunters“, zatiaľ čo Lenoir pôsobil ako administrátor s menom „Hollow“. Zločinci profitovali z členských poplatkov a transakcií s ukradnutými údajmi. Medzi júlom 2023 a júnom 2025 sa El Mainy zameral na najmenej 30 organizácií, od ktorých požadoval na výkupnom sumu presahujúcu 30 miliónov dolárov a inkasoval viac ako 6,9 milióna dolárov. Údajne sľuboval zničenie alebo vrátenie ukradnutých dát, no sľuby nedodržiaval, dáta si ponechával a klamal aj svojich spolupáchateľov o výške získaných peňazí. V októbri 2025 federálny úrad FBI zabavil doménu fóra a databázové zálohy.  ## Súdne konanie a hroziace tresty Ak budú obaja obžalovaní odsúdení v Spojených štátoch, hrozia im mimoriadne dlhé tresty odňatia slobody. Obvinenia zo sprisahania nesú maximálnu sadzbu do 10 rokov väzenia, zatiaľ čo sprisahanie s cieľom spáchať podvod môže priniesť až 27 rokov. El Mainy čelí navyše obvineniam z obzvlášť závažnej krádeže identity s povinnou sadzbou dva roky natvrdo a samotným podvodom s trestom do 20 rokov. Zdroje ako Ars Technica pripomínajú, že americké orgány v minulosti vydali už iného člena tejto skupiny, Sebastien Raoult si v roku 2024 vypočul rozsudok troch rokov väzenia. Súčasné vyšetrovanie súvisí aj s ďalšími zatknutiami údajných členov v iných krajinách."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "ilustracia",
+      "url": "",
+      "poznamka": "Nenašiel sa použiteľný obrázok. Vygenerovať ilustráciu z promptu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=252487&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1109292/2026/ShinyHunters%20defacement%20message.webp",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "ShinyHunters defacement message",
+        "popisok": "ShinyHunters defacement message (BleepingComputer)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Dragon Claws | iStock / Getty Images Plus",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Dragon Claws | iStock / Getty Images Plus",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "FBI badge",
+      "courtroom interior",
+      "server rack"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "Digital abstract illustration representing cybercrime, data breach, and international law enforcement action with glowing digital locks and server infrastructure."
+  },
+  "prompt_ilustracie": "Digital abstract illustration representing cybercrime, data breach, and international law enforcement action with glowing digital locks and server infrastructure.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/9f97c3cc90ab127938bc3e4aab3a8ccb",
+  "text_agentov": {
+    "titulok": "Americká prokuratúra obvinila dvoch členov skupiny ShinyHunters",
+    "perex": "Americký súd odpečatil obžalobu, ktorá spája dvoch francúzskych občanov s vydieraním a prevádzkovaním hackerského fóra BreachForums.",
+    "telo": "Americké ministerstvo spravodlivosti oznámilo vznesenie obvinenia voči dvom francúzskym štátnym príslušníkom pre ich údajné prepojenie na vydieračskú skupinu ShinyHunters a prevádzkovanie kyberzločineckého fóra BreachForums. Obaja muži, 23-ročný Adel Zohair El Mainy a 27-ročný Rafael Lenoir, boli zatknutí vo Francúzsku v priebehu roka 2025, kde taktiež čelia trestnému stíhaniu. Ako uviedol portál BleepingComputer, veľká porota oboch obžalovala zo sprisahania a sprisahania s cieľom spáchať podvod. Podľa súdnych dokumentov mali obvinení v období od januára 2020 do júna 2021 spolupracovať s ďalšími komplicmi na prekonávaní systémov obetí pomocou prihlasovacích údajov získaných prostredníctvom phishingových útokov, krádeží dôverných dát a v niektorých prípadoch aj na poškodzovaní webových stránok spoločností. Medzi napadnutými organizáciami figurovali aj americké platformy na hostovanie kódu či cloudové služby. Nelegálne získané dáta následne ponúkali na predaj na trhoviskách na dark webe. V priebehu rokov 2020 a 2021 mala skupina ShinyHunters ukradnúť údaje a požadovať výkupné od viac ako 60 spoločností. El Mainy neskôr prevzal identitu ShinyHunters a v aktivitách pokračoval.  ## Prevádzka BreachForums v2 Podľa obžaloby pomohli obvinení v júni 2023 založiť druhú verziu fóra BreachForums, ktorá do marca 2025 dosiahla viac ako 292-tisíc členov. Platforma slúžila na nákup a predaj ukradnutých databáz, prihlasovacích údajov, malvéru či hackerských nástrojov. El Mainy vystupoval ako vlastník fóra pod prezývkou „ShinyHunters“, zatiaľ čo Lenoir pôsobil ako administrátor s menom „Hollow“. Zločinci profitovali z členských poplatkov a transakcií s ukradnutými údajmi. Medzi júlom 2023 a júnom 2025 sa El Mainy zameral na najmenej 30 organizácií, od ktorých požadoval na výkupnom sumu presahujúcu 30 miliónov dolárov a inkasoval viac ako 6,9 milióna dolárov. Údajne sľuboval zničenie alebo vrátenie ukradnutých dát, no sľuby nedodržiaval, dáta si ponechával a klamal aj svojich spolupáchateľov o výške získaných peňazí. V októbri 2025 federálny úrad FBI zabavil doménu fóra a databázové zálohy.  ## Súdne konanie a hroziace tresty Ak budú obaja obžalovaní odsúdení v Spojených štátoch, hrozia im mimoriadne dlhé tresty odňatia slobody. Obvinenia zo sprisahania nesú maximálnu sadzbu do 10 rokov väzenia, zatiaľ čo sprisahanie s cieľom spáchať podvod môže priniesť až 27 rokov. El Mainy čelí navyše obvineniam z obzvlášť závažnej krádeže identity s povinnou sadzbou dva roky natvrdo a samotným podvodom s trestom do 20 rokov. Zdroje ako Ars Technica pripomínajú, že americké orgány v minulosti vydali už iného člena tejto skupiny, Sebastien Raoult si v roku 2024 vypočul rozsudok troch rokov väzenia. Súčasné vyšetrovanie súvisí aj s ďalšími zatknutiami údajných členov v iných krajinách."
+  }
+}
