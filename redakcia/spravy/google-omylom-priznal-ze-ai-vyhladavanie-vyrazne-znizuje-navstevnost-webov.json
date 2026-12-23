@@ -1,0 +1,441 @@
+{
+  "slug": "google-omylom-priznal-ze-ai-vyhladavanie-vyrazne-znizuje-navstevnost-webov",
+  "datum_sprav": "2026-12-22",
+  "dovod_vyberu": "Google priznal, že AI vyhľadávanie znižuje návštevnosť stránok, čo má dopad na SEO a online biznis v EÚ.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú v základných faktoch o zverejnení a vymazaní blogu, ako aj v citáciách zo zmazaného príspevku. Engadget priniesol širší kontext o finančných výsledkoch a súdnych sporoch s Penske Media Corporation, zatiaľ čo The Verge sa detailnejšie venoval oficiálnemu stanovisku hovorcov Google a predchádzajúcim vyhláseniam Liz Reidovej a Sundara Pichaia. Všetky informácie sú podložené.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo všeobecnosti spoľahlivý, pretože väčšina tvrdení je podložená zdrojmi. Najväčším problémom je niekoľko nepresných formulácií, ktoré mierne skresľujú pôvodné citáty.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 3
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Blogový príspevok bol neúmyselne zverejnený a následne rýchlo vymazaný",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Google published then deleted a blog post acknowledging that fewer users are clicking through to original sources.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Toto je v rozpore s dlhodobými vyhláseniami Google, ktoré odmietajú, že AI Overviews, AI Mode alebo Gemini oberajú weby o návštevnosť",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Google has repeatedly denying the legitimacy of Google Zero ... while admitting ... traffic has remained “relatively stable.”“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Laura Wheeler povedala, že blog napísal tím Cloud Networking, bol príliš široko formulovaný a neodrážal oficiálne usmernenia, preto bol odstránený a Google sa ospravedlnil",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „\"This post was written by our Cloud Networking team ... but it was framed too broadly and didn’t reflect Google Search’s guidance. We removed the post to avoid “",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google omylom priznal, že AI vyhľadávanie výrazne znižuje návštevnosť webov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google v nedávno zverejnenom a neskôr vymazanom blogovom príspevku priznala, že funkcie umelej inteligencie odkláňajú používateľov od zdrojových odkazov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Google recently published a blog post where it officially acknowledged ... that the company's suite of AI features keep users away from source links.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Blogový príspevok bol neúmyselne zverejnený a následne rýchlo vymazaný",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Google published then deleted a blog post acknowledging that fewer users are clicking through to original sources.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tému ako prvý zachytil portál SEO Roundtable",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "This is according to a report by SEO Roundtable.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V pôvodnom texte zástupcovia firmy uviedli, že v dôsledku nástupu umelej inteligencie kliká na pôvodné zdroje oveľa menej ľudí",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google representatives ... said that “far fewer people” are clicking through to the sources cited by AI answer engines.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Post priamo varoval, že dlhoročná dohoda medzi vyhľadávačom a partnerskými webmi sa začína rozpadávať",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Google went on to warn that the \"contract is breaking\" between the company and partner websites that pay for ads.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas dvadsiatich piatich rokov fungovalo jednoduché pravidlo: bot indexoval HTML, porovnal ho s konkurenciou a ponúkol desať modrých odkazov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it ... and hands a human ten blue links.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Moderné AI asistencie nebudujú index odkazov, ale priamo spracujú obsah a používateľovi predložia jedinú odpoveď",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "AI answer engines ... don’t crawl to build an index of links. They ingest page content directly, summarize it, and hand the user one answer.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Toto je v rozpore s dlhodobými vyhláseniami Google, ktoré odmietajú, že AI Overviews, AI Mode alebo Gemini oberajú weby o návštevnosť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google has repeatedly denying the legitimacy of Google Zero ... while admitting ... traffic has remained “relatively stable.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Liz Reid v minulosti tvrdila, že návštevnosť z vyhľadávania zostáva stabilná, hoci pripustila rýchly úpadok otvoreného webu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "While admitting last year that the open web is in “rapid decline,” Google Search head Liz Reid also claimed that search engine traffic has remained “relatively stable.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sundar Pichai v rozhovore pre Decoder povedal, že “very much” nesúhlasí s existenciou Google Zero a že sa to nestalo v posledných rokoch",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "In a Decoder interview last month, Google CEO Sundar Pichai said he “very much” disagrees that Google Zero is real, and that “It hasn’t happened in the last many years.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na októbrovom earnings call Google priznal, že rast AI mode dotazov viedol k nižšej monetizácii a ovplyvnil príjmy z reklamy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Google earnings call: \"It's worth noting that the strong growth in AI mode queries had an impact because of the lower monetization we were seeing in AI mode.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Laura Wheeler povedala, že blog napísal tím Cloud Networking, bol príliš široko formulovaný a neodrážal oficiálne usmernenia, preto bol odstránený a Google sa ospravedlnil",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "\"This post was written by our Cloud Networking team ... but it was framed too broadly and didn’t reflect Google Search’s guidance. We removed the post to avoid confusion, and we apologize for the editorial lapse.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google rýchlo vymazal príspevok pravdepodobne kvôli žalobe od Penske Media Corporation",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "It's also likely Google was especially quick to delete that blog post because of a lawsuit from the Penske Media Corporation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sudca v tomto roku zamietol prípad, Penske Media podáva odvolanie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "A judge did dismiss the case earlier this year, but Penske is appealing that decision.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google Zero označuje budúcnosť, kde AI Overviews, AI Mode a Gemini nahrádzajú kliknutia na zdroje",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Google Zero, which refers to a future in which Google tools like AI Overviews, AI Mode, and Gemini replace the click-through traffic.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "blogovom",
+        "kontext": " nedávno zverejnenom a neskôr vymazanom blogovom príspevku priznala, že funkcie umelej i",
+        "navrhy": [
+          "blokovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blogový",
+        "kontext": "e zverejnila a následne rýchlo vymazala blogový príspevok, v ktorom oficiálne potvrdila",
+        "navrhy": [
+          "blokový"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " prevádzkovateľov webových stránok. Tému ako prvý zachytil portál SEO Roundtable a n",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blog",
+        "kontext": "iedol portál The Verge, citujúc zmazaný blog, modernejšie asistencie a vyhľadávacie ",
+        "navrhy": [
+          "bloc",
+          "blok",
+          "log"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ž dlhodobo odmietal tvrdenia, že funkcie ako AI Overviews, AI Mode či Gemini oberajú",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "monetizáciu",
+        "kontext": "žime umelej inteligencie prináša nižšiu monetizáciu a ovplyvňuje príjmy z reklamy.\n\n## Reak",
+        "navrhy": [
+          "demonetizáciu",
+          "magnetizáciu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudové",
+        "kontext": "e. Uviedla, že článok pripravil tím pre cloudové sieťovanie pre špecifické prípady využi",
+        "navrhy": [
+          "Chodove",
+          "chodové",
+          "clonové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "crawlovania",
+        "kontext": "ťovanie pre špecifické prípady využitia crawlovania AI agentmi. Podľa vyjadrenia hovorkyne ",
+        "navrhy": [
+          "kraľovania"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "omu sa celá udalosť pravdepodobne objaví ako argument v prebiehajúcich sporoch, akým",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/2520/3892921243_23711372de_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "Vector illustration of the Google logo.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/l-intro-1797958231.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-0cJNRT-1774900739.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Lawrence Bonk, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/intro-1797958231.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Google search bar",
+      "search engine results",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/2520/3892921243_23711372de_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e5b0657f-03e2-4911-9f2c-f80355be7f07/thumb/",
+        "nazov": "The 'Google Search Bar', a feature from the BarCamp theme park",
+        "autor": "Globalism Pictures",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41577730@N00/3892921243",
+        "povod": "openverse",
+        "dopyt": "Google search bar"
+      },
+      {
+        "url": "https://live.staticflickr.com/5248/5353169640_d50a35c461_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9c802f05-dad0-4d5e-b554-fe9b87346705/thumb/",
+        "nazov": "Search engine results",
+        "autor": "ksablan",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/18155433@N00/5353169640",
+        "povod": "openverse",
+        "dopyt": "search engine results"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/40711530953_a6d07a35ab.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e00c0093-6730-4304-adb2-0b5ee4c1ab62/thumb/",
+        "nazov": "Go ahead, I dare you to type the word: “askew” into the Google Search Bar",
+        "autor": "Alex Beattie",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/24981460@N07/40711530953",
+        "povod": "openverse",
+        "dopyt": "Google search bar"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Search_Engine_Results_Page_%28SERP%29_Graphic_Illustration.png",
+        "nahlad": "https://api.openverse.org/v1/images/2751532f-0e11-4510-b566-c7339418e837/thumb/",
+        "nazov": "Search Engine Results Page (SERP) Graphic Illustration",
+        "autor": "Muhammad Rafizeldi",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=112804623",
+        "povod": "openverse",
+        "dopyt": "search engine results"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3477/3896574686_8d9ef55657.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/33b58373-246f-40de-90a1-2e8ed12d3c99/thumb/",
+        "nazov": "The Google 'Search Bar' from Barcamp Brighton 4",
+        "autor": "J'Roo",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/63641363@N00/3896574686",
+        "povod": "openverse",
+        "dopyt": "Google search bar"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Brave_search_engine_results_page_%28SERP%29.png",
+        "nahlad": "https://api.openverse.org/v1/images/e7d8cb1b-9b4c-49ed-b84e-010c7ebfc203/thumb/",
+        "nazov": "Brave search engine results page (SERP)",
+        "autor": "Fabriemo",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=179720611",
+        "povod": "openverse",
+        "dopyt": "search engine results"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract digital illustration of a glowing search engine interface dissolving into AI summary data streams with fading outgoing web links."
+  },
+  "prompt_ilustracie": "A symbolic abstract digital illustration of a glowing search engine interface dissolving into AI summary data streams with fading outgoing web links.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/755ef5409be569ba2cdd639f0a5b5317",
+  "text_agentov": {
+    "titulok": "Google omylom priznal, že AI vyhľadávanie výrazne znižuje návštevnosť webov",
+    "perex": "Spoločnosť Google v nedávno zverejnenom a neskôr vymazanom blogovom príspevku priznala, že funkcie umelej inteligencie odkláňajú používateľov od zdrojových odkazov.",
+    "telo": "Spoločnosť Google neúmyselne zverejnila a následne rýchlo vymazala blogový príspevok, v ktorom oficiálne potvrdila obavy vydavateľov a prevádzkovateľov webových stránok. Tému ako prvý zachytil portál SEO Roundtable a neskôr o nej informovali viaceré zahraničné médiá vrátane portálov Engadget a The Verge. V pôvodnom texte zástupcovia firmy uviedli, že v dôsledku nástupu umelej inteligencie kliká na pôvodné zdroje oveľa menej ľudí. Podľa zistení portálu Engadget príspevok priamo varoval, že dlhoročná dohoda medzi vyhľadávačom a partnerskými webmi sa začína rozpadávať.\n\n## Koniec tradičnej dohody\n\nV zmazanom texte sa píše, že počas dvadsiatich piatich rokov fungovalo jednoduché pravidlo. Bot indexoval HTML stránku, porovnal ju s konkurenciou a používateľovi ponúkol desať modrých odkazov. Tento zaužívaný model SEO optimalizácie však podľa spoločnosti prestáva fungovať. Ako uviedol portál The Verge, citujúc zmazaný blog, modernejšie asistencie a vyhľadávacie rozhrania poháňané veľkými jazykovými modelmi už nevytvárajú index odkazov. Namiesto toho obsah priamo spracujú, vytvoria z neho súhrn a používateľovi predložia jedinú hotovú odpoveď. Výsledkom je, že na pôvodný zdroj kliká omylom či zámerne oveľa menej používateľov.\n\n## Rozporuplné vyjadrenia vedenia\n\nTento nečakaný krok je v ostrom protiklade s doterajšími vyhláseniami najvyšších predstaviteľov spoločnosti. Google totiž dlhodobo odmietal tvrdenia, že funkcie ako AI Overviews, AI Mode či Gemini oberajú weby o potrebnú návštevnosť. Ešte v nedávnom rozhovore pre reláciu Decoder nesúhlasil šéf spoločnosti Sundar Pichai s tým, že by nastupovala éra takzvaného nulového vyhľadávania. Hlava vyhľadávača Liz Reidová v minulosti opakovane tvrdila, že návštevnosť z vyhľadávania zostáva stabilná, hoci sama pripustila rýchly úpadok otvoreného webu. Na októbrovom stretnutí s akcionármi však firma pripustila, že rast dopytov v režime umelej inteligencie prináša nižšiu monetizáciu a ovplyvňuje príjmy z reklamy.\n\n## Reakcia na redakčné zlyhanie\n\nPo tom, čo bol príspevok stiahnutý, hovorkyňa spoločnosti Laura Wheeler poskytla médiám stanovisko, v ktorom celú situáciu označila za redakčné zlyhanie. Uviedla, že článok pripravil tím pre cloudové sieťovanie pre špecifické prípady využitia crawlovania AI agentmi. Podľa vyjadrenia hovorkyne bol text formulovaný príliš široko a neodrážal oficiálne usmernenia pre vyhľadávač Google. Firma príspevok odstránila, aby predišla akémukoľvek zmätku, a ospravedlnila sa za chybu. Napriek tomu sa celá udalosť pravdepodobne objaví ako argument v prebiehajúcich sporoch, akým je napríklad žaloba od Penske Media Corporation týkajúca sa prístupu k obsahu webov."
+  }
+}
