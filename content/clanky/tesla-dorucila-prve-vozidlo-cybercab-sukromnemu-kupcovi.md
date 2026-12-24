@@ -3,15 +3,15 @@ title: Tesla doručila prvé vozidlo Cybercab súkromnému kupcovi
 perex: Automobilka Tesla úspešne doručila svoje prvé plne autonómne vozidlo bez volantu a pedálov súkromnému zákazníkovi v Texase. Splnila tým sľub pred rokom 2027 a vyhrala stávku s Youtuberom.
 sekcia: mobil
 tagy:
-- Tesla
-- Cybercab
-- Elon Musk
-- Austin
-- Autonómne autá
-publikovane: '2026-12-24T04:34:25+00:00'
+  - Tesla
+  - Cybercab
+  - Elon Musk
+  - Austin
+  - Autonómne autá
+publikovane: 2026-12-24T12:24:26Z
 obrazok:
   src: /obrazky/tesla-dorucila-prve-vozidlo-cybercab-sukromnemu-kupcovi.webp
-  alt: 'Ilustrácia k článku: Tesla doručila prvé vozidlo Cybercab súkromnému kupcovi'
+  alt: "Ilustrácia k článku: Tesla doručila prvé vozidlo Cybercab súkromnému kupcovi"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Verge: Tesla delivers first steering-wheel-less Cybercab to private buyer'
-  url: https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
-- nazov: 'TechCrunch: Tesla delivers its first Cybercab to a private customer'
-  url: https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+  - nazov: "The Verge: Tesla delivers first steering-wheel-less Cybercab to private buyer"
+    url: https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+  - nazov: "TechCrunch: Tesla delivers its first Cybercab to a private customer"
+    url: https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
 ---
 
 Spoločnosť Tesla zaznamenala významný míľnik, keď jej autonómne vozidlo Cybercab dorazilo bez zásahu vodiča priamo k domu realitného makléra Matta Holma v americkom Austine. Ide o prvé doručenie plne autonómneho vozidla bez tradičného volantu a pedálov súkromnému kupcovi. Holm, ktorý je zároveň zakladateľom klubu majiteľov Tesly v Austine, si vozidlo prevzal po tom, čo auto samé prešlo trasu z továrne Gigafactory. Ako uviedol portál The Verge, ide len o druhý prípad v histórii firmy, kedy vozidlo doručilo samé seba zákazníkovi.
