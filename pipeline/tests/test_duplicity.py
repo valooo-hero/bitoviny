@@ -61,7 +61,7 @@ def test_hranicne_pasmo_posle_llm_len_najpodobnejsie_zaznamy():
         return PosudenieTemy(verdikt="duplicita", odkaz_id="pr:1", dovod="Rovnaká udalosť.")
 
     embedder = falosny_embedder({"Iný článok": 0.58, "Starý otvorený koncept": 0.62}, "Parafráza")
-    kontrola = KontrolaTem(RunnableLambda(odpoved), embedder=embedder)
+    kontrola = KontrolaTem(RunnableLambda(odpoved), embedder=embedder, rezim="plny")
     vysledok = kontrola.over(Zaznam("t", "Parafráza konceptu v angličtine"), archiv)
     assert len(volania) == 1
     assert volania[0][0] == "pr:1" and len(volania[0]) == DAVKA
@@ -71,7 +71,7 @@ def test_hranicne_pasmo_posle_llm_len_najpodobnejsie_zaznamy():
 def test_vysoka_podobnost_vyradi_temu_v_pythone_bez_llm():
     existujuci = Zaznam("clanok", "Výpadok služby v Bratislave")
     embedder = falosny_embedder({"Výpadok služby": 0.85}, "Service outage")
-    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
+    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder, rezim="plny")
     vysledok = kontrola.over(Zaznam("t", "Service outage in Bratislava"), [existujuci])
     assert vysledok.verdikt == "duplicita" and not vysledok.postupuje
     assert vysledok.zhoda == existujuci and "0.85" in vysledok.dovod
@@ -79,7 +79,7 @@ def test_vysoka_podobnost_vyradi_temu_v_pythone_bez_llm():
 
 def test_nizka_podobnost_je_nova_bez_llm():
     embedder = falosny_embedder({"Výpadok služby": 0.3}, "Nová téma")
-    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
+    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder, rezim="plny")
     vysledok = kontrola.over(Zaznam("t", "Nová téma"), [Zaznam("a", "Výpadok služby")])
     assert vysledok.verdikt == "nova" and vysledok.postupuje and "0.30" in vysledok.dovod
 
@@ -87,7 +87,7 @@ def test_nizka_podobnost_je_nova_bez_llm():
 def test_odstup_od_druheho_zaznamu_vyradi_temu_v_pythone():
     archiv = [Zaznam("a", "Výpadok služby"), Zaznam("b", "Iný článok")]
     embedder = falosny_embedder({"Výpadok služby": 0.65, "Iný článok": 0.55}, "Service outage")
-    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
+    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder, rezim="plny")
     vysledok = kontrola.over(Zaznam("t", "Service outage"), archiv)
     assert vysledok.verdikt == "duplicita" and vysledok.zhoda == archiv[0]
 
@@ -96,7 +96,7 @@ def test_bez_odstupu_rozhoduje_llm():
     archiv = [Zaznam("a", "Výpadok služby"), Zaznam("b", "Iný článok")]
     embedder = falosny_embedder({"Výpadok služby": 0.65, "Iný článok": 0.62}, "Service outage")
     model = RunnableLambda(lambda _: PosudenieTemy(verdikt="novy_vyvoj", odkaz_id="a", dovod="Nový fakt."))
-    vysledok = KontrolaTem(model, embedder=embedder).over(Zaznam("t", "Service outage"), archiv)
+    vysledok = KontrolaTem(model, embedder=embedder, rezim="plny").over(Zaznam("t", "Service outage"), archiv)
     assert vysledok.verdikt == "novy_vyvoj" and vysledok.postupuje
 
 
@@ -380,3 +380,70 @@ def test_nedostupna_kontrola_nepovoli_neoverenu_temu():
     vysledok = kontrola.over(Zaznam("t", "Téma"), [Zaznam("a", "Archív")])
     assert vysledok.verdikt == "neoverena"
     assert not vysledok.postupuje
+
+
+def _pozorovaci_zaznam(caplog):
+    riadky = [r.getMessage() for r in caplog.records
+              if r.getMessage().startswith("POZOROVACIA_KONTROLA_DUPLICIT ")]
+    assert len(riadky) == 1
+    return json.loads(riadky[0].split(" ", 1)[1])
+
+
+def test_pozorovaci_rezim_je_predvoleny_a_rozhoduje_llm(caplog, monkeypatch):
+    monkeypatch.delenv("BITOVINY_KONTROLA_DUPLICIT_REZIM", raising=False)
+    existujuci = Zaznam("clanok", "Výpadok služby v Bratislave")
+    embedder = falosny_embedder({"Výpadok služby": 0.85}, "Service outage")
+    model = RunnableLambda(lambda _: PosudenieTemy(
+        verdikt="novy_vyvoj", odkaz_id="clanok", dovod="Nový doložený fakt."))
+    kontrola = KontrolaTem(model, embedder=embedder)
+    assert kontrola.rezim == "pozorovaci"
+    with caplog.at_level("INFO", logger="duplicity"):
+        vysledok = kontrola.over(Zaznam("tema:1", "Service outage in Bratislava"), [existujuci])
+    # Python by vyradil, ale v pozorovacom režime rozhoduje LLM a téma postupuje.
+    assert vysledok.verdikt == "novy_vyvoj" and vysledok.postupuje
+    zaznam = _pozorovaci_zaznam(caplog)
+    assert zaznam["rezim"] == "pozorovaci"
+    assert zaznam["python_verdikt"] == "duplicita" and zaznam["python_vyradil"] is True
+    assert zaznam["llm_verdikt"] == "novy_vyvoj" and zaznam["llm_vyradil"] is False
+    assert zaznam["porovnanie"] == "python_vyradil_llm_pustil"
+    assert zaznam["najpodobnejsi_id"] == "clanok"
+    assert zaznam["podobnost"] == pytest.approx(0.85, abs=0.01)
+    assert zaznam["odstup"] == pytest.approx(0.85, abs=0.01)
+    assert zaznam["rozhodnutie"] == "novy_vyvoj" and zaznam["postupuje"] is True
+
+
+def test_pozorovaci_rezim_zaloguje_aj_opacny_nesuhlas(caplog):
+    existujuci = Zaznam("clanok", "Výpadok služby")
+    embedder = falosny_embedder({"Výpadok služby": 0.3}, "Nová téma")
+    model = RunnableLambda(lambda _: PosudenieTemy(
+        verdikt="duplicita", odkaz_id="clanok", dovod="Rovnaká udalosť."))
+    kontrola = KontrolaTem(model, embedder=embedder, rezim="pozorovaci")
+    with caplog.at_level("INFO", logger="duplicity"):
+        vysledok = kontrola.over(Zaznam("tema:2", "Nová téma"), [existujuci])
+    assert vysledok.verdikt == "duplicita" and not vysledok.postupuje
+    zaznam = _pozorovaci_zaznam(caplog)
+    assert zaznam["python_verdikt"] == "nova" and zaznam["python_vyradil"] is False
+    assert zaznam["porovnanie"] == "python_pustil_llm_vyradil"
+
+
+def test_pozorovaci_rezim_pri_vypadku_api_rozhoduje_llm_a_loguje_chybu(caplog):
+    def embedder(_):
+        raise RuntimeError("DeepInfra nedostupná.")
+
+    model = RunnableLambda(lambda _: PosudenieTemy(
+        verdikt="nova", odkaz_id="", dovod="Bez zhody."))
+    kontrola = KontrolaTem(model, embedder=embedder, rezim="pozorovaci")
+    with caplog.at_level("INFO", logger="duplicity"):
+        vysledok = kontrola.over(Zaznam("tema:3", "Téma"), [Zaznam("a", "Archív")])
+    assert vysledok.verdikt == "nova" and vysledok.postupuje
+    zaznam = _pozorovaci_zaznam(caplog)
+    assert zaznam["python_verdikt"] == "chyba"
+    assert "DeepInfra" in zaznam["chyba"]
+    assert zaznam["llm_verdikt"] == "nova"
+
+
+def test_plny_rezim_sa_zapne_premennou_prostredia(monkeypatch):
+    monkeypatch.setenv("BITOVINY_KONTROLA_DUPLICIT_REZIM", "plny")
+    assert KontrolaTem().rezim == "plny"
+    monkeypatch.setenv("BITOVINY_KONTROLA_DUPLICIT_REZIM", "neplatny")
+    assert KontrolaTem().rezim == "pozorovaci"

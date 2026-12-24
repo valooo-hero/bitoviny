@@ -20,6 +20,17 @@ Poradie kontroly:
    „neoverena“, ale vráti sa k LLM posúdeniu archívu po dávkach; až keď
    zlyhá aj to, je verdikt neoverena a téma nepostupuje.
 
+Pozorovací (shadow) režim, predvolený od zlúčenia PR #310
+(24. 12. 2026, Petrovo rozhodnutie nasadiť najprv pozorovaco a po
+týždni vyhodnotiť logy): vektorová kontrola beží a pre každú tému
+zaloguje riadok POZOROVACIA_KONTROLA_DUPLICIT {json} s verdiktom
+Pythonu, najpodobnejším záznamom, podobnosťou, odstupom a verdiktom
+LLM, ale o postupe témy rozhoduje doterajšia LLM kontrola celého
+archívu po dávkach. Mechanická URL kontrola zostáva účinná.
+Plný režim (vektorové vyradenie účinné) sa zapne premennou
+prostredia BITOVINY_KONTROLA_DUPLICIT_REZIM=plny; predvolená hodnota
+je pozorovaci.
+
 Kalibrácia na 118 publikovaných článkoch s aspoň dvoma zdrojmi
 (anglické titulky zdrojov ako vektory témy voči slovenskému titulku
 a perexu vlastného článku bez jeho zdrojov, cudzí archív celý):
@@ -61,6 +72,10 @@ PRAH_VYSOKY = 0.72
 PRAH_DUPLICITA = 0.62
 PRAH_ODSTUP = 0.08
 PRAH_HRANICNY = 0.55
+# Pozorovací režim je predvolený; plný zapne env premenná nižšie.
+REZIM_POZOROVACI = "pozorovaci"
+REZIM_PLNY = "plny"
+REZIM_PREMENNA = "BITOVINY_KONTROLA_DUPLICIT_REZIM"
 SLEDOVACIE_PARAMETRE = {"fbclid", "gclid", "dclid", "msclkid", "mc_cid", "mc_eid", "igshid"}
 PROMPT = Path(__file__).parent / "prompty" / "kontrola_duplicit.md"
 
@@ -206,18 +221,36 @@ def deepinfra_embedder(transport: httpx.BaseTransport | None = None) -> Embedder
 
 
 class KontrolaTem:
-    def __init__(self, model: Any = None, embedder: Embedder | None = None):
+    def __init__(self, model: Any = None, embedder: Embedder | None = None, rezim: str | None = None):
         self.model = model
         self.embedder = embedder
         self.prompt = PROMPT.read_text(encoding="utf-8")
         self._vektory: dict[str, np.ndarray] = {}
+        zvoleny = (rezim or os.getenv(REZIM_PREMENNA, REZIM_POZOROVACI)).strip().lower()
+        if zvoleny not in {REZIM_POZOROVACI, REZIM_PLNY}:
+            log.warning(
+                "Neplatný režim kontroly duplicít %r, používam pozorovací.", zvoleny,
+            )
+            zvoleny = REZIM_POZOROVACI
+        self.rezim = zvoleny
+
+    @property
+    def pozorovaci(self) -> bool:
+        return self.rezim == REZIM_POZOROVACI
 
     def over(self, tema: Zaznam, archiv: list[Zaznam], *, config: dict | None = None) -> Vysledok:
         for zaznam in archiv:
             if tie_iste_zdroje(tema, zaznam):
-                return Vysledok("duplicita", "Všetky zdrojové URL už boli použité.", zaznam)
+                vysledok = Vysledok("duplicita", "Všetky zdrojové URL už boli použité.", zaznam)
+                self._zaloguj_porovnanie(tema, archiv, python_verdikt="duplicita_url",
+                                          najpodobnejsi=zaznam, llm_verdikt=None,
+                                          vysledok=vysledok)
+                return vysledok
         if not archiv:
-            return Vysledok("nova", "Archív je prázdny.")
+            vysledok = Vysledok("nova", "Archív je prázdny.")
+            self._zaloguj_porovnanie(tema, archiv, python_verdikt="nova",
+                                      llm_verdikt=None, vysledok=vysledok)
+            return vysledok
 
         try:
             podobnosti = self._podobnosti(tema, archiv)
@@ -225,7 +258,11 @@ class KontrolaTem:
             # Embedding nesmie ticho prepustiť duplicity: návrat k LLM
             # posúdeniu celého archívu po dávkach ako pred vektorovou kontrolou.
             log.warning("Vektorová kontrola duplicít zlyhala (%s), posudzuje LLM archív po dávkach.", e)
-            return self._over_llm(tema, archiv, config)
+            vysledok = self._over_llm(tema, archiv, config)
+            self._zaloguj_porovnanie(tema, archiv, python_verdikt="chyba",
+                                      llm_verdikt=vysledok.verdikt, vysledok=vysledok,
+                                      chyba=str(e))
+            return vysledok
 
         zoradene = sorted(zip(podobnosti, archiv), key=lambda p: p[0], reverse=True)
         najvyssia, najpodobnejsi = zoradene[0]
@@ -233,20 +270,107 @@ class KontrolaTem:
         if najvyssia >= PRAH_VYSOKY or (
             najvyssia >= PRAH_DUPLICITA and najvyssia - druha >= PRAH_ODSTUP
         ):
-            return Vysledok(
+            python_verdikt = "duplicita"
+        elif najvyssia >= PRAH_HRANICNY:
+            python_verdikt = "hranicna"
+        else:
+            python_verdikt = "nova"
+
+        if self.pozorovaci:
+            # Pozorovací režim: Python len loguje, rozhoduje LLM nad
+            # celým archívom po dávkach ako pred vektorovou kontrolou.
+            vysledok = self._over_llm(tema, archiv, config)
+            self._zaloguj_porovnanie(
+                tema, archiv, python_verdikt=python_verdikt,
+                najpodobnejsi=najpodobnejsi, podobnost=najvyssia, druha=druha,
+                llm_verdikt=vysledok.verdikt, vysledok=vysledok,
+            )
+            return vysledok
+
+        if python_verdikt == "duplicita":
+            vysledok = Vysledok(
                 "duplicita",
                 f"Vektorová podobnosť {najvyssia:.2f} s existujúcim záznamom "
                 f"(druhá najvyššia {druha:.2f}), vyradené v Pythone bez LLM.",
                 najpodobnejsi,
             )
+            self._zaloguj_porovnanie(
+                tema, archiv, python_verdikt=python_verdikt,
+                najpodobnejsi=najpodobnejsi, podobnost=najvyssia, druha=druha,
+                llm_verdikt=None, vysledok=vysledok,
+            )
+            return vysledok
         kandidati = [z for p, z in zoradene if p >= PRAH_HRANICNY][:DAVKA]
         if not kandidati:
-            return Vysledok(
+            vysledok = Vysledok(
                 "nova",
                 f"Najvyššia vektorová podobnosť {najvyssia:.2f} je pod hraničným "
                 f"prahom {PRAH_HRANICNY:.2f}.",
             )
-        return self._over_llm(tema, kandidati, config)
+            self._zaloguj_porovnanie(
+                tema, archiv, python_verdikt=python_verdikt,
+                najpodobnejsi=najpodobnejsi, podobnost=najvyssia, druha=druha,
+                llm_verdikt=None, vysledok=vysledok,
+            )
+            return vysledok
+        vysledok = self._over_llm(tema, kandidati, config)
+        self._zaloguj_porovnanie(
+            tema, archiv, python_verdikt=python_verdikt,
+            najpodobnejsi=najpodobnejsi, podobnost=najvyssia, druha=druha,
+            llm_verdikt=vysledok.verdikt, vysledok=vysledok,
+        )
+        return vysledok
+
+    def _zaloguj_porovnanie(
+        self, tema: Zaznam, archiv: list[Zaznam], *, python_verdikt: str,
+        najpodobnejsi: Zaznam | None = None, podobnost: float | None = None,
+        druha: float | None = None, llm_verdikt: str | None,
+        vysledok: Vysledok, chyba: str | None = None,
+    ) -> None:
+        """Jeden grepovateľný JSON riadok na tému pre vyhodnotenie po týždni.
+
+        Porovnanie verdiktov: python_vyradil je True len pri priamom
+        vektorovom/URL vyradení; llm_vyradil je True, keď LLM verdikt
+        tému nepustí ďalej. zhoda/nesuhlas sa počíta len, keď LLM
+        skutočne rozhodovalo (llm_verdikt nie je None).
+        """
+        python_vyradil = python_verdikt in {"duplicita", "duplicita_url"}
+        llm_vyradil = None if llm_verdikt is None else llm_verdikt not in {"nova", "novy_vyvoj"}
+        if llm_vyradil is None:
+            porovnanie = "bez_llm"
+        elif python_vyradil and not llm_vyradil:
+            porovnanie = "python_vyradil_llm_pustil"
+        elif not python_vyradil and llm_vyradil:
+            porovnanie = "python_pustil_llm_vyradil"
+        else:
+            porovnanie = "zhoda"
+        zaznam = {
+            "rezim": self.rezim,
+            "tema_id": tema.id,
+            "tema_titulok": tema.titulok[:160],
+            "archiv_pocet": len(archiv),
+            "python_verdikt": python_verdikt,
+            "python_vyradil": python_vyradil,
+            "najpodobnejsi_id": najpodobnejsi.id if najpodobnejsi else None,
+            "najpodobnejsi_titulok": najpodobnejsi.titulok[:160] if najpodobnejsi else None,
+            "podobnost": round(podobnost, 4) if podobnost is not None else None,
+            "druha_podobnost": round(druha, 4) if druha is not None else None,
+            "odstup": (
+                round(podobnost - druha, 4)
+                if podobnost is not None and druha is not None else None
+            ),
+            "llm_verdikt": llm_verdikt,
+            "llm_vyradil": llm_vyradil,
+            "porovnanie": porovnanie,
+            "rozhodnutie": vysledok.verdikt,
+            "postupuje": vysledok.postupuje,
+        }
+        if chyba:
+            zaznam["chyba"] = chyba[:300]
+        log.info(
+            "POZOROVACIA_KONTROLA_DUPLICIT %s",
+            json.dumps(zaznam, ensure_ascii=False, sort_keys=True),
+        )
 
     def _podobnosti(self, tema: Zaznam, archiv: list[Zaznam]) -> list[float]:
         texty_temy = tema.texty_temy_na_embedding()
