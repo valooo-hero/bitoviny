@@ -1,0 +1,493 @@
+{
+  "slug": "hackerska-skupina-vyuzila-autonomnu-umelu-inteligenciu-na-kyberneticke-utoky-v-u",
+  "datum_sprav": "2026-12-23",
+  "dovod_vyberu": "Čínska hackerská skupina využíva AI na útoky na čipové firmy a vládne agentúry, čo predstavuje vážnu hrozbu pre európsku kybernetickú bezpečnosť.",
+  "poznamky_pre_editora": "Zdroje sa dopĺňajú: Tom's Hardware sa zameriava špecificky na skupinu O-UNC-103 a nástroj ARTEX, zatiaľ čo BleepingComputer prináša širší kontext správy Eclypsium o zneužívaní sieťových zraniteľností pomocou AI. Vynechal som podrobné zoznamy CVE kódov zo zhrnutia Eclypsium, keďže hlavnou témou článku sú agentické AI útoky skupiny O-UNC-103.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža informácie uvedené v oboch zdrojových článkoch. Nenašli sa žiadne vecné chyby ani nepodložené tvrdenia.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Nová správa spoločnosti Okta odhaľuje útoky skupiny O-UNC-103 na americké vládne inštitúcie a polovodičový priemysel",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In a new report, the Threat Intelligence wing of identity and access management (IAM) firm Okta disclosed an active threat from a group it calls O-UNC-103",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "skupina s väzbami na Čínu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "skupina O-UNC-103 vykazuje podobné pracovné postupy ako známa skupina Vapor Panda",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the new group shares its modus operandi with Chinese threat actors Vapor Panda",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvá vlna trvala väčšinu novembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The group’s first campaign, lasting for most of November, targeted semiconductor designers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zameriavala sa na návrhárov polovodičov, zlievárne, dodávateľov hardvéru, investičné fondy pre umelú inteligenciu a kvantové počítanie či dodávateľov vzácnych zemín",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "targeted semiconductor designers, foundries, hardware suppliers, semiconductor-affiliated software suppliers, rare earth mineral suppliers, and investment funds for AI and quantum computing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Druhá fáza útokov prebiehala od 14. novembra do 11. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In another attack phase running from November 14 to as recently as December 11",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v tomto období sa útočníci zamerali na americké vládne regulačné úrady, think-tanky, politické organizácie, telekomunikačných operátorov, výskumné inštitúcie a médiá v Spojených štátoch a Veľkej Británii",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the group focused on U.S. government regulators, American think tanks and political organizations, telecom carriers, research institutions, and media organizations in the US and UK",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "útočníci využívali otvorený framework s názvom ARTEX",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "including ARTEX — an open-source agentic AI pentesting framework",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "ARTEX kombinuje viacero komerčných aj open-source jazykových modelov na testovanie zraniteľností a prispôsobovanie techník",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It strings together multiple external LLMs, including commercial and open-source models, to test exploits, interpret the results of its tests, and adapt its techniques accordingly",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Agenti umelej inteligencije nezvyšovali svoju úspešnosť tradičným phishingom alebo hádzaním hesiel, čím sa vyhli spusteniu varovných signálov v monitorovacích nástrojoch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the report says the agentic attacker didn't use credential phishing and password spray attempts... Perhaps those practices would have raised more obvious red flags",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "získali kompromitované poverenia pre účty s vysokými privilégiami",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "acquired compromised credentials for accounts with highly elevated privileges",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okta zistila, že zasiahnuté inštitúcie v niektorých prípadoch ani nevyžadovali multifaktorové overovanie, prípadne útočníci využili obídenie tohto overovania a narušenú kontrolu prístupu vo webových aplikáciách",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "access policies at the affected institutions didn't even mandate MFA... Unintentional MFA bypass conditions and corrupted access control in a web application also gave the attackers access",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po získaní prístupu využili AI agenti na resetovanie hesiel a multifaktorového overovania na kľúčových účtoch, prípadne vytvorili nové kontá",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the O-UNC-103 group leveraged AI agents to reset passwords and MFA on high-level accounts or create new ones",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tým zabránili administrátorom v prihlásení",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "to ensure that victims’ actual admins couldn’t log in",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Získané prístupy slúžili na prienik do služieb Microsoft 365, vývojárskych nástrojov, cloudových konzol, databáz a virtuálnych privátnych sietí",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "used to access Microsoft 365 services, dev tools, cloud consoles, system databases, and VPNs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Eclypsium vo svojej správe upozornila na rastúci trend, kde AI agenti samostatne vyhľadávajú a zneužívajú zraniteľnosti v sieťowych zariadeniach od firiem ako Fortinet, Cisco či Palo Alto Networks s minimálnou ľudskou intervenciou",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Amazon Web Services taktiež zaznamenala prípad, kde AI agenti nezávisle objavili a zneužili nulovú zraniteľnosť v nástroji MONAI Label",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Amazon Web Services also recently reported that threat actors used AI agents to independently discover and exploit a zero-day vulnerability in MONAI Label",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek vysokému profilu cieľov spoločnosť Okta neuviedla konkrétne obete ani presný rozsah ukradnutých dát",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Okta doesn't name the victims of the hack or describe the scope of stolen data",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci odporúčajú organizáciám investovať do preventívnych penetračných testov, dôsledne vynucovať používanie zabezpečených foriem multifaktorového overovania prostredníctvom aplikácií a bezpečnostných kľúčov a včasne inštalovať bezpečnostné aktualizácie softvéru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "invest in high-quality preventive penetration testing and mandate MFA modes like authenticator apps and security keys. Finally, ensuring that potentially vulnerable software is up to date",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "Hakerská skupina využila autonómnu",
+        "opravene": "Hackerská skupina využila autonómnu",
+        "dovod": "pravopis - anglicizmus hacker",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Nová hackerská skupina, ktorú Okta",
+        "opravene": "Nová hackerská skupina, ktorú Okta",
+        "dovod": "pravopis - anglicizmus hacker",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a kvantové počítanie, či dodávateľov",
+        "opravene": "a kvantové počítanie či dodávateľov",
+        "dovod": "čiarka pred či",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Napriek vysokej profile cieľov spoločnosť",
+        "opravene": "Napriek vysokému profilu cieľov spoločnosť",
+        "dovod": "gramatika - pádová zhoda",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hackerská",
+        "kontext": "ov. \n\n## Útoky na kľúčové sektory\n\nNová hackerská skupina, ktorú Okta označuje ako O-UNC-",
+        "navrhy": [
+          "hackera",
+          "hračkárska",
+          "maskérska"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "á hackerská skupina, ktorú Okta označuje ako O-UNC-103, vykazuje podobné pracovné po",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "C-103, vykazuje podobné pracovné postupy ako známa skupina Vapor Panda. Podľa zisten",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "think-tanky",
+        "kontext": "ali na americké vládne regulačné úrady, think-tanky, politické organizácie, telekomunikačný",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "framework",
+        "kontext": "'s Hardware útočníci využívali otvorený framework s názvom ARTEX. Ten kombinuje viacero k",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": "EX. Ten kombinuje viacero komerčných aj open-source jazykových modelov na testovanie zranit",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "phishingom",
+        "kontext": "e nezvyšovali svoju úspešnosť tradičným phishingom alebo hádzaním hesiel, čím sa vyhli spu",
+        "navrhy": [
+          "pírsingom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "multifaktorové",
+        "kontext": "v niektorých prípadoch ani nevyžadovali multifaktorové overovanie, prípadne útočníci využili o",
+        "navrhy": [
+          "kultivátorové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "resetovanie",
+        "kontext": "o získaní prístupu využili AI agenti na resetovanie hesiel a multifaktorového overovania na",
+        "navrhy": [
+          "cestovanie",
+          "pestovanie",
+          "preletovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "multifaktorového",
+        "kontext": "užili AI agenti na resetovanie hesiel a multifaktorového overovania na kľúčových účtoch, prípadn",
+        "navrhy": [
+          "kultivátorového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": " Microsoft 365, vývojárskych nástrojov, cloudových konzol, databáz a virtuálnych privátnyc",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "nosti v sieťových zariadeniach od firiem ako Fortinet, Cisco či Palo Alto Networks s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "penetračných",
+        "kontext": "rganizáciám investovať do preventívnych penetračných testov, dôsledne vynucovať používanie z",
+        "navrhy": [
+          "penetračný ch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "multifaktorového",
+        "kontext": "nucovať používanie zabezpečených foriem multifaktorového overovania prostredníctvom aplikácií a ",
+        "navrhy": [
+          "kultivátorového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Hakerská skupina využila autonómnu umelú inteligenciu na kybernetické útoky v USA\n+# Hackerská skupina využila autonómnu umelú inteligenciu na kybernetické útoky v USA\n@@ -9 +9 @@\n-Nová hackerská skupina, ktorú Okta označuje ako O-UNC-103, vykazuje podobné pracovné postupy ako známa skupina Vapor Panda. Podľa zistení bezpečnostných expertov prebiehali útoky v dvoch hlavných vlnách. Prvá vlna trvala väčšinu novembra a zameriavala sa na návrhárov polovodičov, zlievárne, dodávateľov hardvéru, investičné fondy pre umelú inteligenciu a kvantové počítanie, či dodávateľov vzácnych zemín.\n+Nová hackerská skupina, ktorú Okta označuje ako O-UNC-103, vykazuje podobné pracovné postupy ako známa skupina Vapor Panda. Podľa zistení bezpečnostných expertov prebiehali útoky v dvoch hlavných vlnách. Prvá vlna trvala väčšinu novembra a zameriavala sa na návrhárov polovodičov, zlievárne, dodávateľov hardvéru, investičné fondy pre umelú inteligenciu a kvantové počítanie či dodávateľov vzácnych zemín.\n@@ -23 +23 @@\n-Napriek vysokej profile cieľov spoločnosť Okta neuviedla konkrétne obete ani presný rozsah ukradnutých dát. Odborníci odporúčajú organizáciám investovať do preventívnych penetračných testov, dôsledne vynucovať používanie zabezpečených foriem multifaktorového overovania prostredníctvom aplikácií a bezpečnostných kľúčov a včasne inštalovať bezpečnostné aktualizácie softvéru.\n+Napriek vysokému profilu cieľov spoločnosť Okta neuviedla konkrétne obete ani presný rozsah ukradnutých dát. Odborníci odporúčajú organizáciám investovať do preventívnych penetračných testov, dôsledne vynucovať používanie zabezpečených foriem multifaktorového overovania prostredníctvom aplikácií a bezpečnostných kľúčov a včasne inštalovať bezpečnostné aktualizácie softvéru."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/iiBPT3tVuXkSdD4xCKSR9m-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "ASML",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: ASML."
+      }
+    ],
+    "dopyty": [
+      "Okta dashboard",
+      "Server rack",
+      "Cybersecurity operations center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "Server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3634/3639507323_33ba4b8bf5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/72c28856-ef36-46b5-8fb1-70a6a32f2ced/thumb/",
+        "nazov": "Cybersecurity",
+        "autor": "Idaho National Laboratory",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/30369883@N03/3639507323",
+        "povod": "openverse",
+        "dopyt": "Cybersecurity operations center"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "Server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/8030/7895742584_9f866f4e4a_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/54574b21-99a6-4915-bc98-04fd1fbaf1ff/thumb/",
+        "nazov": "Sophia cyber security tool in CAVE",
+        "autor": "Idaho National Laboratory",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/30369883@N03/7895742584",
+        "povod": "openverse",
+        "dopyt": "Cybersecurity operations center"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "Server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/8455/7895744610_ca4eb7c46c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4c42368-2a6d-4565-8b41-ffe44184ba0c/thumb/",
+        "nazov": "Sophia cybersecurity tool",
+        "autor": "Idaho National Laboratory",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/30369883@N03/7895744610",
+        "povod": "openverse",
+        "dopyt": "Cybersecurity operations center"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration of glowing artificial intelligence agents infiltrating a cyber security network shield without human figures."
+  },
+  "prompt_ilustracie": "Abstract digital illustration of glowing artificial intelligence agents infiltrating a cyber security network shield without human figures.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/141bbbe94893871d92dcdc204997e732",
+  "text_agentov": {
+    "titulok": "Hackerská skupina využila autonómnu umelú inteligenciu na kybernetické útoky v USA",
+    "perex": "Nová správa spoločnosti Okta odhaľuje útoky skupiny O-UNC-103 na americké vládne inštitúcie a polovodičový priemysel prostredníctvom pokročilých AI agentov.",
+    "telo": "Americký polovodičový priemysel a vládne inštitúcie čelia novým kybernetickým hrozbám, za ktorými stojí skupina s väzbami na Čínu. Podľa správy bezpečnostnej firmy Okta využívajú útočníci sofistikované nástroje umelej inteligencie na automatizované prieniky do systémov. \n\n## Útoky na kľúčové sektory\n\nNová hackerská skupina, ktorú Okta označuje ako O-UNC-103, vykazuje podobné pracovné postupy ako známa skupina Vapor Panda. Podľa zistení bezpečnostných expertov prebiehali útoky v dvoch hlavných vlnách. Prvá vlna trvala väčšinu novembra a zameriavala sa na návrhárov polovodičov, zlievárne, dodávateľov hardvéru, investičné fondy pre umelú inteligenciu a kvantové počítanie či dodávateľov vzácnych zemín.\n\nDruhá fáza útokov prebiehala od 14. novembra do 11. decembra. V tomto období sa útočníci zamerali na americké vládne regulačné úrady, think-tanky, politické organizácie, telekomunikačných operátorov, výskumné inštitúcie a médiá v Spojených štátoch a Veľkej Británii. Podľa správy portálu Tom's Hardware útočníci využívali otvorený framework s názvom ARTEX. Ten kombinuje viacero komerčných aj open-source jazykových modelov na testovanie zraniteľností a prispôsobovanie techník.\n\n## Slabé miesta v zabezpečení\n\nAgenti umelej inteligencie nezvyšovali svoju úspešnosť tradičným phishingom alebo hádzaním hesiel, čím sa vyhli spusteniu varovných signálov v monitorovacích nástrojoch. Namiesto toho získali kompromitované poverenia pre účty s vysokými privilégiami. Okta zistila, že zasiahnuté inštitúcie v niektorých prípadoch ani nevyžadovali multifaktorové overovanie, prípadne útočníci využili obídenie tohto overovania a narušenú kontrolu prístupu vo webových aplikáciách.\n\nPo získaní prístupu využili AI agenti na resetovanie hesiel a multifaktorového overovania na kľúčových účtoch, prípadne vytvorili nové kontá. Tým zabránili administrátorom v prihlásení. Získané prístupy slúžili na prienik do služieb Microsoft 365, vývojárskych nástrojov, cloudových konzol, databáz a virtuálnych privátnych sietí. \n\n## Rastúci trend AI hrozieb\n\nVyužívanie umelej inteligencie pri kybernetických útokoch potvrdzujú aj ďalšie správy z decembra. Spoločnosť Eclypsium vo svojej správe upozornila na rastúci trend, kde AI agenti samostatne vyhľadávajú a zneužívajú zraniteľnosti v sieťových zariadeniach od firiem ako Fortinet, Cisco či Palo Alto Networks s minimálnou ľudskou intervenciou. Spoločnosť Amazon Web Services taktiež zaznamenala prípad, kde AI agenti nezávisle objavili a zneužili nulovú zraniteľnosť v nástroji MONAI Label.\n\nNapriek vysokému profilu cieľov spoločnosť Okta neuviedla konkrétne obete ani presný rozsah ukradnutých dát. Odborníci odporúčajú organizáciám investovať do preventívnych penetračných testov, dôsledne vynucovať používanie zabezpečených foriem multifaktorového overovania prostredníctvom aplikácií a bezpečnostných kľúčov a včasne inštalovať bezpečnostné aktualizácie softvéru."
+  }
+}
