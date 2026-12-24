@@ -10,7 +10,7 @@ from langchain_core.runnables import RunnableLambda
 
 from bitoviny.redakcia import __main__ as redakcia
 from bitoviny.redakcia.archiv import ArchivGitHub, prekazka_zapisu
-from bitoviny.redakcia.duplicity import DAVKA, KontrolaTem, PosudenieTemy, Zaznam, normalizuj_url
+from bitoviny.redakcia.duplicity import DAVKA, KontrolaTem, PosudenieTemy, Zaznam, deepinfra_embedder, normalizuj_url
 
 
 def falosny_embedder(podobnosti, tema_znak):
@@ -20,15 +20,17 @@ def falosny_embedder(podobnosti, tema_znak):
         vektory = []
         for text in texty:
             if tema_znak in text:
-                vektory.append([1.0, 0.0, 0.0])
+                vektory.append([1.0] + [0.0] * 63)
                 continue
             p = next((v for znak, v in podobnosti.items() if znak in text), None)
             if p is None:
-                # Bez značky: nulová podobnosť voči téme a navzájom rôzne smery.
-                uhol = (hash(text) % 628) / 100
-                vektory.append([0.0, math.cos(uhol), math.sin(uhol)])
+                # Bez značky: nulová podobnosť voči téme aj ostatným textom
+                # (vlastný bázový vektor podľa hashu textu).
+                vektor = [0.0] * 64
+                vektor[2 + hash(text) % 62] = 1.0
+                vektory.append(vektor)
             else:
-                vektory.append([p, math.sqrt(max(0.0, 1 - p * p)), 0.0])
+                vektory.append([p, math.sqrt(max(0.0, 1 - p * p))] + [0.0] * 62)
         return vektory
     return embed
 
@@ -58,7 +60,7 @@ def test_hranicne_pasmo_posle_llm_len_najpodobnejsie_zaznamy():
         volania.append(ids)
         return PosudenieTemy(verdikt="duplicita", odkaz_id="pr:1", dovod="Rovnaká udalosť.")
 
-    embedder = falosny_embedder({"Iný článok": 0.6, "Starý otvorený koncept": 0.7}, "Parafráza")
+    embedder = falosny_embedder({"Iný článok": 0.58, "Starý otvorený koncept": 0.62}, "Parafráza")
     kontrola = KontrolaTem(RunnableLambda(odpoved), embedder=embedder)
     vysledok = kontrola.over(Zaznam("t", "Parafráza konceptu v angličtine"), archiv)
     assert len(volania) == 1
@@ -80,6 +82,47 @@ def test_nizka_podobnost_je_nova_bez_llm():
     kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
     vysledok = kontrola.over(Zaznam("t", "Nová téma"), [Zaznam("a", "Výpadok služby")])
     assert vysledok.verdikt == "nova" and vysledok.postupuje and "0.30" in vysledok.dovod
+
+
+def test_odstup_od_druheho_zaznamu_vyradi_temu_v_pythone():
+    archiv = [Zaznam("a", "Výpadok služby"), Zaznam("b", "Iný článok")]
+    embedder = falosny_embedder({"Výpadok služby": 0.65, "Iný článok": 0.55}, "Service outage")
+    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
+    vysledok = kontrola.over(Zaznam("t", "Service outage"), archiv)
+    assert vysledok.verdikt == "duplicita" and vysledok.zhoda == archiv[0]
+
+
+def test_bez_odstupu_rozhoduje_llm():
+    archiv = [Zaznam("a", "Výpadok služby"), Zaznam("b", "Iný článok")]
+    embedder = falosny_embedder({"Výpadok služby": 0.65, "Iný článok": 0.62}, "Service outage")
+    model = RunnableLambda(lambda _: PosudenieTemy(verdikt="novy_vyvoj", odkaz_id="a", dovod="Nový fakt."))
+    vysledok = KontrolaTem(model, embedder=embedder).over(Zaznam("t", "Service outage"), archiv)
+    assert vysledok.verdikt == "novy_vyvoj" and vysledok.postupuje
+
+
+def test_deepinfra_embedder_vola_api_a_radi_podla_indexu(monkeypatch):
+    monkeypatch.setenv("DEEPINFRA_API_KEY", "test-kluc")
+    poziadavky = []
+
+    def odpoved(request):
+        poziadavky.append(request)
+        telo = json.loads(request.content)
+        assert telo["model"] == "BAAI/bge-m3" and telo["input"] == ["prvý", "druhý"]
+        return httpx.Response(200, json={"data": [
+            {"index": 1, "embedding": [0.0, 1.0]},
+            {"index": 0, "embedding": [1.0, 0.0]},
+        ]})
+
+    embedder = deepinfra_embedder(transport=httpx.MockTransport(odpoved))
+    assert embedder(["prvý", "druhý"]) == [[1.0, 0.0], [0.0, 1.0]]
+    assert poziadavky[0].url == "https://api.deepinfra.com/v1/openai/embeddings"
+    assert poziadavky[0].headers["Authorization"] == "Bearer test-kluc"
+
+
+def test_deepinfra_embedder_bez_kluca_zlyha(monkeypatch):
+    monkeypatch.delenv("DEEPINFRA_API_KEY", raising=False)
+    with pytest.raises(RuntimeError, match="DEEPINFRA_API_KEY"):
+        deepinfra_embedder()
 
 
 def test_zlyhanie_embeddera_sa_vrati_k_llm_davkam():
@@ -109,7 +152,7 @@ def test_novy_vyvoj_a_nejasna_zhoda(verdikt, postupuje):
     model = RunnableLambda(
         lambda _: PosudenieTemy(verdikt=verdikt, odkaz_id=existujuci.id, dovod="Prevádzkovateľ zverejnil príčinu.")
     )
-    embedder = falosny_embedder({"Výpadok služby": 0.65}, "Príčina výpadku")
+    embedder = falosny_embedder({"Výpadok služby": 0.58}, "Príčina výpadku")
     assert KontrolaTem(model, embedder=embedder).over(
         Zaznam("tema", "Príčina výpadku"), [existujuci]).postupuje is postupuje
 
@@ -117,7 +160,7 @@ def test_novy_vyvoj_a_nejasna_zhoda(verdikt, postupuje):
 def test_model_nemoze_odkazat_na_neexistujuci_clanok():
     odpoved = PosudenieTemy(verdikt="duplicita", odkaz_id="vymyslene", dovod="Zhoda.")
     with pytest.raises(ValueError, match="neplatný záznam"):
-        embedder = falosny_embedder({"Článok": 0.65}, "Téma")
+        embedder = falosny_embedder({"Článok": 0.58}, "Téma")
         KontrolaTem(RunnableLambda(lambda _: odpoved), embedder=embedder).over(
             Zaznam("tema", "Téma"), [Zaznam("id", "Článok")])
 
@@ -127,8 +170,8 @@ def github_fixture(*, chyba_strany=False):
     pr = {"number": 42, "html_url": "https://github.com/test/bitoviny/pull/42", "created_at": "2025-09-03T00:00:00Z",
           "head": {"ref": "koncept/2025-09-03-stary", "sha": "head", "repo": {"full_name": REPO}}}
     podklady = {
-        "na-hranici": markdown("Na hranici", "https://priklad.sk/hranica", TERAZ - timedelta(days=7), stiahnute=True),
-        "prilis-stary": markdown("Mimo okna", "https://priklad.sk/mimo", TERAZ - timedelta(days=7, seconds=1)),
+        "na-hranici": markdown("Na hranici", "https://priklad.sk/hranica", TERAZ - timedelta(days=14), stiahnute=True),
+        "prilis-stary": markdown("Mimo okna", "https://priklad.sk/mimo", TERAZ - timedelta(days=14, seconds=1)),
         "buducnost": markdown("Budúci", "https://priklad.sk/buduci", TERAZ + timedelta(seconds=1)),
         "bez-schvalenia": markdown("Neschválený", "https://priklad.sk/pokus", redaktori={"autor": "klara"}),
         "koncept": markdown("Starý koncept", "https://priklad.sk/koncept"),
@@ -169,8 +212,9 @@ def test_archiv_berie_vsetky_pr_a_presny_cas_zverejnenia():
     with gh:
         archiv = ArchivGitHub(gh, TERAZ)
         pred = archiv.nacitaj()
-        # Celý archív bez časového okna; budúci a neschválený článok chýbajú.
-        assert [z.titulok for z in pred.zaznamy] == ["Na hranici", "Mimo okna", "Starý koncept"]
+        # Len posledných 14 dní; starší, budúci a neschválený článok chýbajú,
+        # otvorený koncept zostáva bez ohľadu na vek.
+        assert [z.titulok for z in pred.zaznamy] == ["Na hranici", "Starý koncept"]
         assert prekazka_zapisu(archiv, KontrolaTem(), "prilis-stary", Zaznam("tema", "Téma"), pred.zaznamy)
         pocet_blobov = sum(cesta.startswith("/git/blobs/") for cesta, _ in volania)
         assert pocet_blobov == 5
@@ -235,7 +279,7 @@ def test_beh_nahradi_duplicitu_rezervnou_temou_a_dry_run_nezapisuje(tmp_path, mo
     monkeypatch.setattr(redakcia, "KOREN", tmp_path)
     monkeypatch.setattr(redakcia, "langfuse_klient", lambda: None)
     monkeypatch.setattr(redakcia, "vyber_temy", vyber)
-    embedder = falosny_embedder({"Na hranici": 0.65, "Mimo okna": 0.65, "Starý koncept": 0.65}, "Neoverená")
+    embedder = falosny_embedder({"Na hranici": 0.58, "Mimo okna": 0.58, "Starý koncept": 0.58}, "Neoverená")
     monkeypatch.setattr(redakcia, "KontrolaTem", lambda: KontrolaTem(falosny_model, embedder=embedder))
     monkeypatch.setattr(redakcia, "zostav_graf", lambda: pytest.fail("Dry run nesmie spustiť písanie."))
     gh, _ = github_fixture()
@@ -266,7 +310,7 @@ def test_neplatny_odkaz_spusti_zalozny_model(monkeypatch):
     ]}}
     monkeypatch.setattr(llm, "konfiguracia", lambda: config)
     monkeypatch.setattr(llm, "_vytvor", lambda spec, _: Provider(spec["model"]))
-    embedder = falosny_embedder({"Starší článok": 0.65}, "Nová téma")
+    embedder = falosny_embedder({"Starší článok": 0.58}, "Nová téma")
     vysledok = KontrolaTem(embedder=embedder).over(Zaznam("tema", "Nová téma"), [Zaznam("clanok", "Starší článok")])
     assert vysledok.zhoda.id == "clanok"
 
@@ -323,7 +367,7 @@ def test_deepseek_vrati_validovany_verdikt_cez_json_schemu(monkeypatch):
             monkeypatch.setenv(kluc, "")
         monkeypatch.setenv("DEEPINFRA_API_KEY", "test")
         model = llm.model_pre("kontrola_duplicit", PosudenieTemy, over_vystup=KontrolaTem._over_odkaz)
-        embedder = falosny_embedder({"Archív": 0.65}, "Téma")
+        embedder = falosny_embedder({"Archív": 0.58}, "Téma")
         verdikt = KontrolaTem(model, embedder=embedder).over(Zaznam("t", "Téma"), [Zaznam("a", "Archív")])
         assert verdikt.verdikt == "nova"
 
@@ -332,7 +376,7 @@ def test_nedostupna_kontrola_nepovoli_neoverenu_temu():
     def chyba(_):
         raise RuntimeError("Všetky modely zlyhali.")
 
-    kontrola = KontrolaTem(RunnableLambda(chyba), embedder=falosny_embedder({"Archív": 0.65}, "Téma"))
+    kontrola = KontrolaTem(RunnableLambda(chyba), embedder=falosny_embedder({"Archív": 0.58}, "Téma"))
     vysledok = kontrola.over(Zaznam("t", "Téma"), [Zaznam("a", "Archív")])
     assert vysledok.verdikt == "neoverena"
     assert not vysledok.postupuje

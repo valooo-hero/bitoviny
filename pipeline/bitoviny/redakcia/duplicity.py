@@ -2,34 +2,46 @@
 
 Poradie kontroly:
 1. Mechanická zhoda zdrojových URL -> duplicita.
-2. Vektorová podobnosť obsahu (titulok + perex/zhrnutie + titulky zdrojov)
-   spočítaná v Pythone viacjazyčným embedding modelom, lebo témy sú
-   z anglických zdrojov a články po slovensky:
-   - podobnosť >= PRAH_DUPLICITA: duplicita rovno v Pythone, bez LLM,
-   - PRAH_HRANICNY <= podobnosť < PRAH_DUPLICITA: LLM posúdi len
+2. Vektorová podobnosť obsahu spočítaná v Pythone. Embeddingy robí
+   BGE-M3 cez DeepInfra API (témy sú z anglických zdrojov, články po
+   slovensky; lokálny model sa nesťahuje). Téma má viac vektorov
+   (titulok + zhrnutie a titulky jednotlivých zdrojov), záznam archívu
+   jeden (titulok + perex + titulky zdrojov); podobnosť záznamu je
+   maximum cez vektory témy. Na API sa posielajú len články publikované
+   za posledných 14 dní (Petrovo rozhodnutie z 24. 12. 2026), otvorené
+   koncepty a témy z aktuálneho behu; staršie články sa neporovnávajú.
+   - podobnosť >= PRAH_VYSOKY, alebo >= PRAH_DUPLICITA a zároveň
+     o PRAH_ODSTUP vyššia než druhá najvyššia: duplicita rovno
+     v Pythone, bez LLM,
+   - PRAH_HRANICNY <= podobnosť pod priamym vyradením: LLM posúdi len
      najpodobnejšie záznamy (najviac DAVKA), aby mohol uznať nový vývoj,
    - podobnosť < PRAH_HRANICNY voči všetkým: nova, bez LLM.
-3. Ak embedding model zlyhá, kontrola nespadne na „neoverena“, ale vráti sa
-   k pôvodnému LLM posúdeniu celého archívu po dávkach; až keď zlyhá aj to,
-   je verdikt neoverena a téma nepostupuje.
+3. Ak DeepInfra API zlyhá alebo chýba kľúč, kontrola nespadne na
+   „neoverena“, ale vráti sa k LLM posúdeniu archívu po dávkach; až keď
+   zlyhá aj to, je verdikt neoverena a téma nepostupuje.
 
-Prahy sú kalibrované na 164 publikovaných článkoch (anglický titulok zdroja
-ako náhrada témy voči slovenskému titulku a perexu článku vrátane titulkov
-ostatných zdrojov): pri prahu 0,80 sa nad ním ocitlo 17,8 % skutočných zhôd
-a len 0,32 % najpodobnejších cudzích článkov; pod 0,50 bolo 11,8 % skutočných
-zhôd pri samotnom titulku zdroja (reálna téma má navyše zhrnutie, takže
-podobnosť býva vyššia) a medián najpodobnejšieho cudzieho článku bol 0,51.
+Kalibrácia na 118 publikovaných článkoch s aspoň dvoma zdrojmi
+(anglické titulky zdrojov ako vektory témy voči slovenskému titulku
+a perexu vlastného článku bez jeho zdrojov, cudzí archív celý):
+priame vyradenie zachytilo 75,4 % skutočných duplicít pri 6,8 %
+falošných vyradení; ďalších asi 20 % duplicít padne do LLM pásma
+a asi 5 % prejde ako nova. V produkcii je archív len 14-dňový
+a téma má navyše zhrnutie, takže falošné vyradenia budú nižšie.
+MiniLM z pôvodného PR #310 mal pri rovnakom pravidle 82,2 % recall,
+ale 13,6 % falošných vyradení, a vyžadoval sťahovanie lokálneho modelu.
 """
 from __future__ import annotations
 
 import json
 import logging
+import os
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable, Literal, Sequence
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+import httpx
 import numpy as np
 from langchain_core.messages import HumanMessage, SystemMessage
 from pydantic import BaseModel, Field
@@ -40,13 +52,15 @@ log = logging.getLogger("duplicity")
 
 CLANKY = "content/clanky/"
 DAVKA = 8
-# Viacjazyčný model len pre kontrolu archívu; zoskupovanie RSS správ
-# (zber/zoskupenie.py) zostáva na anglickom bge-small s vlastnými prahmi.
-# paraphrase-multilingual-MiniLM-L12-v2 má ~0,22 GB (kvantizovaný ONNX),
-# sťahuje sa pri behu rovnako ako doterajší model.
-MODEL_ARCHIVU = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-PRAH_DUPLICITA = 0.80
-PRAH_HRANICNY = 0.50
+OKNO = timedelta(days=14)
+# BGE-M3 cez DeepInfra API; zoskupovanie RSS správ (zber/zoskupenie.py)
+# zostáva na lokálnom anglickom bge-small s vlastnými prahmi.
+MODEL_ARCHIVU = "BAAI/bge-m3"
+DEEPINFRA_URL = "https://api.deepinfra.com/v1/openai/embeddings"
+PRAH_VYSOKY = 0.72
+PRAH_DUPLICITA = 0.62
+PRAH_ODSTUP = 0.08
+PRAH_HRANICNY = 0.55
 SLEDOVACIE_PARAMETRE = {"fbclid", "gclid", "dclid", "msclkid", "mc_cid", "mc_eid", "igshid"}
 PROMPT = Path(__file__).parent / "prompty" / "kontrola_duplicit.md"
 
@@ -89,11 +103,21 @@ class Zaznam:
         }
 
     def text_na_embedding(self) -> str:
-        # Titulky zdrojov sú anglické, takže pomáhajú porovnaniu anglickej
-        # témy so slovenským článkom; perex témy je zhrnutie zo zdroja.
+        """Jeden vektor záznamu archívu: titulok + perex + titulky zdrojov.
+
+        Titulky zdrojov v hlavičke článku majú tvar „Zdroj: titulok“;
+        názov zdroja sa odreže, anglický titulok pomáha porovnaniu
+        anglickej témy so slovenským článkom.
+        """
         casti = [self.titulok, self.perex[:400]]
-        casti += [nazov for nazov, _ in self.zdroje if nazov]
+        casti += [nazov.split(": ", 1)[-1] for nazov, _ in self.zdroje if nazov]
         return ". ".join(c for c in casti if c)
+
+    def texty_temy_na_embedding(self) -> list[str]:
+        """Viac vektorov témy: titulok + zhrnutie a titulky zdrojov."""
+        texty = [". ".join(c for c in [self.titulok, self.perex[:400]] if c)]
+        texty += [nazov for nazov, _ in self.zdroje if nazov]
+        return list(dict.fromkeys(texty))
 
 
 def z_temy(tema: dict, cislo: int) -> Zaznam:
@@ -113,10 +137,11 @@ def z_hlavicky(id: str, hlavicka: dict, odkaz: str = "") -> Zaznam:
 
 
 def publikovane_v_okne(hlavicka: dict, zaciatok_behu: datetime, kontrolovane_do: datetime) -> bool:
-    """Článok patrí do kontroly, ak už bol publikovaný (bez dolného okna).
+    """Článok patrí do kontroly, ak bol publikovaný za posledných 14 dní.
 
-    Vektorové porovnanie je lacné, preto sa porovnáva celý archív, nie len
-    posledných 7 dní. Horná hranica zostáva, aby článok publikovaný až počas
+    Peter 24. 12. 2026 rozhodol, že na DeepInfra API sa neposiela celý
+    archív, len posledných 14 dní; staršie články sa voči témam
+    neporovnávajú. Horná hranica zostáva, aby článok publikovaný až počas
     behu zachytila až druhá kontrola pred zápisom (prekazka_zapisu).
     """
     # Aj stiahnutý článok už vyšiel a patrí do kontroly.
@@ -130,7 +155,7 @@ def publikovane_v_okne(hlavicka: dict, zaciatok_behu: datetime, kontrolovane_do:
         datum = datetime.fromisoformat(str(datum))
     if datum.tzinfo is None:
         datum = datum.replace(tzinfo=timezone.utc)
-    return datum <= kontrolovane_do
+    return zaciatok_behu - OKNO <= datum <= kontrolovane_do
 
 
 def tie_iste_zdroje(tema: Zaznam, existujuci: Zaznam) -> bool:
@@ -156,6 +181,30 @@ class Vysledok:
         return self.verdikt in {"nova", "novy_vyvoj"}
 
 
+def deepinfra_embedder(transport: httpx.BaseTransport | None = None) -> Embedder:
+    """Embeddingy cez DeepInfra API (OpenAI-kompatibilné), model BGE-M3."""
+    kluc = os.getenv("DEEPINFRA_API_KEY", "").strip()
+    if not kluc:
+        raise RuntimeError("Chýba DEEPINFRA_API_KEY pre embeddingy BGE-M3.")
+
+    def embed(texty: Sequence[str]) -> list[list[float]]:
+        with httpx.Client(transport=transport, timeout=120) as klient:
+            odpoved = klient.post(
+                DEEPINFRA_URL,
+                headers={"Authorization": f"Bearer {kluc}"},
+                json={"model": MODEL_ARCHIVU, "input": list(texty)},
+            )
+        if odpoved.status_code != 200:
+            raise RuntimeError(f"DeepInfra embeddingy vrátili HTTP {odpoved.status_code}.")
+        data = odpoved.json().get("data") or []
+        vektory = [d["embedding"] for d in sorted(data, key=lambda d: d.get("index", 0))]
+        if len(vektory) != len(texty):
+            raise RuntimeError("DeepInfra nevrátil embedding pre každý text.")
+        return vektory
+
+    return embed
+
+
 class KontrolaTem:
     def __init__(self, model: Any = None, embedder: Embedder | None = None):
         self.model = model
@@ -175,16 +224,19 @@ class KontrolaTem:
         except Exception as e:
             # Embedding nesmie ticho prepustiť duplicity: návrat k LLM
             # posúdeniu celého archívu po dávkach ako pred vektorovou kontrolou.
-            log.warning("Vektorová kontrola duplicít zlyhala (%s), posudzuje LLM celý archív.", e)
+            log.warning("Vektorová kontrola duplicít zlyhala (%s), posudzuje LLM archív po dávkach.", e)
             return self._over_llm(tema, archiv, config)
 
         zoradene = sorted(zip(podobnosti, archiv), key=lambda p: p[0], reverse=True)
         najvyssia, najpodobnejsi = zoradene[0]
-        if najvyssia >= PRAH_DUPLICITA:
+        druha = zoradene[1][0] if len(zoradene) > 1 else 0.0
+        if najvyssia >= PRAH_VYSOKY or (
+            najvyssia >= PRAH_DUPLICITA and najvyssia - druha >= PRAH_ODSTUP
+        ):
             return Vysledok(
                 "duplicita",
                 f"Vektorová podobnosť {najvyssia:.2f} s existujúcim záznamom "
-                f"(prah {PRAH_DUPLICITA:.2f}), vyradené v Pythone bez LLM.",
+                f"(druhá najvyššia {druha:.2f}), vyradené v Pythone bez LLM.",
                 najpodobnejsi,
             )
         kandidati = [z for p, z in zoradene if p >= PRAH_HRANICNY][:DAVKA]
@@ -197,13 +249,12 @@ class KontrolaTem:
         return self._over_llm(tema, kandidati, config)
 
     def _podobnosti(self, tema: Zaznam, archiv: list[Zaznam]) -> list[float]:
-        texty = [tema.text_na_embedding()] + [z.text_na_embedding() for z in archiv]
+        texty_temy = tema.texty_temy_na_embedding()
+        texty = texty_temy + [z.text_na_embedding() for z in archiv]
         chybajuce = [t for t in dict.fromkeys(texty) if t not in self._vektory]
         if chybajuce:
             if self.embedder is None:
-                from ..zber.zoskupenie import lokalny_embedder
-
-                self.embedder = lokalny_embedder(MODEL_ARCHIVU)
+                self.embedder = deepinfra_embedder()
             vektory = np.array(self.embedder(chybajuce), dtype=np.float32)
             if vektory.shape[0] != len(chybajuce) or vektory.ndim != 2:
                 raise ValueError("Embedder nevrátil vektor pre každý text.")
@@ -212,8 +263,11 @@ class KontrolaTem:
                 raise ValueError("Embedder vrátil neplatné vektory.")
             for text, vektor in zip(chybajuce, vektory / normy):
                 self._vektory[text] = vektor
-        vektor_temy = self._vektory[texty[0]]
-        return [float(vektor_temy @ self._vektory[t]) for t in texty[1:]]
+        vektory_temy = np.array([self._vektory[t] for t in texty_temy])
+        return [
+            float((vektory_temy @ self._vektory[z.text_na_embedding()]).max())
+            for z in archiv
+        ]
 
     def _over_llm(self, tema: Zaznam, zaznamy: list[Zaznam], config: dict | None) -> Vysledok:
         vysledok = Vysledok("nova", "V skontrolovaných záznamoch sa nenašla zhoda.")
