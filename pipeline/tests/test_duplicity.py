@@ -1,5 +1,6 @@
 import base64
 import json
+import math
 from datetime import date, datetime, timedelta, timezone
 
 import httpx
@@ -10,6 +11,27 @@ from langchain_core.runnables import RunnableLambda
 from bitoviny.redakcia import __main__ as redakcia
 from bitoviny.redakcia.archiv import ArchivGitHub, prekazka_zapisu
 from bitoviny.redakcia.duplicity import DAVKA, KontrolaTem, PosudenieTemy, Zaznam, normalizuj_url
+
+
+def falosny_embedder(podobnosti, tema_znak):
+    """Embedder bez modelu: téma má vektor [1, 0], záznam podľa značky v texte
+    vektor s danou kosínusovou podobnosťou voči téme (inak 0)."""
+    def embed(texty):
+        vektory = []
+        for text in texty:
+            if tema_znak in text:
+                vektory.append([1.0, 0.0, 0.0])
+                continue
+            p = next((v for znak, v in podobnosti.items() if znak in text), None)
+            if p is None:
+                # Bez značky: nulová podobnosť voči téme a navzájom rôzne smery.
+                uhol = (hash(text) % 628) / 100
+                vektory.append([0.0, math.cos(uhol), math.sin(uhol)])
+            else:
+                vektory.append([p, math.sqrt(max(0.0, 1 - p * p)), 0.0])
+        return vektory
+    return embed
+
 from bitoviny.redakcia.publikacia import GitHub
 
 TERAZ = datetime(2026, 11, 17, 12, tzinfo=timezone.utc)
@@ -26,10 +48,47 @@ def test_kanonicke_url_zachova_vyznam_parametrov():
     assert normalizuj_url("http://example.org/sprava?id=8&fbclid=xyz") == "//example.org/sprava?id=8"
 
 
-def test_kontrola_prejde_aj_poslednu_davku_a_zablokuje_rovnaku_udalost():
-    archiv = [Zaznam(str(i), "Iný článok") for i in range(DAVKA)]
+def test_hranicne_pasmo_posle_llm_len_najpodobnejsie_zaznamy():
+    archiv = [Zaznam(str(i), f"Iný článok {i}") for i in range(DAVKA + 4)]
     archiv.append(Zaznam("pr:1", "Starý otvorený koncept", odkaz="https://example.org/pull/1"))
     volania = []
+
+    def odpoved(spravy):
+        ids = [z["id"] for z in json.loads(spravy[-1].content)["existujuce"]]
+        volania.append(ids)
+        return PosudenieTemy(verdikt="duplicita", odkaz_id="pr:1", dovod="Rovnaká udalosť.")
+
+    embedder = falosny_embedder({"Iný článok": 0.6, "Starý otvorený koncept": 0.7}, "Parafráza")
+    kontrola = KontrolaTem(RunnableLambda(odpoved), embedder=embedder)
+    vysledok = kontrola.over(Zaznam("t", "Parafráza konceptu v angličtine"), archiv)
+    assert len(volania) == 1
+    assert volania[0][0] == "pr:1" and len(volania[0]) == DAVKA
+    assert not vysledok.postupuje and vysledok.zhoda == archiv[-1]
+
+
+def test_vysoka_podobnost_vyradi_temu_v_pythone_bez_llm():
+    existujuci = Zaznam("clanok", "Výpadok služby v Bratislave")
+    embedder = falosny_embedder({"Výpadok služby": 0.85}, "Service outage")
+    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
+    vysledok = kontrola.over(Zaznam("t", "Service outage in Bratislava"), [existujuci])
+    assert vysledok.verdikt == "duplicita" and not vysledok.postupuje
+    assert vysledok.zhoda == existujuci and "0.85" in vysledok.dovod
+
+
+def test_nizka_podobnost_je_nova_bez_llm():
+    embedder = falosny_embedder({"Výpadok služby": 0.3}, "Nová téma")
+    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder)
+    vysledok = kontrola.over(Zaznam("t", "Nová téma"), [Zaznam("a", "Výpadok služby")])
+    assert vysledok.verdikt == "nova" and vysledok.postupuje and "0.30" in vysledok.dovod
+
+
+def test_zlyhanie_embeddera_sa_vrati_k_llm_davkam():
+    archiv = [Zaznam(str(i), "Iný článok") for i in range(DAVKA)]
+    archiv.append(Zaznam("pr:1", "Starý otvorený koncept"))
+    volania = []
+
+    def embedder(_):
+        raise RuntimeError("Model sa nedá stiahnuť.")
 
     def odpoved(spravy):
         ids = [z["id"] for z in json.loads(spravy[-1].content)["existujuce"]]
@@ -38,7 +97,8 @@ def test_kontrola_prejde_aj_poslednu_davku_a_zablokuje_rovnaku_udalost():
             return PosudenieTemy(verdikt="duplicita", odkaz_id="pr:1", dovod="Rovnaká udalosť.")
         return PosudenieTemy(verdikt="nova", odkaz_id="", dovod="Bez zhody.")
 
-    vysledok = KontrolaTem(RunnableLambda(odpoved)).over(Zaznam("t", "Parafráza konceptu v angličtine"), archiv)
+    kontrola = KontrolaTem(RunnableLambda(odpoved), embedder=embedder)
+    vysledok = kontrola.over(Zaznam("t", "Parafráza konceptu"), archiv)
     assert len(volania) == 2
     assert not vysledok.postupuje and vysledok.zhoda == archiv[-1]
 
@@ -49,13 +109,17 @@ def test_novy_vyvoj_a_nejasna_zhoda(verdikt, postupuje):
     model = RunnableLambda(
         lambda _: PosudenieTemy(verdikt=verdikt, odkaz_id=existujuci.id, dovod="Prevádzkovateľ zverejnil príčinu.")
     )
-    assert KontrolaTem(model).over(Zaznam("tema", "Príčina výpadku"), [existujuci]).postupuje is postupuje
+    embedder = falosny_embedder({"Výpadok služby": 0.65}, "Príčina výpadku")
+    assert KontrolaTem(model, embedder=embedder).over(
+        Zaznam("tema", "Príčina výpadku"), [existujuci]).postupuje is postupuje
 
 
 def test_model_nemoze_odkazat_na_neexistujuci_clanok():
     odpoved = PosudenieTemy(verdikt="duplicita", odkaz_id="vymyslene", dovod="Zhoda.")
     with pytest.raises(ValueError, match="neplatný záznam"):
-        KontrolaTem(RunnableLambda(lambda _: odpoved)).over(Zaznam("tema", "Téma"), [Zaznam("id", "Článok")])
+        embedder = falosny_embedder({"Článok": 0.65}, "Téma")
+        KontrolaTem(RunnableLambda(lambda _: odpoved), embedder=embedder).over(
+            Zaznam("tema", "Téma"), [Zaznam("id", "Článok")])
 
 
 def github_fixture(*, chyba_strany=False):
@@ -105,7 +169,8 @@ def test_archiv_berie_vsetky_pr_a_presny_cas_zverejnenia():
     with gh:
         archiv = ArchivGitHub(gh, TERAZ)
         pred = archiv.nacitaj()
-        assert [z.titulok for z in pred.zaznamy] == ["Na hranici", "Starý koncept"]
+        # Celý archív bez časového okna; budúci a neschválený článok chýbajú.
+        assert [z.titulok for z in pred.zaznamy] == ["Na hranici", "Mimo okna", "Starý koncept"]
         assert prekazka_zapisu(archiv, KontrolaTem(), "prilis-stary", Zaznam("tema", "Téma"), pred.zaznamy)
         pocet_blobov = sum(cesta.startswith("/git/blobs/") for cesta, _ in volania)
         assert pocet_blobov == 5
@@ -170,7 +235,8 @@ def test_beh_nahradi_duplicitu_rezervnou_temou_a_dry_run_nezapisuje(tmp_path, mo
     monkeypatch.setattr(redakcia, "KOREN", tmp_path)
     monkeypatch.setattr(redakcia, "langfuse_klient", lambda: None)
     monkeypatch.setattr(redakcia, "vyber_temy", vyber)
-    monkeypatch.setattr(redakcia, "KontrolaTem", lambda: KontrolaTem(falosny_model))
+    embedder = falosny_embedder({"Na hranici": 0.65, "Mimo okna": 0.65, "Starý koncept": 0.65}, "Neoverená")
+    monkeypatch.setattr(redakcia, "KontrolaTem", lambda: KontrolaTem(falosny_model, embedder=embedder))
     monkeypatch.setattr(redakcia, "zostav_graf", lambda: pytest.fail("Dry run nesmie spustiť písanie."))
     gh, _ = github_fixture()
     with gh, caplog.at_level("INFO"):
@@ -200,7 +266,8 @@ def test_neplatny_odkaz_spusti_zalozny_model(monkeypatch):
     ]}}
     monkeypatch.setattr(llm, "konfiguracia", lambda: config)
     monkeypatch.setattr(llm, "_vytvor", lambda spec, _: Provider(spec["model"]))
-    vysledok = KontrolaTem().over(Zaznam("tema", "Nová téma"), [Zaznam("clanok", "Starší článok")])
+    embedder = falosny_embedder({"Starší článok": 0.65}, "Nová téma")
+    vysledok = KontrolaTem(embedder=embedder).over(Zaznam("tema", "Nová téma"), [Zaznam("clanok", "Starší článok")])
     assert vysledok.zhoda.id == "clanok"
 
 
@@ -256,7 +323,8 @@ def test_deepseek_vrati_validovany_verdikt_cez_json_schemu(monkeypatch):
             monkeypatch.setenv(kluc, "")
         monkeypatch.setenv("DEEPINFRA_API_KEY", "test")
         model = llm.model_pre("kontrola_duplicit", PosudenieTemy, over_vystup=KontrolaTem._over_odkaz)
-        verdikt = KontrolaTem(model).over(Zaznam("t", "Téma"), [Zaznam("a", "Archív")])
+        embedder = falosny_embedder({"Archív": 0.65}, "Téma")
+        verdikt = KontrolaTem(model, embedder=embedder).over(Zaznam("t", "Téma"), [Zaznam("a", "Archív")])
         assert verdikt.verdikt == "nova"
 
 
@@ -264,7 +332,7 @@ def test_nedostupna_kontrola_nepovoli_neoverenu_temu():
     def chyba(_):
         raise RuntimeError("Všetky modely zlyhali.")
 
-    kontrola = KontrolaTem(RunnableLambda(chyba))
+    kontrola = KontrolaTem(RunnableLambda(chyba), embedder=falosny_embedder({"Archív": 0.65}, "Téma"))
     vysledok = kontrola.over(Zaznam("t", "Téma"), [Zaznam("a", "Archív")])
     assert vysledok.verdikt == "neoverena"
     assert not vysledok.postupuje

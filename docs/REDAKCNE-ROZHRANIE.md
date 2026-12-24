@@ -11,7 +11,7 @@
 
 ### Kontrola duplicít
 
-Róbert pred písaním porovná každú tému s článkami zverejnenými za posledných 168 hodín podľa času behu a so všetkými otvorenými konceptmi. Kontroluje aj témy schválené v tom istom behu. Pri duplicite alebo nejasnej zhode zaznamená dôvod a odkaz do výpisu GitHub Actions a pokračuje ďalšou vhodnou témou. Pri neúplnom čítaní GitHubu alebo neplatnom verdikte zo všetkých modelov beh zlyhá bez ďalšieho zápisu.
+Róbert pred písaním porovná každú tému so všetkými publikovanými článkami a so všetkými otvorenými konceptmi. Kontroluje aj témy schválené v tom istom behu. Najprv mechanicky porovná zdrojové URL, potom v Pythone spočíta vektorovú podobnosť obsahu viacjazyčným embedding modelom (témy sú anglické, články slovenské): podobnosť aspoň 0,80 tému vyradí ako duplicitu rovno v Pythone, podobnosť 0,50 až 0,80 posúdi LLM len na najpodobnejších záznamoch (môže uznať nový vývoj) a nižšia podobnosť znamená novú tému bez volania LLM. Ak embedding model zlyhá, LLM posúdi celý archív po dávkach ako predtým. Pri duplicite alebo nejasnej zhode zaznamená dôvod a odkaz do výpisu GitHub Actions a pokračuje ďalšou vhodnou témou. Pri neúplnom čítaní GitHubu alebo neplatnom verdikte zo všetkých modelov beh zlyhá bez ďalšieho zápisu.
 
 Skúšobný beh vypíše verdikty bez písania konceptov a vytvárania PR.
 
