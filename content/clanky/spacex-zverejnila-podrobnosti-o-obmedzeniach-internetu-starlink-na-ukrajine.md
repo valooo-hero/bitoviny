@@ -3,14 +3,14 @@ title: SpaceX zverejnila podrobnosti o obmedzeniach internetu Starlink na Ukraji
 perex: Spoločnosť SpaceX vydala vyhlásenie reagujúce na vyšetrovanie amerického Kongresu, v ktorom vysvetlila obmedzenia pre satelitnú sieť Starlink na Ukrajine.
 sekcia: bezpecnost
 tagy:
-- SpaceX
-- Starlink
-- Ukrajina
-- Starshield
-publikovane: '2026-12-24T04:28:47+00:00'
+  - SpaceX
+  - Starlink
+  - Ukrajina
+  - Starshield
+publikovane: 2026-12-24T12:24:39Z
 obrazok:
   src: /obrazky/spacex-zverejnila-podrobnosti-o-obmedzeniach-internetu-starlink-na-ukrajine.webp
-  alt: 'Ilustrácia k článku: SpaceX zverejnila podrobnosti o obmedzeniach internetu Starlink na Ukrajine'
+  alt: "Ilustrácia k článku: SpaceX zverejnila podrobnosti o obmedzeniach internetu Starlink na Ukrajine"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Ars Technica: Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine'
-  url: https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
-- nazov: 'The Verge: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’'
-  url: https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
+  - nazov: "Ars Technica: Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine"
+    url: https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
+  - nazov: "The Verge: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+    url: https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
 ---
 
 Spoločnosť SpaceX zverejnila rozsiahle vyhlásenie na svojom webe, ktorým reaguje na rastúce kontroverzie a vyšetrovanie zo strany amerického Kongresu. Tieto kroky prichádzajú v čase, keď sa demokrati pripravujú na prevzatie kontroly nad Kongresom začiatkom januára. Hlavnou témou diskusií sú obmedzenia pripojenia pre zariadenia využívané na Ukrajine v čase vojenského konfliktu s Ruskom.
