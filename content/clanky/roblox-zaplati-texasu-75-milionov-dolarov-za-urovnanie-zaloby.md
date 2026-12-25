@@ -3,14 +3,14 @@ title: Roblox zaplatí Texasu 75 miliónov dolárov za urovnanie žaloby
 perex: Dohoda so štátom zahŕňa prísnejšie overovanie veku, obmedzenia komunikácie dospelých s deťmi aj nezávislé audity. Zmeny sa majú zamerať na ochranu mladších používateľov pred predátormi a nevhodným obsahom.
 sekcia: bezpecnost
 tagy:
-- Roblox
-- bezpečnosť detí
-- Texas
-- Ken Paxton
-publikovane: '2026-12-25T04:35:40+00:00'
+  - Roblox
+  - bezpečnosť detí
+  - Texas
+  - Ken Paxton
+publikovane: 2026-12-25T12:27:34Z
 obrazok:
   src: /obrazky/roblox-zaplati-texasu-75-milionov-dolarov-za-urovnanie-zaloby.webp
-  alt: 'Ilustrácia k článku: Roblox zaplatí Texasu 75 miliónov dolárov za urovnanie žaloby'
+  alt: "Ilustrácia k článku: Roblox zaplatí Texasu 75 miliónov dolárov za urovnanie žaloby"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Engadget: Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton'
-  url: https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/
-- nazov: 'TechCrunch: Roblox to pay $75M to settle Texas child safety lawsuit'
-  url: https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
+  - nazov: "Engadget: Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton"
+    url: https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/
+  - nazov: "TechCrunch: Roblox to pay $75M to settle Texas child safety lawsuit"
+    url: https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
 ---
 
 Roblox zaplatí štátu Texas 75 miliónov dolárov a zavedie nové opatrenia na ochranu detí na svojej platforme. Dohodu o urovnaní žaloby oznámil generálny prokurátor Texasu Ken Paxton. Podmienky podľa portálu TechCrunch zahŕňajú prísnejšie overovanie veku, rozšírené rodičovské nástroje a nezávislé kontroly plnenia záväzkov.
