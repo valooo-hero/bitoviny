@@ -1,0 +1,397 @@
+{
+  "slug": "microsoft-varuje-pred-zranitelnostou-v-protokole-smb-a-ponuka-docasne-riesenia",
+  "datum_sprav": "2026-12-24",
+  "dovod_vyberu": "Microsoft poskytol mitigácie pre neopravenú SMB zraniteľnosť, čo je kritické pre bezpečnosť Windows infraštruktúry v podnikovom prostredí.",
+  "poznamky_pre_editora": "Zdroje sa zhodujú v označení CVE-2026-126983 a podrobnostiach o chybe v SMB 3.1.1. BleepingComputer uvádza zoznam Windows Server 2022 a 2025, kým The Register spomína aj rôzne verzie Windows 11. Obe verzie sú v článku syntetizované.",
+  "upozornenia": [
+    "Autorka uviedla zdroje, ktoré nedostala: ['https://www.theregister.com/theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418']. Boli odstránené.",
+    "Článok čerpá len z jedného zdroja, hoci ich bolo viac."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý a všetky tvrdenia v ňom sú plne podporené poskytnutými zdrojovými článkami. Žiadne chybné alebo nepodložené údaje sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "CVE-2026-126983",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Tracked as CVE-2026-126983",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SMB 3.1.1",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "this high-severity SMB 3.1.1 vulnerability",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Windows 11 od verzie 23H2 vyššie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "multiple Windows 11 releases (versions 23H2 through 26H2)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Windows Server 2022 a 2025",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Windows Server 2022 and Windows Server 2025",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tím projektu Samba",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The Samba security team",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "začiatkom decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "in early December",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "AES-GMAC",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "AES-GMAC signing algorithm",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "menej pravdepodobná",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "deemed exploitation “less likely.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vynútenie šifrovania SMB",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Enforce SMB encryption",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SMB 3.0 alebo novšej verzie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "without SMB 3.0 or later cannot connect",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "odstránenie algoritmu AES-GMAC zo zoznamu podpisových algoritmov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "remove AES-GMAC from the signing algorithm order",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "AES-CMAC",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "AES-CMAC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "RDMA",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SMB over RDMA",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pád systému a takzvaná modrá obrazovka",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "causes a system bug check",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "úplné vypnutie funkcie SMB Multichannel",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "disable SMB Multichannel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "TCP 445",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "TCP 445",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Stefan Metzmacher",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Stefan Metzmacher of the Samba Team",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dave Aitel",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Dave Aitel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "OpenAI Global Government",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "OpenAI Global Government Cyber CTO",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nezáplatovanou",
+        "kontext": "icrosoft vydala varovanie pred závažnou nezáplatovanou chybou v sieťovom protokole Server Mess",
+        "navrhy": [
+          "nenaplánovanou",
+          "nezapracovanou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nonce",
+        "kontext": "Podstatou problému je opätovné použitie nonce\n\nPodľa oficiálneho vyhlásenia Microsoft",
+        "navrhy": [
+          "Honce",
+          "Lonce",
+          "konce"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nonce",
+        "kontext": "žnosti z opätovného použitia takzvaného nonce pri väzbách relácií. Útočník, ktorý dok",
+        "navrhy": [
+          "Honce",
+          "Lonce",
+          "konce"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "rosoft zároveň eviduje túto zraniteľnosť ako verejne zverejnenú, pričom zneužitie v ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "á pravdepodobnosť zneužitia je hodnotená ako menej pravdepodobná.\n\n## Dočasné opatre",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zmierňujúcimi",
+        "kontext": " správcovia IT si môžu pomôcť dočasnými zmierňujúcimi opatreniami. Spoločnosť upozorňuje, že ",
+        "navrhy": [
+          "zmierňujúci mi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpejší",
+        "kontext": "odpisových algoritmov, čím sa prejde na bezpejší algoritmus AES-CMAC. Toto nastavenie sa",
+        "navrhy": [
+          "bežnejší"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vícejadrových",
+        "kontext": "cestu útoku, ale výrazne zníži výkon vo vícejadrových sieťových a RDMA prostrediach.\n\n## Odpo",
+        "navrhy": [
+          "viacjadrových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ballmer_Ponders_Windows_7_%283952644038%29.jpg/1280px-Ballmer_Ponders_Windows_7_%283952644038%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=5274310&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Microsoft Windows server",
+      "Windows server hardware",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ballmer_Ponders_Windows_7_%283952644038%29.jpg/1280px-Ballmer_Ponders_Windows_7_%283952644038%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ballmer_Ponders_Windows_7_%283952644038%29.jpg/1280px-Ballmer_Ponders_Windows_7_%283952644038%29.jpg",
+        "nazov": "Ballmer Ponders Windows 7 (3952644038).jpg",
+        "autor": "Steve Jurvetson from Los Altos, USA",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Ballmer_Ponders_Windows_7_(3952644038).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows server hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Wayland_%2853301308511%29.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Wayland_%2853301308511%29.jpg",
+        "nazov": "Wayland (53301308511).jpg",
+        "autor": "Exey Panteleev",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wayland_(53301308511).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Windows server hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nazov": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment.jpg",
+        "autor": "Federal Bureau of Investigation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/1280px-Wikimedia_Servers-0001_42.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/1280px-Wikimedia_Servers-0001_42.jpg",
+        "nazov": "Wikimedia Servers-0001 42.jpg",
+        "autor": "Helpameout",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wikimedia_Servers-0001_42.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A digital abstract illustration representing network security, data streams, and file sharing protocols with glowing connection nodes and shields."
+  },
+  "prompt_ilustracie": "A digital abstract illustration representing network security, data streams, and file sharing protocols with glowing connection nodes and shields.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/d07cbee851bc52796c07b66901d0a61f",
+  "text_agentov": {
+    "titulok": "Microsoft varuje pred zraniteľnosťou v protokole SMB a ponúka dočasné riešenia",
+    "perex": "Nezáplatovaná chyba v protokole SMB 3.1.1 umožňuje útočníkom čítať, meniť alebo mazať zdieľané súbory bez platného účtu. Microsoft zatiaľ vydal odporúčané postupy na zmiernenie rizika.",
+    "telo": "Spoločnosť Microsoft vydala varovanie pred závažnou nezáplatovanou chybou v sieťovom protokole Server Message Block (SMB). Zraniteľnosť, ktorá dostala označenie CVE-2026-126983, sa týka implementácie protokolu SMB 3.1.1 a vystavuje riziku viaceré vydania systému Windows 11 od verzie 23H2 vyššie, ako aj servery Windows Server 2022 a 2025. Problém pôvodne nahlásil tím projektu Samba a bezpečnostný tím Samba už začiatkom decembra uverejnil opravy pre systémy Linux.\n\n## Podstatou problému je opätovné použitie nonce\n\nPodľa oficiálneho vyhlásenia Microsoftu vyplýva táto chyba vysokej závažnosti z opätovného použitia takzvaného nonce pri väzbách relácií. Útočník, ktorý dokáže úspešne zachytiť sieťovú premávku obete na relácii využívajúcej podpisový algoritmus AES-GMAC, môže vytvoriť falošné, avšak platne podpísané požiadavky a odpovede SMB. Na tento útok pritom útočník nepotrebuje žiadny účet na napadnutom serveri.\n\n„Útočník by potom mohol čítať, upravovať alebo mazať akékoľvek súbory, ku ktorým má prihlásený používateľ prístup,“ varoval Microsoft v stredu vo svojom bezpečnostnom oznámení. Systémy, ktoré nevyužívajú podpisový algoritmus AES-GMAC, týmto problémom nie sú ohrozené. Microsoft zároveň eviduje túto zraniteľnosť ako verejne zverejnenú, pričom zneužitie v praxi zatiaľ nebolo zaznamenané a samotná pravdepodobnosť zneužitia je hodnotená ako menej pravdepodobná.\n\n## Dočasné opatrenia a ich obmedzenia\n\nKým Microsoft pracuje na oficiálnych bezpečnostných aktualizáciách pre dotknuté klientske a serverové platformy, správcovia IT si môžu pomôcť dočasnými zmierňujúcimi opatreniami. Spoločnosť upozorňuje, že každé z riešení prináša určitý kompromis medzi výkonom, funkcionalitou a ochranou, preto je nutné vybrať možnosť vhodnú pre dané prostredie.\n\nPrvou možnosťou je vynútenie šifrovania SMB, čo chráni prenášané dáta, ale znemožní prístup starším klientom bez podpory SMB 3.0 alebo novšej verzie. Druhou možnosťou je odstránenie algoritmu AES-GMAC zo zoznamu podpisových algoritmov, čím sa prejde na bezpejší algoritmus AES-CMAC. Toto nastavenie sa však nesmie použiť na systémoch využívajúcich technológiu RDMA, pretože inak hrozí pád systému a takzvaná modrá obrazovka. Tretou možnosťou je úplné vypnutie funkcie SMB Multichannel, čo eliminuje cestu útoku, ale výrazne zníži výkon vo vícejadrových sieťových a RDMA prostrediach.\n\n## Odporúčania pre správcov sietí\n\nAko dodatočné opatrenie na zníženie rizika odporúča Microsoft obmedziť sieťovú premávku na porte TCP 445 iba na dôveryhodné sieťové segmenty. Toto obmedzenie znižuje expozíciu voči útokom, aj keď samotnú zraniteľnosť úplne neodstráni. Po budúcom vydaní oficiálnej záplaty by mali správcovia opätovne prehodnotiť, či je nutné ponechať dočasné reštrikcie v platnosti. Na vývoji opráv okrem Microsoftu spolupracovali aj experti vrátane Stefana Metzmachera z tímu Samba a Dava Aitela, kybernetického CTO spoločnosti OpenAI Global Government."
+  }
+}
