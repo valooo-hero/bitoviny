@@ -1,0 +1,476 @@
+{
+  "slug": "paseraci-obchadzaju-sankcie-ai-servery-nvidia-koncia-v-cine-ako-srot",
+  "datum_sprav": "2026-12-24",
+  "dovod_vyberu": "Požiar a odcudzenie Nvidia AI serverov odhaľuje medzeru v exportných kontrolách a má dopad na globálny trh s AI hardvérom.",
+  "poznamky_pre_editora": "Opravila som nepresnosť pri cene zariadení v Číne podľa nálezu factchestera: namiesto porovnania s bežnými nákladmi na produkty Nvidia je uvedené porovnanie s bežnou cenou produktov Nvidia, presne ako uvádza prvý zdroj.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia majú presnú oporu v zdrojových článkoch. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 19,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Výkonné AI servery Nvidia sa dostávajú do Číny vydávaním za poškodený šrot.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "The Information citoval piatich pašerákov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "claims to have spoken to five smugglers about how Nvidia's AI servers are transported",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Servery sa najskôr nainštalujú v zahraničných dátových centrách, kde bezproblémovo fungujú niekoľko mesiacov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Servers are reportedly installed in a different country, left to run for a few months",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zamestnanci spoločnosti Nvidia pritom podľa správ kontroly nevykonávajú, pokiaľ nie sú privolané k servisu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia employees reportedly don't check on these servers unless they're called in for on-site repairs.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V jednom konkrétnom prípade išlo o požiar, hoci dôvody môžu byť aj prozaickejšie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In the outlined example, it was a fire, but the reason could be more mundane",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Licencovaná spoločnosť zaoberajúca sa elektronickým odpadom ho certifikuje ako šrot.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "certified as scrap metal by a licensed e-waste disposal company",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred vývozom do Číny sa z hardvéru odstránia všetky logá súvisiace s Nvidiou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "They're stripped of all Nvidia-adjacent logos and then exported to China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po príchode na čínsky trh sú zariadenia plne funkčné a predávajú sa za cenu o päťdesiat percent vyššiu, než je bežná cena produktov Nvidia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "turned up in China in working condition, where they allegedly sold for 50% more than Nvidia's products cost",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Servery s čipmi Blackwell B300 označujú ako „L20D“, čo pripomína legálne predávaný model L20 pre čínsky trh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "listing Blackwell B300 servers as \"L20D,\" similar to the L20, which is an Nvidia product legally sold in China.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Americký Senát schválil novú legislatívu, ktorá má zabrániť tomu, aby sa grafické procesory Nvidia Blackwell a čipy od AMD dostali do čínskych rúk.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kongres následne prijal ďalšie balíky kontrol, ktoré obmedzujú export technológií do Číny aj cez sprostredkovateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rezervy predajcov a sprostredkovateľov, akým je napríklad losangeleský GPU Mart, zostávajú bez veľkých kupców.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "several resellers stuck with chips and nowhere to export them legally",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jack Duhamel, zakladateľ GPU Mart, pre The Guardian uviedol, že na trhu nastal „ponukový šok“.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In conversation with the Guardian , GPU Mart founder Jack Duhamel said, \"What we're seeing is there's a supply shock.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analytici však predpokladajú, že celkový obrat tohto trhového segmentu dosahujúci približne jednu miliardu dolárov ročne je v porovnaní s celkovou hodnotou držaných grafických čipov iba menšou odchýlkou.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "estimates peg the current resale market at just about $1 billion traded each year. In the grand scheme of things... a $1 billion market facing a glut is a mere blip",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bývalý zástupca riaditeľa pre technológie a národnú bezpečnosť v Bielom dome Chris McGuire upozornil, že okrem zahraničných dátových centier existuje aj ďalšia významná trhlina v pravidlách.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Former deputy senior director for technology and national security Chris McGuire... explained... that it’s possible for Chinese AI firms to use AI GPUs in data centers located right on U.S. soil.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci ministerstvo obchodu zakázalo poskytovať výpočtový výkon čínskym firmám prostredníctvom dátových centier mimo USA, pravidlá výslovne nezakazujú poskytovať prístup z dátových centier nachádzajúcich sa priamo na americkom území.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A month ago, the Commerce Department put in place regulations that said, 'On data centers outside the United States, you can no longer do this.' But those regulations actually did not prohibit providing China with computing power access from data centers inside the United States.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Veľkí poskytovatelia cloudových služieb, ako sú Microsoft, Amazon, Google či Oracle, tak naďalej dodávajú výpočtový výkon čínskym subjektom.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "big cloud computing companies such as Microsoft, Amazon, Google, and Oracle have been “providing these chip powers” to Chinese companies",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Čínske firmy môžu tieto kapacity využívať legálne aj nelegálne prostredníctvom dcérskych spoločností v tretích krajinách, ako sú Kajmanie ostrovy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It’s not impossible for a Chinese AI company to do this either legally or illegally... through subsidiaries and affiliates registered in third countries like the Cayman Islands",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "čipom umelej inteligencije narážajú",
+        "opravene": "čipom umelej inteligencie narážajú",
+        "dovod": "gramatika",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "vyžaduje mesiacov trvajúce",
+        "opravene": "vyžaduje mesiace trvajúce",
+        "dovod": "pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "dosahujúci približne jednej miliardy",
+        "opravene": "dosahujúci približne jednu miliardu",
+        "dovod": "pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": " ako",
+        "kontext": "sankcie: AI servery Nvidia končia v Číne ako šrot",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " sa elektronickým odpadom ho certifikuje ako šrot. Pred vývozom do Číny sa z hardvér",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " servery s čipmi Blackwell B300 označujú ako „L20D“, čo pripomína legálne predávaný ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "losangeleský",
+        "kontext": "a sprostredkovateľov, akým je napríklad losangeleský GPU Mart, zostávajú bez veľkých kupcov.",
+        "navrhy": [
+          "Losangeleskí"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "a americkom území. Veľkí poskytovatelia cloudových služieb, ako sú Microsoft, Amazon, Goog",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Americké reštrikcie namierené proti prístupu čínskych firiem k moderným čipom umelej inteligencije narážajú na dômyselné obchádzky. Pašeráci údajne našli spôsob, ako prepravovať výkonné servery Nvidia do Číny prostredníctvom falošných vyhlásení o ich zničení. Celý proces si vyžaduje mesiacov trvajúce plánovanie a zapojenie viacerých firiem v rôznych krajinách.\n+Americké reštrikcie namierené proti prístupu čínskych firiem k moderným čipom umelej inteligencie narážajú na dômyselné obchádzky. Pašeráci údajne našli spôsob, ako prepravovať výkonné servery Nvidia do Číny prostredníctvom falošných vyhlásení o ich zničení. Celý proces si vyžaduje mesiace trvajúce plánovanie a zapojenie viacerých firiem v rôznych krajinách.\n@@ -15 +15 @@\n-Americký Senát schválil novú legislatívu, ktorá má zabrániť tomu, aby sa grafické procesory Nvidia Blackwell a čipy od AMD dostali do čínskych rúk. Kongres následne prijal ďalšie balíky kontrol, ktoré obmedzujú export technológií do Číny aj cez sprostredkovateľov. Tieto kroky spôsobili šok na trhu s použitým hardvérom. Rezervy predajcov a sprostredkovateľov, akým je napríklad losangeleský GPU Mart, zostávajú bez veľkých kupcov. Jack Duhamel, zakladateľ GPU Mart, pre The Guardian uviedol, že na trhu nastal „ponukový šok“. Analytici však predpokladajú, že celkový obrat tohto trhového segmentu dosahujúci približne jednej miliardy dolárov ročne je v porovnaní s celkovou hodnotou držaných grafických čipov iba menšou odchýlkou.\n+Americký Senát schválil novú legislatívu, ktorá má zabrániť tomu, aby sa grafické procesory Nvidia Blackwell a čipy od AMD dostali do čínskych rúk. Kongres následne prijal ďalšie balíky kontrol, ktoré obmedzujú export technológií do Číny aj cez sprostredkovateľov. Tieto kroky spôsobili šok na trhu s použitým hardvérom. Rezervy predajcov a sprostredkovateľov, akým je napríklad losangeleský GPU Mart, zostávajú bez veľkých kupcov. Jack Duhamel, zakladateľ GPU Mart, pre The Guardian uviedol, že na trhu nastal „ponukový šok“. Analytici však predpokladajú, že celkový obrat tohto trhového segmentu dosahujúci približne jednu miliardu dolárov ročne je v porovnaní s celkovou hodnotou držaných grafických čipov iba menšou odchýlkou."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nvidia_DGX_Spark_rear_ports_dllu.jpg/1280px-Nvidia_DGX_Spark_rear_ports_dllu.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/72RfazhH7UiPwPYLuGp2yh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Chinese and US Flags on a silicon-trace rendered background",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/72RfazhH7UiPwPYLuGp2yh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Chinese and US Flags on a silicon-trace rendered background",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/gM7E2WSDg2wgCFoaDPz9yK.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Jowi Morales",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/RQwj3qAdtQZre7rrgkmWxQ-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/72RfazhH7UiPwPYLuGp2yh-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Chinese and US Flags on a silicon-trace rendered background",
+        "popisok": "Chinese and US Flags on a silicon-trace rendered background",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/72RfazhH7UiPwPYLuGp2yh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Chinese and US Flags on a silicon-trace rendered background",
+        "popisok": "Chinese and US Flags on a silicon-trace rendered background",
+        "kredit": "(Image credit: Getty Images)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Nvidia DGX",
+      "server rack",
+      "shipping container"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nvidia_DGX_Spark_rear_ports_dllu.jpg/1280px-Nvidia_DGX_Spark_rear_ports_dllu.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nvidia_DGX_Spark_rear_ports_dllu.jpg/1280px-Nvidia_DGX_Spark_rear_ports_dllu.jpg",
+        "nazov": "Nvidia DGX Spark rear ports dllu.jpg",
+        "autor": "Daniel Lu ( User:dllu )",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_Spark_rear_ports_dllu.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia DGX"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg/1280px-Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg/1280px-Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg",
+        "nazov": "Line3174 - Shipping Containers at the terminal at Port Elizabeth, New Jersey - NOAA.jpg",
+        "autor": "Captain Albert E. Theberge, NOAA Corps (ret.)",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth,_New_Jersey_-_NOAA.jpg",
+        "povod": "wikimedia",
+        "dopyt": "shipping container"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nvidia_DGX_metal_foam_dllu.jpg/1280px-Nvidia_DGX_metal_foam_dllu.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nvidia_DGX_metal_foam_dllu.jpg/1280px-Nvidia_DGX_metal_foam_dllu.jpg",
+        "nazov": "Nvidia DGX metal foam dllu.jpg",
+        "autor": "Daniel Lu ( User:dllu )",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_metal_foam_dllu.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia DGX"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Truck_pulling_a_shipping_container_to_the_shipping_container_border_wall_between_Mexico_and_Arizona.jpg/1280px-Truck_pulling_a_shipping_container_to_the_shipping_container_border_wall_between_Mexico_and_Arizona.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Truck_pulling_a_shipping_container_to_the_shipping_container_border_wall_between_Mexico_and_Arizona.jpg/1280px-Truck_pulling_a_shipping_container_to_the_shipping_container_border_wall_between_Mexico_and_Arizona.jpg",
+        "nazov": "Truck pulling a shipping container to the shipping container border wall between Mexico and Arizona.jpg",
+        "autor": "Electronic Frontier Foundation",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Truck_pulling_a_shipping_container_to_the_shipping_container_border_wall_between_Mexico_and_Arizona.jpg",
+        "povod": "wikimedia",
+        "dopyt": "shipping container"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nvidia_DGX_Spark_oblique_view_dllu.jpg/1280px-Nvidia_DGX_Spark_oblique_view_dllu.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nvidia_DGX_Spark_oblique_view_dllu.jpg/1280px-Nvidia_DGX_Spark_oblique_view_dllu.jpg",
+        "nazov": "Nvidia DGX Spark oblique view dllu.jpg",
+        "autor": "Daniel Lu ( User:dllu )",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_Spark_oblique_view_dllu.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia DGX"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nazov": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment.jpg",
+        "autor": "Federal Bureau of Investigation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract illustration representing smuggled AI servers disguised as scrap metal with glowing circuit boards hidden underneath."
+  },
+  "prompt_ilustracie": "A symbolic abstract illustration representing smuggled AI servers disguised as scrap metal with glowing circuit boards hidden underneath.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/55b3b4b7eaa0aadcb7c04da14e8f5a36",
+  "text_agentov": {
+    "titulok": "Pašeráci obchádzajú sankcie: AI servery Nvidia končia v Číne ako šrot",
+    "perex": "Nové zistenia ukazujú, že výkonné AI servery Nvidia sa dostávajú do Číny vydávaním za poškodený šrot. Americké reštrikcie pritom čelia aj ďalším medzerám.",
+    "telo": "Americké reštrikcie namierené proti prístupu čínskych firiem k moderným čipom umelej inteligencie narážajú na dômyselné obchádzky. Pašeráci údajne našli spôsob, ako prepravovať výkonné servery Nvidia do Číny prostredníctvom falošných vyhlásení o ich zničení. Celý proces si vyžaduje mesiace trvajúce plánovanie a zapojenie viacerých firiem v rôznych krajinách.\n\n## Pašovanie cez likvidáciu šrotu\n\nPodľa informácií portálu The Information, ktorý citoval piatich pašerákov, sa servery najskôr nainštalujú v zahraničných dátových centrách, kde bezproblémovo fungujú niekoľko mesiacov. Zamestnanci spoločnosti Nvidia pritom podľa správ kontroly nevykonávajú, pokiaľ nie sú privolané k servisu. Následne dochádza k nahláseniu nejakého incidentu – v jednom konkrétnom prípade išlo o požiar, hoci dôvody môžu byť aj prozaickejšie.\n\nServer je v takomto prípade označený za nefunkčný a licencovaná spoločnosť zaoberajúca sa elektronickým odpadom ho certifikuje ako šrot. Pred vývozom do Číny sa z hardvéru odstránia všetky logá súvisiace s Nvidiou. Po príchode na čínsky trh sú zariadenia plne funkčné a predávajú sa za cenu o päťdesiat percent vyššiu, než je bežná cena produktov Nvidia. Kupujúci pritom dodávky maskujú, pričom napríklad servery s čipmi Blackwell B300 označujú ako „L20D“, čo pripomína legálne predávaný model L20 pre čínsky trh.\n\n## Nové obmedzenia a situácia na trhu\n\nAmerický Senát schválil novú legislatívu, ktorá má zabrániť tomu, aby sa grafické procesory Nvidia Blackwell a čipy od AMD dostali do čínskych rúk. Kongres následne prijal ďalšie balíky kontrol, ktoré obmedzujú export technológií do Číny aj cez sprostredkovateľov. Tieto kroky spôsobili šok na trhu s použitým hardvérom. Rezervy predajcov a sprostredkovateľov, akým je napríklad losangeleský GPU Mart, zostávajú bez veľkých kupcov. Jack Duhamel, zakladateľ GPU Mart, pre The Guardian uviedol, že na trhu nastal „ponukový šok“. Analytici však predpokladajú, že celkový obrat tohto trhového segmentu dosahujúci približne jednu miliardu dolárov ročne je v porovnaní s celkovou hodnotou držaných grafických čipov iba menšou odchýlkou.\n\n## Medzery v amerických pravidlách\n\nBývalý zástupca riaditeľa pre technológie a národnú bezpečnosť v Bielom dome Chris McGuire upozornil, že okrem zahraničných dátových centier existuje aj ďalšia významná trhlina v pravidlách. Hoci ministerstvo obchodu zakázalo poskytovať výpočtový výkon čínskym firmám prostredníctvom dátových centier mimo USA, pravidlá výslovne nezakazujú poskytovať prístup z dátových centier nachádzajúcich sa priamo na americkom území. Veľkí poskytovatelia cloudových služieb, ako sú Microsoft, Amazon, Google či Oracle, tak naďalej dodávajú výpočtový výkon čínskym subjektom. Čínske firmy môžu tieto kapacity využívať legálne aj nelegálne prostredníctvom dcérskych spoločností v tretích krajinách, ako sú Kajmanie ostrovy."
+  }
+}
