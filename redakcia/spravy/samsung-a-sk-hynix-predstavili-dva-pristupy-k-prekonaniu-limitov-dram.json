@@ -1,0 +1,493 @@
+{
+  "slug": "samsung-a-sk-hynix-predstavili-dva-pristupy-k-prekonaniu-limitov-dram",
+  "datum_sprav": "2026-12-24",
+  "dovod_vyberu": "Samsung a SK Hynix predstavili nové riešenia pre prekročenie limitov DRAM a investíciu 10 mld. USD do AI, čo posúva hranice výpočtovej techniky.",
+  "poznamky_pre_editora": "Opravil som prvý nález – tvrdenie o zarovnaní waferov bolo upravené tak, aby sa vzťahovalo výhradne na Samsung, ako uvádza zdroj. Druhý nález som vyriešil vypustením nepodloženého tvrdenia o energetickej efektívnosti.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia sú v úplnom súlade so zdrojovými článkami. V texte sa nenachádzajú žiadne významné chyby ani zavádzajúce informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 26,
+        "potvrdenych": 24,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Samsung a SK Hynix predstavili dva prístupy k prekonaniu limitov DRAM",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Samsung and SK hynix shared two pathways past today’s DRAM limitations at the IEDM conference last week",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na konferencii IEDM Samsung ukázal 16‑vrstvový DRAM s kapacitátorom, zatiaľ čo SK Hynix predstavil kapacitátor‑bez bunku, ktorá udrží bit 170 sekúnd pri 85 °C.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "one method stacks cells 16 tiers high, and the other drops the capacitor completely, being able to hold a bit for a relatively long 170 seconds, tested at 85 degrees Celsius.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samsung predstavil novú architektúru, kde sa jednotlivé DRAM bunky navzájom prekryjú až 16‑krát vo výške jedného čipu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "one method stacks cells 16 tiers high [...] stacking cells within one chip",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na rozdiel od tradičného HBM, kde sa vrstvia celé čipy, Samsung zachováva kapacitátor v každej bunke a využíva tenkú plochú tranzistorovú vrstvu s obalom okolo dvierok.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "rather than stacking chips like HBM, it still relies on a capacitor for storage [...] Samsung’s new transistor is a thin, flat sheet, with the gate wrapped around it",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SK Hynix však označuje práve kapacitátor za najväčšiu prekážku pri zmenšovaní DRAM, keďže táto súčiastka má šírku pod 20 nm a výšku viac ako 60-násobok.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "SK hynix appears to agree and calls the capacitor the biggest challenge in shrinking DRAM; as it stands, that component is under 20nm wide and more than 60 times as tall",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samsung tento problém rieši pridaním vrstiev namiesto spoliehania sa na jednoduché zmenšovanie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Each design provides a solution: Samsung adds more layers; SK hynix avoids the part that is difficult to scale.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SK Hynix sa rozhodol problém obísť úplným odstránením kapacitátora.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the alternative approach is to have the transistor store the bit itself [...] since there’s no capacitor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V ich koncepte je informácia uložená ako „diery“ v menej ako 10 nm širokom vertikálnom pilierku, pričom prítomnosť dier predstavuje logickú jedničku a ich neprítomnosť nulu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Its charge exists as “holes” in the pillar, which read as 1 when present and 0 when not [...] SK hynix has an upright pillar less than 10nm across",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dvierka sú obklopené tromi stranami hlavného dvierka a štvrtou stranou – spätným dvierkom nastaveným na -1,5 V –, ktoré udržuje diery na mieste.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the main gate wraps around three sides and handles the writing and reading, while the back gate on the fourth side, held at -1.5 V, keeps the holes in place.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testy ukázali, že takáto bunka dokáže udržať bit 170 sekúnd pri 85 °C, čo je podľa spoločnosti rekord pre floating‑body bunky.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "keeping a bit for 170 seconds at 85 degrees Celsius in testing [...] SK hynix calls the 170 seconds a record for floating-body cells",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Samsungovej verzii úniky náboja z dvierok spôsobujú stratu bitov, najmä pri uložení logickej nuly s napätím na bit‑linii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "leakage can cause the cell to lose its bit [...] The least improved case, with failures still climbing steeply over time, is a stored 0 with the bit line driven against it",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť navrhuje tri hlavné opravy: prepracovanie koncových spojov dvierok, vodíkové ošetrenie na opravu defektov a úpravu štruktúry bunky tak, aby sa náboj hromadil pri vyššom napätí.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Samsung has three fixes here. The first is to re-engineer the junctions [...] The second is a hydrogen treatment [...] Lastly, the cell structure is changed so that charge starts piling up at a higher voltage.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšie vylepšenia zahŕňajú použitie selektora pre zdieľanie kontaktov medzi vrstvami a špeciálne štíty medzi susednými bit‑linkami, ktoré znižujú rušenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Samsung’s answer, in this case, is to avoid the staircase and use a selector so tiers can share contacts [...] putting shields between them reduces failed bits from this effect.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SK Hynix čelí úniku dier, ktoré postupne menia logickú nulu na jedničku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "stray holes slowly turn 0s into 1s",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Príčinou sú pravdepodobne defekty na rozhraní izolačnej vrstvy spätného dvierka so silikónom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "which it blames on defects where the back gate’s insulator meets the silicon.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Riešením je silnejší spätný dvierkový potenciál, hoci aj ten má svoje limity.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the company addresses this with a stronger back gate, although that has limits.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samsung tiež upozorňuje na komplikácie spojené s presným zarovnaním vrstvových waferov – ak sa kontaktné body nezhodujú, klesá výťažnosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The bonded top wafer introduces problems of its own, particularly because alignment decides the yield: if the wafers are off, the connections miss the wiring below.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rozvoj týchto technológií prichádza v čase, keď SK Hynix oznámil investíciu 10 miliárd USD do fondu zameraného na AI a polovodiče.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "South Korea's SK Hynix plans to invest $10 billion in an externally managed AI and semiconductor fund in 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako najväčší výrobca vysokorýchlostnej pamäte (HBM) je spoločnosť kľúčovým hráčom v ekosystéme AI, kde je dopyt po rýchlej pamäti neustále rastúci.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "As the largest manufacturer of high-bandwidth memory (HBM) used in GPUs and other accelerators, SK Hynix has become a linchpin of the AI ecosystem.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak sa podarí prekonať technické prekážky, 16‑vrstvové DRAM alebo kapacitátor‑bez bunky môžu výrazne zvýšiť hustotu pamäťových modulov, čo by mohlo zmierniť rastúce ceny pamäte, ktoré sa po roku 2025 výrazne zvýšili.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "consumers who have seen memory prices skyrocket since the end of 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "perex",
+        "povodne": "kapacitátor‑bez bunku",
+        "opravene": "bunku bez kapacitátora",
+        "dovod": "neslovenská väzba",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Kapacitátor‑bez bunka",
+        "opravene": "Bunka bez kapacitátora",
+        "dovod": "neslovenská väzba",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "kapacitátor‑bez bunky",
+        "opravene": "buniek bez kapacitátora",
+        "dovod": "neslovenská väzba",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "– ktoré udržuje",
+        "opravene": "–, ktoré udržuje",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "kapacitátorom",
+        "kontext": " IEDM Samsung ukázal 16‑vrstvový DRAM s kapacitátorom, zatiaľ čo SK Hynix predstavil kapacitá",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "kapacitátor‑bez",
+        "kontext": "itátorom, zatiaľ čo SK Hynix predstavil kapacitátor‑bez bunku, ktorá udrží bit 170 sekúnd pri 8",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kapacitátor",
+        "kontext": "sa vrstvia celé čipy, Samsung zachováva kapacitátor v každej bunke a využíva tenkú plochú t",
+        "navrhy": [
+          "kapacita",
+          "kapacitami",
+          "kapacitnom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kapacitátor",
+        "kontext": "o dvierok. SK Hynix však označuje práve kapacitátor za najväčšiu prekážku pri zmenšovaní DR",
+        "navrhy": [
+          "kapacita",
+          "kapacitami",
+          "kapacitnom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "účiastka má šírku pod 20 nm a výšku viac ako 60-násobok. Samsung tento problém rieši",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kapacitátora",
+        "kontext": "zhodol problém obísť úplným odstránením kapacitátora. V ich koncepte je informácia uložená a",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ra. V ich koncepte je informácia uložená ako „diery“ v menej ako 10 nm širokom verti",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "e informácia uložená ako „diery“ v menej ako 10 nm širokom vertikálnom pilierku, pri",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pilierku",
+        "kontext": "“ v menej ako 10 nm širokom vertikálnom pilierku, pričom prítomnosť dier predstavuje log",
+        "navrhy": [
+          "piliarku",
+          "pilieru",
+          "pilier ku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dvierkom",
+        "kontext": "ého dvierka a štvrtou stranou – spätným dvierkom nastaveným na -1,5 V – ktoré udržuje di",
+        "navrhy": [
+          "dvierkam",
+          "dvier kom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "floating‑body",
+        "kontext": " °C, čo je podľa spoločnosti rekord pre floating‑body bunky.\n\n## Technické výzvy a riešenia\n\n",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bit‑linii",
+        "kontext": " pri uložení logickej nuly s napätím na bit‑linii. Spoločnosť navrhuje tri hlavné opravy:",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bit‑linkami",
+        "kontext": "tvami a špeciálne štíty medzi susednými bit‑linkami, ktoré znižujú rušenie.\n\nSK Hynix čelí ",
+        "navrhy": [
+          "bikinkami",
+          "bitúnkami",
+          "bublinkami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "silnejší",
+        "kontext": "tného dvierka so silikónom. Riešením je silnejší spätný dvierkový potenciál, hoci aj ten",
+        "navrhy": [
+          "silný"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (silnejší) \"silný\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dvierkový",
+        "kontext": " silikónom. Riešením je silnejší spätný dvierkový potenciál, hoci aj ten má svoje limity.",
+        "navrhy": [
+          "dierkavý",
+          "dierový",
+          "dobierkový"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "waferov",
+        "kontext": "spojené s presným zarovnaním vrstvových waferov – ak sa kontaktné body nezhodujú, klesá",
+        "navrhy": [
+          "Bajerov",
+          "Ferov",
+          "Valérov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vysokorýchlostnej",
+        "kontext": "a AI a polovodiče. Ako najväčší výrobca vysokorýchlostnej pamäte (HBM) je spoločnosť kľúčovým hrá",
+        "navrhy": [
+          "vysoko rýchlostnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kapacitátor‑bez",
+        "kontext": "hnické prekážky, 16‑vrstvové DRAM alebo kapacitátor‑bez bunky môžu výrazne zvýšiť hustotu pamäť",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-SK Hynix sa rozhodol problém obísť úplným odstránením kapacitátora. V ich koncepte je informácia uložená ako „diery“ v menej ako 10 nm širokom vertikálnom pilierku, pričom prítomnosť dier predstavuje logickú jedničku a ich neprítomnosť nulu. Dvierka sú obklopené tromi stranami hlavného dvierka a štvrtou stranou – spätným dvierkom nastaveným na -1,5 V – ktoré udržuje diery na mieste. Testy ukázali, že takáto bunka dokáže udržať bit 170 sekúnd pri 85 °C, čo je podľa spoločnosti rekord pre floating‑body bunky.\n+SK Hynix sa rozhodol problém obísť úplným odstránením kapacitátora. V ich koncepte je informácia uložená ako „diery“ v menej ako 10 nm širokom vertikálnom pilierku, pričom prítomnosť dier predstavuje logickú jedničku a ich neprítomnosť nulu. Dvierka sú obklopené tromi stranami hlavného dvierka a štvrtou stranou – spätným dvierkom nastaveným na -1,5 V –, ktoré udržuje diery na mieste. Testy ukázali, že takáto bunka dokáže udržať bit 170 sekúnd pri 85 °C, čo je podľa spoločnosti rekord pre floating‑body bunky."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Samsung",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Samsung): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=1685686&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/TD29nDbbMLM8MJvq3KxcBh-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Diagram of three DRAM cells: today’s, with an upright capacitor; Samsung’s, stacked in tiers with the capacitor on its side; and SK hynix’s, with no capacitor and the bit held in the transistor.",
+        "popisok": "Simplified. SK hynix’s main gate wraps three sides of the pillar.",
+        "kredit": "(Image credit: Tom’s Hardware)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Tom’s Hardware."
+      }
+    ],
+    "dopyty": [
+      "Samsung DRAM chip",
+      "SK Hynix DRAM",
+      "DRAM memory module"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "A conceptual digital art showing two futuristic microchip architectures side by side, one with vertical stacked tiers and the other showing a capacitor-less pillar design with glowing data nodes."
+  },
+  "prompt_ilustracie": "A conceptual digital art showing two futuristic microchip architectures side by side, one with vertical stacked tiers and the other showing a capacitor-less pillar design with glowing data nodes.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/974f677f0d6b4a2c1997f0f0d06b8123",
+  "text_agentov": {
+    "titulok": "Samsung a SK Hynix predstavili dva prístupy k prekonaniu limitov DRAM",
+    "perex": "Na konferencii IEDM Samsung ukázal 16‑vrstvový DRAM s kapacitátorom, zatiaľ čo SK Hynix predstavil kapacitátor‑bez bunku, ktorá udrží bit 170 sekúnd pri 85 °C. Obe technológie riešia rastúce problémy so zmenšovaním buniek a môžu ovplyvniť budúcnosť pamäťových riešení pre AI.",
+    "telo": "## 16‑vrstvová zásobná bunka Samsungu\n\nSamsung predstavil novú architektúru, kde sa jednotlivé DRAM bunky navzájom prekryjú až 16‑krát vo výške jedného čipu. Na rozdiel od tradičného HBM, kde sa vrstvia celé čipy, Samsung zachováva kapacitátor v každej bunke a využíva tenkú plochú tranzistorovú vrstvu s obalom okolo dvierok. SK Hynix však označuje práve kapacitátor za najväčšiu prekážku pri zmenšovaní DRAM, keďže táto súčiastka má šírku pod 20 nm a výšku viac ako 60-násobok. Samsung tento problém rieši pridaním vrstiev namiesto spoliehania sa na jednoduché zmenšovanie.\n\n## Kapacitátor‑bez bunka SK Hynix\n\nSK Hynix sa rozhodol problém obísť úplným odstránením kapacitátora. V ich koncepte je informácia uložená ako „diery“ v menej ako 10 nm širokom vertikálnom pilierku, pričom prítomnosť dier predstavuje logickú jedničku a ich neprítomnosť nulu. Dvierka sú obklopené tromi stranami hlavného dvierka a štvrtou stranou – spätným dvierkom nastaveným na -1,5 V –, ktoré udržuje diery na mieste. Testy ukázali, že takáto bunka dokáže udržať bit 170 sekúnd pri 85 °C, čo je podľa spoločnosti rekord pre floating‑body bunky.\n\n## Technické výzvy a riešenia\n\nObe technológie čelia významným problémom. V Samsungovej verzii úniky náboja z dvierok spôsobujú stratu bitov, najmä pri uložení logickej nuly s napätím na bit‑linii. Spoločnosť navrhuje tri hlavné opravy: prepracovanie koncových spojov dvierok, vodíkové ošetrenie na opravu defektov a úpravu štruktúry bunky tak, aby sa náboj hromadil pri vyššom napätí. Ďalšie vylepšenia zahŕňajú použitie selektora pre zdieľanie kontaktov medzi vrstvami a špeciálne štíty medzi susednými bit‑linkami, ktoré znižujú rušenie.\n\nSK Hynix čelí úniku dier, ktoré postupne menia logickú nulu na jedničku. Príčinou sú pravdepodobne defekty na rozhraní izolačnej vrstvy spätného dvierka so silikónom. Riešením je silnejší spätný dvierkový potenciál, hoci aj ten má svoje limity. Samsung tiež upozorňuje na komplikácie spojené s presným zarovnaním vrstvových waferov – ak sa kontaktné body nezhodujú, klesá výťažnosť.\n\n## Význam pre AI a budúcnosť pamäťových technológií\n\nRozvoj týchto technológií prichádza v čase, keď SK Hynix oznámil investíciu 10 miliárd USD do fondu zameraného na AI a polovodiče. Ako najväčší výrobca vysokorýchlostnej pamäte (HBM) je spoločnosť kľúčovým hráčom v ekosystéme AI, kde je dopyt po rýchlej pamäti neustále rastúci. Ak sa podarí prekonať technické prekážky, 16‑vrstvové DRAM alebo kapacitátor‑bez bunky môžu výrazne zvýšiť hustotu pamäťových modulov, čo by mohlo zmierniť rastúce ceny pamäte, ktoré sa po roku 2025 výrazne zvýšili."
+  }
+}
