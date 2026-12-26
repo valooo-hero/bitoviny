@@ -1,0 +1,449 @@
+{
+  "slug": "starsie-procesory-amd-ziskaju-vyssi-vykon-vdaka-vymazaniu-kodu",
+  "datum_sprav": "2026-12-25",
+  "dovod_vyberu": "Odstránenie 67 riadkov kódu v Linuxe prináša významné zrýchlenie procesorov AMD Zen 1‑4, čo je dôležité pre vývojárov a používateľov.",
+  "poznamky_pre_editora": "Opravil som nepodložené tvrdenie o značkách Ryzen a EPYC v závere článku, pretože zdroj hovorí všeobecne o procesoroch AMD (Zen 1 až Zen 4).",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý a verne preberá všetky kľúčové technické detaily zo zdrojového článku. Žiadne zásadné nepresnosti ani nepodložené tvrdenia sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 12,
+        "potvrdenych": 11,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 11,
+        "potvrdenych": 11,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 10,
+        "potvrdenych": 10,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Linux 7.5",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Linux 7.5 is set to benefit from a patch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "procesory AMD architektúr Zen 1 až Zen 4",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AMD processors based on Zen 1, 2, 3, and 4 architectures",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "až o osem percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "up to 8% faster",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kiryl Shutsemau",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Meta engineer Kiryl Shutsemau",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "x86/mm: Remove the zapped-entry checks",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "x86/mm: Remove the zapped-entry checks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "odstránenie 67 riadkov kódu",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "simply removes 67 lines of code",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "oštepercentný nárast rýchlosti pri operácii MADV_DONTNEED na zdieľanej pamäti",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "8% faster MADV_DONTNEED on shared memory",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "operácie s anonymnou pamäťou boli rýchlejšie o šesť percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "6% faster operations on anonymous memory",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "munmap() zrýchlila o päť percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "5% faster munmap()",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "prepad výkonu až o 54 percent v MariaDB",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "up to a 54% performance penalty in the worst-case benchmarking scenario (MariaDB)",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "operácií správ pamäte až",
+        "opravene": "operácií správy pamäte až",
+        "dovod": "gramatický pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "zapnutou mitigarčnou technológiou",
+        "opravene": "zapnutou mitigačnou technológiou",
+        "dovod": "preklep v slove",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "osem percent nárast rýchlosti",
+        "opravene": "osempercentný nárast rýchlosti",
+        "dovod": "neobratné vyjadrenie",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "s vypnutými mitigarčnými opatreniami,",
+        "opravene": "s vypnutými mitigačnými opatreniami,",
+        "dovod": "preklep v slove",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zapped-entry",
+        "kontext": "ravu. Tá nesie názov x86/mm: Remove the zapped-entry checks a jej hlavnou úlohou je odstráne",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "checks",
+        "kontext": "e názov x86/mm: Remove the zapped-entry checks a jej hlavnou úlohou je odstránenie 67 ",
+        "navrhy": [
+          "Hečka",
+          "cecka",
+          "cecku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "\nAko",
+        "kontext": "tívnym bezpečnostným opatrením SafeRET.\n\nAko vysvetlil autor patchu, samotné kontrol",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "patchu",
+        "kontext": "opatrením SafeRET.\n\nAko vysvetlil autor patchu, samotné kontroly by v bežných konfigur",
+        "navrhy": [
+          "pachu",
+          "paschu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mitigarčnej",
+        "kontext": " v kóde naďalej zostávali. Pri zapnutej mitigarčnej technológii SRSO tak dochádzalo k nespr",
+        "navrhy": [
+          "imigračnej",
+          "migračnej",
+          "motivačnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "munmap",
+        "kontext": "oli rýchlejšie o šesť percent a funkcia munmap() zrýchlila o päť percent. Na transpare",
+        "navrhy": [
+          "mumaj",
+          "mumák"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "patch",
+        "kontext": "DB, prepad výkonu až o 54 percent. Nový patch pritom túto bezpečnostnú ochranu neodst",
+        "navrhy": [
+          "Pasch",
+          "match",
+          "pach"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mitigačnými",
+        "kontext": ". Zariadenia, ktoré fungujú s vypnutými mitigačnými opatreniami, žiadnu zmenu nezaznamenajú",
+        "navrhy": [
+          "motivačnými"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Budúca verzia operačného systému Linux s označením 7.5 prinesie zaujímavé vylepšenie pre majiteľov procesorov od spoločnosti AMD. Vďaka novej úprave, ktorá vychádza zo zmeny v zdrojovom kóde, dôjde k zrýchleniu určitých operácií správ pamäte až o osem percent. Na novinku upozornil portál Tom's Hardware, pričom celá optimalizácia spočíva v jednoduchom odstránení prebytočných riadkov.\n+Budúca verzia operačného systému Linux s označením 7.5 prinesie zaujímavé vylepšenie pre majiteľov procesorov od spoločnosti AMD. Vďaka novej úprave, ktorá vychádza zo zmeny v zdrojovom kóde, dôjde k zrýchleniu určitých operácií správy pamäte až o osem percent. Na novinku upozornil portál Tom's Hardware, pričom celá optimalizácia spočíva v jednoduchom odstránení prebytočných riadkov.\n@@ -15 +15 @@\n-Kiryl Shutsemau testoval novú opravu vo virtuálnom prostredí KVM na systéme založenom na architektúre Zen 4 so zapnutou ochranou SafeRET. Po aplikovaní zmeny zaznamenal osem percent nárast rýchlosti pri operácii MADV_DONTNEED na zdieľanej pamäti. Operácie s anonymnou pamäťou boli rýchlejšie o šesť percent a funkcia munmap() zrýchlila o päť percent. Na transparentné obrovské stránky pamäte však táto zmena nemala žiadny vplyv.\n+Kiryl Shutsemau testoval novú opravu vo virtuálnom prostredí KVM na systéme založenom na architektúre Zen 4 so zapnutou ochranou SafeRET. Po aplikovaní zmeny zaznamenal osempercentný nárast rýchlosti pri operácii MADV_DONTNEED na zdieľanej pamäti. Operácie s anonymnou pamäťou boli rýchlejšie o šesť percent a funkcia munmap() zrýchlila o päť percent. Na transparentné obrovské stránky pamäte však táto zmena nemala žiadny vplyv.\n@@ -21 +21 @@\n-Zlepšenie výkonu pocítia iba tie systémy, ktoré už majú bezpečnostné opatrenia aktívne zapnuté. Zariadenia, ktoré fungujú s vypnutými mitigarčnými opatreniami, žiadnu zmenu nezaznamenajú. Oprava bola úspešne začlenená do vývojového stromu verzie Linux 7.5. Pre bežných používateľov Linuxu to znamená, že po aktualizácii systému na novú verziu jadra získajú efektívnejšiu správu pamäte na starších generáciách procesorov AMD postavených na architektúrach Zen až Zen 4.\n+Zlepšenie výkonu pocítia iba tie systémy, ktoré už majú bezpečnostné opatrenia aktívne zapnuté. Zariadenia, ktoré fungujú s vypnutými mitigačnými opatreniami, žiadnu zmenu nezaznamenajú. Oprava bola úspešne začlenená do vývojového stromu verzie Linux 7.5. Pre bežných používateľov Linuxu to znamená, že po aktualizácii systému na novú verziu jadra získajú efektívnejšiu správu pamäte na starších generáciách procesorov AMD postavených na architektúrach Zen až Zen 4."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/AMD_Ryzen_5_2600_%2839851733273%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1999-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "AMD Ryzen 5 5500F",
+        "popisok": "AMD Ryzen 5 5500F",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:332,cw:1334,ch:1334,q:80,w:1334/NEtVwmnEYYbsRdAy4b6GBh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "AMD Ryzen 5 5500F",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:110,cw:1778,ch:1334,q:80,w:1778/NEtVwmnEYYbsRdAy4b6GBh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "AMD Ryzen 5 5500F",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/v2/t:105,l:0,cw:1999,ch:1124,q:80,w:1999/NEtVwmnEYYbsRdAy4b6GBh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "AMD Ryzen 5 5500F",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/56vqMYLDaKRHPhHZgbADFR.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Mark Tyson",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "Google Preferred Source",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "AMD Ryzen 5 5500F",
+        "popisok": "AMD Ryzen 5 5500F",
+        "kredit": "(Image credit: Tom's Hardware)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Vlastný obrázok vydavateľa (Tom's Hardware)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tom's Hardware",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Vlastný obrázok vydavateľa (Tom's Hardware)."
+      }
+    ],
+    "dopyty": [
+      "AMD Ryzen processor",
+      "CPU chip",
+      "computer processor"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/AMD_Ryzen_5_2600_%2839851733273%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/d404bbd1-9cd4-42ef-aa53-0f8ee574d8b8/thumb/",
+        "nazov": "AMD Ryzen 5 2600 (39851733273)",
+        "autor": "Fritzchens Fritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=80420076",
+        "povod": "openverse",
+        "dopyt": "AMD Ryzen processor"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Intel_SB80486DX2-50.jpg/1280px-Intel_SB80486DX2-50.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Intel_SB80486DX2-50.jpg/1280px-Intel_SB80486DX2-50.jpg",
+        "nazov": "Intel SB80486DX2-50.jpg",
+        "autor": "Mister rf",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Intel_SB80486DX2-50.jpg",
+        "povod": "wikimedia",
+        "dopyt": "CPU chip"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/NEC_V20_CPU_chip.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5047da21-e031-444a-a0be-068dac25e5ad/thumb/",
+        "nazov": "NEC V20 CPU chip",
+        "autor": "Jud McCranie",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=94939295",
+        "povod": "openverse",
+        "dopyt": "CPU chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/4916/46300749642_217a4cc596_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c1fa527b-0d64-4b84-b2b2-296603073e70/thumb/",
+        "nazov": "Two rows of the “Discover” supercomputer at the NASA Center for Climate Simulation (NCCS) contain more than 4,000 computer processors. Original from NASA. Digitally enhanced by rawpixel.",
+        "autor": "Free Public Domain Illustrations by rawpixel",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/153584064@N07/46300749642",
+        "povod": "openverse",
+        "dopyt": "computer processor"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/AMD_AM5_Socket.png",
+        "nahlad": "https://api.openverse.org/v1/images/789dad42-8b74-42d9-b668-c2717ea454e7/thumb/",
+        "nazov": "AMD AM5 Socket",
+        "autor": "CristoCalis",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=125304288",
+        "povod": "openverse",
+        "dopyt": "AMD Ryzen processor"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/HP-HP9000-PARISC-PA7000-CPU-Chip-Closeup-Project-Mustang.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/3/31/HP-HP9000-PARISC-PA7000-CPU-Chip-Closeup-Project-Mustang.jpg",
+        "nazov": "HP-HP9000-PARISC-PA7000-CPU-Chip-Closeup-Project-Mustang.jpg",
+        "autor": "Thomas Schanz",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:HP-HP9000-PARISC-PA7000-CPU-Chip-Closeup-Project-Mustang.jpg",
+        "povod": "wikimedia",
+        "dopyt": "CPU chip"
+      },
+      {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbnMxNTE2Ni1pbWFnZS1rd3lzMDFjOC5qcGc.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/12bdfa63-78cc-4cde-8155-678b4290b875/thumb/",
+        "nazov": "CPU Chip",
+        "autor": "",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.rawpixel.com/image/5967243/cpu-chip",
+        "povod": "openverse",
+        "dopyt": "CPU chip"
+      },
+      {
+        "url": "https://live.staticflickr.com/4896/46300749352_1accf02d90_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/1d1fc9e9-5196-4386-9b13-9c8e08a29d1e/thumb/",
+        "nazov": "This close-up view highlights one row—approximately 2,000 computer processors—of the “Discover” supercomputer at the NASA Center for Climate Simulation (NCCS). Original from NASA. Digitally enhanced by rawpixel.",
+        "autor": "Free Public Domain Illustrations by rawpixel",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/153584064@N07/46300749352",
+        "povod": "openverse",
+        "dopyt": "computer processor"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic 3D rendering of computer processor architecture with binary code dissolving on a dark background."
+  },
+  "prompt_ilustracie": "Symbolic 3D rendering of computer processor architecture with binary code dissolving on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/04cf3390d25a185bbec742e7d44f18c8",
+  "text_agentov": {
+    "titulok": "Staršie procesory AMD získajú vyšší výkon vďaka vymazaniu kódu",
+    "perex": "Už čoskoro prichádzajúca verzia jadra Linux prináša zaujímavú optimalizáciu pre procesory AMD architektúr Zen 1 až Zen 4. Odstránením prebytočných kontrol sa zrýchlia niektoré operácie s pamäťou.",
+    "telo": "Budúca verzia operačného systému Linux s označením 7.5 prinesie zaujímavé vylepšenie pre majiteľov procesorov od spoločnosti AMD. Vďaka novej úprave, ktorá vychádza zo zmeny v zdrojovom kóde, dôjde k zrýchleniu určitých operácií správy pamäte až o osem percent. Na novinku upozornil portál Tom's Hardware, pričom celá optimalizácia spočíva v jednoduchom odstránení prebytočných riadkov.\n\n## Menej kódu znamená rýchlejšiu prácu\n\nZa touto zmenou stojí inžinier spoločnosti Meta Kiryl Shutsemau, ktorý pripravil špeciálnu opravu. Tá nesie názov x86/mm: Remove the zapped-entry checks a jej hlavnou úlohou je odstránenie 67 riadkov kódu. Tieto riadky obsahovali nadbytočné kontroly, ktoré priamo zaťažovali procesory s aktívnym bezpečnostným opatrením SafeRET.\n\nAko vysvetlil autor patchu, samotné kontroly by v bežných konfiguráciách bez ladiacich nástrojov mali byť prázdne, no volania funkcií v kóde naďalej zostávali. Pri zapnutej mitigarčnej technológii SRSO tak dochádzalo k nesprávnym predikciám vetvenia pri každom takomto volaní, čo zbytočne spomaľovalo systém. Odstránením týchto zbytočných krokov sa správa pamäte na procesoroch s architektúrami Zen 1, Zen 2, Zen 3 a Zen 4 výrazne zefektívnila bez toho, aby bolo nutné pridávať akýkoľvek nový kód.\n\n## Výsledky testovania a bezpečnostný kontext\n\nKiryl Shutsemau testoval novú opravu vo virtuálnom prostredí KVM na systéme založenom na architektúre Zen 4 so zapnutou ochranou SafeRET. Po aplikovaní zmeny zaznamenal osempercentný nárast rýchlosti pri operácii MADV_DONTNEED na zdieľanej pamäti. Operácie s anonymnou pamäťou boli rýchlejšie o šesť percent a funkcia munmap() zrýchlila o päť percent. Na transparentné obrovské stránky pamäte však táto zmena nemala žiadny vplyv.\n\nServer Phoronix vo svojej správe pripomína, že tieto čísla nepredstavujú celkový nárast výkonu procesora alebo operačnej pamäte a reálny dopad na bežné používanie sa ešte len ukáže. Bezpečnostná zraniteľnosť Inception od AMD v minulosti vzbudila veľký rozruch, pričom oficiálna bezpečnostná záplata pre Linux priniesla v extrémnych testoch, ako bol napríklad MariaDB, prepad výkonu až o 54 percent. Nový patch pritom túto bezpečnostnú ochranu neodstraňuje, ale eliminuje chyby predikcie vetvenia, ktoré vznikajú pri spracovaní veľkého množstva pamäte.\n\n## Čo to znamená pre používateľov\n\nZlepšenie výkonu pocítia iba tie systémy, ktoré už majú bezpečnostné opatrenia aktívne zapnuté. Zariadenia, ktoré fungujú s vypnutými mitigačnými opatreniami, žiadnu zmenu nezaznamenajú. Oprava bola úspešne začlenená do vývojového stromu verzie Linux 7.5. Pre bežných používateľov Linuxu to znamená, že po aktualizácii systému na novú verziu jadra získajú efektívnejšiu správu pamäte na starších generáciách procesorov AMD postavených na architektúrach Zen až Zen 4."
+  }
+}
