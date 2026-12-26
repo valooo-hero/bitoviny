@@ -3,14 +3,14 @@ title: Žaloba tvrdí, že obrovské čipy od Cerebras sa opotrebúvajú oveľa 
 perex: Investori zažalovali spoločnosť Cerebras a tvrdia, že jej masívne AI čipy majú výrazne kratšiu životnosť, než firma uvádzala. Správa poukazuje na problémy s prehrievaním a spotrebou.
 sekcia: biznis
 tagy:
-- Cerebras
-- umelá inteligencia
-- súdny spor
-- hardvér
-publikovane: '2026-12-26T04:25:00+00:00'
+  - Cerebras
+  - umelá inteligencia
+  - súdny spor
+  - hardvér
+publikovane: 2026-12-26T12:41:21Z
 obrazok:
   src: /obrazky/zaloba-tvrdi-ze-obrovske-cipy-od-cerebras-sa-opotrebuvaju-ovela-rychlejsie.webp
-  alt: 'Ilustrácia k článku: Žaloba tvrdí, že obrovské čipy od Cerebras sa opotrebúvajú oveľa rýchlejšie'
+  alt: "Ilustrácia k článku: Žaloba tvrdí, že obrovské čipy od Cerebras sa opotrebúvajú oveľa rýchlejšie"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus
+  - nazov: "Tom's Hardware: World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus
 ---
 
 Spoločnosť Cerebras čelí hromadnej žalobe od nespokojného investora, ktorý tvrdí, že jej obrovské procesory pre umelú inteligenciu sa opotrebúvajú omnoho rýchlejšie, než sa uvádzalo počas májovej primárnej ponuky akcií. Podľa podania na federálnom súde v severnej Kalifornii nezodpovedá skutočná životnosť čipov troch až piatich rokov, nad ktorými firma rozdeľuje náklady na vybavenie dátových centier, čo má umelo navyšovať vykazované marže. Žaloba sa zameriava na systém CS-3, pričom nezávislá štúdia univerzity v Harvarde a spoločnosti Meta ukázala, že systém vykazuje pri nečinnosti odber na úrovni 80 percent menovitého výkonu, zatiaľ čo grafické procesory od Nvidie dosahujú okolo 20 percent.
