@@ -1,0 +1,406 @@
+{
+  "slug": "zaloba-tvrdi-ze-obrovske-cipy-od-cerebras-sa-opotrebuvaju-ovela-rychlejsie",
+  "datum_sprav": "2026-12-25",
+  "dovod_vyberu": "Súdny spor okolo najväčšieho AI čipu od Cerebras odhaľuje možné podvody a má veľký dopad na investície do AI hardvéru.",
+  "poznamky_pre_editora": "Opravil som preklep v slove 'uvádzal' a v texte týkajúcom sa počtu jadier som doplnil medzeru na správny formát '900 000 jadier', ktoré sa nachádza v zdrojovom texte.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia presne zodpovedajú poskytnutému zdrojovému článku. Žiadne významné nedostatky ani nepodložené informácie neboli v texte nájdené.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 16,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Správa poukazuje na problémy s prehrievaním a spotrebou.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „draws 80% of its rated power while idle... the mismatch can bend or even crack the chip as the two pull against each other“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Investori zažalovali spoločnosť Cerebras a tvrdят, že jej masívne AI čipy majú výrazne kratšiu životnosť, než firma uvádzala.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A Cerebras investor has sued the company , alleging its wafer-scale AI chip... wears out much faster than it told people",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správa poukazuje na problémy s prehrievaním a spotrebou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "draws 80% of its rated power while idle... the mismatch can bend or even crack the chip as the two pull against each other",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cerebras čelí hromadnej žalobe od nespokojného investora",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A Cerebras investor has sued the company... The proposed class action was filed in federal court",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "májovej primárnej ponuky akcií",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "May IPO",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tri až päť rokov, nad ktorými firma rozdeľuje náklady na vybavenie dátových centier",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "three to five years over which the company spreads the cost of its data center equipment",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "systém CS-3",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Cerebras’ CS-3 system",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "štúdia univerzity Harvard a spoločnosti Meta ukázala, že systém vykazuje pri nečinnosti odber na úrovni 80 percent menovitého výkonu, zatiaľ čo grafické procesory od Nvidie dosahujú okolo 20 percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "a Harvard and Meta study independently says draws 80% of its rated power while idle, against a more typical 20% with Nvidia GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "až 900 000 jadier",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "up to 900,000 cores",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "správy investičnej spoločnosti Culper Research z októbra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "an October report by Culper Research, a short-seller investment firm",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Architekt riešení z firmy Cerebras na júnovom stretnutí vývojárov v Berlíne vysvetlil...",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "One Cerebras solutions architect explained a related mechanism at a developer meetup in Berlin in June.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hlavný architekt a spoluzakladateľ Michael James v novembrovom rozhovore z roku 2025 uviedol...",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Chief architect and co-founder Michael James gives a second reason in a video interview from November 2025.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "reálna životnosť hardvéru je len 1,5 až 2,5 roka",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "pegs real lifespan at 1.5 to 2.5 years",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Starší návrh dokumentov však uvádzal životnosť 1,5 až 3 roky.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "an earlier draft filing gave its computer equipment only 1.5 to 3 years.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cerebras označil odhady za nesprávne a uviedol, že od spustenia v roku 2024 bolo vyradených menej ako 0,5 percenta čipov CS-3",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "fewer than 0.5% of its CS-3 chips have been taken out of service since launching in 2024",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hotový výrobok PariPoser od spoločnosti Paricon Technologies",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it is PariPoser, a thin silicone sheet with metal columns running through it, sold by Paricon Technologies.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokument z roku 2019 potvrdzuje, že Cerebras tento konektor využíval pre svoje obrie čipy",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A 2019 Paricon document does, in fact, say its PariPoser wafer connector “is used by Cerebras for their mammoth ICs”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "súčasný šéf Andrew Feldman minulý mesiac poprel, že by ho kedykoľvek použili v dodaných systémoch",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "CEO Andrew Feldman wrote last month that the company has “never shipped a single system that uses it.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Investori sa môžu pripojiť k prípadu do 22. februára 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Investors have until Feb. 22, 2027, to ask to lead the case",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "súd zatiaľ neurčil triedu hromadnej žaloby",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "no class has been certified yet.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "môže viesť k ohýbaní alebo",
+        "opravene": "môže viesť k ohýbaniu alebo",
+        "dovod": "nesprávny pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "univerzity Harvard a spoločnosti",
+        "opravene": "univerzity v Harvarde a spoločnosti",
+        "dovod": "nesprávna väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "navyšovať",
+        "kontext": "vybavenie dátových centier, čo má umelo navyšovať vykazované marže. Žaloba sa zameriava n",
+        "navrhy": [
+          "narysovať",
+          "navršovať"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "marže",
+        "kontext": "ntier, čo má umelo navyšovať vykazované marže. Žaloba sa zameriava na systém CS-3, pr",
+        "navrhy": [
+          "Mare",
+          "Marie",
+          "Marne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ch čipov, Cerebras ponecháva celý plátok ako jeden procesor, ktorý má až 900 000 jad",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chladnutiu",
+        "kontext": "e „fiktívne operácie“, aby sa zabránilo chladnutiu a následnému praskaniu. To udržiava vys",
+        "navrhy": [
+          "chradnutiu",
+          "ochladnutiu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "stenia v roku 2024 bolo vyradených menej ako 0,5 percenta čipov CS-3, hoci presný po",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Spoločnosť Cerebras čelí hromadnej žalobe od nespokojného investora, ktorý tvrdí, že jej obrovské procesory pre umelú inteligenciu sa opotrebúvajú omnoho rýchlejšie, než sa uvádzalo počas májovej primárnej ponuky akcií. Podľa podania na federálnom súde v severnej Kalifornii nezodpovedá skutočná životnosť čipov troch až piatich rokov, nad ktorými firma rozdeľuje náklady na vybavenie dátových centier, čo má umelo navyšovať vykazované marže. Žaloba sa zameriava na systém CS-3, pričom nezávislá štúdia univerzity Harvard a spoločnosti Meta ukázala, že systém vykazuje pri nečinnosti odber na úrovni 80 percent menovitého výkonu, zatiaľ čo grafické procesory od Nvidie dosahujú okolo 20 percent.\n+Spoločnosť Cerebras čelí hromadnej žalobe od nespokojného investora, ktorý tvrdí, že jej obrovské procesory pre umelú inteligenciu sa opotrebúvajú omnoho rýchlejšie, než sa uvádzalo počas májovej primárnej ponuky akcií. Podľa podania na federálnom súde v severnej Kalifornii nezodpovedá skutočná životnosť čipov troch až piatich rokov, nad ktorými firma rozdeľuje náklady na vybavenie dátových centier, čo má umelo navyšovať vykazované marže. Žaloba sa zameriava na systém CS-3, pričom nezávislá štúdia univerzity v Harvarde a spoločnosti Meta ukázala, že systém vykazuje pri nečinnosti odber na úrovni 80 percent menovitého výkonu, zatiaľ čo grafické procesory od Nvidie dosahujú okolo 20 percent.\n@@ -9 +9 @@\n-Nezvyčajná veľkosť čipov vyplýva z faktu, že kým bežní výrobcovia vyrezávajú z kremíkového plátku viacero menších čipov, Cerebras ponecháva celý plátok ako jeden procesor, ktorý má až 900 000 jadier. Pri zahrievaní sa kremík a doska plošných spojov pod ním rozťahujú odlišne, čo môže viesť k ohýbaní alebo až praskaniu materiálu. Žaloba tvrdí, že firma tieto problémy nikdy celkom nevyriešila a čipy preto vykonávajú neustále „fiktívne operácie“, aby sa zabránilo chladnutiu a následnému praskaniu. To udržiava vysokú spotrebu energie aj v čase nečinnosti, čo podľa sťažnosti urýchľuje opotrebovanie hardvéru.\n+Nezvyčajná veľkosť čipov vyplýva z faktu, že kým bežní výrobcovia vyrezávajú z kremíkového plátku viacero menších čipov, Cerebras ponecháva celý plátok ako jeden procesor, ktorý má až 900 000 jadier. Pri zahrievaní sa kremík a doska plošných spojov pod ním rozťahujú odlišne, čo môže viesť k ohýbaniu alebo až praskaniu materiálu. Žaloba tvrdí, že firma tieto problémy nikdy celkom nevyriešila a čipy preto vykonávajú neustále „fiktívne operácie“, aby sa zabránilo chladnutiu a následnému praskaniu. To udržiava vysokú spotrebu energie aj v čase nečinnosti, čo podľa sťažnosti urýchľuje opotrebovanie hardvéru."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Cerebras",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Cerebras): pravdepodobne tlačový materiál."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/3iuLGs9QCCixcCXDEwQHMM-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Bar chart of idle power as a share of rated power: Cerebras CS-3 80%, SambaNova SN-30 40%, Intel Gaudi 1 30%, Nvidia A100 and H100 20%, AMD MI300 20%",
+        "popisok": "",
+        "kredit": "(Image credit: Tom’s Hardware)",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Tom’s Hardware."
+      }
+    ],
+    "dopyty": [
+      "Cerebras chip",
+      "AI accelerator",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/2f2a8e92-470e-48ac-82b3-e2dc4947d104/thumb/",
+        "nazov": "Raspberry Pi 5 Hailo AI Accelerator Module",
+        "autor": "RetroEditor",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149564777",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/AI_Accelerators_Component_hardware-Pic_for_use.png",
+        "nahlad": "https://api.openverse.org/v1/images/109bf8da-7bde-442e-981b-f1a2ca229cee/thumb/",
+        "nazov": "AI Accelerators Component hardware-Pic for use",
+        "autor": "BobbyJSmith1972",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=177844380",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2240/2354758874_5b2345d238_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ceaa27e3-04f5-459c-a3da-a6cde058917c/thumb/",
+        "nazov": "Technical Session # 7 : Neural Network and Brain Modeling",
+        "autor": "brewbooks",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/93452909@N00/2354758874",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic 3D render of a massive wafer-scale silicon chip glowing with power nodes, surrounded by abstract legal and financial chart elements."
+  },
+  "prompt_ilustracie": "Symbolic 3D render of a massive wafer-scale silicon chip glowing with power nodes, surrounded by abstract legal and financial chart elements.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/56610b552cfc402d706e72544486aab4",
+  "text_agentov": {
+    "titulok": "Žaloba tvrdí, že obrovské čipy od Cerebras sa opotrebúvajú oveľa rýchlejšie",
+    "perex": "Investori zažalovali spoločnosť Cerebras a tvrdia, že jej masívne AI čipy majú výrazne kratšiu životnosť, než firma uvádzala. Správa poukazuje na problémy s prehrievaním a spotrebou.",
+    "telo": "Spoločnosť Cerebras čelí hromadnej žalobe od nespokojného investora, ktorý tvrdí, že jej obrovské procesory pre umelú inteligenciu sa opotrebúvajú omnoho rýchlejšie, než sa uvádzalo počas májovej primárnej ponuky akcií. Podľa podania na federálnom súde v severnej Kalifornii nezodpovedá skutočná životnosť čipov troch až piatich rokov, nad ktorými firma rozdeľuje náklady na vybavenie dátových centier, čo má umelo navyšovať vykazované marže. Žaloba sa zameriava na systém CS-3, pričom nezávislá štúdia univerzity v Harvarde a spoločnosti Meta ukázala, že systém vykazuje pri nečinnosti odber na úrovni 80 percent menovitého výkonu, zatiaľ čo grafické procesory od Nvidie dosahujú okolo 20 percent.\n\n## Problémy s rozťažnosťou materiálu\n\nNezvyčajná veľkosť čipov vyplýva z faktu, že kým bežní výrobcovia vyrezávajú z kremíkového plátku viacero menších čipov, Cerebras ponecháva celý plátok ako jeden procesor, ktorý má až 900 000 jadier. Pri zahrievaní sa kremík a doska plošných spojov pod ním rozťahujú odlišne, čo môže viesť k ohýbaniu alebo až praskaniu materiálu. Žaloba tvrdí, že firma tieto problémy nikdy celkom nevyriešila a čipy preto vykonávajú neustále „fiktívne operácie“, aby sa zabránilo chladnutiu a následnému praskaniu. To udržiava vysokú spotrebu energie aj v čase nečinnosti, čo podľa sťažnosti urýchľuje opotrebovanie hardvéru.\n\nTieto obvinenia vychádzajú predovšetkým zo správy investičnej spoločnosti Culper Research z októbra, ktorá na poklese akcií Cerebras môže profitovať. Architekt riešení z firmy Cerebras na júnovom stretnutí vývojárov v Berlíne vysvetlil, že ak funguje len jeden roh čipu, materiál sa môže zakriviť a poškodiť, pričom riešením je spúšťanie fiktívnych výpočtov na zvyšku plochy. Hlavný architekt a spoluzakladateľ Michael James v novembrovom rozhovore z roku 2025 uviedol, že fiktívne operácie pomáhajú jemnejšie znižovať výkon, ak sa jadrá vypínajú prirýchlo. Firma uviedla, že ide o nástroj na vyhladzovanie výkonu a udržiavanie stabilnej teploty plátku.\n\n## Sporné materiály a odhady životnosti\n\nPodľa správy Culper Research je reálna životnosť hardvéru len 1,5 až 2,5 roka, čo zaostáva za údajmi v dokumentoch k IPO, ktoré hovorili o troch až piatich rokoch. Starší návrh dokumentov však uvádzal životnosť 1,5 až 3 roky. Predĺženie tohto obdobia malo podľa žaloby nadhodnotiť finančnú výkonnosť spoločnosti. Cerebras označil odhady za nesprávne a uviedol, že od spustenia v roku 2024 bolo vyradených menej ako 0,5 percenta čipov CS-3, hoci presný počet fungujúcich zariadení nešpecifikoval.\n\nŽaloba tiež spochybňuje pôvod materiálov, ktoré zabezpečujú rozhranie medzi kremíkom a doskou plošných spojov. Firma v dokumentoch tvrdila, že vyvinula unikátne materiály, no žaloba tvrdí, že ide o hotový výrobok PariPoser od spoločnosti Paricon Technologies. Dokument z roku 2019 potvrdzuje, že Cerebras tento konektor využíval pre svoje obrie čipy, avšak súčasný šéf Andrew Feldman minulý mesiac poprel, že by ho kedykoľvek použili v dodaných systémoch. Investori sa môžu pripojiť k prípadu do 22. februára 2027 a súd zatiaľ neurčil triedu hromadnej žaloby."
+  }
+}
