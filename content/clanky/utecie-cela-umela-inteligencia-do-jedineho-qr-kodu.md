@@ -3,14 +3,14 @@ title: Utečie celá umelá inteligencia do jediného QR kódu?
 perex: Výskumníci z Nepálu úspešne vtlačili celý model na prevod textu na reč do štandardného QR kódu. Celá technológia má veľkosť 2 795 bajtov.
 sekcia: ai
 tagy:
-- AI
-- QR kód
-- text-to-speech
-- Ampixa Labs
-publikovane: '2026-12-26T04:36:49+00:00'
+  - AI
+  - QR kód
+  - text-to-speech
+  - Ampixa Labs
+publikovane: 2026-12-26T12:41:08Z
 obrazok:
   src: /obrazky/utecie-cela-umela-inteligencia-do-jedineho-qr-kodu.webp
-  alt: 'Ilustrácia k článku: Utečie celá umelá inteligencia do jediného QR kódu?'
+  alt: "Ilustrácia k článku: Utečie celá umelá inteligencia do jediného QR kódu?"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: AI lab crams an entire text-to-speech AI into a 2,795-byte QR code'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download
+  - nazov: "Tom's Hardware: AI lab crams an entire text-to-speech AI into a 2,795-byte QR code"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download
 ---
 
 Tím výskumníkov s názvom Ampixa Labs pôsobiaci v Nepáli dokázal umiestniť kompletný model umelej inteligencie určený na prevod textu na reč do jediného QR kódu. Ako uviedol portál Tom's Hardware, tento netradičný projekt nesie názov sanoTTS, pričom slovo „sano“ znamená v nepálčine „malý“. Celý model zaberá iba 2 795 bajtov a obsahuje 8 979 parametrov.
