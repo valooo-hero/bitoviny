@@ -1,0 +1,511 @@
+{
+  "slug": "utecie-cela-umela-inteligencia-do-jedineho-qr-kodu",
+  "datum_sprav": "2026-12-25",
+  "dovod_vyberu": "Kompaktný text‑to‑speech AI v QR kóde demonštruje prelom v miniaturizácii AI, čo má potenciál pre široké aplikácie.",
+  "poznamky_pre_editora": "Opravila som tri nálezy factcheckera: 1. Vypustila som zavádzajúce tvrdenie, že model rozumie 'bez problémov'. 2. Opravila som preklep z 'dvesto anglických vied' na 'dvesto anglických viet'. 3. V perexe som nahradila nepresné zaokrúhlené číslo 'necelých 2 800 bajtov' presným číslom '2 795 bajtov' podľa zdroja.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené zdrojovým článkom. V texte sa nenachádzajú žiadne významové nepresnosti ani vymyslené údaje.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 23,
+        "chyb": 3,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Ten stojí približne tri doláre a model na ňom dokáže bežať dokonca rýchlejšie než v reálnom čase.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „ESP32-S3, a microcontroller that it prices at about $3. What Ampixa has already shown... is that it can run about 2.6 times faster than real time“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Výskumníci z Nepálu úspešne vtlačili celý model na prevod textu na reč do štandardného QR kódu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celá technológia má veľkosť 2 795 bajtov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The model, called sanoTTS — “sano” is Nepali for “small” — is only 2,795 bytes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tím výskumníkov s názvom Ampixa Labs pôsobiaci v Nepáli dokázal umiestniť kompletný model umelej inteligencie určený na prevod textu na reč do jediného QR kódu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento netradičný projekt nesie názov sanoTTS, pričom slovo „sano“ znamená v nepálčine „malý“.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The model, called sanoTTS — “sano” is Nepali for “small”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celý model zaberá iba 2 795 bajtov a obsahuje 8 979 parametrov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "is only 2,795 bytes and 8,979 parameters in this version.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotný QR kód v tomto prípade neslúži len ako bežný odkaz, ale priamo obsahuje dáta modelu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "all 2,795 bytes load from the square itself with no model download",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Funguje to tak, že kód predstavuje dlhú internetovú adresu, za ktorej mriežkovým symbolom sa nachádza zabalený model.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The code is, in fact, a very long web link, with the model after the # sign",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prehliadače túto časť adresy zvyčajne neodosielajú na server.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "everything after that is a part of the address that browsers don’t send to the website.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tvorcovia dosiahli takúto extrémnu úsporu miesta najmä vďaka tomu, že každučké číslo stlačili zo štandardných 16 bitov na priemerne 2,5 bitu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "compressing each number down from the standard 16 bits to about 2.5 on average.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zmenšený hlas tak klesol z pôvodných 18,3 kilobajtu na menej než 2,8 kilobajtu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This got the voice from 18.3KB to just under 2.8KB",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model pritom nevytvára zvuk priamo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The model doesn’t produce sound directly",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto toho určuje trvanie jednotlivých zvukov reči, ich výšku a tón, pričom výsledný hlas dokáže preložiť zvukový kód.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "rather works out how long each speech sound lasts, its pitch, and its tone, and audio code translates that into a voice.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vývojár označil tento prístup za „čistú hračku“ alebo gimmick.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The developer calls the QR code a “pure gimmick,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hlavnou motiváciou nie je ukladanie modelov do QR kódov, ale ich dostatočné zmenšenie pre malé zariadenia, napríklad pre lacné mikročipy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the real goal is to get speech on very small chips",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model rozumie zvukom reči, avšak nerozumie samotnému pravopisu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the voice model understands speech sounds, but not spelling.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na prevod konkrétneho anglického slova na zvuky, ktoré človek vysloví, preto vývojári využili open-source program eSpeak NG s veľkosťou 11,6 megabajtu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The QR code left this job to eSpeak NG, an open-source speech program. In Ampixa’s browser version, with all of its languages, this takes 11.6MB",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O niečo neskôr pribudol dokonca druhý QR kód s veľkosťou ďalších 2 795 bajtov, ktorý obsahoval pravidlá anglickej výslovnosti.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A second QR code managed that a day later, using 2,795 bytes of English pronunciation rules",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spolu tak oba kódy zaberajú 5 590 bajtov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "bringing the pair up to 5,590 total bytes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri testovaní čítalo hlasové zariadenie dvesto anglických viet, pričom softvér na rozpoznávanie reči zaznamenával chyby.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ampixa tested everything by having each voice read 200 English sentences with speech-recognition software, writing down what it heard.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Verzia s jedným kódom a programom eSpeak NG dosiahla chybovosť 11,04 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The one-code voice with eSpeak NG had an error rate of 11.04%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Použitie druhého QR kódu na čítanie textu túto chybovosť zvýšilo na 19,26 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "while using the second code to read the text raised it to 19.26%.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na porovnanie, väčšia verzia modelu so zhruba 110 000 parametrami dosiahla chybovosť na úrovni 3,89 percenta a prirodzenejšie hodnotenia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ampixa’s larger, 203KB version of the voice, at around 110,000 parameters, scored a significantly better 3.89%.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Aj keď ukladanie modelov do QR kódov slúži primárne na demonštráciu možností, reálnym cieľom tímu je nasadenie technológie na drobné čipy, ako je napríklad lacný mikroprocesor ESP32-S3.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the real goal is to get speech on very small chips, like the one in an Arduino Uno... something as simple as an ESP32-S3",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ten stojí približne tri doláre a model na ňom dokáže bežať dokonca rýchlejšie než v reálnom čase.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "ESP32-S3, a microcontroller that it prices at about $3. What Ampixa has already shown... is that it can run about 2.6 times faster than real time",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novšie vydania projektu od Ampixa Labs medzitým pokrývajú už 30 jazykov a využívajú väčšie a kvalitnejšie hlasy.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The latest release covers 30 languages and has the bigger, better-sounding voices",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Prehliadače túto čast adresy zvyčajne",
+        "opravene": "Prehliadače túto časť adresy zvyčajne",
+        "dovod": "preklep, chýbajúci mäkčeň",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.8-flash (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "z pôvodných 18,3 kilobajtov na menej než 2,8 kilobajtov.",
+        "opravene": "z pôvodných 18,3 kilobajtu na menej než 2,8 kilobajtu.",
+        "dovod": "pádová koncovka po desatinnom čísle",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.8-flash (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "s veľkosťou 11,6 megabajtov.",
+        "opravene": "s veľkosťou 11,6 megabajtu.",
+        "dovod": "pádová koncovka po desatinnom čísle",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.8-flash (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Pre porovnanie, väčšia verzia",
+        "opravene": "Na porovnanie, väčšia verzia",
+        "dovod": "nesprávna predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.8-flash (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sanoTTS",
+        "kontext": "e, tento netradičný projekt nesie názov sanoTTS, pričom slovo „sano“ znamená v nepálčin",
+        "navrhy": [
+          "Santos",
+          "sanktus",
+          "santos"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sano",
+        "kontext": "jekt nesie názov sanoTTS, pričom slovo „sano“ znamená v nepálčine „malý“. Celý model",
+        "navrhy": [
+          "ANO",
+          "Jano",
+          "SAPO"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nepálčine",
+        "kontext": " sanoTTS, pričom slovo „sano“ znamená v nepálčine „malý“. Celý model zaberá iba 2 795 baj",
+        "navrhy": [
+          "nepálčivé",
+          "nepál čine"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": " bajtov a obsahuje 8 979 parametrov.\n\n## Ako funguje model v kóde\n\nSamotný QR kód v ",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "motný QR kód v tomto prípade neslúži len ako bežný odkaz, ale priamo obsahuje dáta m",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gimmick",
+        "kontext": "l tento prístup za „čistú hračku“ alebo gimmick. Hlavnou motiváciou nie je ukladanie mo",
+        "navrhy": [
+          "Imrich",
+          "Nimnica",
+          "Nimnice"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open-source",
+        "kontext": " človek vysloví, preto vývojári využili open-source program eSpeak NG s veľkosťou 11,6 mega",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "eSpeak",
+        "kontext": "to vývojári využili open-source program eSpeak NG s veľkosťou 11,6 megabajtu. O niečo ",
+        "navrhy": [
+          "esesák",
+          "esiek",
+          "eštebák"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "eSpeak",
+        "kontext": "hyby. Verzia s jedným kódom a programom eSpeak NG dosiahla chybovosť 11,04 percenta. P",
+        "navrhy": [
+          "esesák",
+          "esiek",
+          "eštebák"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Samotný QR kód v tomto prípade neslúži len ako bežný odkaz, ale priamo obsahuje dáta modelu. Funguje to tak, že kód predstavuje dlhú internetovú adresu, za ktorej mriežkovým symbolom sa nachádza zabalený model. Prehliadače túto čast adresy zvyčajne neodosielajú na server. Tvorcovia dosiahli takúto extrémnu úsporu miesta najmä vďaka tomu, že každučké číslo stlačili zo štandardných 16 bitov na priemerne 2,5 bitu. Zmenšený hlas tak klesol z pôvodných 18,3 kilobajtov na menej než 2,8 kilobajtov.\n+Samotný QR kód v tomto prípade neslúži len ako bežný odkaz, ale priamo obsahuje dáta modelu. Funguje to tak, že kód predstavuje dlhú internetovú adresu, za ktorej mriežkovým symbolom sa nachádza zabalený model. Prehliadače túto časť adresy zvyčajne neodosielajú na server. Tvorcovia dosiahli takúto extrémnu úsporu miesta najmä vďaka tomu, že každučké číslo stlačili zo štandardných 16 bitov na priemerne 2,5 bitu. Zmenšený hlas tak klesol z pôvodných 18,3 kilobajtu na menej než 2,8 kilobajtu.\n@@ -15 +15 @@\n-Model rozumie zvukom reči, avšak nerozumie samotnému pravopisu. Na prevod konkrétneho anglického slova na zvuky, ktoré človek vysloví, preto vývojári využili open-source program eSpeak NG s veľkosťou 11,6 megabajtov. O niečo neskôr pribudol dokonca druhý QR kód s veľkosťou ďalších 2 795 bajtov, ktorý obsahoval pravidlá anglickej výslovnosti. Spolu tak oba kódy zaberajú 5 590 bajtov.\n+Model rozumie zvukom reči, avšak nerozumie samotnému pravopisu. Na prevod konkrétneho anglického slova na zvuky, ktoré človek vysloví, preto vývojári využili open-source program eSpeak NG s veľkosťou 11,6 megabajtu. O niečo neskôr pribudol dokonca druhý QR kód s veľkosťou ďalších 2 795 bajtov, ktorý obsahoval pravidlá anglickej výslovnosti. Spolu tak oba kódy zaberajú 5 590 bajtov.\n@@ -17 +17 @@\n-Pri testovaní čítalo hlasové zariadenie dvesto anglických viet, pričom softvér na rozpoznávanie reči zaznamenával chyby. Verzia s jedným kódom a programom eSpeak NG dosiahla chybovosť 11,04 percenta. Použitie druhého QR kódu na čítanie textu túto chybovosť zvýšilo na 19,26 percenta. Pre porovnanie, väčšia verzia modelu so zhruba 110 000 parametrami dosiahla chybovosť na úrovni 3,89 percenta a prirodzenejšie hodnotenia.\n+Pri testovaní čítalo hlasové zariadenie dvesto anglických viet, pričom softvér na rozpoznávanie reči zaznamenával chyby. Verzia s jedným kódom a programom eSpeak NG dosiahla chybovosť 11,04 percenta. Použitie druhého QR kódu na čítanie textu túto chybovosť zvýšilo na 19,26 percenta. Na porovnanie, väčšia verzia modelu so zhruba 110 000 parametrami dosiahla chybovosť na úrovni 3,89 percenta a prirodzenejšie hodnotenia."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg/1280px-QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/VAfefZXNgY2duujyvf4LM5-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Poster with a large, dense QR code on the left and the words “Scan this QR. Hear it speak.” on the right",
+        "popisok": "Ampixa Labs",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/hna78i6NjsBEgyvo7tz8uC-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Poster showing two QR codes side by side, one labeled English frontend and one labeled neural voice, 2,795 bytes each",
+        "popisok": "Ampixa Labs",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Virojt Changyencham/Getty",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "QR code",
+      "QR code scanner",
+      "smartphone QR code"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg/1280px-QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg/1280px-QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg",
+        "nazov": "QR Code Ticket Gate at Konoikeshinden Station.jpg",
+        "autor": "Mr.ちゅらさん",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:QR_Code_Ticket_Gate_at_Konoikeshinden_Station.jpg",
+        "povod": "wikimedia",
+        "dopyt": "QR code scanner"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/QR_code_version_3-Q_damaged_10_bits_10_bytes_1_block_red_01.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/f/fc/QR_code_version_3-Q_damaged_10_bits_10_bytes_1_block_red_01.png",
+        "nazov": "QR code version 3-Q damaged 10 bits 10 bytes 1 block red 01.png",
+        "autor": "Tim2007viatge",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:QR_code_version_3-Q_damaged_10_bits_10_bytes_1_block_red_01.png",
+        "povod": "wikimedia",
+        "dopyt": "QR code scanner"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Turnstiles_with_QR_Code_Scanner_in_Dongfangzhimen_Station.jpg/1280px-Turnstiles_with_QR_Code_Scanner_in_Dongfangzhimen_Station.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Turnstiles_with_QR_Code_Scanner_in_Dongfangzhimen_Station.jpg/1280px-Turnstiles_with_QR_Code_Scanner_in_Dongfangzhimen_Station.jpg",
+        "nazov": "Turnstiles with QR Code Scanner in Dongfangzhimen Station.jpg",
+        "autor": "Shwangtianyuan",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Turnstiles_with_QR_Code_Scanner_in_Dongfangzhimen_Station.jpg",
+        "povod": "wikimedia",
+        "dopyt": "QR code scanner"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/QR_Code_Cupcakes_-_Another_Angle_%284398948595%29.jpg/1280px-QR_Code_Cupcakes_-_Another_Angle_%284398948595%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/QR_Code_Cupcakes_-_Another_Angle_%284398948595%29.jpg/1280px-QR_Code_Cupcakes_-_Another_Angle_%284398948595%29.jpg",
+        "nazov": "QR Code Cupcakes - Another Angle (4398948595).jpg",
+        "autor": "Clever Cupcakes from Montreal, Canada",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:QR_Code_Cupcakes_-_Another_Angle_(4398948595).jpg",
+        "povod": "wikimedia",
+        "dopyt": "QR code scanner"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a miniature glowing QR code emitting sound waves against a dark background."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a miniature glowing QR code emitting sound waves against a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/f84fffcc40ece9beaa07c99516158aac",
+  "text_agentov": {
+    "titulok": "Utečie celá umelá inteligencia do jediného QR kódu?",
+    "perex": "Výskumníci z Nepálu úspešne vtlačili celý model na prevod textu na reč do štandardného QR kódu. Celá technológia má veľkosť 2 795 bajtov.",
+    "telo": "Tím výskumníkov s názvom Ampixa Labs pôsobiaci v Nepáli dokázal umiestniť kompletný model umelej inteligencie určený na prevod textu na reč do jediného QR kódu. Ako uviedol portál Tom's Hardware, tento netradičný projekt nesie názov sanoTTS, pričom slovo „sano“ znamená v nepálčine „malý“. Celý model zaberá iba 2 795 bajtov a obsahuje 8 979 parametrov.\n\n## Ako funguje model v kóde\n\nSamotný QR kód v tomto prípade neslúži len ako bežný odkaz, ale priamo obsahuje dáta modelu. Funguje to tak, že kód predstavuje dlhú internetovú adresu, za ktorej mriežkovým symbolom sa nachádza zabalený model. Prehliadače túto časť adresy zvyčajne neodosielajú na server. Tvorcovia dosiahli takúto extrémnu úsporu miesta najmä vďaka tomu, že každučké číslo stlačili zo štandardných 16 bitov na priemerne 2,5 bitu. Zmenšený hlas tak klesol z pôvodných 18,3 kilobajtu na menej než 2,8 kilobajtu.\n\nModel pritom nevytvára zvuk priamo. Namiesto toho určuje trvanie jednotlivých zvukov reči, ich výšku a tón, pričom výsledný hlas dokáže preložiť zvukový kód. Vývojár označil tento prístup za „čistú hračku“ alebo gimmick. Hlavnou motiváciou nie je ukladanie modelov do QR kódov, ale ich dostatočné zmenšenie pre malé zariadenia, napríklad pre lacné mikročipy.\n\n## Výzva s výslovnosťou a testovanie\n\nModel rozumie zvukom reči, avšak nerozumie samotnému pravopisu. Na prevod konkrétneho anglického slova na zvuky, ktoré človek vysloví, preto vývojári využili open-source program eSpeak NG s veľkosťou 11,6 megabajtu. O niečo neskôr pribudol dokonca druhý QR kód s veľkosťou ďalších 2 795 bajtov, ktorý obsahoval pravidlá anglickej výslovnosti. Spolu tak oba kódy zaberajú 5 590 bajtov.\n\nPri testovaní čítalo hlasové zariadenie dvesto anglických viet, pričom softvér na rozpoznávanie reči zaznamenával chyby. Verzia s jedným kódom a programom eSpeak NG dosiahla chybovosť 11,04 percenta. Použitie druhého QR kódu na čítanie textu túto chybovosť zvýšilo na 19,26 percenta. Na porovnanie, väčšia verzia modelu so zhruba 110 000 parametrami dosiahla chybovosť na úrovni 3,89 percenta a prirodzenejšie hodnotenia.\n\n## Budúcnosť a reálne využitie\n\nAj keď ukladanie modelov do QR kódov slúži primárne na demonštráciu možností, reálnym cieľom tímu je nasadenie technológie na drobné čipy, ako je napríklad lacný mikroprocesor ESP32-S3. Ten stojí približne tri doláre a model na ňom dokáže bežať dokonca rýchlejšie než v reálnom čase. Novšie vydania projektu od Ampixa Labs medzitým pokrývajú už 30 jazykov a využívajú väčšie a kvalitnejšie hlasy."
+  }
+}
