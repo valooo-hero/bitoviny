@@ -1,0 +1,456 @@
+{
+  "slug": "google-objavil-bezpecnostne-zadne-dvierka-v-nastroji-anacron",
+  "datum_sprav": "2026-12-25",
+  "dovod_vyberu": "Objavený backdoor Anacron v populárnych Linux distribúciách predstavuje vážnu bezpečnostnú hrozbu pre používateľov v EU.",
+  "poznamky_pre_editora": "Zdroj neuvádza presný dátum zverejnenia správy na OpenWall inak ako slovom „Thursday“, ale keďže článok vyšiel 25. decembra 2026, ide o tento kontext. Všetky technické detaily, názvy verzií a mená sú presne prevzaté zo zdroja.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne kopíruje informácie zo zdrojového článku bez akýchkoľvek faktických chýb. Všetky overiteľné tvrdenia majú priamu oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Google objavil bezpečnostné zadné dvierka v nástroji Anacron",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bezpečnostní experti zo spoločnosti Google našli v softvéri Anacron pre Linux skrytý kód, ktorý útočníkom umožňuje získať najvyššie oprávnenia. Ohrozené sú aj distribúcie Debian či Ubuntu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém, ktorý dostal označenie CVE-2026-159651, sa týka verzií Anacron 2.3-46 až 2.3-53.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto zraniteľné verzie sa šírili prostredníctvom nestabilných, testovacích a experimentálnych vetiev distribúcie Debian.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "distributed through Debian's unstable, testing, and experimental branches",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasná stabilná verzia systému s názvom Debian 13 alebo Trixie obsahuje staršiu verziu 2.3-43, ktorá vyšla ešte pred pridaním škodlivého kódu, a preto zostáva nedotknutá.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ohrozený balík sa však dostal aj do stabilnej distribúcie Ubuntu 26.10 a taktiež do systému Kali Linux, ktorý príslušný balík prevzal z Debianu koncom decembra.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Škodlivý kód pridal do projektu jednotlivec vystupujúci pod menom Henri P.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The malicious code was introduced by a person named \"Henri P\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Urobil tak prostredníctvom príspevku, ktorý formálne slúžil na opravu nahlásenej chyby.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "through a commit that claimed to fix a bug report submitted by the same person.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Popis zmeny vtedy uvádzal pridanie možnosti generovať haš skriptov na kontrolu pred spustením úloh a úpravu možností protokolovania.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Adds option to generate hash of job scripts for anacron to check before running jobs. Updates logging options for more helpful error messages and easier debugging",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V skutočnosti však zmeny obsahovali skrytý kód rozložený vo viacerých častiach vrátane funkcií na spracovanie konfigurácií, overovanie hašov a odosielanie e-mailových upozornení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the backdoor was concealed across different parts of Anacron's source code, including functions used to parse configuration files, verify file hashes, execute scheduled jobs, and send email notifications.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa výskumníka Charlieho Schaezleina zo spoločnosti Google systém kontroloval prítomnosť špecifického 4-kilobajtového súboru v adresári /tmp s názvom odvodeným od systémového času.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the backdoor checks for a 4KB file in the Linux /tmp directory with a specific filename in the format /tmp/anacron-XXXXXXX, with XXXXXXX generated from the system time.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak tento súbor systém našiel, zadné dvierka dekódovali reťazec v kódovaní Base64 a porovnali jeho haš SHA256 s očakávanou hodnotou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "If the file is found, the backdoor retrieves a Base64-encoded string concealed within an error message in Anacron's source code and decodes it to determine the payload's SHA256 hash.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade zhody sa obsah súboru vykonal ako príkaz s oprávneniami používateľa root, pričom sa využila funkcia e-mailových upozornení aplikácie Anacron.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "If the hashes match, the malicious code uses Anacron's email notification feature to execute the file's contents as a command with root privileges.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keďže adresár /tmp býva bežne prístupný pre bežných používateľov, útočník s nízkym oprávnením mohol túto zraniteľnosť zneužiť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "As the /tmp directory is usually accessible to unprivileged users and processes, threat actors who have already gained low-level access to a Linux system could potentially use the backdoor to gain root privileges.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google zverejnil svoje zistenia v správe pre mailingovú listinu OpenWall.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In a report published to the OpenWall mailing list on Thursday, Google Security researcher Charlie Schaezlein revealed",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O svojom objave informoval Debian Security Team súkromne, pričom člen tohto tímu Sébastien Delafond už na druhý deň vydal novú verziu Anacron 2.3-53.1.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google privately disclosed its findings to the Debian Security Team on December 23, 2026. The following day, Debian Security Team member Sébastien Delafond removed the backdoor in Anacron version 2.3-53.1",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto aktualizácia pôvodný škodlivý kód odstránila a vrátila kód do stavu pred problematickým príspevkom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "reverting the malicious commit introduced a year earlier.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Distribúcia Kali Linux následne importovala opravený balík.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ nie je úplne jasné, či sa toto zlyhanie bezprostredne premietlo do reálnych útokov v praxi, alebo či ho stihli prevziať aj ďalšie nadväzujúce linuxové distribúcie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "It is currently unclear whether the backdoor was ever used in attacks or if any downstream Linux distributions incorporated the affected packages.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google počas testovania overil funkčnosť zadných dvierok úpravou zraniteľného binárneho súboru, pričom sa mu podarilo úspešne spustiť príkaz s oprávneniami root bez potreby nastavovania akýchkoľvek legitímnych naplánovaných úloh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google confirmed the backdoor's functionality by modifying a vulnerable Anacron binary to accept a test payload. During testing, the researchers successfully executed a command with root privileges without configuring any legitimate scheduled tasks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používateľom, ktorí používajú ovplyvnené verzie softvéru, sa odporúča čo najskôr prejsť na opravenú verziu a skontrolovať svoje systémy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Users running affected versions of Anacron should upgrade to a package containing the fix and check their systems for signs of compromise.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "root",
+        "kontext": "šiť ich oprávnenia až na úroveň správcu root. Problém, ktorý dostal označenie CVE-20",
+        "navrhy": [
+          "Foot",
+          "Robot",
+          "foot"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": " prevzal z Debianu koncom decembra. \n\n## Ako zadné dvierka fungovali\n\nŠkodlivý kód p",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "haš",
+        "kontext": "edy uvádzal pridanie možnosti generovať haš skriptov na kontrolu pred spustením úlo",
+        "navrhy": [
+          "has",
+          "AS",
+          "Aš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hašov",
+        "kontext": "na spracovanie konfigurácií, overovanie hašov a odosielanie e-mailových upozornení. \n",
+        "navrhy": [
+          "Hádov",
+          "Kašov",
+          "Sasov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tmp",
+        "kontext": "kého 4-kilobajtového súboru v adresári /tmp s názvom odvodeným od systémového času.",
+        "navrhy": [
+          "MP",
+          "imp",
+          "temp"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "haš",
+        "kontext": "azec v kódovaní Base64 a porovnali jeho haš SHA256 s očakávanou hodnotou. V prípade",
+        "navrhy": [
+          "has",
+          "AS",
+          "Aš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " V prípade zhody sa obsah súboru vykonal ako príkaz s oprávneniami používateľa root,",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "root",
+        "kontext": "l ako príkaz s oprávneniami používateľa root, pričom sa využila funkcia e-mailových ",
+        "navrhy": [
+          "Foot",
+          "Robot",
+          "foot"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tmp",
+        "kontext": "rnení aplikácie Anacron. Keďže adresár /tmp býva bežne prístupný pre bežných použív",
+        "navrhy": [
+          "MP",
+          "imp",
+          "temp"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mailingovú",
+        "kontext": "e zverejnil svoje zistenia v správe pre mailingovú listinu OpenWall. O svojom objave infor",
+        "navrhy": [
+          "malinovú",
+          "šilingovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "root",
+        "kontext": "o úspešne spustiť príkaz s oprávneniami root bez potreby nastavovania akýchkoľvek le",
+        "navrhy": [
+          "Foot",
+          "Robot",
+          "foot"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/3733/14285529772_aa824b5e39_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/security/l/linux/anacron-backdoor/anacron-backdoor.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Commit adding the Anacron backdoor",
+        "popisok": "Commit adding the Anacron backdoor",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Anacron screenshot",
+      "Linux terminal",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/3733/14285529772_aa824b5e39_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/65517a58-1d34-436d-a981-dd4b16dee524/thumb/",
+        "nazov": "Linux Terminal - Guake",
+        "autor": "xmodulo",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91795203@N02/14285529772",
+        "povod": "openverse",
+        "dopyt": "Linux terminal"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3700/14307721343_0e55878bb0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/47632319-0b9a-4ac8-afe5-a1deea236c65/thumb/",
+        "nazov": "Linux Terminal - Terra",
+        "autor": "xmodulo",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91795203@N02/14307721343",
+        "povod": "openverse",
+        "dopyt": "Linux terminal"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3674/13769916905_8788e78701_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4212c385-a7ed-48fa-83cb-3f557ebb27d7/thumb/",
+        "nazov": "Linux Terminal Theme",
+        "autor": "xmodulo",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/91795203@N02/13769916905",
+        "povod": "openverse",
+        "dopyt": "Linux terminal"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration representing a hidden backdoor vulnerability inside a complex Linux server source code structure."
+  },
+  "prompt_ilustracie": "Abstract digital illustration representing a hidden backdoor vulnerability inside a complex Linux server source code structure.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/7e362d139766af656fe5d9095f9b5ba1",
+  "text_agentov": {
+    "titulok": "Google objavil bezpečnostné zadné dvierka v nástroji Anacron",
+    "perex": "Bezpečnostní experti zo spoločnosti Google našli v softvéri Anacron pre Linux skrytý kód, ktorý útočníkom umožňuje získať najvyššie oprávnenia. Ohrozené sú aj distribúcie Debian či Ubuntu.",
+    "telo": "Bezpečnostní výskumníci zo spoločnosti Google objavili nebezpečný bezpečnostný problém v nástroji Anacron, ktorý slúži na spúšťanie naplánovaných úloh na počítačoch so systémom Linux. Podľa zistení spoločnosti Google boli do zdrojového kódu skryté zadné dvierka, ktoré môžu útočníkom s obmedzeným prístupom k systému pomôcť povýšiť ich oprávnenia až na úroveň správcu root. Problém, ktorý dostal označenie CVE-2026-159651, sa týka verzií Anacron 2.3-46 až 2.3-53. \n\nTieto zraniteľné verzie sa šírili prostredníctvom nestabilných, testovacích a experimentálnych vetiev distribúcie Debian. Súčasná stabilná verzia systému s názvom Debian 13 alebo Trixie obsahuje staršiu verziu 2.3-43, ktorá vyšla ešte pred pridaním škodlivého kódu, a preto zostáva nedotknutá. Ohrozený balík sa však dostal aj do stabilnej distribúcie Ubuntu 26.10 a taktiež do systému Kali Linux, ktorý príslušný balík prevzal z Debianu koncom decembra. \n\n## Ako zadné dvierka fungovali\n\nŠkodlivý kód pridal do projektu jednotlivec vystupujúci pod menom Henri P. Urobil tak prostredníctvom príspevku, ktorý formálne slúžil na opravu nahlásenej chyby. Popis zmeny vtedy uvádzal pridanie možnosti generovať haš skriptov na kontrolu pred spustením úloh a úpravu možností protokolovania. V skutočnosti však zmeny obsahovali skrytý kód rozložený vo viacerých častiach vrátane funkcií na spracovanie konfigurácií, overovanie hašov a odosielanie e-mailových upozornení. \n\nPodľa výskumníka Charlieho Schaezleina zo spoločnosti Google systém kontroloval prítomnosť špecifického 4-kilobajtového súboru v adresári /tmp s názvom odvodeným od systémového času. Ak tento súbor systém našiel, zadné dvierka dekódovali reťazec v kódovaní Base64 a porovnali jeho haš SHA256 s očakávanou hodnotou. V prípade zhody sa obsah súboru vykonal ako príkaz s oprávneniami používateľa root, pričom sa využila funkcia e-mailových upozornení aplikácie Anacron. Keďže adresár /tmp býva bežne prístupný pre bežných používateľov, útočník s nízkym oprávnením mohol túto zraniteľnosť zneužiť. \n\n## Rýchla reakcia a opravy\n\nGoogle zverejnil svoje zistenia v správe pre mailingovú listinu OpenWall. O svojom objave informoval Debian Security Team súkromne, pričom člen tohto tímu Sébastien Delafond už na druhý deň vydal novú verziu Anacron 2.3-53.1. Táto aktualizácia pôvodný škodlivý kód odstránila a vrátila kód do stavu pred problematickým príspevkom. Distribúcia Kali Linux následne importovala opravený balík. \n\nZatiaľ nie je úplne jasné, či sa toto zlyhanie bezprostredne premietlo do reálnych útokov v praxi, alebo či ho stihli prevziať aj ďalšie nadväzujúce linuxové distribúcie. Google počas testovania overil funkčnosť zadných dvierok úpravou zraniteľného binárneho súboru, pričom sa mu podarilo úspešne spustiť príkaz s oprávneniami root bez potreby nastavovania akýchkoľvek legitímnych naplánovaných úloh. Používateľom, ktorí používajú ovplyvnené verzie softvéru, sa odporúča čo najskôr prejsť na opravenú verziu a skontrolovať svoje systémy."
+  }
+}
