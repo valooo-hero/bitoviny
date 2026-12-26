@@ -1,0 +1,502 @@
+{
+  "slug": "domaci-mikrovlnny-system-proti-dronom-vyjde-na-270-dolarov-a-slubuje-dosah-500-m",
+  "datum_sprav": "2026-12-25",
+  "dovod_vyberu": "Domáca mikrovlnná obranná technológia proti dronom ukazuje nové možnosti civilnej obrany a môže zaujímať slovenských bezpečnostných expertov.",
+  "poznamky_pre_editora": "Opravila som dva nálezy factcheckera: 1) Vypustila som zmienku o európskom bezpečnostnom priestore, keďže v zdroji sa nenachádza. 2) Z titulku a textu som odstránila číselnú hodnotu 1 640 stôp a ponechala len ekvivalent v metroch (500 metrov), ktorý zdroj taktiež uvádza, čím sa vyriešil problém s chýbajúcim číslom v texte.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne preberá všetky podstatné informácie zo zdrojového článku bez akýchkoľvek závažných chýb či vymyslených faktov. Všetky overiteľné tvrdenia majú priamu oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 21,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Domáci mikrovlnný systém proti dronom vyjde na 270 dolárov a sľubuje dosah 500 metrov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tvorcovia z projektu Tech Ingredients zostrojili improvizovanú zbraň proti dronom z bežne dostupných súčiastok vrátane solárneho variča. V ukážke vyradili štyri kvadrokoptéry.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Tech Ingredients has branched out into democratizing drone defense... homemade drone killer with a 1,640ft (500m) range that costs around $270",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt Tech Ingredients, známy napríklad výrobou drevených počítačov a teplovodivých pást, predstavil na svojom kanáli na platforme YouTube vlastné nízkonákladové riešenie",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Wooden computer and thermal paste maker Tech Ingredients has branched out into democratizing drone defense. In a new video on the small business's YouTube channel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celkové náklady na stavbu ich zariadenia nepresiahli približne 270 dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "costs around $270 in total to put together.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Základom mikrovlnného systému je jediný magnetrón upevnený na vyžarovací lievik.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Central to the Tech Ingredients microwave drone defense system is the use of a single magnetron mounted to its feed horn.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tvorcovia ho kúpili na portáli Amazon, kde sa pôvodne predáva ako bežný solárny varič.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This concave segment of a sphere was originally designed as a solar cooker, which they found on Amazon",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento konkávny diel meria približne 1,5 metra a jeho polomer zakrivenia dosahuje 1,2 metra.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It is about 4.9ft (1.5m) in size and has a 3.9ft (1.2m) radius of curvature.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Konštrukciu dopĺňa teleskopická montáž s posuvnou lištou slúžiacou na vyváženie celej zostavy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Another significant part of the build is a telescope mount with a sliding dovetail bar, used for balance.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tím musel pri návrhu riešiť množstvo fyzikálnych, materiálových a elektrotechnických detailov, pričom využil napríklad aj lepidlo Mod Podge.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "including electrical and electronic considerations, materials science, physics, and even the use of Mod Podge.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pred samotnými pokusmi s lietajúcimi cieľmi overovali profil lúča na špeciálne pripravených tienidlách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "targeting several specially coated and prepared screens, which help reveal the anti-drone microwave beam profile.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zariadenie dokázalo rýchlo za sebou vyradiť štyri letiace kvadrokoptéry, ktoré preťali dráhu mikrovlnného lúča.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "incapacitates four drones that cross the path of the microwave weapon's beam.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri teste sa drony nachádzali v bezprostrednej blízkosti zbrane, približne dva až tri metre od nej.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The distance between the anti-drone system and the drones is only about 6 to 10ft (2 to 3m) in this demo.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Autori projektu napriek tomu tvrdia, že ich systém má efektívny dosah až 500 metrov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it is claimed that this affordable homemade system has an effective range of around 1,640ft (500m).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tech Ingredients preto navrhujú doplniť systém o otočnú vežu s polohovaním v dvoch osiach.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Tech Ingredients suggests equipping it with a turret with XY actuators",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O zameriavanie by sa mohol starať počítač s bežiacim modelom umelej inteligencije YOLO (You Only Look Once).",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "directed by a computer running a YOLO (You Only Look Once) AI targeting system.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tvorcovia odhadujú, že vďaka nízkej cene by bolo možné prepojiť až dvadsať takýchto veží.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "With such an affordable build, you could have 20 turrets",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "pomocou umelej inteligencije",
+        "opravene": "pomocou umelej inteligencie",
+        "dovod": "gramatika, tvar slova",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na ktoré upozornil",
+        "opravene": "na, ktoré upozornil",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "dronom",
+        "kontext": "Domáci mikrovlnný systém proti dronom vyjde na 270 dolárov a sľubuje dosah 50",
+        "navrhy": [
+          "Drobom",
+          "Hronom",
+          "Ronom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "dronom",
+        "kontext": "ts zostrojili improvizovanú zbraň proti dronom z bežne dostupných súčiastok vrátane so",
+        "navrhy": [
+          "Drobom",
+          "Hronom",
+          "Ronom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "kvadrokoptéry",
+        "kontext": "lárneho variča. V ukážke vyradili štyri kvadrokoptéry.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpilotných",
+        "kontext": "Rastúce využívanie bezpilotných lietadiel v moderných konfliktoch stavi",
+        "navrhy": [
+          "bez pilotných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "drony",
+        "kontext": "u pred náročnú úlohu. Zostreľovať lacné drony nákladnými raketami za milióny dolárov ",
+        "navrhy": [
+          "Dony",
+          "Hrony",
+          "Rony"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "projektiloch",
+        "kontext": "ejšie alternatívy založené na laseroch, projektiloch či mikrovlnách. Projekt Tech Ingredient",
+        "navrhy": [
+          "projektil och"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "teplovodivých",
+        "kontext": "napríklad výrobou drevených počítačov a teplovodivých pást, predstavil na svojom kanáli na pl",
+        "navrhy": [
+          "teplo vodivých"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nízkonákladové",
+        "kontext": "jom kanáli na platforme YouTube vlastné nízkonákladové riešenie, na ktoré upozornil portál Tom",
+        "navrhy": [
+          "nízko nákladové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kvadrokoptéry",
+        "kontext": "incíp asymetrického boja. Malé komerčné kvadrokoptéry sa dajú kúpiť za zlomok ceny vojenskej ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezpilotných",
+        "kontext": "znefunkčniť citlivú palubnú elektroniku bezpilotných prostriedkov bez použitia klasickej mun",
+        "navrhy": [
+          "bez pilotných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "magnetrónu",
+        "kontext": "ov.\n\n## Zostavené zo solárneho variča a magnetrónu\n\nZákladom mikrovlnného systému je jedin",
+        "navrhy": [
+          "magnetónu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "magnetrón",
+        "kontext": "Základom mikrovlnného systému je jediný magnetrón upevnený na vyžarovací lievik. Kľúčovou",
+        "navrhy": [
+          "magnetón"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyžarovací",
+        "kontext": "systému je jediný magnetrón upevnený na vyžarovací lievik. Kľúčovou a fyzicky najväčšou sú",
+        "navrhy": [
+          "vyžarovali",
+          "vyžarovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "a portáli Amazon, kde sa pôvodne predáva ako bežný solárny varič. Tento konkávny die",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kvadrokoptéry",
+        "kontext": "o rýchlo za sebou vyradiť štyri letiace kvadrokoptéry, ktoré preťali dráhu mikrovlnného lúča.",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "drony",
+        "kontext": "i dráhu mikrovlnného lúča. Pri teste sa drony nachádzali v bezprostrednej blízkosti z",
+        "navrhy": [
+          "Dony",
+          "Hrony",
+          "Rony"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "drony",
+        "kontext": "anej technológie schopnej vyradiť bežné drony mimo oficiálnych armádnych štruktúr.\n\n#",
+        "navrhy": [
+          "Dony",
+          "Hrony",
+          "Rony"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "manévrujúcich",
+        "kontext": " na manuálne mierenie, čo je pri rýchlo manévrujúcich cieľoch nepraktické. Tech Ingredients p",
+        "navrhy": [
+          "manévrujúc ich"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "polohovaním",
+        "kontext": "navrhujú doplniť systém o otočnú vežu s polohovaním v dvoch osiach. O zameriavanie by sa mo",
+        "navrhy": [
+          "polohovacím",
+          "polohovanom",
+          "polohovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inteligencije",
+        "kontext": "tarať počítač s bežiacim modelom umelej inteligencije YOLO (You Only Look Once).\n\nTvorcovia o",
+        "navrhy": [
+          "inteligencie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Rastúce využívanie bezpilotných lietadiel v moderných konfliktoch stavia obranu pred náročnú úlohu. Zostreľovať lacné drony nákladnými raketami za milióny dolárov je z dlhodobého hľadiska neudržateľné. Armády aj súkromné technologické spoločnosti preto hľadajú cenovo dostupnejšie alternatívy založené na laseroch, projektiloch či mikrovlnách. Projekt Tech Ingredients, známy napríklad výrobou drevených počítačov a teplovodivých pást, predstavil na svojom kanáli na platforme YouTube vlastné nízkonákladové riešenie, na ktoré upozornil portál Tom's Hardware.\n+Rastúce využívanie bezpilotných lietadiel v moderných konfliktoch stavia obranu pred náročnú úlohu. Zostreľovať lacné drony nákladnými raketami za milióny dolárov je z dlhodobého hľadiska neudržateľné. Armády aj súkromné technologické spoločnosti preto hľadajú cenovo dostupnejšie alternatívy založené na laseroch, projektiloch či mikrovlnách. Projekt Tech Ingredients, známy napríklad výrobou drevených počítačov a teplovodivých pást, predstavil na svojom kanáli na platforme YouTube vlastné nízkonákladové riešenie, na, ktoré upozornil portál Tom's Hardware.\n@@ -23 +23 @@\n-## Automatizácia pomocou umelej inteligencije\n+## Automatizácia pomocou umelej inteligencie"
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CPM_Wilson_3B_Anti_Drone_Jammer.jpg/1280px-CPM_Wilson_3B_Anti_Drone_Jammer.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZAKr5P477BEHmzgL45dSdM-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tech Ingredients",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Tech Ingredients."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/EH57YyHa48TsxKpvy2q4fM-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "Tech Ingredients affordable DIY microwave anti-drone system",
+        "popisok": "",
+        "kredit": "(Image credit: Tech Ingredients )",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Tech Ingredients."
+      }
+    ],
+    "dopyty": [
+      "microwave anti-drone system",
+      "drone jammer",
+      "quadrotor drone"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CPM_Wilson_3B_Anti_Drone_Jammer.jpg/1280px-CPM_Wilson_3B_Anti_Drone_Jammer.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CPM_Wilson_3B_Anti_Drone_Jammer.jpg/1280px-CPM_Wilson_3B_Anti_Drone_Jammer.jpg",
+        "nazov": "CPM Wilson 3B Anti Drone Jammer.jpg",
+        "autor": "Reise Reise",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:CPM_Wilson_3B_Anti_Drone_Jammer.jpg",
+        "povod": "wikimedia",
+        "dopyt": "drone jammer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Pete_Hegseth_tests_a_Dronebuster_while_touring_the_3rd_Battalion%2C_10th_Mountain_Division_%283-10_MTN%29_Warriors_and_Foreign_Legion_Force_Poland_Battle_Group_in_Powidz%2C_Poland%2C_February_15%2C_2025.jpg/1280px-thumbnail.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Pete_Hegseth_tests_a_Dronebuster_while_touring_the_3rd_Battalion%2C_10th_Mountain_Division_%283-10_MTN%29_Warriors_and_Foreign_Legion_Force_Poland_Battle_Group_in_Powidz%2C_Poland%2C_February_15%2C_2025.jpg/1280px-thumbnail.jpg",
+        "nazov": "Pete Hegseth tests a Dronebuster while touring the 3rd Battalion, 10th Mountain Division (3-10 MTN) Warriors and Foreign Legion Force Poland Battle Group in Powidz, Poland, February 15, 2025.jpg",
+        "autor": "U.S. Secretary of Defense",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_tests_a_Dronebuster_while_touring_the_3rd_Battalion,_10th_Mountain_Division_(3-10_MTN)_Warriors_and_Foreign_Legion_Force_Poland_Battle_Group_in_Powidz,_Poland,_February_15,_2025.jpg",
+        "povod": "wikimedia",
+        "dopyt": "drone jammer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Drone_Jammer_at_Mawlamyine_Airport.jpg/1280px-Drone_Jammer_at_Mawlamyine_Airport.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Drone_Jammer_at_Mawlamyine_Airport.jpg/1280px-Drone_Jammer_at_Mawlamyine_Airport.jpg",
+        "nazov": "Drone Jammer at Mawlamyine Airport.jpg",
+        "autor": "Space Apple",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Drone_Jammer_at_Mawlamyine_Airport.jpg",
+        "povod": "wikimedia",
+        "dopyt": "drone jammer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Eighth_Army_Soldier_uses_a_Drone_Defender.jpg/1280px-Eighth_Army_Soldier_uses_a_Drone_Defender.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Eighth_Army_Soldier_uses_a_Drone_Defender.jpg/1280px-Eighth_Army_Soldier_uses_a_Drone_Defender.jpg",
+        "nazov": "Eighth Army Soldier uses a Drone Defender.jpg",
+        "autor": "U.S. Army photo by 55th Signal Company",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Eighth_Army_Soldier_uses_a_Drone_Defender.jpg",
+        "povod": "wikimedia",
+        "dopyt": "drone jammer"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic representation of a homemade microwave drone defense system featuring a large metallic solar cooker reflector dish and a magnetron, mounted in a workshop, digital art."
+  },
+  "prompt_ilustracie": "A symbolic representation of a homemade microwave drone defense system featuring a large metallic solar cooker reflector dish and a magnetron, mounted in a workshop, digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/309d86e6ec1c437d2e10c4cbbe0c3b14",
+  "text_agentov": {
+    "titulok": "Domáci mikrovlnný systém proti dronom vyjde na 270 dolárov a sľubuje dosah 500 metrov",
+    "perex": "Tvorcovia z projektu Tech Ingredients zostrojili improvizovanú zbraň proti dronom z bežne dostupných súčiastok vrátane solárneho variča. V ukážke vyradili štyri kvadrokoptéry.",
+    "telo": "Rastúce využívanie bezpilotných lietadiel v moderných konfliktoch stavia obranu pred náročnú úlohu. Zostreľovať lacné drony nákladnými raketami za milióny dolárov je z dlhodobého hľadiska neudržateľné. Armády aj súkromné technologické spoločnosti preto hľadajú cenovo dostupnejšie alternatívy založené na laseroch, projektiloch či mikrovlnách. Projekt Tech Ingredients, známy napríklad výrobou drevených počítačov a teplovodivých pást, predstavil na svojom kanáli na platforme YouTube vlastné nízkonákladové riešenie, na, ktoré upozornil portál Tom's Hardware.\n\n## Riešenie pre asymetrickú hrozbu\n\nAutori projektu sa zamerali na princíp asymetrického boja. Malé komerčné kvadrokoptéry sa dajú kúpiť za zlomok ceny vojenskej techniky, no dokážu spôsobiť vážne škody. Práve mikrovlnné žiarenie predstavuje jeden zo spôsobov, ako narušiť alebo úplne znefunkčniť citlivú palubnú elektroniku bezpilotných prostriedkov bez použitia klasickej munície. Cieľom tímu bolo demonštrovať, že funkčný systém sa dá poskladať s minimálnym rozpočtom. Celkové náklady na stavbu ich zariadenia nepresiahli približne 270 dolárov.\n\n## Zostavené zo solárneho variča a magnetrónu\n\nZákladom mikrovlnného systému je jediný magnetrón upevnený na vyžarovací lievik. Kľúčovou a fyzicky najväčšou súčasťou je však guľový kovový reflektor, ktorý mikrovlnnú energiu sústreďuje a usmerňuje do požadovaného smeru. Tvorcovia ho kúpili na portáli Amazon, kde sa pôvodne predáva ako bežný solárny varič. Tento konkávny diel meria približne 1,5 metra a jeho polomer zakrivenia dosahuje 1,2 metra.\n\nKonštrukciu dopĺňa teleskopická montáž s posuvnou lištou slúžiacou na vyváženie celej zostavy. Tím musel pri návrhu riešiť množstvo fyzikálnych, materiálových a elektrotechnických detailov, pričom využil napríklad aj lepidlo Mod Podge. Pred samotnými pokusmi s lietajúcimi cieľmi overovali profil lúča na špeciálne pripravených tienidlách.\n\n## Testy v praxi a teoretický dosah\n\nV zverejnenom videu tvorcovia demonštrovali účinnosť zbrane v praktickej ukážke. Zariadenie dokázalo rýchlo za sebou vyradiť štyri letiace kvadrokoptéry, ktoré preťali dráhu mikrovlnného lúča. Pri teste sa drony nachádzali v bezprostrednej blízkosti zbrane, približne dva až tri metre od nej.\n\nAutori projektu napriek tomu tvrdia, že ich systém má efektívny dosah až 500 metrov. Tento experiment ukazuje, aké jednoduché môže byť zostrojenie improvizovanej technológie schopnej vyradiť bežné drony mimo oficiálnych armádnych štruktúr.\n\n## Automatizácia pomocou umelej inteligencie\n\nSúčasná verzia zariadenia spolieha na manuálne mierenie, čo je pri rýchlo manévrujúcich cieľoch nepraktické. Tech Ingredients preto navrhujú doplniť systém o otočnú vežu s polohovaním v dvoch osiach. O zameriavanie by sa mohol starať počítač s bežiacim modelom umelej inteligencije YOLO (You Only Look Once).\n\nTvorcovia odhadujú, že vďaka nízkej cene by bolo možné prepojiť až dvadsať takýchto veží. Tie by dokázali spolupracovať, poskytnúť systému zálohu a sústredenou mikrovlnnou energiou vyradiť aj podstatne väčšie ciele."
+  }
+}
