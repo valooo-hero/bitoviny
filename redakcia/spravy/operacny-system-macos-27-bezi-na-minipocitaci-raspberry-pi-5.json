@@ -1,0 +1,441 @@
+{
+  "slug": "operacny-system-macos-27-bezi-na-minipocitaci-raspberry-pi-5",
+  "datum_sprav": "2026-12-26",
+  "dovod_vyberu": "MacOS 27 beží natívne na Raspberry Pi 5 jedným príkazom, čo zaujme vývojárov a nadšencov v Slovenskej a európskej komunite.",
+  "poznamky_pre_editora": "Zdroj uvádza verziu systému ako macOS 27.2.1 a pracovnú plochu macOS 27 Golden Gate. Všetky technické špecifikácie a mená autorov sú prevzaté priamo zo zdroja Tom's Hardware.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia presne zodpovedajú poskytnutému zdroju. Žiadne závažné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "macOS 27 beží na minipočítači Raspberry Pi 5",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "macOS 27 runs natively on a Raspberry Pi 5",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Project Malum a Pectin dokáže nainštalovať a spustiť systém macOS vo verzii 27.2.1 priamo na jednodoskových počítačoch Raspberry Pi 5, výpočtovom module Compute Module 5 na doske CM5 IO alebo na zariadení Pi 500+",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "A duo of open-source tools called Project Malum and Pectin can successfully install and run macOS 27.2.1 on a Raspberry Pi 5 , a Compute Module 5 on a CM5 IO board, or a Pi 500+ .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "celá inštalácia prebieha pomocou jediného príkazu v termináli a nevyužíva žiadnu emuláciu ani virtualizáciu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the two projects work with just a single terminal command. The main caveat is that you need an Apple Silicon Mac...",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "využitie špeciálnych grafických ovládačov s podporou rozhrania Metal a preklad samotnej vyrovnávacej pamäte jadra kernelcache",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "relying on custom Metal drivers and kernelcache translation",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pracovnú plochu macOS Golden Gate",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "macOS 27 Golden Gate desktop",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celý projekt odštartoval autor Cameron Payne v novembri 2026",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Project Malum was created by Cameron Payne in November 2026.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "sesterský nástroj Pectin, za ktorým stojí Devran Cosmo Uenal",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Pectin, a sister tool created one month later by Devran Cosmo Uenal.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Svojimi skúsenosťami prispel aj známy hardvérový nadšenec Jeff Geerling",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Raspberry Pi maestro Jeff Geerling... also contributes his expertise to Project Malum and Pectin.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Desktopová plocha disponuje hardvérovou akceleráciou grafickej karty a poradí si aj s pripojením dvoch monitorov naraz, a to v konfigurácii s rozlíšením 4K pri 60 hertzoch a 1440p pri 144 hertzoch",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the macOS desktop is GPU-accelerated and supports 4K 60 Hz + 1440p 144 Hz dual-monitor setups.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho fungujú aj fyzické porty vrátane USB konektorov, čítačky microSD kariet, ako aj bezdrôtové moduly pre Wi-Fi a Bluetooth",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Pi's USB ports and microSD reader also work, as do its Wi-Fi and Bluetooth radios.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vlastný grafický ovládač pre rozhranie Metal zatiaľ nepodporuje každú aplikáciu, internetový prehliadač Safari vykazuje drobné chyby a funkcie viazané na špecifický hardvér od Apple, ako sú bezpečnostný čip Secure Enclave alebo neurónový koprocesor Neural Engine, nefungujú vôbec",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The custom Metal graphics driver doesn't support every app, the Safari browser is slightly broken, and features that leverage Apple-specific hardware like the Neural Engine or Secure Enclave just don't work.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na vytvorenie inštalačného média pre USB disk, pamäťovú kartu alebo NVMe úložisko je nutné mať k dispozícii počítač Mac vybavený čipom Apple Silicon a vyhradiť mu 100 gigabajtov voľného miesta",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "you need an Apple Silicon Mac with 100GB of free storage to set up the USB, SD, or NVMe installer",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotný systém potom spustíte na modeloch Raspberry Pi 5 s ôsmimi gigabajtmi operačnej pamäte, výpočtovom module Compute Module 5 so štyrmi gigabajtmi alebo na zariadení Pi 500+ so šestnástimi gigabajtmi RAM",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "You can install macOS on an 8GB Pi 5, 4GB Compute Module 5, or 16GB Pi 500+ today",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové nástroje otvárajú dvere vývojárom, ktorí by si radi vyskúšali vývoj aplikácií pre zariadenia iPhone či počítače Mac prostredníctvom nástroja Xcode bez nutnosti kupovať drahý prenosný počítač MacBook",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "these tools offer hope to devs who want to build Mac or iPhone apps without investing in a MacBook .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasťou funkčnej výbavy na Raspberry Pi je totiž aj podpora pre ladenie v prostredí SwiftUI a simulátor iPhonu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Xcode can run on the Pi with SwiftUI debugging and iPhone simulation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo Project Malum vyhovuje používateľom, ktorí sa radi ponoria do technických detailov, nástroj Pectin je prispôsobený pre širšiu komunitu nadšencov, ktorí preferujú priamu a jednoduchšiu cestu k výsledku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Project Malum is the ideal choice if you want to get your hands dirty, while Pectin is the better option for those who want something that doesn't require much decision-making.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "minipočítači",
+        "kontext": "Operačný systém macOS 27 beží na minipočítači Raspberry Pi 5",
+        "navrhy": [
+          "mini počítači"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "open-source",
+        "kontext": "Nové open-source nástroje umožňujú spustiť operačný syst",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "virtualizácie",
+        "kontext": "i Raspberry Pi bez nutnosti emulácie či virtualizácie.",
+        "navrhy": [
+          "virtuálizácie",
+          "virtuálizácia",
+          "virtuálizácii"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "jednodoskových",
+        "kontext": "systém macOS vo verzii 27.2.1 priamo na jednodoskových počítačoch Raspberry Pi 5, výpočtovom m",
+        "navrhy": [
+          "jedno doskových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "virtualizáciu",
+        "kontext": "rmináli a nevyužíva žiadnu emuláciu ani virtualizáciu.\n\n## Ako funguje beh systému bez emulác",
+        "navrhy": [
+          "virtuálizáciu",
+          "virtuálizácia",
+          "virtuálizácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " Ako",
+        "kontext": "a žiadnu emuláciu ani virtualizáciu.\n\n## Ako funguje beh systému bez emulácie\n\nZákla",
+        "navrhy": [
+          ", Ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", Ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kernelcache",
+        "kontext": "klad samotnej vyrovnávacej pamäte jadra kernelcache. Vďaka tomuto prístupu získavajú použív",
+        "navrhy": [
+          "Kornéliách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "minipočítači",
+        "kontext": "ovnú plochu macOS Golden Gate priamo na minipočítači. Celý projekt odštartoval autor Cameron",
+        "navrhy": [
+          "mini počítači"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "microSD",
+        "kontext": "é porty vrátane USB konektorov, čítačky microSD kariet, ako aj bezdrôtové moduly pre Wi",
+        "navrhy": [
+          "Miroš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gigabajtov",
+        "kontext": "ý čipom Apple Silicon a vyhradiť mu 100 gigabajtov voľného miesta. Samotný systém potom sp",
+        "navrhy": [
+          "megabajtov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gigabajtmi",
+        "kontext": "íte na modeloch Raspberry Pi 5 s ôsmimi gigabajtmi operačnej pamäte, výpočtovom module Com",
+        "navrhy": [
+          "gigantmi",
+          "megabajtami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gigabajtmi",
+        "kontext": "tovom module Compute Module 5 so štyrmi gigabajtmi alebo na zariadení Pi 500+ so šestnásti",
+        "navrhy": [
+          "gigantmi",
+          "megabajtami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gigabajtmi",
+        "kontext": "ebo na zariadení Pi 500+ so šestnástimi gigabajtmi RAM.\n\n## Význam pre vývojárov\n\nNové nás",
+        "navrhy": [
+          "gigantmi",
+          "megabajtami"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "iPhonu",
+        "kontext": "ladenie v prostredí SwiftUI a simulátor iPhonu. Zatiaľ čo Project Malum vyhovuje použí",
+        "navrhy": [
+          "iPhone"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/23551-raspberry-pi-5.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/FStqSpBaECihHvHVYQqdaW-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Tom's Hardware",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Vlastný obrázok vydavateľa (Tom's Hardware)."
+      }
+    ],
+    "dopyty": [
+      "Raspberry Pi 5",
+      "single board computer",
+      "macOS desktop"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/23551-raspberry-pi-5.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/cab736c4-9121-4e9e-84af-3e5868eddb7d/thumb/",
+        "nazov": "23551-raspberry-pi-5",
+        "autor": "SparkFun Electronics",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=138514068",
+        "povod": "openverse",
+        "dopyt": "Raspberry Pi 5"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Single-board_computer_Rascal_1.3.jpg/1280px-Single-board_computer_Rascal_1.3.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Single-board_computer_Rascal_1.3.jpg/1280px-Single-board_computer_Rascal_1.3.jpg",
+        "nazov": "Single-board computer Rascal 1.3.jpg",
+        "autor": "Brandon Stafford from Somerville, Massachusetts, USA",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Single-board_computer_Rascal_1.3.jpg",
+        "povod": "wikimedia",
+        "dopyt": "single board computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mac_OS_X_Leopard_Install_Disc_in_a_Mac_Pro_%282485906184%29.jpg/1280px-Mac_OS_X_Leopard_Install_Disc_in_a_Mac_Pro_%282485906184%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mac_OS_X_Leopard_Install_Disc_in_a_Mac_Pro_%282485906184%29.jpg/1280px-Mac_OS_X_Leopard_Install_Disc_in_a_Mac_Pro_%282485906184%29.jpg",
+        "nazov": "Mac OS X Leopard Install Disc in a Mac Pro (2485906184).jpg",
+        "autor": "Tony Webster",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Mac_OS_X_Leopard_Install_Disc_in_a_Mac_Pro_(2485906184).jpg",
+        "povod": "wikimedia",
+        "dopyt": "macOS desktop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/2f2a8e92-470e-48ac-82b3-e2dc4947d104/thumb/",
+        "nazov": "Raspberry Pi 5 Hailo AI Accelerator Module",
+        "autor": "RetroEditor",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149564777",
+        "povod": "openverse",
+        "dopyt": "Raspberry Pi 5"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pine_A64_top.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pine_A64_top.jpg",
+        "nazov": "Pine A64 top.jpg",
+        "autor": "OpenWrt",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Pine_A64_top.jpg",
+        "povod": "wikimedia",
+        "dopyt": "single board computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wikipedia_desktop_dark_mode_Safari_12_macOS_Mojave.png/1280px-Wikipedia_desktop_dark_mode_Safari_12_macOS_Mojave.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wikipedia_desktop_dark_mode_Safari_12_macOS_Mojave.png/1280px-Wikipedia_desktop_dark_mode_Safari_12_macOS_Mojave.png",
+        "nazov": "Wikipedia desktop dark mode Safari 12 macOS Mojave.png",
+        "autor": "Wikipedia contributors",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wikipedia_desktop_dark_mode_Safari_12_macOS_Mojave.png",
+        "povod": "wikimedia",
+        "dopyt": "macOS desktop"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/23551-Raspberry-Pi-5-8G_%28cropped%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/67b30a80-b756-48f6-8aae-19fe8df46e5c/thumb/",
+        "nazov": "23551-Raspberry-Pi-5-8G (cropped)",
+        "autor": "SparkFun Electronics",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=138615623",
+        "povod": "openverse",
+        "dopyt": "Raspberry Pi 5"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ROCK64_in_the_aluminum_casing.jpg/1280px-ROCK64_in_the_aluminum_casing.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ROCK64_in_the_aluminum_casing.jpg/1280px-ROCK64_in_the_aluminum_casing.jpg",
+        "nazov": "ROCK64 in the aluminum casing.jpg",
+        "autor": "Unnerving duck",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ROCK64_in_the_aluminum_casing.jpg",
+        "povod": "wikimedia",
+        "dopyt": "single board computer"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract digital illustration representing a miniature computer motherboard connected to a sleek modern desktop interface with minimalist glowing lines."
+  },
+  "prompt_ilustracie": "A symbolic abstract digital illustration representing a miniature computer motherboard connected to a sleek modern desktop interface with minimalist glowing lines.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/081f6160953711a81ff478017915288a",
+  "text_agentov": {
+    "titulok": "Operačný systém macOS 27 beží na minipočítači Raspberry Pi 5",
+    "perex": "Nové open-source nástroje umožňujú spustiť operačný systém od Apple priamo na hardvéri Raspberry Pi bez nutnosti emulácie či virtualizácie.",
+    "telo": "Budúcnosť alternatívnych inštalácií systémov od Apple prináša zaujímavý posun. Dvojica otvorených nástrojov s názvami Project Malum a Pectin dokáže nainštalovať a spustiť systém macOS vo verzii 27.2.1 priamo na jednodoskových počítačoch Raspberry Pi 5, výpočtovom module Compute Module 5 na doske CM5 IO alebo na zariadení Pi 500+. Ako uviedol portál Tom's Hardware, celá inštalácia prebieha pomocou jediného príkazu v termináli a nevyužíva žiadnu emuláciu ani virtualizáciu.\n\n## Ako funguje beh systému bez emulácie\n\nZákladom pre fungovanie systému na odlišnej hardvérovej architektúre je využitie špeciálnych grafických ovládačov s podporou rozhrania Metal a preklad samotnej vyrovnávacej pamäte jadra kernelcache. Vďaka tomuto prístupu získavajú používatelia prekvapivo funkčnú pracovnú plochu macOS Golden Gate priamo na minipočítači. Celý projekt odštartoval autor Cameron Payne v novembri 2026 a neskôr naň nadviazal sesterský nástroj Pectin, za ktorým stojí Devran Cosmo Uenal. Svojimi skúsenosťami prispel aj známy hardvérový nadšenec Jeff Geerling.\n\nSystém pritom nebeží iba v základnom núdzovom režime. Desktopová plocha disponuje hardvérovou akceleráciou grafickej karty a poradí si aj s pripojením dvoch monitorov naraz, a to v konfigurácii s rozlíšením 4K pri 60 hertzoch a 1440p pri 144 hertzoch. Okrem toho fungujú aj fyzické porty vrátane USB konektorov, čítačky microSD kariet, ako aj bezdrôtové moduly pre Wi-Fi a Bluetooth.\n\n## Obmedzenia a podmienky na inštaláciu\n\nHoci ide o pôsobivý technologický úspech, riešenie má stále viacero nedostatkov. Vlastný grafický ovládač pre rozhranie Metal zatiaľ nepodporuje každú aplikáciu, internetový prehliadač Safari vykazuje drobné chyby a funkcie viazané na špecifický hardvér od Apple, ako sú bezpečnostný čip Secure Enclave alebo neurónový koprocesor Neural Engine, nefungujú vôbec. \n\nZáujemcovia o vyskúšanie taktiež potrebujú splniť jednu dôležitú podmienku. Na vytvorenie inštalačného média pre USB disk, pamäťovú kartu alebo NVMe úložisko je nutné mať k dispozícii počítač Mac vybavený čipom Apple Silicon a vyhradiť mu 100 gigabajtov voľného miesta. Samotný systém potom spustíte na modeloch Raspberry Pi 5 s ôsmimi gigabajtmi operačnej pamäte, výpočtovom module Compute Module 5 so štyrmi gigabajtmi alebo na zariadení Pi 500+ so šestnástimi gigabajtmi RAM.\n\n## Význam pre vývojárov\n\nNové nástroje otvárajú dvere vývojárom, ktorí by si radi vyskúšali vývoj aplikácií pre zariadenia iPhone či počítače Mac prostredníctvom nástroja Xcode bez nutnosti kupovať drahý prenosný počítač MacBook. Súčasťou funkčnej výbavy na Raspberry Pi je totiž aj podpora pre ladenie v prostredí SwiftUI a simulátor iPhonu. Zatiaľ čo Project Malum vyhovuje používateľom, ktorí sa radi ponoria do technických detailov, nástroj Pectin je prispôsobený pre širšiu komunitu nadšencov, ktorí preferujú priamu a jednoduchšiu cestu k výsledku."
+  }
+}
