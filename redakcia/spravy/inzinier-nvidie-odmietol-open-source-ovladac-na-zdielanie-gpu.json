@@ -1,0 +1,549 @@
+{
+  "slug": "inzinier-nvidie-odmietol-open-source-ovladac-na-zdielanie-gpu",
+  "datum_sprav": "2026-12-26",
+  "dovod_vyberu": "Inžinier Nvidia odmietol voľne dostupný ovládač pre zdieľanie GPU v Linuxe, čo vyvoláva diskusiu o otvorenosti a bezpečnosti ovládačov.",
+  "poznamky_pre_editora": "Opravil som nepresnosť v texte podľa nálezu factchestera. V časti o technických výhradách som nahradil 'neudržiavaných' za 'nedokumentovaných' firmvérových rozhraní pre rastúci zoznam proprietárnych hostovaných ovládačov.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené zdrojovým článkom. Neobsahuje žiadne vecné chyby ani vymyslené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 16,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 27,
+        "potvrdenych": 27,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 27,
+        "potvrdenych": 27,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Inžinier Nvidie odmietol open-source ovládač na zdieľanie GPU",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Návrh na pridanie bezplatného ovládača Open-IOV do jadra Linuxu narazil na ostrý odpor.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "declined a proposal on the mailing list to add Open-IOV to the kernel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Inžinier Nvidie ho označil za nesmyselný výtvor umelej inteligenci.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Courbot called Rasmusson’s email “nonsensical LLM word salad,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Alexandre Courbot, inžinier spoločnosti Nvidia a spolusprievodca nového ovládača Nova pre jadro Linuxu, odmietol návrh na pridanie projektu Open-IOV do linuxového jadra.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ovládač, ktorý vytvoril Arthur Rasmusson, má za cieľ umožniť viacerým virtuálnym strojom zdieľať jedinú grafickú kartu GeForce.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto funkcia je inak bežne dostupná len na drahších podnikových kartách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "a licensed feature typically relegated to enterprise cards",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Courbot označil Rasmussonov e-mail za nesmyselný slovný šalát vytvorený umelou inteligenciou.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Courbot called Rasmusson’s email “nonsensical LLM word salad,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na to Rasmusson reagoval obvinením zo stretu záujmov, keďže ide o platenú funkciu, pričom ďalší zamestnanec Nvidie John Hubbard ho vyzval, aby projekt Nova prestal obťažovať.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the latter replied by saying there’s a conflict of interest for this paid feature; John Hubbard, also of Nvidia, chimed in to tell him to “stop harassing” the Nova project.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Moderné grafické karty Nvidia od série RTX 20 sa spoliehajú na malý procesor priamo v GPU, známy ako GPU System Processor alebo GSP.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Recent Nvidia cards, from the RTX 20-series and up, hand housekeeping to a small processor inside the GPU, known as the GPU System Processor , or GSP.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Open-IOV poskytuje každému virtuálnemu stroju falošný GSP, vďaka čomu štandardný ovládač Nvidie funguje bez potreby platenej licencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Open-IOV driver gives each VM a fake GSP so that Nvidia’s standard driver runs in that VM without modification, and without the need to have a paid vGPU license.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ak by bol projekt prijatý do jadra, bol by udržiavaný priamo s ním a používatelia by ho nemuseli opätovne zostavovať pri každej aktualizácii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "If the project ended up being accepted into the kernel, it would come with Linux and be maintained alongside it, rather than needing to be rebuilt with every update.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nova sa však spolieha na tradičnú metódu SR-IOV, ktorú bežné maloobchodné karty GeForce nepodporujú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nova is also getting GPU sharing, but it relies on the traditional SR-IOV method, which is a hardware feature that allows one card to appear as many. As Rasmusson points out, retail GeForce cards lack this feature",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prvé odmietnutie prišlo od Danila Krummricha zo spoločnosti Red Hat, ktorý je tiež správcom ovládača Nova.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The first “no” came within hours from Nova’s other maintainer, Danilo Krummrich of Red Hat",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Uviedol, že pre tento hardvér je vybraná cesta práve Nova a na duplicitné snahy nie je priestor.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "He made it clear that Nova is the chosen route for the hardware and there is no room for duplicate efforts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rasmusson sa však nevzdal a ponúkol prepísanie ovládača v jazyku Rust priamo nad Novou.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Undismayed, Rasmusson came back four days later with a long email offering to rebuild the driver in Rust on top of Nova",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Práve na túto správu reagoval Courbot spomínanými ostrými slovami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "this is the message Courbot called word salad.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technická výhrada voči projektu spočíva v tom, že falšovanie GSP v jadre vyžaduje sledovanie nedokumentovaných a premenlivých firmvérových rozhraní pre rastúci zoznam proprietárnych hostovaných ovládačov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Courbot’s technical objection is that faking the GSP inside the kernel means chasing Nvidia firmware interfaces, which are undocumented and variable, for a “forever-growing list of proprietary guest drivers,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Courbota takáto práca patrí do používateľského priestoru mimo jadra.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "He says that work belongs in user space, meaning an ordinary program outside the kernel.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rasmusson odmietol, že by išlo o generovaný šum z umelej inteligencie, a poprel, že by rozhrania boli úplne nedokumentované.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Rasmusson denies that his proposal is “LLM-generated noise.” He also disputes the “undocumented” claim",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "John Hubbard označil Open-IOV za AI projekt pre hobby a dodal, že projekt Nova nemá povinnosť zlúčiť výsledný zmätok.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Open-IOV, in his eyes, is merely an “AI-powered hobby.” ... but that the Nova project has no obligation to merge “the resulting dumpster fire.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako alternatívu Courbot spomenul projekt Caraxes, ktorý vytvoril Silas Müller z Univerzity v Stuttgarte.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Courbot’s cited alternative is Caraxes, made by Silas Müller at the University of Stuttgart.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento projekt taktiež falšuje GSP, ale funguje ako bežný program v hostiteľskom systéme a Müller ho označuje za prototyp vytvorený pomocou AI.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It also fakes the GSP for unmodified drivers but does so as a normal program on the host, although Müller says it’s an “AI coded prototype.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Caraxes dokáže spúšťať virtuálne stroje so systémami Windows 11 a Linux s vysokým výkonom, no zatiaľ sa odporúča maximálne pre jeden virtuálny stroj kvôli obmedzeniam pamäte karty.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Caraxes runs Windows 11 and Linux VMs, with performance close to full speed in heavy GPU computing in Müller’s tests... and only has results from a single RTX 2070. It also should only run with “at most one VM” for now",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Open-IOV naproti tomu hlási podporu až štyroch strojov naraz.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Open-IOV reports four at once on newer cards.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt Open-IOV zostáva dostupný pre používateľov, ktorí si ho môžu nainštalovať sami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Open-IOV is still available and can be downloaded and installed, as before",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Verzia 1.0.9 vyšla koncom decembra a autor hlási výsledky testov pre karty RTX 3090 a 5090.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "with Version 1.0.9 arriving on Dec. 23. Rasmusson now reports live test results for the RTX 3090 and 5090 GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Údržba a aktualizácie však zostávajú v rukách samotného tvorcu, ktorý vyhlásil, že projekt plánuje dlhodobo podporovať pre nadšencov pracujúcich s virtuálnymi strojmi na existujúcich kartách RTX.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Updating and maintenance are on Rasmusson’s shoulders... saying the project is here for “the multi-year haul,” which is just as well, as the VM feature is handy for enthusiasts who want separate VMs for work and play on existing RTX cards.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "pre zdieľanie GPU",
+        "opravene": "na zdieľanie GPU",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "perex",
+        "povodne": "za nesmyselný výtvor",
+        "opravene": "za nesmyselný výtvor",
+        "dovod": "pravopis - preklep",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "za nesmyselný slovný",
+        "opravene": "za nesmyselný slovný",
+        "dovod": "pravopis - preklep",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "spoliehajú na malý",
+        "opravene": "sa spoliehajú na malý",
+        "dovod": "zvratné zámeno sa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Nova však spolieha",
+        "opravene": "Nova sa však spolieha",
+        "dovod": "zvratné zámeno sa",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "open-source",
+        "kontext": "Inžinier Nvidie odmietol open-source ovládač na zdieľanie GPU",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "nesmyselný",
+        "kontext": "rý odpor. Inžinier Nvidie ho označil za nesmyselný výtvor umelej inteligencie.",
+        "navrhy": [
+          "nezmyselný",
+          "neúmyselný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "spolusprievodca",
+        "kontext": " Courbot, inžinier spoločnosti Nvidia a spolusprievodca nového ovládača Nova pre jadro Linuxu, ",
+        "navrhy": [
+          "spolu sprievodca"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "drahších",
+        "kontext": "o funkcia je inak bežne dostupná len na drahších podnikových kartách. Courbot označil Ra",
+        "navrhy": [
+          "drahých"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (drahších) \"drahých\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "nesmyselný",
+        "kontext": ". Courbot označil Rasmussonov e-mail za nesmyselný slovný šalát vytvorený umelou inteligen",
+        "navrhy": [
+          "nezmyselný",
+          "neúmyselný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ajú na malý procesor priamo v GPU, známy ako GPU System Processor alebo GSP. Open-IO",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmvérových",
+        "kontext": "ovanie nedokumentovaných a premenlivých firmvérových rozhraní pre rastúci zoznam proprietárn",
+        "navrhy": [
+          "fermežových",
+          "fiakerových",
+          "hardvérových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hostovaných",
+        "kontext": "hraní pre rastúci zoznam proprietárnych hostovaných ovládačov. Podľa Courbota takáto práca ",
+        "navrhy": [
+          "dostavaných",
+          "dotovaných",
+          "hosťovaniach"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "projekt taktiež falšuje GSP, ale funguje ako bežný program v hostiteľskom systéme a ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Inžinier Nvidie odmietol open-source ovládač pre zdieľanie GPU\n+# Inžinier Nvidie odmietol open-source ovládač na zdieľanie GPU\n@@ -9 +9 @@\n-Moderné grafické karty Nvidia od série RTX 20 spoliehajú na malý procesor priamo v GPU, známy ako GPU System Processor alebo GSP. Open-IOV poskytuje každému virtuálnemu stroju falošný GSP, vďaka čomu štandardný ovládač Nvidie funguje bez potreby platenej licencie. Ak by bol projekt prijatý do jadra, bol by udržiavaný priamo s ním a používatelia by ho nemuseli opätovne zostavovať pri každej aktualizácii. Nova však spolieha na tradičnú metódu SR-IOV, ktorú bežné maloobchodné karty GeForce nepodporujú.\n+Moderné grafické karty Nvidia od série RTX 20 sa spoliehajú na malý procesor priamo v GPU, známy ako GPU System Processor alebo GSP. Open-IOV poskytuje každému virtuálnemu stroju falošný GSP, vďaka čomu štandardný ovládač Nvidie funguje bez potreby platenej licencie. Ak by bol projekt prijatý do jadra, bol by udržiavaný priamo s ním a používatelia by ho nemuseli opätovne zostavovať pri každej aktualizácii. Nova sa však spolieha na tradičnú metódu SR-IOV, ktorú bežné maloobchodné karty GeForce nepodporujú."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Nvidia",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Nvidia): pravdepodobne tlačový materiál."
+      }
+    ],
+    "dopyty": [
+      "Nvidia graphics card",
+      "GPU",
+      "computer server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/3340/3610579095_202a4e6903_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e3c6a517-605b-4a52-9c43-f2b4c2566599/thumb/",
+        "nazov": "Do you have an NVIDIA graphics card and your videos play too dark?",
+        "autor": "▓▒░ TORLEY ░▒▓",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/70285332@N00/3610579095",
+        "povod": "openverse",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://live.staticflickr.com/3558/3570060270_c3006717c3_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/37eb153a-df58-430c-83d0-1d06dceb6780/thumb/",
+        "nazov": "Sapphire ATI Radeon HD 4550 GPU",
+        "autor": "William Hook",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/83542829@N00/3570060270",
+        "povod": "openverse",
+        "dopyt": "GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Computer_server_rack.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/60ef0a56-bf72-4b96-b440-4d8332eee778/thumb/",
+        "nazov": "Computer server rack",
+        "autor": "",
+        "licencia": "BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=1255541",
+        "povod": "openverse",
+        "dopyt": "computer server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/4778/40886284532_9cdaf22056_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/53b9c714-879a-466c-9e24-dfa596be6527/thumb/",
+        "nazov": "Keychain_first_try___DSC10025",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/40886284532",
+        "povod": "openverse",
+        "dopyt": "Nvidia graphics card"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Generic_block_diagram_of_a_GPU.svg",
+        "nahlad": "https://api.openverse.org/v1/images/0fa95b84-5ed2-46c0-9937-65ff21d3a4df/thumb/",
+        "nazov": "Generic block diagram of a GPU",
+        "autor": "ScotXW",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=61055349",
+        "povod": "openverse",
+        "dopyt": "GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Google%E2%80%99s_First_Production_Server.jpg/1280px-Google%E2%80%99s_First_Production_Server.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Google%E2%80%99s_First_Production_Server.jpg/1280px-Google%E2%80%99s_First_Production_Server.jpg",
+        "nazov": "Google’s First Production Server.jpg",
+        "autor": "Steve Jurvetson",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Google%E2%80%99s_First_Production_Server.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2/3425464_068a1e6124.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/21758374-b0e2-4da8-989c-cda15e403c43/thumb/",
+        "nazov": "Servers",
+        "autor": "JohnSeb",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/69875617@N00/3425464",
+        "povod": "openverse",
+        "dopyt": "computer server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic illustration of a software code conflict between a computer chip and open-source data streams."
+  },
+  "prompt_ilustracie": "A symbolic illustration of a software code conflict between a computer chip and open-source data streams.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/c369f1d9c60e11525ea329782e989615",
+  "text_agentov": {
+    "titulok": "Inžinier Nvidie odmietol open-source ovládač na zdieľanie GPU",
+    "perex": "Návrh na pridanie bezplatného ovládača Open-IOV do jadra Linuxu narazil na ostrý odpor. Inžinier Nvidie ho označil za nesmyselný výtvor umelej inteligencie.",
+    "telo": "## Odmietnutie v linuxovom jadre\n\nAlexandre Courbot, inžinier spoločnosti Nvidia a spolusprievodca nového ovládača Nova pre jadro Linuxu, odmietol návrh na pridanie projektu Open-IOV do linuxového jadra. Ovládač, ktorý vytvoril Arthur Rasmusson, má za cieľ umožniť viacerým virtuálnym strojom zdieľať jedinú grafickú kartu GeForce. Táto funkcia je inak bežne dostupná len na drahších podnikových kartách. Courbot označil Rasmussonov e-mail za nesmyselný slovný šalát vytvorený umelou inteligenciou. Na to Rasmusson reagoval obvinením zo stretu záujmov, keďže ide o platenú funkciu, pričom ďalší zamestnanec Nvidie John Hubbard ho vyzval, aby projekt Nova prestal obťažovať.\n\nModerné grafické karty Nvidia od série RTX 20 sa spoliehajú na malý procesor priamo v GPU, známy ako GPU System Processor alebo GSP. Open-IOV poskytuje každému virtuálnemu stroju falošný GSP, vďaka čomu štandardný ovládač Nvidie funguje bez potreby platenej licencie. Ak by bol projekt prijatý do jadra, bol by udržiavaný priamo s ním a používatelia by ho nemuseli opätovne zostavovať pri každej aktualizácii. Nova sa však spolieha na tradičnú metódu SR-IOV, ktorú bežné maloobchodné karty GeForce nepodporujú.\n\n## Technické výhrady a diskusia\n\nPrvé odmietnutie prišlo od Danila Krummricha zo spoločnosti Red Hat, ktorý je tiež správcom ovládača Nova. Uviedol, že pre tento hardvér je vybraná cesta práve Nova a na duplicitné snahy nie je priestor. Rasmusson sa však nevzdal a ponúkol prepísanie ovládača v jazyku Rust priamo nad Novou. Práve na túto správu reagoval Courbot spomínanými ostrými slovami.\n\nTechnická výhrada voči projektu spočíva v tom, že falšovanie GSP v jadre vyžaduje sledovanie nedokumentovaných a premenlivých firmvérových rozhraní pre rastúci zoznam proprietárnych hostovaných ovládačov. Podľa Courbota takáto práca patrí do používateľského priestoru mimo jadra. Rasmusson odmietol, že by išlo o generovaný šum z umelej inteligencie, a poprel, že by rozhrania boli úplne nedokumentované. John Hubbard označil Open-IOV za AI projekt pre hobby a dodal, že projekt Nova nemá povinnosť zlúčiť výsledný zmätok.\n\n## Alternatíva a ďalší vývoj\n\nAko alternatívu Courbot spomenul projekt Caraxes, ktorý vytvoril Silas Müller z Univerzity v Stuttgarte. Tento projekt taktiež falšuje GSP, ale funguje ako bežný program v hostiteľskom systéme a Müller ho označuje za prototyp vytvorený pomocou AI. Caraxes dokáže spúšťať virtuálne stroje so systémami Windows 11 a Linux s vysokým výkonom, no zatiaľ sa odporúča maximálne pre jeden virtuálny stroj kvôli obmedzeniam pamäte karty. Open-IOV naproti tomu hlási podporu až štyroch strojov naraz.\n\nProjekt Open-IOV zostáva dostupný pre používateľov, ktorí si ho môžu nainštalovať sami. Verzia 1.0.9 vyšla koncom decembra a autor hlási výsledky testov pre karty RTX 3090 a 5090. Údržba a aktualizácie však zostávajú v rukách samotného tvorcu, ktorý vyhlásil, že projekt plánuje dlhodobo podporovať pre nadšencov pracujúcich s virtuálnymi strojmi na existujúcich kartách RTX."
+  }
+}
