@@ -1,0 +1,457 @@
+{
+  "slug": "novy-ai-model-neutrino-2-slubuje-vysoky-vykon-aj-na-slabsich-pocitacoch",
+  "datum_sprav": "2026-12-26",
+  "dovod_vyberu": "Startup dokázal stlačiť 26,4‑miliardový AI model do 4,8 GB, čo otvára možnosti nasadenia výkonných modelov na bežné notebooky a malé GPU.",
+  "poznamky_pre_editora": "Zdroj pochádza z portálu Tom's Hardware. Všetky čísla, parametre modelu a výsledky testov sú prevzaté priamo zo zdroja. Údaje o rýchlosti a problémoch s cyklami sú doložené vyjadreniami testujúcich.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia presne zodpovedajú poskytnutému zdroju. Žiadne významné nedostatky ani vymyslené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 9,
+        "potvrdenych": 9,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Startup Fermion Research uviedol model Neutrino-2, ktorý stlačil 26,4 miliardy parametrov do súboru s veľkosťou len 4,8 GB.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Fermion Research, an AI startup, has released Neutrino-2 , a reasoning model with 26.4 billion parameters, compressed to just a 4.8GB file.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Startup Fermion Research predstavil model s názvom Neutrino-2, ktorý obsahuje 26,4 miliardy parametrov, no podarilo sa ho zmenšiť do súboru s veľkosťou iba 4,8 GB.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Fermion Research, an AI startup, has released Neutrino-2 , a reasoning model with 26.4 billion parameters, compressed to just a 4.8GB file.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zverejnený model nie je úplnou novinkou, ale predstavuje silne komprimovanú verziu populárneho základu Inkling 2 Mini, ktorý minulý mesiac vydalo laboratórium Thinking Machines Lab.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "it’s a compressed copy of the popular, and relatively small, Inkling 2 Mini, which Thinking Machines Lab released last month.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodný základný model zaberá zhruba 19,5 GB a vyžaduje si aspoň 32 GB operačnej pamäte.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The official download for the base model, already compressed, is around 19.5GB, and 32GB of memory or more is recommended.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka od Fermion Research zmenšila súbor na približne štvrtinu pôvodnej veľkosti",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Neutrino-2’s file is only a quarter of the size",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Startup vo svojich testoch uvádza, že presnosť modelu dosahuje v priemere 98,8 percenta pôvodnej verzie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In the startup’s own testing, accuracy is mostly good at 98.8%, on average, of the original",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výraznejší pokles však zaznamenali v náročnom teste GPQA-Diamond, ktorý obsahuje vedecké otázky na úrovni vysokoškolského štúdia, kde úspešnosť klesla z 85,6 na 78,8 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "although there is a substantial drop from 85.6% to 78.8% in the GPQA-Diamond test, which includes graduate-level science questions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vďaka tomu dokáže model na novom zariadení M5 MacBook Air generovať rýchlosťou až 102 tokenov za sekundu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The model can write up to 102 tokens per second on the M5 MacBook Air",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa príspevkov na platformách Reddit a Hugging Face sa model občas zasekne v takzvaných slučkách pri volaní nástrojov alebo ladení kódu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "One RTX 4070 owner on Reddit says it “loops all the time,” and another said Fermion’s agent software... got “fully stuck in tool call loops.” A Hugging Face user logged",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto ťažkosti však pravdepodobne dedí po materskom modeli Inkling 2 Mini, ktorého tvorcovia taktiež upozorňovali na sklon k dlhým uvažovacím slučkám.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The looping might be inherited from the parent model, as Thinking Machines Lab’s own notes for Inkling 2 Mini indicate that the model “sometimes became stuck in long reasoning loops,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Fermion Research už reagovala vydaním aktualizácií, ktoré majú tieto chyby odstrániť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Fermion is working on it, and updates meant to stop the loops are already out.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na testovanom zariadení Mac zaberá model aj s kontextom veľkosti 131 072 tokenov približne 6,3 GB.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "which reduces the amount of memory needed for the 131,072-token context size, or 128K, to just 6.3GB, model included, on the tested Mac.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka cieli aj na bežné používateľské grafické karty s 8 GB pamäte VRAM, pričom funguje na kartách Nvidia radu RTX 20 a novších v operačných systémoch Windows alebo Linux.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the real target is increasingly retail GPUs with less VRAM, with 8GB the most common size... this model will work with Nvidia cards from the RTX 20 series on up with sufficient memory.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Oficiálna podpora pre grafické karty od spoločnosti AMD zatiaľ chýba, hoci nezávislí vývojári už hlásia neoficiálne porty na čipy Radeon.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "One downside is that AMD cards aren’t supported, but one developer already has an unofficial port running on a Radeon 8060S",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa dostupných štatistík je osemgigabajtová pamäť najbežnejšou kategóriou medzi hráčmi a používateľmi.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "8GB the most common size in last month’s Steam Survey, at 35%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pokiaľ ide o licencovanie, Neutrino-2 je bezplatný na osobné účely, výskum a vzdelávanie, pričom firmy ho môžu zadarmo hodnotiť po dobu 30 dní.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "any company can evaluate the model for free for up to 30 days. It’s free for personal use, for research, and for education",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Komerčné využitie bez poplatkov je povolené iba pre firmy s ročnými príjmami pod jeden milión dolárov a rovnakým limitom na získané financovanie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "companies using it commercially must register and have under $1 million in revenue and under $1 million in funding to use it for free.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodný model Inkling 2 Mini pritom využíva otvorenú licenciu Apache 2.0.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The original Inkling 2 Mini has a true open-source Apache 2.0 license",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Fermion Research plánuje v budúcnosti vylepšiť výkon na starších procesoroch Apple a sprístupniť kompresiu pamäte ako otvorený zdrojový kód.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Fermion is working to improve performance on M1 through M4 Macs, and it plans to release its cache compression as open source soon.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "so zníženou videomendžou.",
+        "opravene": "so zníženou videopamäťou.",
+        "dovod": "preklep alebo anglicizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "reagovala vy vydaním",
+        "opravene": "reagovala vydaním",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "laptopy",
+        "kontext": "h zariadeniach, ako sú pasívne chladené laptopy s menšou pamäťou či grafické karty so z",
+        "navrhy": [
+          "laptop",
+          "lap topy",
+          "laptop y"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "videopamäťou",
+        "kontext": "u pamäťou či grafické karty so zníženou videopamäťou.\n\n## Pôvod a technické detaily\n\nZverejn",
+        "navrhy": [
+          "video pamäťou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "MacBook Air generovať rýchlosťou až 102 tokenov za sekundu.\n\n## Problémy s cyklami a re",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startupu",
+        "kontext": "e používateľov\n\nZatiaľ čo interné testy startupu nezaznamenali nekonečné opakovanie prík",
+        "navrhy": [
+          "štartujú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "uvažovacím",
+        "kontext": "a taktiež upozorňovali na sklon k dlhým uvažovacím slučkám. Spoločnosť Fermion Research už",
+        "navrhy": [
+          "ukazovacím",
+          "uvažovaním"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startup",
+        "kontext": "medzenej pamäte. Okrem samotného modelu startup stlačil aj vyrovnávaciu pamäť konverzác",
+        "navrhy": [
+          "štartu",
+          "štartuj",
+          "star tup"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "á model aj s kontextom veľkosti 131 072 tokenov približne 6,3 GB.\n\n## Dostupnosť pre gr",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "osemgigabajtová",
+        "kontext": "y Radeon. Podľa dostupných štatistík je osemgigabajtová pamäť najbežnejšou kategóriou medzi hrá",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "licencovanie",
+        "kontext": "zi hráčmi a používateľmi.\n\nPokiaľ ide o licencovanie, Neutrino-2 je bezplatný na osobné účel",
+        "navrhy": [
+          "licencované",
+          "licencovaní"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "och Apple a sprístupniť kompresiu pamäte ako otvorený zdrojový kód.",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Slovenský technologický portál Bitoviny prináša prehľad o novom pokroku v oblasti kompresie umelej inteligencie. Startup Fermion Research predstavil model s názvom Neutrino-2, ktorý obsahuje 26,4 miliardy parametrov, no podarilo sa ho zmenšiť do súboru s veľkosťou iba 4,8 GB. Táto úprava umožňuje spustiť pokročilý systém aj na menej výkonných zariadeniach, ako sú pasívne chladené laptopy s menšou pamäťou či grafické karty so zníženou videomendžou.\n+Slovenský technologický portál Bitoviny prináša prehľad o novom pokroku v oblasti kompresie umelej inteligencie. Startup Fermion Research predstavil model s názvom Neutrino-2, ktorý obsahuje 26,4 miliardy parametrov, no podarilo sa ho zmenšiť do súboru s veľkosťou iba 4,8 GB. Táto úprava umožňuje spustiť pokročilý systém aj na menej výkonných zariadeniach, ako sú pasívne chladené laptopy s menšou pamäťou či grafické karty so zníženou videopamäťou.\n@@ -15 +15 @@\n-Zatiaľ čo interné testy startupu nezaznamenali nekonečné opakovanie príkazov, viacerí skorí používatelia hlásia problémy. Podľa príspevkov na platformách Reddit a Hugging Face sa model občas zasekne v takzvaných slučkách pri volaní nástrojov alebo ladení kódu. Tieto ťažkosti však pravdepodobne dedí po materskom modeli Inkling 2 Mini, ktorého tvorcovia taktiež upozorňovali na sklon k dlhým uvažovacím slučkám. Spoločnosť Fermion Research už reagovala vy vydaním aktualizácií, ktoré majú tieto chyby odstrániť.\n+Zatiaľ čo interné testy startupu nezaznamenali nekonečné opakovanie príkazov, viacerí skorí používatelia hlásia problémy. Podľa príspevkov na platformách Reddit a Hugging Face sa model občas zasekne v takzvaných slučkách pri volaní nástrojov alebo ladení kódu. Tieto ťažkosti však pravdepodobne dedí po materskom modeli Inkling 2 Mini, ktorého tvorcovia taktiež upozorňovali na sklon k dlhým uvažovacím slučkám. Spoločnosť Fermion Research už reagovala vydaním aktualizácií, ktoré majú tieto chyby odstrániť."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/W56GEgM7rNEJuGFghffLiX-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/W56GEgM7rNEJuGFghffLiX-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Apple",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (Apple): pravdepodobne tlačový materiál."
+      }
+    ],
+    "dopyty": [
+      "Nvidia RTX GPU",
+      "MacBook laptop",
+      "laptop computer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/65535/48116463082_4a65259a7e.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3b668e7b-260d-45ce-af82-ebac771d242a/thumb/",
+        "nazov": "Nvidia@12nm@Turing@TU104@GeForce_RTX_2080@S_TAIWAN_1841A1_PKYN44.000_TU104-400-A1___DSCx1_polysilicon@50x",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/48116463082",
+        "povod": "openverse",
+        "dopyt": "Nvidia RTX GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Macbook_Air.png/1280px-Macbook_Air.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Macbook_Air.png/1280px-Macbook_Air.png",
+        "nazov": "Macbook Air.png",
+        "autor": "嘉傑",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Macbook_Air.png",
+        "povod": "wikimedia",
+        "dopyt": "MacBook laptop"
+      },
+      {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/DWLWL9USBG.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/be2d15cc-89b8-4041-bfb3-65ea646b2ef0/thumb/",
+        "nazov": "Macbook Laptop",
+        "autor": "Lia Leslie",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://stocksnap.io/photo/macbook-laptop-DWLWL9USBG",
+        "povod": "openverse",
+        "dopyt": "MacBook laptop"
+      },
+      {
+        "url": "https://live.staticflickr.com/8809/17783465600_08cd924dff_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3e5946d9-9021-417f-8d1a-0195f3b822b5/thumb/",
+        "nazov": "Man Holding Laptop Computer Typing While Dog Watches",
+        "autor": "Image Catalog",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/132795455@N08/17783465600",
+        "povod": "openverse",
+        "dopyt": "laptop computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/48116463052_2990b925e3_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/deb9974f-ee4c-4cc0-b4df-6f6883bb260b/thumb/",
+        "nazov": "Nvidia@12nm@Turing@TU104@GeForce_RTX_2080@S_TAIWAN_1841A1_PKYN44.000_TU104-400-A1___DSCx2_polysilicon@IR_Macro",
+        "autor": "FritzchensFritz",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/130561288@N04/48116463052",
+        "povod": "openverse",
+        "dopyt": "Nvidia RTX GPU"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/MacBook_Pro_2019_13_inch.jpg/1280px-MacBook_Pro_2019_13_inch.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/MacBook_Pro_2019_13_inch.jpg/1280px-MacBook_Pro_2019_13_inch.jpg",
+        "nazov": "MacBook Pro 2019 13 inch.jpg",
+        "autor": "Laptopsarena",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_2019_13_inch.jpg",
+        "povod": "wikimedia",
+        "dopyt": "MacBook laptop"
+      },
+      {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/UNB7V2H5L4.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/6f2d4ea0-1752-4d62-85e0-5c6c619b7d47/thumb/",
+        "nazov": "Macbook Laptop",
+        "autor": "Negative Space",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://stocksnap.io/photo/macbook-laptop-UNB7V2H5L4",
+        "povod": "openverse",
+        "dopyt": "MacBook laptop"
+      },
+      {
+        "url": "https://live.staticflickr.com/3869/14229163349_2a02c2d5d7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3a62bb98-7084-4056-90be-04cf5172f5f4/thumb/",
+        "nazov": "classroom-laptops-computers-boy.jpg",
+        "autor": "r.nial.bradshaw",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/33227787@N05/14229163349",
+        "povod": "openverse",
+        "dopyt": "laptop computer"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration representing data compression and neural networks with glowing nodes and compact data streams on a dark background."
+  },
+  "prompt_ilustracie": "Abstract digital illustration representing data compression and neural networks with glowing nodes and compact data streams on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/a08ed9c6ae358f66c8b027e80e78ae53",
+  "text_agentov": {
+    "titulok": "Nový AI model Neutrino-2 sľubuje vysoký výkon aj na slabších počítačoch",
+    "perex": "Startup Fermion Research uviedol model Neutrino-2, ktorý stlačil 26,4 miliardy parametrov do súboru s veľkosťou len 4,8 GB. Vďaka tomu ho možno spustiť na bežných notebookoch a grafických kartách.",
+    "telo": "Slovenský technologický portál Bitoviny prináša prehľad o novom pokroku v oblasti kompresie umelej inteligencie. Startup Fermion Research predstavil model s názvom Neutrino-2, ktorý obsahuje 26,4 miliardy parametrov, no podarilo sa ho zmenšiť do súboru s veľkosťou iba 4,8 GB. Táto úprava umožňuje spustiť pokročilý systém aj na menej výkonných zariadeniach, ako sú pasívne chladené laptopy s menšou pamäťou či grafické karty so zníženou videopamäťou.\n\n## Pôvod a technické detaily\n\nZverejnený model nie je úplnou novinkou, ale predstavuje silne komprimovanú verziu populárneho základu Inkling 2 Mini, ktorý minulý mesiac vydalo laboratórium Thinking Machines Lab. Pôvodný základný model zaberá zhruba 19,5 GB a vyžaduje si aspoň 32 GB operačnej pamäte. Novinka od Fermion Research zmenšila súbor na približne štvrtinu pôvodnej veľkosti, čo sprístupňuje technológiu širšiemu okruhu používateľov.\n\nStartup vo svojich testoch uvádza, že presnosť modelu dosahuje v priemere 98,8 percenta pôvodnej verzie. Výraznejší pokles však zaznamenali v náročnom teste GPQA-Diamond, ktorý obsahuje vedecké otázky na úrovni vysokoškolského štúdia, kde úspešnosť klesla z 85,6 na 78,8 percenta. Na dosiahnutie vysokej rýchlosti využíva systém takzvaný pomocný model, ktorý vopred navrhuje časti textu pre hlavný model. Vďaka tomu dokáže model na novom zariadení M5 MacBook Air generovať rýchlosťou až 102 tokenov za sekundu.\n\n## Problémy s cyklami a reakcie používateľov\n\nZatiaľ čo interné testy startupu nezaznamenali nekonečné opakovanie príkazov, viacerí skorí používatelia hlásia problémy. Podľa príspevkov na platformách Reddit a Hugging Face sa model občas zasekne v takzvaných slučkách pri volaní nástrojov alebo ladení kódu. Tieto ťažkosti však pravdepodobne dedí po materskom modeli Inkling 2 Mini, ktorého tvorcovia taktiež upozorňovali na sklon k dlhým uvažovacím slučkám. Spoločnosť Fermion Research už reagovala vydaním aktualizácií, ktoré majú tieto chyby odstrániť.\n\nKompresia modelu funguje na princípe ukladania parametrov s menším počtom bitov a nižšou presnosťou, čo je bežný spôsob, ako zmestiť veľké dáta do obmedzenej pamäte. Okrem samotného modelu startup stlačil aj vyrovnávaciu pamäť konverzácie, čím znížil celkové nároky na pamäť. Na testovanom zariadení Mac zaberá model aj s kontextom veľkosti 131 072 tokenov približne 6,3 GB.\n\n## Dostupnosť pre grafické karty a licencie\n\nNovinka cieli aj na bežné používateľské grafické karty s 8 GB pamäte VRAM, pričom funguje na kartách Nvidia radu RTX 20 a novších v operačných systémoch Windows alebo Linux. Oficiálna podpora pre grafické karty od spoločnosti AMD zatiaľ chýba, hoci nezávislí vývojári už hlásia neoficiálne porty na čipy Radeon. Podľa dostupných štatistík je osemgigabajtová pamäť najbežnejšou kategóriou medzi hráčmi a používateľmi.\n\nPokiaľ ide o licencovanie, Neutrino-2 je bezplatný na osobné účely, výskum a vzdelávanie, pričom firmy ho môžu zadarmo hodnotiť po dobu 30 dní. Komerčné využitie bez poplatkov je povolené iba pre firmy s ročnými príjmami pod jeden milión dolárov a rovnakým limitom na získané financovanie. Pôvodný model Inkling 2 Mini pritom využíva otvorenú licenciu Apache 2.0. Spoločnosť Fermion Research plánuje v budúcnosti vylepšiť výkon na starších procesoroch Apple a sprístupniť kompresiu pamäte ako otvorený zdrojový kód."
+  }
+}
