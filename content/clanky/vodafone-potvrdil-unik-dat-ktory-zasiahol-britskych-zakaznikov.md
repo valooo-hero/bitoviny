@@ -3,14 +3,14 @@ title: Vodafone potvrdil únik dát, ktorý zasiahol britských zákazníkov
 perex: Britský operátor Vodafone odhalil neoprávnený prístup do svojich systémov, ktorý sa dotkol menej ako 25-tisíc zákazníkov v Spojenom kráľovstve.
 sekcia: bezpecnost
 tagy:
-- Vodafone
-- kyberbezpecnost
-- unik dat
-- Britania
-publikovane: '2026-12-28T04:31:32+00:00'
+  - Vodafone
+  - kyberbezpecnost
+  - unik dat
+  - Britania
+publikovane: 2026-12-28T12:27:42Z
 obrazok:
   src: /obrazky/vodafone-potvrdil-unik-dat-ktory-zasiahol-britskych-zakaznikov.webp
-  alt: 'Ilustrácia k článku: Vodafone potvrdil únik dát, ktorý zasiahol britských zákazníkov'
+  alt: "Ilustrácia k článku: Vodafone potvrdil únik dát, ktorý zasiahol britských zákazníkov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,11 +19,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: Vodafone data breach exposes banking details of some UK customers'
-  url: https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
-- nazov: 'TechCrunch: Vodafone says cyberattack affected ‘limited information about some customers’'
-  url: https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/
+  - nazov: "BleepingComputer: Vodafone data breach exposes banking details of some UK customers"
+    url: https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+  - nazov: "TechCrunch: Vodafone says cyberattack affected ‘limited information about some customers’"
+    url: https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/
 ---
 
 Britský telekomunikačný gigant Vodafone potvrdil kybernetický incident, ktorý viedol k ohrozeniu osobných údajov časti jeho zákazníkov. Podľa oficiálnych vyjadrení spoločnosti došlo k neoprávnenému prístupu k systémom 22. decembra 2026. Firma okamžite reagovala a napadnuté systémy odpojila od siete. Celosvetovo Vodafone poskytuje mobilné a pevné služby približne 361 miliónom zákazníkov v 15 krajinách. 
