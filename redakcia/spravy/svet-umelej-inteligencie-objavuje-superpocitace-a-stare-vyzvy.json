@@ -1,0 +1,379 @@
+{
+  "slug": "svet-umelej-inteligencie-objavuje-superpocitace-a-stare-vyzvy",
+  "datum_sprav": "2026-12-27",
+  "dovod_vyberu": "Superpočítače sa stávajú kľúčovým nástrojom pre AI, čo má význam pre výskumné a priemyselné projekty v EÚ.",
+  "poznamky_pre_editora": "Zdrojový článok je komentárom z portálu The Register od autora, ktorý sa venoval konferencii SC26 v Chicagu. Všetky čísla (napr. 23 777 účastníkov, 44 percent nárast, 14 miliónov úloh) pochádzajú priamo z textu. Autor v texte spomína aj neúspešný predpoklad protestov proti dátovým centrám, čo bolo vynechané ako okrajová a spekulatívna osobná poznámka.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne, bez akýchkoľvek významových chýb, preberá všetky kľúčové štatistické údaje a závery zo zdrojového textu. Všetky overené tvrdenia majú priamu a presnú oporu v poskytnutom článku.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 11,
+        "potvrdenych": 11,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Svet umelej inteligencie objavuje superpočítače a staré výzvy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Konferencia SC26 v Chicagu prilákala rekordný počet návštevníkov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "still more than 30 percent above the old record of 18,104 set in Atlanta in 2024",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "39. medzinárodná konferencia pre vysokovýkonné počítanie, sieťovanie, ukladanie a analýzu, známa ako SC26, sa konala v Chicagu v novembri",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The 39th International Conference for High Performance Computing, Networking, Storage, and Analysis – aka SC26 – in Chicago in November",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podujatie prilákalo celkovo 23 777 účastníkov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "pulled in a final count of 23,777 people",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ide o nárast o 44 percent v porovnaní s predchádzajúcim ročníkom v St Louis, ktorý navštívilo 16 499 ľudí",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "That's 44 percent more than last year's 16,499 in St Louis",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podujatie tak taktiež prekonalo doterajší rekord 18 104 účastníkov z roku 2024 v Atlante",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "still more than 30 percent above the old record of 18,104 set in Atlanta in 2024",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spotreba elektriny zostáva hlavným obmedzujúcim faktorom výpočtovej techniky už najmenej dvadsať rokov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Electricity has been the binding constraint on this kind of computing for at least twenty years",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Analýza 14 miliónov úloh bežiacich na grafických procesoroch v tucte inštitúcií odhalila zaujímavý trend",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "one analysis of 14 million GPU jobs across a dozen institutions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Približne 90 percent úloh využívalo iba jediný grafický čip a až 99 percent úloh zostalo na jedinom výpočtovom uzle",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "found roughly 90 percent used a single GPU and 99 percent stayed on one node",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "štúdia spoločnosti Nvidia zameraná na spoľahlivosť zrelých klastrov ukázala, že malá časť uzlov spôsobuje väčšinu zlyhaní",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "An Nvidia study looking at reliability in mature GPU clusters found a small fraction of nodes cause a large fraction of the failures",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ukazovateľ strednej doby medzi poruchami sa pri opakujúco sa zlyhávajúcich uzloch pohyboval na úrovni zhruba piatich dní",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "nodes which fail more than once have a median time between failures of only about five days",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "pri opakujúco sa zlyhávajúcich",
+        "opravene": "pri opakujúco sa zlyhávajúcich",
+        "dovod": "gramatika",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": ", sieťovanie, ukladanie a analýzu, známa ako SC26, sa konala v Chicagu v novembri. P",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "pritom tradične nevnímalo svoje aktivity ako vysokovýkonné počítanie. Pri prevádzke ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "lacnejších",
+        "kontext": "a nákladných chladičov klesá v prospech lacnejších suchých chladičov. Zástupcovia firiem n",
+        "navrhy": [
+          "lacných"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (lacnejších) \"lacných\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najväčšie",
+        "kontext": "e, ktoré sa z okrajovej záležitosti pre najväčšie dátové centrá a národné laboratóriá men",
+        "navrhy": [
+          "veľké"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najväčšie) \"veľké\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "lepšiu",
+        "kontext": "atku bežných grafických kariet ponúkajú lepšiu energetickú efektivitu pre konkrétne úl",
+        "navrhy": [
+          "dobrú"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (lepšiu) \"dobrú\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dôležitejšia",
+        "kontext": ", že pre väčšinu nových používateľov je dôležitejšia prevádzková efektivita než samotná veľk",
+        "navrhy": [
+          "dôležitá"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (dôležitejšia) \"dôležitá\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klastrov",
+        "kontext": "vádzková efektivita než samotná veľkosť klastrov. Analýza 14 miliónov úloh bežiacich na ",
+        "navrhy": [
+          "kláštorov",
+          "kla strov",
+          "klas trov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klastre",
+        "kontext": "le. Väčšina reálnych úloh totiž masívne klastre prepájajúce viacero uzlov vôbec nepotre",
+        "navrhy": [
+          "klaste",
+          "klaster",
+          "kláštore"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klastrov",
+        "kontext": "Nvidia zameraná na spoľahlivosť zrelých klastrov ukázala, že malá časť uzlov spôsobuje v",
+        "navrhy": [
+          "kláštorov",
+          "kla strov",
+          "klas trov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "opakujúco",
+        "kontext": "eľ strednej doby medzi poruchami sa pri opakujúco sa zlyhávajúcich uzloch pohyboval na úr",
+        "navrhy": [
+          "opakujúc",
+          "opakujúca",
+          "opakujúce"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zlyhávajúcich",
+        "kontext": "oby medzi poruchami sa pri opakujúco sa zlyhávajúcich uzloch pohyboval na úrovni zhruba piati",
+        "navrhy": [
+          "zlyhávajúc ich"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg/1280px-Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5313346&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "NVIDIA DGX A100",
+      "GPU server",
+      "supercomputer rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg/1280px-Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg/1280px-Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg",
+        "nazov": "Le Centre Datarmor, les coulisses (Ifremer 00957-106840 - 54953).jpg",
+        "autor": "Gregory Rocher (IFREMER Centre Bretagne, IRSI-RIC - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Le_Centre_Datarmor,_les_coulisses_(Ifremer_00957-106840_-_54953).jpg",
+        "povod": "wikimedia",
+        "dopyt": "NVIDIA DGX A100"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54954%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/55680a52-9133-4304-8c54-405586c2145f/thumb/",
+        "nazov": "Le Centre Datarmor, les coulisses (Ifremer 00957-106840 - 54954)",
+        "autor": "Gregory Rocher (IFREMER Centre Bretagne, IRSI-RIC - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=170938958",
+        "povod": "openverse",
+        "dopyt": "NVIDIA DGX A100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 08.png",
+        "autor": "Lawrence Systems",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_08.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ZOTAC%27s_GPU_Server_Products.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3cf10347-215e-435a-8285-8ef0ceabae77/thumb/",
+        "nazov": "ZOTAC's GPU Server Products",
+        "autor": "Alphaaloy",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=172354754",
+        "povod": "openverse",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pico_supercomputer_rack.jpg/1280px-Pico_supercomputer_rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pico_supercomputer_rack.jpg/1280px-Pico_supercomputer_rack.jpg",
+        "nazov": "Pico supercomputer rack.jpg",
+        "autor": "Tukulti65",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Pico_supercomputer_rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "supercomputer rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54950%29.jpg/1280px-Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54950%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54950%29.jpg/1280px-Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54950%29.jpg",
+        "nazov": "Le Centre Datarmor, les coulisses (Ifremer 00957-106840 - 54950).jpg",
+        "autor": "Gregory Rocher (IFREMER Centre Bretagne, IRSI-RIC - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Le_Centre_Datarmor,_les_coulisses_(Ifremer_00957-106840_-_54950).jpg",
+        "povod": "wikimedia",
+        "dopyt": "NVIDIA DGX A100"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Le_Centre_Datarmor%2C_les_coulisses_%28Ifremer_00957-106840_-_54953%29.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a03685e6-555c-40ac-947e-634409f1678d/thumb/",
+        "nazov": "Le Centre Datarmor, les coulisses (Ifremer 00957-106840 - 54953)",
+        "autor": "Gregory Rocher (IFREMER Centre Bretagne, IRSI-RIC - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=170938996",
+        "povod": "openverse",
+        "dopyt": "NVIDIA DGX A100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 03.png",
+        "autor": "Lawrence Systems",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_03.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU server"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic server room with glowing blue liquid cooling pipes and abstract high performance computing clusters in a modern data center."
+  },
+  "prompt_ilustracie": "A futuristic server room with glowing blue liquid cooling pipes and abstract high performance computing clusters in a modern data center.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/9b2996e6d6df54a82c720033a7915cbd",
+  "text_agentov": {
+    "titulok": "Svet umelej inteligencie objavuje superpočítače a staré výzvy",
+    "perex": "Konferencia SC26 v Chicagu prilákala rekordný počet návštevníkov. Komerčné tímy v oblasti umelej inteligencie totiž narážajú na rovnaké problémy s napájaním a chladením, aké odborníci na vysokovýkonné počítanie riešia už celé desaťročia.",
+    "telo": "Tohtoročná 39. medzinárodná konferencia pre vysokovýkonné počítanie, sieťovanie, ukladanie a analýzu, známa ako SC26, sa konala v Chicagu v novembri. Podujatie prilákalo celkovo 23 777 účastníkov. Ide o nárast o 44 percent v porovnaní s predchádzajúcim ročníkom v St Louis, ktorý navštívilo 16 499 ľudí. Podujatie tak taktiež prekonalo doterajší rekord 18 104 účastníkov z roku 2024 v Atlante. Obrovský nárast záujmu nesúvisí s prudkým rozmachom vedy, ale s tým, že komerčné tímy a podniky zaoberajúce sa umelou inteligenciou začali masívne rozširovať svoju výpočtovú infraštruktúru. Prechod k náročným úlohám umelej inteligencie spôsobuje prudký nárast nákladov a požiadaviek na hardvér. Mnoho týchto firiem pritom tradične nevnímalo svoje aktivity ako vysokovýkonné počítanie. Pri prevádzke rozsiahlych úloh sa však nevyhnutne dostávajú do tejto kategórie a na konferencii hľadali osvedčené technológie a postupy, ktoré komunita okolo takzvaného HPC budovala desaťročia.\n\n## Spotreba energie a chladenie sú na prvom mieste\n\nNablýskané stánky na konferencii sa točili okolo praktických otázok, s ktorými tradičné výpočtové centrá bojujú už dlho. Noví účastníci sa zaujímali o to, koľko energie systémy skutočne spotrebujú pri zaťažení a či je možné prispôsobiť kvapalinové chladenie do existujúcich priestorov. Spotreba elektriny zostáva hlavným obmedzujúcim faktorom výpočtovej techniky už najmenej dvadsať rokov. Každý watt spotrebovanej energie sa mení na teplo, ktoré je nutné efektívne odvádzať. Keďže moderné čipy lepšie tolerujú vyššie teploty, potreba nákladných chladičov klesá v prospech lacnejších suchých chladičov. Zástupcovia firiem na výstavisku masívne propagovali práve kvapalinové chladenie, ktoré sa z okrajovej záležitosti pre najväčšie dátové centrá a národné laboratóriá mení na bežný štandard. Firmy rovnako venujú väčšiu pozornosť špecializovaným akcelerátorom, ktoré v čase nedostatku bežných grafických kariet ponúkajú lepšiu energetickú efektivitu pre konkrétne úlohy.\n\n## Efektivita a prevádzka prevažujú nad surovým výkonom\n\nVýsledky prezentovaného výskumu ukazujú, že pre väčšinu nových používateľov je dôležitejšia prevádzková efektivita než samotná veľkosť klastrov. Analýza 14 miliónov úloh bežiacich na grafických procesoroch v tucte inštitúcií odhalila zaujímavý trend. Približne 90 percent úloh využívalo iba jediný grafický čip a až 99 percent úloh zostalo na jedinom výpočtovom uzle. Väčšina reálnych úloh totiž masívne klastre prepájajúce viacero uzlov vôbec nepotrebuje. Podobne štúdia spoločnosti Nvidia zameraná na spoľahlivosť zrelých klastrov ukázala, že malá časť uzlov spôsobuje väčšinu zlyhaní. Ukazovateľ strednej doby medzi poruchami sa pri opakujúco sa zlyhávajúcich uzloch pohyboval na úrovni zhruba piatich dní. Tieto dáta podčiarkujú dôležitosť každodennej prevádzkovej disciplíny a správneho dimenzovania zdrojov pred naháňaním surového rozsahu hardvéru. Účasť komerčných firiem na konferencii ukázala, že výzvy v podobe obmedzení napájania a kapacity budov nie sú nové, no stretáva sa s nimi oveľa širší okruh organizácií než kedykoľvek predtým."
+  }
+}
