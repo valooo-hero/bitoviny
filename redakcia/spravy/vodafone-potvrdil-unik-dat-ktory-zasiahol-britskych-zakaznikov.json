@@ -1,0 +1,337 @@
+{
+  "slug": "vodafone-potvrdil-unik-dat-ktory-zasiahol-britskych-zakaznikov",
+  "datum_sprav": "2026-12-27",
+  "dovod_vyberu": "Únik dát Vodafone ohrozil bankové údaje zákazníkov v UK, čo má dopad na celú európsku telekomunikačnú a finančnú infraštruktúru.",
+  "poznamky_pre_editora": "Faktčeker upozornil na číslo 25 v nálezoch, avšak v texte ide o hodnotu 25-tisíc (25-thousand), ktorá sa nachádza priamo v zdrojoch ('fewer than 25,000 UK customers'). Nejde o chybu, číslo je v zdrojoch plne podložené. V koncepte som preto nič nemenila.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a takmer všetky tvrdenia majú priamu oporu v zdrojoch. Najvážnejším problémom je len drobné nepresné zjednodušenie zmienky o útokoch riadených umelou inteligenciou.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 19,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 20,
+        "potvrdenych": 20,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 12,
+        "potvrdenych": 11,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "Britský trh pritom v posledných mesiacoch čelí rastúcej vlne kybernetických útokov",
+        "komentar": "[nepresne] Koncept opomenul fakt, že išlo špecificky o útoky poháňané umelou inteligenciou.",
+        "navrh_opravy": "Britský trh pritom v posledných mesiacoch čelí rastúcej vlne kybernetických útokov poháňaných umelou inteligenciou."
+      },
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 25",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Vodafone potvrdil únik dát, ktorý zasiahol britských zákazníkov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Vodafone data breach exposes banking details of some UK customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "menej ako 25-tisíc zákazníkov v Spojenom kráľovstve",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "affecting fewer than 25,000 UK customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "22. decembra 2026",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "December 22, 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "približne 361 miliónom zákazníkov v 15 krajinách",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "approximately 361 million customers across 15 countries",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vodafone prevádzkuje najväčšiu mobilnú sieť v krajine",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "TechCrunch",
+        "dokaz": "operates the largest mobile phone network in the United Kingdom",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zlúčení s firmou Three v roku 2025 obsluhuje približne 28 miliónov zákazníkov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "merged with Three in 2025, serve approximately 28 million customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "e-mailové adresy a osobné kontaktné údaje, čiastočné údaje o platobných kartách, čísla bankových účtov vrátane identifikačných kódov banky sort codes, ako aj informácie o účtoch vo Vodafoni vrátane nedávnych nákupov zariadení",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Email addresses and personal contact details - Partial payment card details - Bank account numbers and sort codes - Vodafone account information, including recent device purchases",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "únik sa netýka PIN kódov, prihlasovacích údajov do online bankovníctva ani hesiel",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "does not include PINs, online banking logins, or passwords",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Komunikačné služby operátora zostali plne funkčné a útok ich nijako neobmedzil",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The incident has not affected communication services.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "britským Úradom komisára pre informácie ICO a ďalších orgánov činných v trestnom konaní",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "notified UK authorities and regulators as standard practice",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Britský trh pritom v posledných mesiacoch čelí rastúcej vlne kybernetických útokov",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "TechCrunch",
+        "dokaz": "The U.K. has faced a growing wave of AI-driven cyberattacks in recent months",
+        "komentar": "Koncept opomenul fakt, že išlo špecificky o útoky poháňané umelou inteligenciou.",
+        "navrh_opravy": "Britský trh pritom v posledných mesiacoch čelí rastúcej vlne kybernetických útokov poháňaných umelou inteligenciou."
+      },
+      {
+        "text": "kanadský gigant Rogers Communications",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Canadian telecommunications giant Rogers Communications suffered a data breach",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": " svojich systémov, ktorý sa dotkol menej ako 25-tisíc zákazníkov v Spojenom kráľovst",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "erajších zistení incident zasiahol menej ako 25-tisíc zákazníkov v Spojenom kráľovst",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najväčšiu",
+        "kontext": "ých používateľoch. Vodafone prevádzkuje najväčšiu mobilnú sieť v krajine a po vlaňajšom z",
+        "navrhy": [
+          "veľkú"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najväčšiu) \"veľkú\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "codes",
+        "kontext": "rátane identifikačných kódov banky sort codes, ako aj informácie o účtoch vo Vodafoni",
+        "navrhy": [
+          "podes",
+          "co des"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/3773/32549566594_31623f112c_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/213d511460b4d497d3ab322f9148369351bb9181280554d6d611c3e13f498b21?s=96&d=identicon&r=g",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "",
+        "popisok": "Anthony Ha",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg",
+        "zdroj_clanku": "TechCrunch",
+        "alt": "vodafone Logo Munich",
+        "popisok": "The logo of the a British multinational telecommunications conglomerate, with headquarters in London Vodafone is seen in Munich. (Photo by Alexander Pohl/NurPhoto via Getty Images)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Vodafone data center",
+      "server rack",
+      "network switch"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/3773/32549566594_31623f112c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4fa4379e-199b-4404-a9b5-e0a6f183a31a/thumb/",
+        "nazov": "170124_JUN_PHT1418.jpg",
+        "autor": "lirneasia",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/76029069@N00/32549566594",
+        "povod": "openverse",
+        "dopyt": "Vodafone data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2140/2226679393_0f10eba17b_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/0193af3e-dc77-4902-aea9-5ab5f0bddbb3/thumb/",
+        "nazov": "Networking Switch",
+        "autor": "@felixtriller",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/21480682@N03/2226679393",
+        "povod": "openverse",
+        "dopyt": "network switch"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3859/14576428980_375d66eec8.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/7bf33880-f94a-4182-b2bc-08309f2096eb/thumb/",
+        "nazov": "network switch",
+        "autor": "poshsingh",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/126418084@N08/14576428980",
+        "povod": "openverse",
+        "dopyt": "network switch"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3881/14529560249_c754abb4cb.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c54500ef-e8fd-40d4-a38a-563b35724654/thumb/",
+        "nazov": "Network Switch",
+        "autor": "thangarajah2",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/126298961@N05/14529560249",
+        "povod": "openverse",
+        "dopyt": "network switch"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing a secure telecom network breach with padlock and digital code elements."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing a secure telecom network breach with padlock and digital code elements.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/642faae6376d390fbcfd9c6f8913f220",
+  "text_agentov": {
+    "titulok": "Vodafone potvrdil únik dát, ktorý zasiahol britských zákazníkov",
+    "perex": "Britský operátor Vodafone odhalil neoprávnený prístup do svojich systémov, ktorý sa dotkol menej ako 25-tisíc zákazníkov v Spojenom kráľovstve.",
+    "telo": "Britský telekomunikačný gigant Vodafone potvrdil kybernetický incident, ktorý viedol k ohrozeniu osobných údajov časti jeho zákazníkov. Podľa oficiálnych vyjadrení spoločnosti došlo k neoprávnenému prístupu k systémom 22. decembra 2026. Firma okamžite reagovala a napadnuté systémy odpojila od siete. Celosvetovo Vodafone poskytuje mobilné a pevné služby približne 361 miliónom zákazníkov v 15 krajinách. \n\nPodľa doterajších zistení incident zasiahol menej ako 25-tisíc zákazníkov v Spojenom kráľovstve. Spoločnosť v stanovisku pre médiá uviedla, že išlo o obmedzené informácie o niektorých používateľoch. Vodafone prevádzkuje najväčšiu mobilnú sieť v krajine a po vlaňajšom zlúčení s firmou Three v roku 2025 obsluhuje približne 28 miliónov zákazníkov na britskom trhu. \n\n## Podrobnosti o uniknutých údajoch a reakcia úradov\n\nInformácie o rozsahu úniku sa objavili aj prostredníctvom oznámení o narušení bezpečnosti, ktoré používatelia zdieľali na platforme Reddit. Zverejnené detaily naznačujú, že medzi ohrozené dáta patrili e-mailové adresy a osobné kontaktné údaje, čiastočné údaje o platobných kartách, čísla bankových účtov vrátane identifikačných kódov banky sort codes, ako aj informácie o účtoch vo Vodafoni vrátane nedávnych nákupov zariadení.\n\nSpoločnosť vo svojom oficiálnom vyhlásení zdôraznila, že únik sa netýka PIN kódov, prihlasovacích údajov do online bankovníctva ani hesiel. Podľa vyjadrenia podniku sa rozsah získaných údajov u jednotlivých postihnutých zákazníkov líšil. Postupne boli priamo oslovení všetci dotknutí používatelia, ktorým firma poskytla informácie o incidentoch, postupe riešenia a odporúčaniach na ochranu.\n\nVodafone informoval, že od zistenia incidentu nezaznamenal žiadnu ďalšiu podozrivú aktivitu. Komunikačné služby operátora zostali plne funkčné a útok ich nijako neobmedzil. Firma súčasne splnila štandardné povinnosti a o situácii upovedomila britské úrady a regulátorov vrátane britského Úradu komisára pre informácie ICO a ďalších orgánov činných v trestnom konaní.\n\nZasiahnutým zákazníkom operátor odporúča, aby sa riadili pokynmi na prevenciu podvodov. Spoločnosť zatiaľ nezverejnila podrobnosti o tom, akým spôsobom útočníci prenikli do jej systémov, ani to, či boli dáta zo serverov reálne stiahnuté. Britský trh pritom v posledných mesiacoch čelí rastúcej vlne kybernetických útokov, pričom bezpečnostné incidenty hlásia aj iné telekomunikačné subjekty, akým bol napríklad kanadský gigant Rogers Communications."
+  }
+}
