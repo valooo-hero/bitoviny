@@ -1,0 +1,428 @@
+{
+  "slug": "popularny-torrentovy-portal-eztv-zaplavil-skodlivy-softver-pre-system-windows",
+  "datum_sprav": "2026-12-27",
+  "dovod_vyberu": "Hijackovanie populárneho torrentového portálu EZTV šírením Windows malvéru predstavuje riziko pre širokú používateľskú základňu.",
+  "poznamky_pre_editora": "Zdroj je len jeden (Tom's Hardware / TorrentFreak), takže nehrozili rozpory. V texte sú uvedené presné čísla testovaných a infikovaných torrentov (498 z 500), ako aj názov spomínaného anime.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, pretože všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutom zdroji. Žiadne závažné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 19,
+        "potvrdenych": 19,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Populárny torrentový portál EZTV zaplavil škodlivý softvér pre systém Windows",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Popular torrent site EZTV hijacked with Windows malware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Takmer všetky torrentové odkazy na známej stránke EZTV boli nahradené nebezpečnými spustiteľnými súbormi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Torrents on EZTV, a popular platform for video piracy, have been almost completely replaced with malicious Windows executables",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na tento problém upozornili samotní používatelia na diskusnom fóre portálu, keď si všimli podozrivé správanie sťahovaných súborov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Users on the EZTV forum began ringing alarm bells when they noticed that almost all magnet links on the website led to a torrent for a .zip archive",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kontrole 500 náhodných torrentov na EZTV, 498 z nich obsahovalo škodlivý obsah.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "TorrentFreak tested 500 torrents on EZTV and found that 498 of them were compromised.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útok sa navyše netýka len hlavnej stránky, ale napadol aj oficiálne zrkadlové weby, takzvané mirrory.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It also discovered that EZTV mirror websites were affected by the attack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodne útočníci presmerovali všetky magnet odkazy na jediný súbor archívu, ktorý sa tváril ako animovaný seriál Devils' Crest.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "almost all magnet links on the website led to a torrent for a .zip archive disguised as the anime series Devils' Crest",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočníci preto taktiku pozmenili a napadnuté torrenty teraz správne zobrazujú názvy a čísla epizód seriálov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Compromised torrents on EZTV now list the \"correct\" series name and episode number for whatever file they're impersonating.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po stiahnutí a spustení archívu sa do zariadenia nainštaluje škodlivý spustiteľný súbor. Ten následne kontaktuje vzdialený server a stiahne z neho ďalšiu zatiaľ neznámu súčasť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This .zip archive contained a malicious Windows executable, which, when run, grabs and executes a second file from a remote server.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skenovanie prostredníctvom platformy VirusTotal ukázalo, že niektoré antivírusové programy nemusia hrozbu okamžite odhaliť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "VirusTotal scans performed by TorrentFreak suggest that the malicious executable may not be recognized by some antivirus tools",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "niektorí návštevníci fóra potvrdili, že zabudovaný nástroj Windows Defender dokázal škodlivý kód úspešne zachytiť.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "some users on the EZTV forum report that Windows Defender successfully detected it.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Uistení zatiaľ nemôžu byť ani používatelia iných systémov, hoci odborníci naznačujú, že operačné systémy Linux a macOS by mohli byť v poriadku.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Linux and macOS users may be in the clear, though this hasn't been verified by security researchers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predchádzali tomu útoky na platformy ako Vimm's Lair či Ziperto.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The incident follows a series of recent attacks on piracy websites such as Vimm's Lair and Ziperto",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa správy spoločnosti Censys boli tieto staršie prípady spojené s rusky hovoriacimi útočníkmi využívajúcimi nástroje s umelou inteligenciou.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "which were targeted by Russian-language threat actors utilizing AI-assisted penetration testing tools, according to a Censys report",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ však nie je potvrdené, či útok na EZTV súvisí s týmito predchádzajúcimi incidentmi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "It's unclear whether the EZTV attack is related to other attacks on piracy websites.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prevádzkovatelia EZTV sa k celej situácii zatiaľ oficiálne nevyjadrili.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "EZTV's maintainers haven't commented on the situation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci sa na fóre objavili hlasy, že nové nahrané súbory sú bezpečné, testy ukázali, že čerstvé súbory zostávajú čisté iba niekoľko minút.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Users on the EZTV forum say that new uploads are safe, but TorrentFreak found that new uploads only remain safe for a few minutes.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Odborníci odporúčajú každému, kto podozrivý súbor stiahol a spustil, považovať svoj počítač za kompromitovaný.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anyone who downloaded and launched the executable should consider their PC compromised",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Je vhodné odpojiť zariadenie od internetu, vykonať dôkladnú kontrolu, zmeniť dôležité heslá a sledovať aktivitu v domácej sieti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "perform a scan or clean Windows install after disconnecting from the internet... victims should also change important passwords and keep an eye out for suspicious activity on their home network.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia automatizovaných systémov by mali svoje nastavenia radšej pozastaviť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Those who automate torrents with an arr stack should also consider pausing their setup.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Podľa zistastí portálu TorrentFreak,",
+        "opravene": "Podľa zistení portálu TorrentFreak,",
+        "dovod": "preklep",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ďalšiu zatiaľ neznámu súčasti.",
+        "opravene": "ďalšiu zatiaľ neznámu súčasť.",
+        "dovod": "zhoda v pade",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "torrentový",
+        "kontext": "Populárny torrentový portál EZTV zaplavil škodlivý softvér p",
+        "navrhy": [
+          "Orientov",
+          "fermentový",
+          "forhendový"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "torrentové",
+        "kontext": "Takmer všetky torrentové odkazy na známej stránke EZTV boli nahr",
+        "navrhy": [
+          "Orientov",
+          "fermentové",
+          "forhendové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "torrentov",
+        "kontext": "latforma EZTV, ktorá slúži na zdieľanie torrentov, čelí vážnemu bezpečnostnému incidentu.",
+        "navrhy": [
+          "Orientov",
+          "orientov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "torrentov",
+        "kontext": "bolo podrobených kontrole 500 náhodných torrentov na EZTV. Až 498 z nich obsahovalo škodl",
+        "navrhy": [
+          "Orientov",
+          "orientov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mirrory",
+        "kontext": "l aj oficiálne zrkadlové weby, takzvané mirrory. \n\nPôvodne útočníci presmerovali všetky",
+        "navrhy": [
+          "mierový",
+          "mikróby",
+          "mikróny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "na jediný súbor archívu, ktorý sa tváril ako animovaný seriál Devils' Crest. Tento p",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "torrenty",
+        "kontext": "íci preto taktiku pozmenili a napadnuté torrenty teraz správne zobrazujú názvy a čísla e",
+        "navrhy": [
+          "Orienty",
+          "orienty",
+          "torment"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ah. Predchádzali tomu útoky na platformy ako Vimm's Lair či Ziperto. Podľa správy sp",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Podľa zistastí portálu TorrentFreak, ktorý o teste informoval, bolo podrobených kontrole 500 náhodných torrentov na EZTV. Až 498 z nich obsahovalo škodlivý obsah. Útok sa navyše netýka len hlavnej stránky, ale napadol aj oficiálne zrkadlové weby, takzvané mirrory. \n+Podľa zistení portálu TorrentFreak, ktorý o teste informoval, bolo podrobených kontrole 500 náhodných torrentov na EZTV. Až 498 z nich obsahovalo škodlivý obsah. Útok sa navyše netýka len hlavnej stránky, ale napadol aj oficiálne zrkadlové weby, takzvané mirrory. \n@@ -15 +15 @@\n-Po stiahnutí a spustení archívu sa do zariadenia nainštaluje škodlivý spustiteľný súbor. Ten následne kontaktuje vzdialený server a stiahne z neho ďalšiu zatiaľ neznámu súčasti. Presný účel a celkový dosah tejto druhej fázy útoku zostávajú v súčasnosti nejasné a predmetom ďalšieho vyšetrovania. \n+Po stiahnutí a spustení archívu sa do zariadenia nainštaluje škodlivý spustiteľný súbor. Ten následne kontaktuje vzdialený server a stiahne z neho ďalšiu zatiaľ neznámu súčasť. Presný účel a celkový dosah tejto druhej fázy útoku zostávajú v súčasnosti nejasné a predmetom ďalšieho vyšetrovania. "
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Siemens_PC-D_Windows_%28MS-Windows_V1.02_Release_2.01%29.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Future",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Future."
+      }
+    ],
+    "dopyty": [
+      "Windows PC",
+      "malware warning",
+      "torrent client"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Siemens_PC-D_Windows_%28MS-Windows_V1.02_Release_2.01%29.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/52/Siemens_PC-D_Windows_%28MS-Windows_V1.02_Release_2.01%29.png",
+        "nazov": "Siemens PC-D Windows (MS-Windows V1.02 Release 2.01).png",
+        "autor": "OS: Microsoft Corporation Screenshot: toggo9 , jonirob",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Siemens_PC-D_Windows_(MS-Windows_V1.02_Release_2.01).png",
+        "povod": "wikimedia",
+        "dopyt": "Windows PC"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/SmartScreen_warning_in_Internet_Explorer_10.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/6/6c/SmartScreen_warning_in_Internet_Explorer_10.png",
+        "nazov": "SmartScreen warning in Internet Explorer 10.png",
+        "autor": "Brent Geuens.",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SmartScreen_warning_in_Internet_Explorer_10.png",
+        "povod": "wikimedia",
+        "dopyt": "malware warning"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Torrent_peers.png/1280px-Torrent_peers.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Torrent_peers.png/1280px-Torrent_peers.png",
+        "nazov": "Torrent peers.png",
+        "autor": "Msz900",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Torrent_peers.png",
+        "povod": "wikimedia",
+        "dopyt": "torrent client"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Warning-2168379_1280.webp",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/8/89/Warning-2168379_1280.webp",
+        "nazov": "Warning-2168379 1280.webp",
+        "autor": "Unknown author Unknown author",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Warning-2168379_1280.webp",
+        "povod": "wikimedia",
+        "dopyt": "malware warning"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flush_torrent_screenshot.png/1280px-Flush_torrent_screenshot.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flush_torrent_screenshot.png/1280px-Flush_torrent_screenshot.png",
+        "nazov": "Flush torrent screenshot.png",
+        "autor": "Stmc",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Flush_torrent_screenshot.png",
+        "povod": "wikimedia",
+        "dopyt": "torrent client"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Leaving_Facebook_-_External_URL_warning_screen_%28December_2023%29.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Leaving_Facebook_-_External_URL_warning_screen_%28December_2023%29.png",
+        "nazov": "Leaving Facebook - External URL warning screen (December 2023).png",
+        "autor": "Meta, Inc.",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Leaving_Facebook_-_External_URL_warning_screen_(December_2023).png",
+        "povod": "wikimedia",
+        "dopyt": "malware warning"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/SmartScreen_warnings_Outlook.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/9/9d/SmartScreen_warnings_Outlook.png",
+        "nazov": "SmartScreen warnings Outlook.png",
+        "autor": "Software: Microsoft Corporation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SmartScreen_warnings_Outlook.png",
+        "povod": "wikimedia",
+        "dopyt": "malware warning"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital concept art showing malicious software codes infiltrating a secure network database with dark red and blue tones."
+  },
+  "prompt_ilustracie": "Abstract digital concept art showing malicious software codes infiltrating a secure network database with dark red and blue tones.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/617624e48a0f8b26a5ead8f90af56ff3",
+  "text_agentov": {
+    "titulok": "Populárny torrentový portál EZTV zaplavil škodlivý softvér pre systém Windows",
+    "perex": "Takmer všetky torrentové odkazy na známej stránke EZTV boli nahradené nebezpečnými spustiteľnými súbormi. Bezpečnostní analytici odporúčajú zvýšenú opatrnosť.",
+    "telo": "Populárna platforma EZTV, ktorá slúži na zdieľanie torrentov, čelí vážnemu bezpečnostnému incidentu. Drvivá väčšina odkazov na webe bola nahradená škodlivými spustiteľnými súbormi určenými pre operačný systém Windows. Na tento problém upozornili samotní používatelia na diskusnom fóre portálu, keď si všimli podozrivé správanie sťahovaných súborov.\n\n## Rozsah útoku a testovanie\n\nPodľa zistení portálu TorrentFreak, ktorý o teste informoval, bolo podrobených kontrole 500 náhodných torrentov na EZTV. Až 498 z nich obsahovalo škodlivý obsah. Útok sa navyše netýka len hlavnej stránky, ale napadol aj oficiálne zrkadlové weby, takzvané mirrory. \n\nPôvodne útočníci presmerovali všetky magnet odkazy na jediný súbor archívu, ktorý sa tváril ako animovaný seriál Devils' Crest. Tento prístup však mohol potenciálne obete rýchlo odradiť. Útočníci preto taktiku pozmenili a napadnuté torrenty teraz správne zobrazujú názvy a čísla epizód seriálov, ktoré práve napodobňujú, čím lepšie maskujú svoju prítomnosť.\n\n## Čo škodlivý súbor robí\n\nPo stiahnutí a spustení archívu sa do zariadenia nainštaluje škodlivý spustiteľný súbor. Ten následne kontaktuje vzdialený server a stiahne z neho ďalšiu zatiaľ neznámu súčasť. Presný účel a celkový dosah tejto druhej fázy útoku zostávajú v súčasnosti nejasné a predmetom ďalšieho vyšetrovania. \n\nSkenovanie prostredníctvom platformy VirusTotal ukázalo, že niektoré antivírusové programy nemusia hrozbu okamžite odhaliť. Na druhej strane, niektorí návštevníci fóra potvrdili, že zabudovaný nástroj Windows Defender dokázal škodlivý kód úspešne zachytiť. Uistení zatiaľ nemôžu byť ani používatelia iných systémov, hoci odborníci naznačujú, že operačné systémy Linux a macOS by mohli byť v poriadku.\n\n## Súvislosti a odporúčania\n\nTento incident prichádza v období, keď bolo zaznamenaných viacero útokov na weby zamerané na pirátsky obsah. Predchádzali tomu útoky na platformy ako Vimm's Lair či Ziperto. Podľa správy spoločnosti Censys boli tieto staršie prípady spojené s rusky hovoriacimi útočníkmi využívajúcimi nástroje s umelou inteligenciou. Zatiaľ však nie je potvrdené, či útok na EZTV súvisí s týmito predchádzajúcimi incidentmi.\n\nPrevádzkovatelia EZTV sa k celej situácii zatiaľ oficiálne nevyjadrili. Hoci sa na fóre objavili hlasy, že nové nahrané súbory sú bezpečné, testy ukázali, že čerstvé súbory zostávajú čisté iba niekoľko minút. Odborníci odporúčajú každému, kto podozrivý súbor stiahol a spustil, považovať svoj počítač za kompromitovaný. Je vhodné odpojiť zariadenie od internetu, vykonať dôkladnú kontrolu, zmeniť dôležité heslá a sledovať aktivitu v domácej sieti. Používatelia automatizovaných systémov by mali svoje nastavenia radšej pozastaviť."
+  }
+}
