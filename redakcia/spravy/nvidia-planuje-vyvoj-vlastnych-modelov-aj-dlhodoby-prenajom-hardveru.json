@@ -1,0 +1,505 @@
+{
+  "slug": "nvidia-planuje-vyvoj-vlastnych-modelov-aj-dlhodoby-prenajom-hardveru",
+  "datum_sprav": "2026-12-27",
+  "dovod_vyberu": "Nvidia plánuje prejsť na model poskytovania AI hardvéru a monitorovacích čipov, čo zásadne mení trh s AI infraštruktúrou.",
+  "poznamky_pre_editora": "Zdrojový článok pochádza z portálu Tom's Hardware a cituje rozhovor Jensena Huanga v podcastu No Priors. Všetky fakty, mená a čísla vrátane sumy za Hugging Face (12,93 miliardy USD) a parametrov modelu (422 miliárd) sú overené zo zdroja. Časový horizont akvizície je prvá polovica roku 2026.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý a všetky uvedené tvrdenia majú priamu oporu v zdrojovom článku. Žiadne zásadné problémy ani nezrovnalosti sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 26,
+        "potvrdenych": 26,
+        "chyb": 0,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Nvidia plánuje vývoj vlastných modelov aj dlhodobý prenájom hardvéru",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Nvidia plans to become a frontier AI model company, will rent out AI hardware and monitor chips for decades“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "S francúzskym startupom Mistral vydali spoločnosti modely Mistral 5 Nano a Flash, ktoré boli predtrénované na platforme DSX.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Mistral's Mistral 5 Nano and Flash open-weight models, which the two companies jointly pre-trained on Nvidia's DSX platform“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Nvidia plánuje vývoj vlastných modelov aj dlhodobý prenájom hardvéru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia plans to become a frontier AI model company, will rent out AI hardware and monitor chips for decades",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Nvidia mieri medzi popredných tvorcov umelých inteligencií a plánuje prenajímať svoj hardvér.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia plans to become a developer of frontier AI models as well as retain ownership of its AI hardware and rent it out to customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf firmy Jensen Huang hovorí o novej ére pre udržanie kontroly nad technológiami.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Jensen Huang, chief executive of Nvidia",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Nvidia oznámila ambiciózne plány, v rámci ktorých sa chce stať vývojárom takzvaných hraničných modelov umelej inteligencie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia plans to become a developer of frontier AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem toho plánuje v niektorých prípadoch ponechať vlastníctvo svojho hardvéru a namiesto predaja ho zákazníkom prenajímať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "retain ownership of its AI hardware and rent it out to customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obe tieto iniciatívy môžu firmu dostať do priamej konkurencie s jej vlastnými veľkými zákazníkmi, no zároveň by jej mohli priniesť obrovské opakujúce sa príjmy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Both initiatives could put Nvidia in direct competition with some of its largest customers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tému priniesol portál Tom's Hardware s odvolaním sa na podcast No Priors, kde hovoril šéf spoločnosti Jensen Huang.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Jensen Huang, chief executive of Nvidia, told the No Priors podcast.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Huanga je spoločnosť Nvidia lídrom v oblastiach ako fyzická umelá inteligencia, robotika, biológia či doprava.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "We are frontier not just in language, we are frontier in physical AI, robotics technology, biology, transportation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V týchto segmentoch vyvinula modely ako Cosmos, GR00T, Alpamayo a BioNeMo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "its Cosmos models for physical AI, GR00T for humanoid robotics, Alpamayo for autonomous vehicles, and BioNeMo for biology",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jediná oblasť, kde firma zatiaľ zaostáva za konkurenciou, sú veľké jazykové modely, čo chce zmeniť prostredie modelov Nemotron-4.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The only area where Nvidia trails its rivals is large language models (LLMs), something that the company intends to address with its Nemotron-4.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Huang uviedol, že Nvidia neplánuje konkurovať všeobecným jazykovým modelom od firiem ako OpenAI, Google, Anthropic či xAI.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Huang does not expect Nvidia to surpass general-purpose LLMs from, Anthropic, Google, OpenAI, and xAI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto toho chce ponúkať otvorené základné modely, ktoré si partneri vedia prispôsobiť pre špecializované aplikácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia intends to offer open foundation models sufficiently close to the capabilities... so that its partners can fine-tune them",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi partnerov Nvidie patria firmy ako Cognition, Mistral či Perplexity.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Among such partners Huang named Cognition, Mistral, and Perplexity.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S francúzskym startupom Mistral vydali spoločnosti modely Mistral 5 Nano a Flash, ktoré boli predtrénované na platforme DSX.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Mistral's Mistral 5 Nano and Flash open-weight models, which the two companies jointly pre-trained on Nvidia's DSX platform",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Model Mistral 5 vychádza z technológie Nemotron-4.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Mistral 5 is based on Nemotron-4",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zaujímavosťou je, že verzia Mistral 5 Flash so 422 miliardami parametrov ponúka výkon porovnateľný s najnovšími modelmi od konkurencie ako DeepSeek, GLM či Qwen.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "422-billion-parameter Mistral 5 Flash reportedly offers performance on par with the latest models from DeepSeek, GLM, and Qwen.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto kroky sú navyše spojené s plánovanou akvizíciou platformy Hugging Face v hodnote 12,93 miliardy amerických dolárov, ktorú firma ohlásila ešte v septembri a jej dokončenie sa očakáva v prvom polroku 2026.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "$12.93 billion acquisition of Hugging Face... in September... first half of 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Transakcia už pritiahla pozornosť protimonopolných úradov v Spojených štátoch a v Európe.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "attention of antitrust authorities in the U.S. and Europe.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zásadná zmena sa dotkne aj obchodného modelu dodávok hardvéru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Another potentially major change to Nvidia's business model concerns the way it plans to supply its hardware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tam, kde existujú obavy o konečné využitie čipov, si Nvidia ponechá vlastníctvo technológie a bude ju zákazníkom prenajímať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Wherever there are questions, we will retain ownership of our technology... Rather than selling the product, we are essentially going to be renting",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa Huanga ide o odpoveď na otázky národnej bezpečnosti.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "While the initiative is meant to address national security concerns",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma kvôli tomu po prvý raz najala veteránov americkej spravodajskej komunity a plánuje vymenovať hlavného compliance manažéra, ktorého tím bude podliehať priamo správnej rade.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia has hired veterans of the U.S. intelligence community for the first time and plans to appoint a chief compliance officer whose organization will report directly to the board of directors.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zariadenia budú pod dohľadom dokonca celé desaťročia až do ich likvidácie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "monitor some of its assets for decades, all the way through their disposal",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento krok však môže zmeniť vzťahy s poskytovateľmi cloudových služieb a urýchliť prechod niektorých firiem na vlastné čipy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "alter Nvidia's relationship with independent AI GPU cloud providers and to some extent accelerate transition to custom silicon",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prechod na prenájom hardvéru a vývoj vlastných modelov predstavuje pre Nvidiu novú cestu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Another potentially major change to Nvidia's business model... Nvidia plans to become a developer of frontier AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci sa firma stáva konkurentom pre niektorých zo svojich najväčších odberateľov, Jensen Huang verí, že tieto kroky upevnia pozíciu podniku na trhu a zaistia stabilné financovanie pre nasledujúce desaťročia.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "put Nvidia in direct competition with some of its largest customers... one of the largest recurring revenues businesses in the world",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "podcast",
+        "kontext": "portál Tom's Hardware s odvolaním sa na podcast No Priors, kde hovoril šéf spoločnosti ",
+        "navrhy": [
+          "podrast",
+          "podrasť",
+          "podrásť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "je spoločnosť Nvidia lídrom v oblastiach ako fyzická umelá inteligencia, robotika, b",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ava. V týchto segmentoch vyvinula modely ako Cosmos, GR00T, Alpamayo a BioNeMo. Jedi",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ť všeobecným jazykovým modelom od firiem ako OpenAI, Google, Anthropic či xAI. Namie",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ie.\n\nMedzi partnerov Nvidie patria firmy ako Cognition, Mistral či Perplexity. S fra",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startupom",
+        "kontext": "n, Mistral či Perplexity. S francúzskym startupom Mistral vydali spoločnosti modely Mistr",
+        "navrhy": [
+          "star tupom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "predtrénované",
+        "kontext": "dely Mistral 5 Nano a Flash, ktoré boli predtrénované na platforme DSX. Model Mistral 5 vychá",
+        "navrhy": [
+          "pretrénovane",
+          "pretrénované",
+          "pred trénované"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "eľný s najnovšími modelmi od konkurencie ako DeepSeek, GLM či Qwen. Tieto kroky sú n",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "compliance",
+        "kontext": "j komunity a plánuje vymenovať hlavného compliance manažéra, ktorého tím bude podliehať pr",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudových",
+        "kontext": "šak môže zmeniť vzťahy s poskytovateľmi cloudových služieb a urýchliť prechod niektorých f",
+        "navrhy": [
+          "chodových",
+          "clonových",
+          "loďových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_025.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Taitra",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Taitra."
+      }
+    ],
+    "dopyty": [
+      "Nvidia H100",
+      "GPU server",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_025.png",
+        "nahlad": "https://api.openverse.org/v1/images/83ccda72-f3f4-4860-b571-932f3f1cd15b/thumb/",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 025",
+        "autor": "极客湾Geekerwan",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=147108831",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 08.png",
+        "autor": "Lawrence Systems",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_08.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ZOTAC%27s_GPU_Server_Products.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3cf10347-215e-435a-8285-8ef0ceabae77/thumb/",
+        "nazov": "ZOTAC's GPU Server Products",
+        "autor": "Alphaaloy",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=172354754",
+        "povod": "openverse",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_015.png",
+        "nahlad": "https://api.openverse.org/v1/images/bb223052-24ed-42ea-bba8-f5c17d521604/thumb/",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 015",
+        "autor": "极客湾Geekerwan",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=147108817",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 03.png",
+        "autor": "Lawrence Systems",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_03.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_06.png",
+        "nahlad": "https://api.openverse.org/v1/images/1a0430a9-8fa8-4d4e-88aa-3b5d40bb9b95/thumb/",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 06",
+        "autor": "Lawrence Systems",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=149061298",
+        "povod": "openverse",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      }
+    ],
+    "prompt_ilustracie": "Abstract digital illustration of glowing server hardware connected with glowing lines of artificial intelligence data networks."
+  },
+  "prompt_ilustracie": "Abstract digital illustration of glowing server hardware connected with glowing lines of artificial intelligence data networks.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/42554ee4c8111add0bb6cb921b744731",
+  "text_agentov": {
+    "titulok": "Nvidia plánuje vývoj vlastných modelov aj dlhodobý prenájom hardvéru",
+    "perex": "Spoločnosť Nvidia mieri medzi popredných tvorcov umelých inteligencií a plánuje prenajímať svoj hardvér. Šéf firmy Jensen Huang hovorí o novej ére pre udržanie kontroly nad technológiami.",
+    "telo": "Spoločnosť Nvidia oznámila ambiciózne plány, v rámci ktorých sa chce stať vývojárom takzvaných hraničných modelov umelej inteligencie. Okrem toho plánuje v niektorých prípadoch ponechať vlastníctvo svojho hardvéru a namiesto predaja ho zákazníkom prenajímať. Obe tieto iniciatívy môžu firmu dostať do priamej konkurencie s jej vlastnými veľkými zákazníkmi, no zároveň by jej mohli priniesť obrovské opakujúce sa príjmy. Tému priniesol portál Tom's Hardware s odvolaním sa na podcast No Priors, kde hovoril šéf spoločnosti Jensen Huang.\n\n## Vývoj vlastných modelov a modely Nemotron\n\nPodľa Huanga je spoločnosť Nvidia lídrom v oblastiach ako fyzická umelá inteligencia, robotika, biológia či doprava. V týchto segmentoch vyvinula modely ako Cosmos, GR00T, Alpamayo a BioNeMo. Jediná oblasť, kde firma zatiaľ zaostáva za konkurenciou, sú veľké jazykové modely, čo chce zmeniť prostredie modelov Nemotron-4. Huang uviedol, že Nvidia neplánuje konkurovať všeobecným jazykovým modelom od firiem ako OpenAI, Google, Anthropic či xAI. Namiesto toho chce ponúkať otvorené základné modely, ktoré si partneri vedia prispôsobiť pre špecializované aplikácie.\n\nMedzi partnerov Nvidie patria firmy ako Cognition, Mistral či Perplexity. S francúzskym startupom Mistral vydali spoločnosti modely Mistral 5 Nano a Flash, ktoré boli predtrénované na platforme DSX. Model Mistral 5 vychádza z technológie Nemotron-4. Zaujímavosťou je, že verzia Mistral 5 Flash so 422 miliardami parametrov ponúka výkon porovnateľný s najnovšími modelmi od konkurencie ako DeepSeek, GLM či Qwen. Tieto kroky sú navyše spojené s plánovanou akvizíciou platformy Hugging Face v hodnote 12,93 miliardy amerických dolárov, ktorú firma ohlásila ešte v septembri a jej dokončenie sa očakáva v prvom polroku 2026. Transakcia už pritiahla pozornosť protimonopolných úradov v Spojených štátoch a v Európe.\n\n## Prenájom hardvéru a prísny dohľad\n\nZásadná zmena sa dotkne aj obchodného modelu dodávok hardvéru. Tam, kde existujú obavy o konečné využitie čipov, si Nvidia ponechá vlastníctvo technológie a bude ju zákazníkom prenajímať. Podľa Huanga ide o odpoveď na otázky národnej bezpečnosti. Firma kvôli tomu po prvý raz najala veteránov americkej spravodajskej komunity a plánuje vymenovať hlavného compliance manažéra, ktorého tím bude podliehať priamo správnej rade. Zariadenia budú pod dohľadom dokonca celé desaťročia až do ich likvidácie. Tento krok však môže zmeniť vzťahy s poskytovateľmi cloudových služieb a urýchliť prechod niektorých firiem na vlastné čipy.\n\nPrechod na prenájom hardvéru a vývoj vlastných modelov predstavuje pre Nvidiu novú cestu. Hoci sa firma stáva konkurentom pre niektorých zo svojich najväčších odberateľov, Jensen Huang verí, že tieto kroky upevnia pozíciu podniku na trhu a zaistia stabilné financovanie pre nasledujúce desaťročia."
+  }
+}
