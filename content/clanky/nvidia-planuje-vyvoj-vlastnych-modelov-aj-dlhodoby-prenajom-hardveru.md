@@ -3,14 +3,14 @@ title: Nvidia plánuje vývoj vlastných modelov aj dlhodobý prenájom hardvér
 perex: Spoločnosť Nvidia mieri medzi popredných tvorcov umelých inteligencií a plánuje prenajímať svoj hardvér. Šéf firmy Jensen Huang hovorí o novej ére pre udržanie kontroly nad technológiami.
 sekcia: ai
 tagy:
-- Nvidia
-- Jensen Huang
-- Hugging Face
-- AI modely
-publikovane: '2026-12-28T04:32:19+00:00'
+  - Nvidia
+  - Jensen Huang
+  - Hugging Face
+  - AI modely
+publikovane: 2026-12-28T12:27:29Z
 obrazok:
   src: /obrazky/nvidia-planuje-vyvoj-vlastnych-modelov-aj-dlhodoby-prenajom-hardveru.webp
-  alt: 'Ilustrácia k článku: Nvidia plánuje vývoj vlastných modelov aj dlhodobý prenájom hardvéru'
+  alt: "Ilustrácia k článku: Nvidia plánuje vývoj vlastných modelov aj dlhodobý prenájom hardvéru"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers
+  - nazov: "Tom's Hardware: Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers
 ---
 
 Spoločnosť Nvidia oznámila ambiciózne plány, v rámci ktorých sa chce stať vývojárom takzvaných hraničných modelov umelej inteligencie. Okrem toho plánuje v niektorých prípadoch ponechať vlastníctvo svojho hardvéru a namiesto predaja ho zákazníkom prenajímať. Obe tieto iniciatívy môžu firmu dostať do priamej konkurencie s jej vlastnými veľkými zákazníkmi, no zároveň by jej mohli priniesť obrovské opakujúce sa príjmy. Tému priniesol portál Tom's Hardware s odvolaním sa na podcast No Priors, kde hovoril šéf spoločnosti Jensen Huang.
