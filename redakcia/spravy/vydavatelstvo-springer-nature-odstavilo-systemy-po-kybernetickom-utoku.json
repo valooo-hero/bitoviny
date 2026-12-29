@@ -1,0 +1,453 @@
+{
+  "slug": "vydavatelstvo-springer-nature-odstavilo-systemy-po-kybernetickom-utoku",
+  "datum_sprav": "2026-12-28",
+  "dovod_vyberu": "Veľký kybernetický útok na Springer Nature narušil prístup k vedeckým publikáciám v celej EÚ.",
+  "poznamky_pre_editora": "Z konceptu bola odstránená veta 'Pripravené AI, schválené redaktorom', pretože na základe nálezu faktcheckera nemala oporu v zdrojoch.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je spoľahlivý a všetky overiteľné tvrdenia majú oporu v zdrojoch. Najvážnejším problémom nie je žiadna faktická chyba, ale drobné štylistické a formulačné odchýlky, ktoré však nemenia význam.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 18,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 22,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 4,
+        "tvrdeni": 18,
+        "potvrdenych": 18,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Vedecký vydavateľ Springer Nature odpojil svoje digitálne platformy vrátane časopisu Nature po tom, čo na Štedrý deň odhalil kybernetický útok.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výpadok zasiahol kľúčové portály vrátane prestížneho časopisu Nature, platformy Springer Nature Link, BioMed Central či redakčného systému SNAPP.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The publisher is working to restore access to Nature, Springer Nature Link, BioMed Central, and SNAPP (Springer Nature Article Processing Platform) platforms that were shut down after the attack",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť spravuje stovky vedeckých časopisov a odborných kníh.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Používatelia, ktorí sa pokúšajú navštíviť postihnuté weby, sa stretávajú s chybovým hlásením „503 Service Unavailable“.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "When trying to access the shutdown platforms, users are now seeing \"503 Service Unavailable errors,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa informácií portálu Ars Technica sieť pre doručovanie obsahu Fastly hlási, že backend je nezdravý, čo naznačuje, že pôvodné servery sú offline.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly branded \"503 Service Unavailable\" message from the site's Fastly content delivery network saying \"Backend is unhealthy.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zdroje uvádzajú, že Nature a BioMed Central publikujú zhruba 500 časopisov a Springer ich spravuje ešte oveľa viac.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vydavateľstvo vo svojom oficiálnom vyhlásení na sieti LinkedIn a neskôr aj na vlastnom webe uviedlo, že interné tímy spolupracujú s externými špecialistami na kybernetickú bezpečnosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In a Friday LinkedIn statement, the scientific research publisher said it took the systems offline as a precautionary measure and noted that the attackers didn't access customer data. Two days later, it also posted a notice on its official website, stating that research records were also not impacted by the incident.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cieľom je vyšetriť incident a dôkladne preveriť rozsah celého problému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the cybersecurity team at Springer Nature supported by external specialists has been working with urgency to investigate the incident",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Presný termín návratu do prevádzky zatiaľ zástupcovia spoločnosti nezverejnili, no obnovenie prístupu má prebiehať postupne v priebehu nasledujúceho týždňa.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "has not yet shared a timeline for when all affected systems will be brought back online. \"It is anticipated that access will be restored in a phased approach starting in the coming week.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Napriek rozsiahlemu výpadku vydavateľstvo ubezpečuje vedeckú komunitu, že dáta zákazníkov ani samotné výskumné záznamy neboli útokom zasiahnuté.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "the attackers didn't access customer data. Two days later, it also posted a notice on its official website, stating that research records were also not impacted by the incident.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Spoločnosť berie svoju úlohu strážcu vedeckých záznamov veľmi vážne a podnikla okamžité kroky na ochranu údajov proaktívnym odstavením viacerých systémov,“ uviedlo vydavateľstvo v oficiálnom stanovisku.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "\"Springer Nature uncovered evidence of a cybersecurity incident on December 24th. The Company takes its role as guardian of the scientific record very seriously and took immediate action to protect data by proactively shutting down multiple systems and platforms,\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Doposiaľ však neposkytlo bližšie informácie o tom, či útočníci prenikli do samotnej siete alebo či boli ukradnuté akékoľvek dáta.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Springer Nature has not disclosed whether the attackers accessed its systems or whether any data was stolen during the incident.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "K incidentu sa zatiaľ neprihlásila žiadna známa ransomvérová ani vydieračská skupina.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "no ransomware gang or extortion group claimed responsibility before publication.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vydavateľstvo odmietlo poskytnúť ďalšie komentáre nad rámec zverejnených vyhlásení, pričom hovorca spoločnosti odkázal na oficiálne stanovisko firmy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "A spokesperson for Springer Nature did not provide further comment when BleepingComputer requested more information about the cyberattack and referred to the company's official statement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neočakávaná odstávka prichádza v období medzi Vianocami a Novým rokom, kedy sa výskumníci často spoliehajú na voľný čas, aby dobehli zameškané čítanie a písanie odborných prác.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výpadok trvajúci niekoľko dní skomplikoval prístup k tisíckam recenzovaných článkov, ktoré patria medzi najcitovanejšie vedecké práce na svete.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The outage has cut off researchers’ online access to Nature’s thousands of peer-reviewed articles that are among the most-cited papers in the world.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzhľadom na to, že platformy zostávajú pozastavené, publikovanie nových článkov a prístup k otvoreným zdrojom sú dočasne obmedzené.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "For the time being, websites and publishing systems remain suspended",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť prisľúbila, že systémy opätovne spustí až po dokončení všetkých bezpečnostných auditov a prešetrení incidentu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "will reinstate systems when these investigations are complete",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "navštíviť postavené weby, sa stretávajú",
+        "opravene": "navštíviť postihnuté weby, sa stretávajú",
+        "dovod": "nevhodné slovo",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "backend",
+        "kontext": "pre doručovanie obsahu Fastly hlási, že backend je nezdravý, čo naznačuje, že pôvodné s",
+        "navrhy": [
+          "back end"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "offline",
+        "kontext": "vý, čo naznačuje, že pôvodné servery sú offline. Zdroje uvádzajú, že Nature a BioMed Ce",
+        "navrhy": [
+          "off line"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "proaktívnym",
+        "kontext": "dnikla okamžité kroky na ochranu údajov proaktívnym odstavením viacerých systémov,“ uviedlo",
+        "navrhy": [
+          "produktívnym",
+          "protivným",
+          "reaktívnym"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ransomvérová",
+        "kontext": "ntu sa zatiaľ neprihlásila žiadna známa ransomvérová ani vydieračská skupina. Vydavateľstvo ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "recenzovaných",
+        "kontext": "ľko dní skomplikoval prístup k tisíckam recenzovaných článkov, ktoré patria medzi najcitovane",
+        "navrhy": [
+          "recenzovaný ch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najcitovanejšie",
+        "kontext": "cenzovaných článkov, ktoré patria medzi najcitovanejšie vedecké práce na svete.\n\nVedecká obec t",
+        "navrhy": [
+          "naj citovanejšie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Výpadok zasiahol kľúčové portály vrátane prestížneho časopisu Nature, platformy Springer Nature Link, BioMed Central či redakčného systému SNAPP. Spoločnosť spravuje stovky vedeckých časopisov a odborných kníh. Používatelia, ktorí sa pokúšajú navštíviť postavené weby, sa stretávajú s chybovým hlásením „503 Service Unavailable“. Podľa informácií portálu Ars Technica sieť pre doručovanie obsahu Fastly hlási, že backend je nezdravý, čo naznačuje, že pôvodné servery sú offline. Zdroje uvádzajú, že Nature a BioMed Central publikujú zhruba 500 časopisov a Springer ich spravuje ešte oveľa viac.\n+Výpadok zasiahol kľúčové portály vrátane prestížneho časopisu Nature, platformy Springer Nature Link, BioMed Central či redakčného systému SNAPP. Spoločnosť spravuje stovky vedeckých časopisov a odborných kníh. Používatelia, ktorí sa pokúšajú navštíviť postihnuté weby, sa stretávajú s chybovým hlásením „503 Service Unavailable“. Podľa informácií portálu Ars Technica sieť pre doručovanie obsahu Fastly hlási, že backend je nezdravý, čo naznačuje, že pôvodné servery sú offline. Zdroje uvádzajú, že Nature a BioMed Central publikujú zhruba 500 časopisov a Springer ich spravuje ešte oveľa viac."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bear_Creek_Regional_Park_-_Bear_Creek_East_-_El_Paso_Parks_Headquarters.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.bleepstatic.com/images/news/u/1109292/2026/Springer%20Nature%20service%20unavailable.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "Springer Nature service unavailable",
+        "popisok": "Springer Nature service unavailable (BleepingComputer)",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM.png",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "Screenshot of a web page with the following text: Service Unavailable This Springer Nature service is currently unavailable. This could be due to abnormal network traffic or problems with our systems. We are working to resolve the issue. Error details: 503 Backend is unhealthy Server: cache-iad-kiad7000085-IAD Please try again later and thank-you for your patience.",
+        "popisok": "Want to read some science over the holidays? You may be out of luck.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "A number of cursors point toward an unhappy face on a laptop",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "Illustration of an abacus with bars broken and its beads spilling onto the ground.",
+        "popisok": "",
+        "kredit": "Malte Mueller",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Malte Mueller."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Malte Mueller",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Malte Mueller."
+      }
+    ],
+    "dopyty": [
+      "Springer Nature headquarters",
+      "data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bear_Creek_Regional_Park_-_Bear_Creek_East_-_El_Paso_Parks_Headquarters.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bear_Creek_Regional_Park_-_Bear_Creek_East_-_El_Paso_Parks_Headquarters.jpg",
+        "nazov": "Bear Creek Regional Park - Bear Creek East - El Paso Parks Headquarters.jpg",
+        "autor": "CaroleHenson",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Bear_Creek_Regional_Park_-_Bear_Creek_East_-_El_Paso_Parks_Headquarters.jpg",
+        "povod": "wikimedia",
+        "dopyt": "Springer Nature headquarters"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/SpringerNatureHQ.jpeg",
+        "nahlad": "https://api.openverse.org/v1/images/1dfa2df8-657f-48b9-8e20-5a28037097cf/thumb/",
+        "nazov": "SpringerNatureHQ",
+        "autor": "Lear 21",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=118322028",
+        "povod": "openverse",
+        "dopyt": "Springer Nature headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Common_Nighthawk_resting_at_Fish_Springs_National_Wildlife_Refuge_%2851665369293%29.jpg/1280px-Common_Nighthawk_resting_at_Fish_Springs_National_Wildlife_Refuge_%2851665369293%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Common_Nighthawk_resting_at_Fish_Springs_National_Wildlife_Refuge_%2851665369293%29.jpg/1280px-Common_Nighthawk_resting_at_Fish_Springs_National_Wildlife_Refuge_%2851665369293%29.jpg",
+        "nazov": "Common Nighthawk resting at Fish Springs National Wildlife Refuge (51665369293).jpg",
+        "autor": "USFWS Mountain Prairie",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Common_Nighthawk_resting_at_Fish_Springs_National_Wildlife_Refuge_(51665369293).jpg",
+        "povod": "wikimedia",
+        "dopyt": "Springer Nature headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nazov": "Data Center 3 (UNC).jpg",
+        "autor": "Ana Las Heras",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_3_(UNC).jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital illustration representing a secure academic server under cyberattack with glowing shields and network warnings."
+  },
+  "prompt_ilustracie": "A symbolic digital illustration representing a secure academic server under cyberattack with glowing shields and network warnings.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/3e385ddb5b218af1bd4cf83d60f4009e",
+  "text_agentov": {
+    "titulok": "Vydavateľstvo Springer Nature odstavilo systémy po kybernetickom útoku",
+    "perex": "Vedecký vydavateľ Springer Nature odpojil svoje digitálne platformy vrátane časopisu Nature po tom, čo na Štedrý deň odhalil kybernetický útok.",
+    "telo": "Vedecké vydavateľstvo Springer Nature, ktoré zastrešuje množstvo akademických publikácií, čelí výpadku svojich digitálnych systémov. Dôvodom je kybernetický útok, ktorý spoločnosť zaznamenala priamo na Štedrý deň, teda 24. decembra. Ako uviedol portál BleepingComputer, firma preventívne odpojila viacero systémov a platforiem, aby ochránila dáta.\n\n## Rozsah výpadku a ovplyvnené platformy\n\nVýpadok zasiahol kľúčové portály vrátane prestížneho časopisu Nature, platformy Springer Nature Link, BioMed Central či redakčného systému SNAPP. Spoločnosť spravuje stovky vedeckých časopisov a odborných kníh. Používatelia, ktorí sa pokúšajú navštíviť postihnuté weby, sa stretávajú s chybovým hlásením „503 Service Unavailable“. Podľa informácií portálu Ars Technica sieť pre doručovanie obsahu Fastly hlási, že backend je nezdravý, čo naznačuje, že pôvodné servery sú offline. Zdroje uvádzajú, že Nature a BioMed Central publikujú zhruba 500 časopisov a Springer ich spravuje ešte oveľa viac.\n\nVydavateľstvo vo svojom oficiálnom vyhlásení na sieti LinkedIn a neskôr aj na vlastnom webe uviedlo, že interné tímy spolupracujú s externými špecialistami na kybernetickú bezpečnosť. Cieľom je vyšetriť incident a dôkladne preveriť rozsah celého problému. Presný termín návratu do prevádzky zatiaľ zástupcovia spoločnosti nezverejnili, no obnovenie prístupu má prebiehať postupne v priebehu nasledujúceho týždňa.\n\n## Bezpečnosť dát a vyhlásenia vydavateľa\n\nNapriek rozsiahlemu výpadku vydavateľstvo ubezpečuje vedeckú komunitu, že dáta zákazníkov ani samotné výskumné záznamy neboli útokom zasiahnuté. „Spoločnosť berie svoju úlohu strážcu vedeckých záznamov veľmi vážne a podnikla okamžité kroky na ochranu údajov proaktívnym odstavením viacerých systémov,“ uviedlo vydavateľstvo v oficiálnom stanovisku. Doposiaľ však neposkytlo bližšie informácie o tom, či útočníci prenikli do samotnej siete alebo či boli ukradnuté akékoľvek dáta.\n\nK incidentu sa zatiaľ neprihlásila žiadna známa ransomvérová ani vydieračská skupina. Vydavateľstvo odmietlo poskytnúť ďalšie komentáre nad rámec zverejnených vyhlásení, pričom hovorca spoločnosti odkázal na oficiálne stanovisko firmy.\n\n## Dopad na výskumnú komunitu\n\nNeočakávaná odstávka prichádza v období medzi Vianocami a Novým rokom, kedy sa výskumníci často spoliehajú na voľný čas, aby dobehli zameškané čítanie a písanie odborných prác. Výpadok trvajúci niekoľko dní skomplikoval prístup k tisíckam recenzovaných článkov, ktoré patria medzi najcitovanejšie vedecké práce na svete.\n\nVedecká obec tak musí čakať na postupné obnovenie služieb. Vzhľadom na to, že platformy zostávajú pozastavené, publikovanie nových článkov a prístup k otvoreným zdrojom sú dočasne obmedzené. Spoločnosť prisľúbila, že systémy opätovne spustí až po dokončení všetkých bezpečnostných auditov a prešetrení incidentu."
+  }
+}
