@@ -3,14 +3,14 @@ title: Starlink rýchlo opravený pre zraniteľnosť v termináli Dishy
 perex: Výskumníci z Viedenskej univerzity technológie odhalili vzdialený exploit pre terminál Starlink, na čo spoločnosť reagovala vydaním záplaty v marci.
 sekcia: bezpecnost
 tagy:
-- Starlink
-- SpaceX
-- bezpecnost
-- zranitelnost
-publikovane: '2026-12-29T04:44:11+00:00'
+  - Starlink
+  - SpaceX
+  - bezpecnost
+  - zranitelnost
+publikovane: 2026-12-29T12:42:13Z
 obrazok:
   src: /obrazky/starlink-rychlo-opraveny-pre-zranitelnost-v-terminali-dishy.webp
-  alt: 'Ilustrácia k článku: Starlink rýchlo opravený pre zraniteľnosť v termináli Dishy'
+  alt: "Ilustrácia k článku: Starlink rýchlo opravený pre zraniteľnosť v termináli Dishy"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Starlink praised for quick patch of RCE vuln in Dishy terminal'
-  url: https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495
+  - nazov: "The Register: Starlink praised for quick patch of RCE vuln in Dishy terminal"
+    url: https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495
 ---
 
 ## Odhalenie a technické detaily
