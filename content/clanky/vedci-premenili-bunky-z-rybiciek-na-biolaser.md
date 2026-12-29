@@ -3,14 +3,14 @@ title: Vedci premenili bunky z rybičiek na biolaser
 perex: Tím vedcov dokázal vygenerovať laserové žiarenie z buniek akváriových rýb. Tento objav nadväzuje na predchádzajúce pokusy s pavími pierkami.
 sekcia: veda
 tagy:
-- biolaser
-- neonky
-- fotonika
-- veda
-publikovane: '2026-12-29T04:51:08+00:00'
+  - biolaser
+  - neonky
+  - fotonika
+  - veda
+publikovane: 2026-12-29T12:41:45Z
 obrazok:
   src: /obrazky/vedci-premenili-bunky-z-rybiciek-na-biolaser.webp
-  alt: 'Ilustrácia k článku: Vedci premenili bunky z rybičiek na biolaser'
+  alt: "Ilustrácia k článku: Vedci premenili bunky z rybičiek na biolaser"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Ars Technica: Scientists turned fish cells into lasers'
-  url: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
+  - nazov: "Ars Technica: Scientists turned fish cells into lasers"
+    url: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
 ---
 
 Vedci úspešne vytvorili laserové emisie z buniek neoniek, ktoré sú obľúbenými akváriovými rybkami. Tento netradičný úspech vychádza z najnovšej štúdie uverejnenej vo vedeckom časopise APL Photonics. O téme informoval portál Ars Technica. Už v minulosti sa rovnakému výskumnému tímu podarilo zistiť, že dúhové pierka pávov dokážu po zafarbení vydávať laserové svetlo. Išlo o prvý známy príklad biologickej laserovej dutiny v ríši zvierat.
