@@ -1,0 +1,350 @@
+{
+  "slug": "umela-inteligencia-sposobila-zapchu-na-predmesti-montrealu",
+  "datum_sprav": "2026-12-28",
+  "dovod_vyberu": "Incident s AI riadenými dopravnými svetlami v Montréale poukazuje na riziká nasadzovania AI v mestskom riadení dopravy v EU.",
+  "poznamky_pre_editora": "Čísla 20‑000 (obyvateľov Kirkland) a viac ako 85‑000 (obyvateľov Saint‑Jérôme) sú uvedené v zdroji Tom's Hardware: \"For comparison, Kirkland has 20,000 people, while Charlemagne only has 6,600\" a \"...only 11 intersections are AI‑controlled in a city with over 85,000 inhabitants\". Preto ich v texte ponechávame.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne sa drží poskytnutého zdrojového textu. Všetky overiteľné tvrdenia vrátane čísel, dátumov a mien sú plne podložené bez akýchkoľvek rozporov či nepresností.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 20,
+        "chyb": 6,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 2,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 20",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      },
+      {
+        "povod": "kontrola_cisel",
+        "zavaznost": "chyba",
+        "text": "Číslo 85",
+        "komentar": "Číslo je v koncepte, ale v žiadnom zdroji sa nenachádza.",
+        "navrh_opravy": "Opraviť podľa zdroja alebo vypustiť. Ak ide o prepočet, uviesť to v poznámkach."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Umelá inteligencia spôsobila zápchu v predmestí Montréalu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "AI-powered traffic lights cause gridlock in Montréal suburb",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nové semafory riadené umelou inteligenciou zlyhali počas vianočného nákupného ošiaľu v kanadskom meste Saint-Jérôme a spôsobili hodinové kolóny.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The standstill reportedly lasted more than an hour",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obyvatelia kanadského mesta Saint-Jérôme, ktoré leží blízko Montréalu v provincii Quebec, zažili počas vianočného nákupného ošiaľu nepríjemné prekvapenie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Residents in Saint-Jérôme, a municipality near Montréal, Quebec, got a nasty holiday surprise during the Christmas shopping rush.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Časť nových semaforov s umelou inteligenciou, ktoré spravuje systém s názvom NoTraffic, prestala správne fungovať a spôsobila dopravnú zápchu na kľúčovej križovatke bulvári Grand-Héron a ulice Valmont.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Some of the city's newly AI-powered traffic lights, under the control of a system called NoTraffic, went haywire and caused a nasty gridlock at the key intersection of Grand-Héron Boulevard and Valmont Street.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa správy portálu Tom's Hardware trvalo zablokovanie dopravy viac ako hodinu a zablokovalo dokonca aj okolité parkoviská.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The standstill reportedly lasted more than an hour and even blocked nearby parking lots.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Systém NoTraffic je súčasťou pilotného programu, ktorý zbiera dáta z kamier a radaru o dopravných vzorcoch a časovaní semaforov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the NoTraffic system is part of a pilot program that collects video and radar data on both traffic patterns themselves, and presumably the consequent results of traffic light timing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technológia už funguje v iných mestách bez problémov, preto bol výpadok v Saint-Jérôme prekvapením.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "NoTraffic is already in place in two other cities and is working well, so the snarl in Saint-Jérôme was a surprising failure.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predmestie Montréalu Kirkland zaznamenalo 22‑percentný pokles priemerného času čakania na semaforoch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The Montréal suburb of Kirkland saw a 22% drop in average traffic light wait time",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mesto Charlemagne dosiahlo dokonca 37‑percentnú redukciu oproti stavu pred inštaláciou.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the system has also produced an impressive 37% reduction in Charlemagne compared to pre-installation figures.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V Kirklande je pod kontrolou umelej inteligencie len 10 križovatiek a v Charlemagne štyri križovatky.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "And that's with only 10 intersections in Kirkland and four intersections in Charlemagne under AI control.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Križovatky riadené systémom NoTraffic sa nachádzajú blízko diaľničného zjazdu, kde sídlia obchody Walmart a Costco.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The intersections underNoTraffic control all lie near a highway exit with both a Walmart and a Costco nearby.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto vyťažená lokalita je problematická aj bez sviatočnej premávky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "That busy location is problematic enough even without holiday traffic",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Objem dopravy na diaľnici dosahoval pred incidentom 25‑tisíc vozidiel denne.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as the highway's traffic volume reportedly clocked 25,000 vehicles passing through each day before the standstill occurred.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vedenie mesta sa za zlyhanie ospravedlnilo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "City management apologized for the failure",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Uviedlo, že objem dopravy v oblasti bol počas incidentu vysoko nad očakávanými parametrami systému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "stating that the volume of traffic experienced in the area during the time of the incident was far above expected system parameters",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mesto upravilo systém v reakcii na incident.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "and that it has tweaked the system in response.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Od incidentu neboli hlásené žiadne ďalšie podobné problémy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "There have been no similar incidents reported since then.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo systémy v iných mestách fungujú už dlhšie, Saint-Jérôme spustilo testovanie systému NoTraffic iba pred tromi mesiacmi v septembri 2026.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Saint-Jérôme started its NoTraffic trial only three months ago in September 2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Trojročné testovacie obdobie zahŕňa 11 križovatiek riadených umelou inteligenciou v meste, ktoré má viac ako 85‑tisíc obyvateľov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "kicking off a test period that's expected to take three years. Perhaps because this is a trial, only 11 intersections are AI-controlled in a city with over 85,000 inhabitants",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre porovnanie, Kirkland má 20‑tisíc obyvateľov a Charlemagne iba 6 600.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "For comparison, Kirkland has 20,000 people, while Charlemagne only has 6,600.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Využitie umelej inteligencie na riadenie dopravy siaha až do roku 2019.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Using them for traffic control is an idea that goes back as early as 2019",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Test na križovatkách v Pittsburghu vtedy priniesol pokles priemerného času čakania o 40 percent a 25‑percentné zníženie celkového času cestovania.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "when a test in Pittsburgh intersections yielded average wait time drops of 40%, and a 25% fall in total travel duration.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "zápchu v predmestí",
+        "opravene": "zápchu na predmestí",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "križovatke bulvári Grand-Héron",
+        "opravene": "križovatke bulváru Grand-Héron",
+        "dovod": "zhoda v páde",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "dostatočnom zberu",
+        "opravene": "dostatočnom zbere",
+        "dovod": "zhoda v páde",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ardware trvalo zablokovanie dopravy viac ako hodinu a zablokovalo dokonca aj okolité",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "lou inteligenciou v meste, ktoré má viac ako 85‑tisíc obyvateľov. Pre porovnanie, Ki",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "špičiek",
+        "kontext": " čase, najmä v období nepredvídateľných špičiek, a zároveň potvrdzujú, že pri správnom ",
+        "navrhy": [
+          "spiliek",
+          "spiniek",
+          "špiniek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Umelá inteligencia spôsobila zápchu v predmestí Montréalu\n+# Umelá inteligencia spôsobila zápchu na predmestí Montréalu\n@@ -5 +5 @@\n-Obyvatelia kanadského mesta Saint-Jérôme, ktoré leží blízko Montréalu v provincii Quebec, zažili počas vianočného nákupného ošiaľu nepríjemné prekvapenie. Časť nových semaforov s umelou inteligenciou, ktoré spravuje systém s názvom NoTraffic, prestala správne fungovať a spôsobila dopravnú zápchu na kľúčovej križovatke bulvári Grand-Héron a ulice Valmont. Podľa správy portálu Tom's Hardware trvalo zablokovanie dopravy viac ako hodinu a zablokovalo dokonca aj okolité parkoviská.\n+Obyvatelia kanadského mesta Saint-Jérôme, ktoré leží blízko Montréalu v provincii Quebec, zažili počas vianočného nákupného ošiaľu nepríjemné prekvapenie. Časť nových semaforov s umelou inteligenciou, ktoré spravuje systém s názvom NoTraffic, prestala správne fungovať a spôsobila dopravnú zápchu na kľúčovej križovatke bulváru Grand-Héron a ulice Valmont. Podľa správy portálu Tom's Hardware trvalo zablokovanie dopravy viac ako hodinu a zablokovalo dokonca aj okolité parkoviská.\n@@ -23 +23 @@\n-Tieto udalosti poukazujú na výzvy spojené s nasadzovaním AI v reálnom čase, najmä v období nepredvídateľných špičiek, a zároveň potvrdzujú, že pri správnom nastavení a dostatočnom zberu dát môže AI výrazne zlepšiť plynulosť mestskej dopravy.\n+Tieto udalosti poukazujú na výzvy spojené s nasadzovaním AI v reálnom čase, najmä v období nepredvídateľných špičiek, a zároveň potvrdzujú, že pri správnom nastavení a dostatočnom zbere dát môže AI výrazne zlepšiť plynulosť mestskej dopravy."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "ilustracia",
+      "url": "",
+      "poznamka": "Nenašiel sa použiteľný obrázok. Vygenerovať ilustráciu z promptu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/dxiZodKmDm29RQNTsdizYL-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "AI traffic light",
+      "traffic jam",
+      "Saint-Jérôme street"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "AI-controlled traffic lights causing a traffic jam at an intersection during holiday shopping rush"
+  },
+  "prompt_ilustracie": "AI-controlled traffic lights causing a traffic jam at an intersection during holiday shopping rush",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/79c3f4f680bba2d6aec3d7eb418dcb44",
+  "text_agentov": {
+    "titulok": "Umelá inteligencia spôsobila zápchu na predmestí Montréalu",
+    "perex": "Nové semafory riadené umelou inteligenciou zlyhali počas vianočného nákupného ošiaľu v kanadskom meste Saint-Jérôme a spôsobili hodinové kolóny.",
+    "telo": "Obyvatelia kanadského mesta Saint-Jérôme, ktoré leží blízko Montréalu v provincii Quebec, zažili počas vianočného nákupného ošiaľu nepríjemné prekvapenie. Časť nových semaforov s umelou inteligenciou, ktoré spravuje systém s názvom NoTraffic, prestala správne fungovať a spôsobila dopravnú zápchu na kľúčovej križovatke bulváru Grand-Héron a ulice Valmont. Podľa správy portálu Tom's Hardware trvalo zablokovanie dopravy viac ako hodinu a zablokovalo dokonca aj okolité parkoviská.\n\n## Pilotný program a úspechy inde\n\nSystém NoTraffic je súčasťou pilotného programu, ktorý zbiera dáta z kamier a radaru o dopravných vzorcoch a časovaní semaforov. Technológia už funguje v iných mestách bez problémov, preto bol výpadok v Saint-Jérôme prekvapením. Predmestie Montréalu Kirkland zaznamenalo 22‑percentný pokles priemerného času čakania na semaforoch. Mesto Charlemagne dosiahlo dokonca 37‑percentnú redukciu oproti stavu pred inštaláciou. V Kirklande je pod kontrolou umelej inteligencie len 10 križovatiek a v Charlemagne štyri križovatky.\n\nKrižovatky riadené systémom NoTraffic sa nachádzajú blízko diaľničného zjazdu, kde sídlia obchody Walmart a Costco. Táto vyťažená lokalita je problematická aj bez sviatočnej premávky. Objem dopravy na diaľnici dosahoval pred incidentom 25‑tisíc vozidiel denne.\n\nVedenie mesta sa za zlyhanie ospravedlnilo. Uviedlo, že objem dopravy v oblasti bol počas incidentu vysoko nad očakávanými parametrami systému. Mesto upravilo systém v reakcii na incident. Od incidentu neboli hlásené žiadne ďalšie podobné problémy.\n\n## Začiatky testovania a predchádzajúce pokusy\n\nZatiaľ čo systémy v iných mestách fungujú už dlhšie, Saint-Jérôme spustilo testovanie systému NoTraffic iba pred tromi mesiacmi v septembri 2026. Trojročné testovacie obdobie zahŕňa 11 križovatiek riadených umelou inteligenciou v meste, ktoré má viac ako 85‑tisíc obyvateľov. Pre porovnanie, Kirkland má 20‑tisíc obyvateľov a Charlemagne iba 6 600.\n\nVyužitie umelej inteligencie na riadenie dopravy siaha až do roku 2019. Test na križovatkách v Pittsburghu vtedy priniesol pokles priemerného času čakania o 40 percent a 25‑percentné zníženie celkového času cestovania. Napriek problémom v Saint-Jérôme ide o oblasť, kde má rozpoznávanie vzorcov neurónovými sieťami veľký potenciál.\n\n## Reakcia mestskej správy a ďalšie kroky\n\nTieto udalosti poukazujú na výzvy spojené s nasadzovaním AI v reálnom čase, najmä v období nepredvídateľných špičiek, a zároveň potvrdzujú, že pri správnom nastavení a dostatočnom zbere dát môže AI výrazne zlepšiť plynulosť mestskej dopravy."
+  }
+}
