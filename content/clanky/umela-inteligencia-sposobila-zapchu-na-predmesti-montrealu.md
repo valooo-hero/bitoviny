@@ -3,15 +3,15 @@ title: Umelá inteligencia spôsobila zápchu na predmestí Montréalu
 perex: Nové semafory riadené umelou inteligenciou zlyhali počas vianočného nákupného ošiaľu v kanadskom meste Saint-Jérôme a spôsobili hodinové kolóny.
 sekcia: ai
 tagy:
-- AI
-- doprava
-- pilotný program
-- Montréal
-- Saint-Jérôme
-publikovane: '2026-12-29T04:46:28+00:00'
+  - AI
+  - doprava
+  - pilotný program
+  - Montréal
+  - Saint-Jérôme
+publikovane: 2026-12-29T12:41:59Z
 obrazok:
   src: /obrazky/umela-inteligencia-sposobila-zapchu-na-predmesti-montrealu.webp
-  alt: 'Ilustrácia k článku: Umelá inteligencia spôsobila zápchu na predmestí Montréalu'
+  alt: "Ilustrácia k článku: Umelá inteligencia spôsobila zápchu na predmestí Montréalu"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program
+  - nazov: "Tom's Hardware: AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program
 ---
 
 Obyvatelia kanadského mesta Saint-Jérôme, ktoré leží blízko Montréalu v provincii Quebec, zažili počas vianočného nákupného ošiaľu nepríjemné prekvapenie. Časť nových semaforov s umelou inteligenciou, ktoré spravuje systém s názvom NoTraffic, prestala správne fungovať a spôsobila dopravnú zápchu na kľúčovej križovatke bulváru Grand-Héron a ulice Valmont. Podľa správy portálu Tom's Hardware trvalo zablokovanie dopravy viac ako hodinu a zablokovalo dokonca aj okolité parkoviská.
