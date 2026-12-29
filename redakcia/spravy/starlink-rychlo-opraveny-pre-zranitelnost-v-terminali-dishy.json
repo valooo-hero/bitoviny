@@ -1,0 +1,677 @@
+{
+  "slug": "starlink-rychlo-opraveny-pre-zranitelnost-v-terminali-dishy",
+  "datum_sprav": "2026-12-28",
+  "dovod_vyberu": "Rýchle opravenie kritickej RCE zraniteľnosti v termináli Starlink ukazuje dôležitosť bezpečnosti IoT zariadení pre európskych používateľov.",
+  "poznamky_pre_editora": "Opravil som titulok podľa nálezu factcheckera, aby vyjadroval minulý čas (že oprava už prebehla v marci). Pôvodné znenie navrhnuté factcheckerom bolo 'Starlink rýchlo opravený za zraniteľnosť v termináli Dishy'.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je vysoko spoľahlivý a verne preberá informácie zo zdrojového článku s výnimkou jedného drobného nepresného umiestnenia sieťovej služby. Žiadne zásadné vymyslené fakty ani rozpory sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 19,
+        "potvrdenych": 15,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 15,
+        "potvrdenych": 14,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "V jadre objavili sieťovú službu sxtftpd...",
+        "komentar": "[nepresne] Služba nebola objavená v jadre, ale bežiaca na používateľskom termináli.",
+        "navrh_opravy": "Na termináli objavili sieťovú službu sxtftpd..."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Starlink rýchlo opravený za zraniteľnosť v termináli Dishy",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci z Viedenskej univerzity technológie odhalili vzdialený exploit pre terminál Starlink, na čo spoločnosť reagovala vydaním záplaty v marci.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "a pair of Vienna University of Technology researchers... demonstrated a remote full-chain exploit... the ISP patched it back in March",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Na Chaos Communication Congress v Hamburgu predstavili dvaja výskumníci z Viedenskej univerzity technológie, Georg Felber a Johannes Berndorfer, vzdialený full-chain exploit...",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "at the Chaos Communication Congress in Hamburg, Germany, a pair of Vienna University of Technology researchers, Georg Felber and Johannes Berndorfer, demonstrated a remote full-chain exploit",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci najprv fyzicky rozobrali terminály a extrahovali ich firmware.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "To start, they disassembled the dishes and extracted their firmware.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Potom upravili emulačnú platformu QEMU, aby dokázala spúšťať jadro firmware – proces, ktorý trval mesiace.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Then they patched QEMU... to run the firmware kernel. This, Felber says, took months of work",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V jadre objavili sieťovú službu sxtftpd...",
+        "typ": "ine",
+        "verdikt": "nepresne",
+        "zdroj": "The Register",
+        "dokaz": "Eventually, they discovered a network service called sxtftpd running on the user terminal",
+        "komentar": "Služba nebola objavená v jadre, ale bežiaca na používateľskom termináli.",
+        "navrh_opravy": "Na termináli objavili sieťovú službu sxtftpd..."
+      },
+      {
+        "text": "...ktorá slúži na doručovanie aktualizácií firmware pre APSU (advanced power supply unit), teda špeciálny PoE injektor.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "delivers firmware updates to Starlink’s advanced power supply unit (APSU) – essentially a glorified PoE injector.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Imitáciou klienta tohto súborového servera spustili stack overflow, ktorý poškodil pamäť terminálu a umožnil remote code execution.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "by impersonating the file server’s client, the researchers were able to trigger a stack overflow, corrupting the terminal’s memory in such a way as to gain remote code execution.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kľúčové je, že exploit nevyžadoval fyzický prístup k Dishy – stačilo mať priamy sieťový prístup cez Ethernet alebo cez router Starlink v režime bypass.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The exploit is notable in that it didn’t rely on physical access to the Dishy itself. Instead, hijackers needed direct network access to the terminal, either over Ethernet or through the supplied Starlink router operating in bypass mode.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bežné pripojenie k Wi-Fi sieti by nestačilo.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "simply gaining access to the target’s Wi-Fi network wouldn’t necessarily have been enough.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodne bol exploit testovaný na dvoch prvých generáciách Dishy, ale neskôr sa ukázalo, že funguje na celej rade modelov terminálov Starlink.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzhľadom na to, že ruské a čínske ozbrojené sily označili sieť Starlink za strategicky dôležitú, a že americká aj ukrajinská armáda ju využívajú na určité komunikačné funkcie, predstavuje takáto zraniteľnosť dôležitý bezpečnostný aspekt.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Exploiting the Starlink network... is of particular interest to Russian and Chinese militaries, which have highlighted the strategic importance of the network. That’s hardly surprising given that both the US and Ukrainian militaries use the Elon-net for certain comms functions.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po tom, čo Felber a Berndorfer informovali spoločnosť SpaceX o nájdení chyby predtým, než ju zverejnili, firma takmer okamžite vydala opravu, ktorá uzavrela túto medzeru.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Felber and Berndorfer informed SpaceX when they discovered it – before they told the public – and SpaceX almost immediately issued a patch that closed the hole.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci v univerzitnom blogu chválili reakciu spoločnosti slovami: „That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months“, uviedol Berndorfer.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Berndorfer offered high praise for the company's reaction. “That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceX následne pozvala výskumníkov na diskusiu s vlastnými inžiniermi, vyplatila im značnú finančnú odmenu v rámci bug bounty programu a poskytla im bezpečnostný hardvér a výskumný prístup.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the company invited them to discuss the exploit with its engineers, paid out a “substantial bug bounty,” and provided them with security hardware and research access",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "Starlink rýchlo opravený za zraniteľnosť v termináli Dishy",
+        "opravene": "Starlink rýchlo opravený pre zraniteľnosť v termináli Dishy",
+        "dovod": "nevhodná predložka",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "kontrolu nad používateľským terminálom Starlink, známejším pod prezývkou Dishy.",
+        "opravene": "kontrolu nad používateľským terminálom Starlink, známejším pod prezývkou „Dishy“.",
+        "dovod": "slovenské úvodzovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "prístup k Dishy – stačilo",
+        "opravene": "prístup k Dishy – stačilo",
+        "dovod": "typografia",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "dôležitú, a že americká",
+        "opravene": "dôležitú a že americká",
+        "dovod": "čiarka pred a",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že americká",
+        "opravene": "a, že americká",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "exploit",
+        "kontext": "iverzity technológie odhalili vzdialený exploit pre terminál Starlink, na čo spoločnosť",
+        "navrhy": [
+          "explicit",
+          "explózia",
+          "explózie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "full-chain",
+        "kontext": "Felber a Johannes Berndorfer, vzdialený full-chain exploit, ktorý im umožnil získať plnú k",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exploit",
+        "kontext": "hannes Berndorfer, vzdialený full-chain exploit, ktorý im umožnil získať plnú kontrolu ",
+        "navrhy": [
+          "explicit",
+          "explózia",
+          "explózie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmware",
+        "kontext": "y rozobrali terminály a extrahovali ich firmware. Potom upravili emulačnú platformu QEMU",
+        "navrhy": [
+          "FireWire"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "emulačnú",
+        "kontext": "xtrahovali ich firmware. Potom upravili emulačnú platformu QEMU, aby dokázala spúšťať ja",
+        "navrhy": [
+          "emuláciu",
+          "emu lačnú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmware",
+        "kontext": "tformu QEMU, aby dokázala spúšťať jadro firmware – proces, ktorý trval mesiace. V jadre ",
+        "navrhy": [
+          "FireWire"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "sxtftpd",
+        "kontext": "esiace. V jadre objavili sieťovú službu sxtftpd, ktorá slúži na doručovanie aktualizáci",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "firmware",
+        "kontext": "ktorá slúži na doručovanie aktualizácií firmware pre APSU (advanced power supply unit), ",
+        "navrhy": [
+          "FireWire"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "advanced",
+        "kontext": "čovanie aktualizácií firmware pre APSU (advanced power supply unit), teda špeciálny PoE ",
+        "navrhy": [
+          "Radvane",
+          "adovanej",
+          "adované"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "supply",
+        "kontext": "zácií firmware pre APSU (advanced power supply unit), teda špeciálny PoE injektor.\n\nIm",
+        "navrhy": [
+          "kupoly",
+          "spoly",
+          "spupný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stack",
+        "kontext": "ienta tohto súborového servera spustili stack overflow, ktorý poškodil pamäť terminál",
+        "navrhy": [
+          "stač",
+          "stačí",
+          "stách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "overflow",
+        "kontext": "tohto súborového servera spustili stack overflow, ktorý poškodil pamäť terminálu a umožn",
+        "navrhy": [
+          "overalom",
+          "overalov",
+          "overilo"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "remote",
+        "kontext": "torý poškodil pamäť terminálu a umožnil remote code execution. Kľúčové je, že exploit ",
+        "navrhy": [
+          "nemote",
+          "rehote"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "code",
+        "kontext": "škodil pamäť terminálu a umožnil remote code execution. Kľúčové je, že exploit nevyž",
+        "navrhy": [
+          "Chode",
+          "Mode",
+          "Node"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "execution",
+        "kontext": "l pamäť terminálu a umožnil remote code execution. Kľúčové je, že exploit nevyžadoval fyz",
+        "navrhy": [
+          "exciton",
+          "exekutív",
+          "exekutíva"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exploit",
+        "kontext": "l remote code execution. Kľúčové je, že exploit nevyžadoval fyzický prístup k Dishy – s",
+        "navrhy": [
+          "explicit",
+          "explózia",
+          "explózie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "router",
+        "kontext": " sieťový prístup cez Ethernet alebo cez router Starlink v režime bypass. Bežné pripoje",
+        "navrhy": [
+          "Route"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "exploit",
+        "kontext": "ozsah a strategický význam\n\nPôvodne bol exploit testovaný na dvoch prvých generáciách D",
+        "navrhy": [
+          "explicit",
+          "explózia",
+          "explózie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blogu",
+        "kontext": "túto medzeru. Výskumníci v univerzitnom blogu chválili reakciu spoločnosti slovami: „",
+        "navrhy": [
+          "bloku",
+          "logu",
+          "b logu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "not",
+        "kontext": "li reakciu spoločnosti slovami: „That’s not normal. Colleagues of ours have reporte",
+        "navrhy": [
+          "nót",
+          "nôt",
+          "nôť"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "normal",
+        "kontext": "eakciu spoločnosti slovami: „That’s not normal. Colleagues of ours have reported flaws",
+        "navrhy": [
+          "normál",
+          "Norman",
+          "norma"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ours",
+        "kontext": "vami: „That’s not normal. Colleagues of ours have reported flaws to other companies ",
+        "navrhy": [
+          "oprš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "have",
+        "kontext": " „That’s not normal. Colleagues of ours have reported flaws to other companies and t",
+        "navrhy": [
+          "háve",
+          "Ave",
+          "Hace"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "reported",
+        "kontext": "t’s not normal. Colleagues of ours have reported flaws to other companies and those flaw",
+        "navrhy": [
+          "reportér"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "flaws",
+        "kontext": "ormal. Colleagues of ours have reported flaws to other companies and those flaws stay",
+        "navrhy": [
+          "flauš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "other",
+        "kontext": "lleagues of ours have reported flaws to other companies and those flaws stayed open f",
+        "navrhy": [
+          "oter"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "companies",
+        "kontext": "es of ours have reported flaws to other companies and those flaws stayed open for months“",
+        "navrhy": [
+          "kompánie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "those",
+        "kontext": "e reported flaws to other companies and those flaws stayed open for months“, uviedol ",
+        "navrhy": [
+          "Athos",
+          "Bose",
+          "Chode"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "flaws",
+        "kontext": "rted flaws to other companies and those flaws stayed open for months“, uviedol Berndo",
+        "navrhy": [
+          "flauš"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "stayed",
+        "kontext": "laws to other companies and those flaws stayed open for months“, uviedol Berndorfer.\n\n",
+        "navrhy": [
+          "stade",
+          "stane",
+          "stanem"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "months",
+        "kontext": "mpanies and those flaws stayed open for months“, uviedol Berndorfer.\n\nSpaceX následne ",
+        "navrhy": [
+          "Mont",
+          "Monte",
+          "Pontus"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bug",
+        "kontext": "atila im značnú finančnú odmenu v rámci bug bounty programu a poskytla im bezpečnos",
+        "navrhy": [
+          "Bug",
+          "BMG",
+          "BU"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bounty",
+        "kontext": "a im značnú finančnú odmenu v rámci bug bounty programu a poskytla im bezpečnostný har",
+        "navrhy": [
+          "Boboty",
+          "Bogoty",
+          "Bonny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Starlink rýchlo opravený za zraniteľnosť v termináli Dishy\n+# Starlink rýchlo opravený pre zraniteľnosť v termináli Dishy\n@@ -7 +7 @@\n-Na Chaos Communication Congress v Hamburgu predstavili dvaja výskumníci z Viedenskej univerzity technológie, Georg Felber a Johannes Berndorfer, vzdialený full-chain exploit, ktorý im umožnil získať plnú kontrolu nad používateľským terminálom Starlink, známejším pod prezývkou Dishy.\n+Na Chaos Communication Congress v Hamburgu predstavili dvaja výskumníci z Viedenskej univerzity technológie, Georg Felber a Johannes Berndorfer, vzdialený full-chain exploit, ktorý im umožnil získať plnú kontrolu nad používateľským terminálom Starlink, známejším pod prezývkou „Dishy“.\n@@ -15 +15 @@\n-Pôvodne bol exploit testovaný na dvoch prvých generáciách Dishy, ale neskôr sa ukázalo, že funguje na celej rade modelov terminálov Starlink. Vzhľadom na to, že ruské a čínske ozbrojené sily označili sieť Starlink za strategicky dôležitú, a že americká aj ukrajinská armáda ju využívajú na určité komunikačné funkcie, predstavuje takáto zraniteľnosť dôležitý bezpečnostný aspekt.\n+Pôvodne bol exploit testovaný na dvoch prvých generáciách Dishy, ale neskôr sa ukázalo, že funguje na celej rade modelov terminálov Starlink. Vzhľadom na to, že ruské a čínske ozbrojené sily označili sieť Starlink za strategicky dôležitú a, že americká aj ukrajinská armáda ju využívajú na určité komunikačné funkcie, predstavuje takáto zraniteľnosť dôležitý bezpečnostný aspekt."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg/1280px-199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=243874&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Starlink Dishy",
+      "satellite dish",
+      "satellite terminal"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg/1280px-199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg/1280px-199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg",
+        "nazov": "199 - Buenos Aires - Aéroport international Ezeiza - Janvier 2010.jpg",
+        "autor": "Martin St-Amant ( S23678 )",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg",
+        "povod": "wikimedia",
+        "dopyt": "satellite terminal"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Narita_International_Airport_-_Terminal_1_-_Satellite_5_-_Departure_Lounge_-_01.JPG/1280px-Narita_International_Airport_-_Terminal_1_-_Satellite_5_-_Departure_Lounge_-_01.JPG",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Narita_International_Airport_-_Terminal_1_-_Satellite_5_-_Departure_Lounge_-_01.JPG/1280px-Narita_International_Airport_-_Terminal_1_-_Satellite_5_-_Departure_Lounge_-_01.JPG",
+        "nazov": "Narita International Airport - Terminal 1 - Satellite 5 - Departure Lounge - 01.JPG",
+        "autor": "JKT-c",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Narita_International_Airport_-_Terminal_1_-_Satellite_5_-_Departure_Lounge_-_01.JPG",
+        "povod": "wikimedia",
+        "dopyt": "satellite terminal"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Terminal_E_at_Dallas_Fort_Worth_International_Airport%2C_aerial_view_from_cabin_window_during_takeoff%2C_2023-02-18.jpg/1280px-Terminal_E_at_Dallas_Fort_Worth_International_Airport%2C_aerial_view_from_cabin_window_during_takeoff%2C_2023-02-18.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Terminal_E_at_Dallas_Fort_Worth_International_Airport%2C_aerial_view_from_cabin_window_during_takeoff%2C_2023-02-18.jpg/1280px-Terminal_E_at_Dallas_Fort_Worth_International_Airport%2C_aerial_view_from_cabin_window_during_takeoff%2C_2023-02-18.jpg",
+        "nazov": "Terminal E at Dallas Fort Worth International Airport, aerial view from cabin window during takeoff, 2023-02-18.jpg",
+        "autor": "Tim Kiser",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Terminal_E_at_Dallas_Fort_Worth_International_Airport,_aerial_view_from_cabin_window_during_takeoff,_2023-02-18.jpg",
+        "povod": "wikimedia",
+        "dopyt": "satellite terminal"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Satellite_terminal_Athens.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Satellite_terminal_Athens.jpg",
+        "nazov": "Satellite terminal Athens.jpg",
+        "autor": "George Kokkinidis-GR",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Satellite_terminal_Athens.jpg",
+        "povod": "wikimedia",
+        "dopyt": "satellite terminal"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic image of a satellite dish with digital security shield and code fragments floating around, digital art."
+  },
+  "prompt_ilustracie": "Symbolic image of a satellite dish with digital security shield and code fragments floating around, digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ecd912e2181c9cf5372f28757b508015",
+  "text_agentov": {
+    "titulok": "Starlink rýchlo opravený pre zraniteľnosť v termináli Dishy",
+    "perex": "Výskumníci z Viedenskej univerzity technológie odhalili vzdialený exploit pre terminál Starlink, na čo spoločnosť reagovala vydaním záplaty v marci.",
+    "telo": "## Odhalenie a technické detaily\n\nNa Chaos Communication Congress v Hamburgu predstavili dvaja výskumníci z Viedenskej univerzity technológie, Georg Felber a Johannes Berndorfer, vzdialený full-chain exploit, ktorý im umožnil získať plnú kontrolu nad používateľským terminálom Starlink, známejším pod prezývkou „Dishy“.\n\nVýskumníci najprv fyzicky rozobrali terminály a extrahovali ich firmware. Potom upravili emulačnú platformu QEMU, aby dokázala spúšťať jadro firmware – proces, ktorý trval mesiace. V jadre objavili sieťovú službu sxtftpd, ktorá slúži na doručovanie aktualizácií firmware pre APSU (advanced power supply unit), teda špeciálny PoE injektor.\n\nImitáciou klienta tohto súborového servera spustili stack overflow, ktorý poškodil pamäť terminálu a umožnil remote code execution. Kľúčové je, že exploit nevyžadoval fyzický prístup k Dishy – stačilo mať priamy sieťový prístup cez Ethernet alebo cez router Starlink v režime bypass. Bežné pripojenie k Wi-Fi sieti by nestačilo.\n\n## Rozsah a strategický význam\n\nPôvodne bol exploit testovaný na dvoch prvých generáciách Dishy, ale neskôr sa ukázalo, že funguje na celej rade modelov terminálov Starlink. Vzhľadom na to, že ruské a čínske ozbrojené sily označili sieť Starlink za strategicky dôležitú a, že americká aj ukrajinská armáda ju využívajú na určité komunikačné funkcie, predstavuje takáto zraniteľnosť dôležitý bezpečnostný aspekt.\n\n## Rýchla reakcia SpaceX\n\nPo tom, čo Felber a Berndorfer informovali spoločnosť SpaceX o nájdení chyby predtým, než ju zverejnili, firma takmer okamžite vydala opravu, ktorá uzavrela túto medzeru. Výskumníci v univerzitnom blogu chválili reakciu spoločnosti slovami: „That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months“, uviedol Berndorfer.\n\nSpaceX následne pozvala výskumníkov na diskusiu s vlastnými inžiniermi, vyplatila im značnú finančnú odmenu v rámci bug bounty programu a poskytla im bezpečnostný hardvér a výskumný prístup."
+  }
+}
