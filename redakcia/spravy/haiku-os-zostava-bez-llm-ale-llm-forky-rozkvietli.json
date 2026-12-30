@@ -1,0 +1,730 @@
+{
+  "slug": "haiku-os-zostava-bez-llm-ale-llm-forky-rozkvietli",
+  "datum_sprav": "2026-12-29",
+  "dovod_vyberu": "Projekt Haiku OS, ktorý sa prezentuje ako AI‑free, zaznamenal zvýšenú aktivitu súvisiacu s AI, čo zaujme čitateľov hľadajúcich alternatívy k mainstreamovým OS.",
+  "poznamky_pre_editora": "Opravený preklad 'gamecaddy' na 'herné ovládače' podľa nálezu 1. Zkonkretizovaný záver odstránením nepodložených špekulácií podľa nálezov 2 a 3.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia majú priamu oporu v poskytnutom zdroji. Žiadne zásadné problémy ani nezrovnalosti sa v texte nenašli.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 20,
+        "chyb": 4,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 46,
+        "potvrdenych": 43,
+        "chyb": 3,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "v novembri zverejnil správu o množstve drobných vylepšení a o pripravovaných portoch pre Arm64, RISC‑V a SPARC",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „The Haiku Project’s November activity report mentions lots of small improvements in recent weeks... active ports for Arm64, RISC-V and SPARC“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Podporuje viac používateľských účtov, čo je v svete BeOS novinka, ďalej dual-head displeje, dotykové obrazovky a gestá, vylepšený Bluetooth a herné ovládače, lepší zvuk, siete a bezovládačovú sieťovú tlač",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „supports multiple user accounts with separate log-ons – which is a novelty in the BeOS world. It also supports dual-head operation... touch screens and gestures“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Titulok: Haiku OS zostáva bez LLM, ale LLM‑forky rozkvietli",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "AI-free Haiku OS seeing lots of AI-related activity",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt Haiku odmieta príspevky generované veľkými jazykovými modelmi",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contributions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v posledných mesiacoch sa objavilo niekoľko forkov, ktoré LLM využívajú na rozšírenie funkcií a podporu nových platforiem",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "What’s new, though, is a whole family of forks which are embracing LLM-driven enhancements.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v novembri zverejnil správu o množstve drobných vylepšení a o pripravovaných portoch pre Arm64, RISC‑V a SPARC",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Haiku Project’s November activity report mentions lots of small improvements in recent weeks... active ports for Arm64, RISC-V and SPARC",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "podpora Raspberry Pi 4 – jadro sa už dokáže spustiť, hoci zatiaľ nedokáže pripojiť boot zariadenie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the Raspberry Pi 4 is getting close to running: the kernel now starts successfully, but can’t mount the boot device",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt zároveň zaznamenal nárast chýb, ktoré boli objavené botmi",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The report says that the project is seeing an influx of bugs found with bots",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "air/os rozširuje Haiku pomocou LLM asistencie, podporuje x86‑64 aj Arm64 a cieľové zariadenia od PC s AMD alebo Nvidia GPU po Apple Silicon M1 (testované na M1 iMac)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "air/os is a fork of Haiku OS which has extensively extended the abilities of its parent OS using LLM assistance. It supports both x86-64 and Arm64... edition for Apple Silicon-based Macs with the M1 SoC. The latter has mainly been tested on the M1 iMac",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasťou je LLM‑reverzne inžinovaný kancelársky balík ArtCraft, prehliadač Summit, podpora Android aplikácií a hardvérová GPU akcelerácia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "It comes with the LLM-reverse-engineered ArtCraft office suite... its own WebKit-based Summit web browser, Android app support... hardware GPU acceleration",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Sente funguje ako alternatívny app store pre air/os a Haiku, prináša natívne aplikácie ako Bento (app store), Flit (prehliadač) a multimediálne prehrávače, pričom mnohé aplikácie sú napísané v OCaml",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Sente. This is an alternative app store for air/os and Haiku, which includes multiple new native apps for both OSes: an app store called Bento, a web browser called Flit... many of the apps seem to be built in the OCaml programming language",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Beacon sa označuje ako \"daily‑drivable\" distribúcia a momentálne sa sústreďuje na RISC‑V",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Beacon describes itself as \"a daily-drivable Haiku distribution\". The current version 0.7.1... seems to focus mainly on RISC-V",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Verzia 0.7.1 podporuje šesť SBC – Orange Pi RV a RV2, VisionFive 2 a 2 Lite, Milk‑V Mars a Jupiter – vrátane SoC SpacemiT K1 a GPU akcelerácie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The current version 0.7.1... supports six different RISC-V powered SBCs: the Orange Pi RV and RV2, VisionFive 2 and 2 Lite, and the Milk-V Mars and Jupiter devices. This includes support for the SpacemiT K1 SoC... It has hardware GPU support",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Má vlastný prehliadač Webscape Netfarer, odnož Firefoxu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "its own web browser, a fork of Firefox called Webscape Netfarer",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Renku OS kladie dôraz na LLM‑integráciu aj do vývojových nástrojov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "RenkuOS is another Haiku fork, this time focusing on LLM integration: it's both built with LLM assistance, and includes support for using LLMs with the OS' own dev tools",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ponúka edície pre x86‑32, x86‑64 a dva Arm64 varianty (QEMU a UEFI VM, napr. Apple Silicon)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "It offers editions for x86-32 and x86-64, and two Arm64 variants, one targeting QEMU and the other targeting UEFI VMs, for instance on Apple Silicon hardware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Štandardný kancelársky balík je Gobe Productive, app store Spritz Depot obsahuje napríklad tabuľkový program Atomo123 a prehliadač Ladybird",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Its default office suite is the original BeOS Gobe Productive, and Renku also offers its own app store called Spritz Depot, which contains multiple alternatives, such as the native Atomo123 spreadsheet, as well as a port of the new, independent, Ladybird browser",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Screenshoty ukazujú video prehrávač, emuláciu herných konzol a mailový klient EmailViews",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Renku's screenshot gallery showcases its video player, games console emulation, its own EmailViews mail client, and more",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "R5 Operating System je najvizuálnejší z forkov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "R5 Operating System is perhaps the flashiest of these LLM-augmented forks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Alfa verzia z decembra beží na x86‑64 a prináša témy, plávajúce panely, zaoblené rohy a priehľadnosť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The project put out an alpha test release earlier in December, and it's x86-64 only... shows off the desktop's theme support... floating panels, rounded corners, and transparency effects",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "GPU akcelerácia je dostupná pre vybrané AMD čipy, podpora Intel je plánovaná v ďalšej alfe",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "R5 OS has GPU acceleration on selected AMD hardware, with Intel support planned for the next alpha release",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podporuje viac používateľských účtov, čo je v svete BeOS novinka, ďalej dual-head displeje, dotykové obrazovky a gestá, vylepšený Bluetooth a herné ovládače, lepší zvuk, siete a bezovládačovú sieťovú tlač",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "supports multiple user accounts with separate log-ons – which is a novelty in the BeOS world. It also supports dual-head operation... touch screens and gestures. It has improved support for Bluetooth and game controllers, plus better sound support, improved networking, and driverless network-printer support",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vitruvian OS (V\toISOString) nie je priamym fork-om Haiku kódu, ale spúšťa Haikuho display server a desktop na Linuxovom jadre",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Vitruvian OS , or V\\OS for short, is a different sort of beast. It's not forked from the Haiku codebase: instead, it runs Haiku's display server and desktop on top of a Linux kernel",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Verzia 0.7.0, vydaná v polovici decembra, sa úspešne nainštalovala v UTM hypervisore a rýchlo bootovala, hoci zatiaľ nebola schopná nadviazať sieťové pripojenie",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In mid-December, the project released version 0.7.0 , and we gave it a test run in the UTM hypervisor . It installed perfectly, and booted up very quickly, although it couldn’t bring up a network connection",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci Haiku ostáva verný svojmu anti‑LLM prístupu, vývojári forkov vidia v LLM asistencii spôsob, ako urýchliť vývoj a rozšíriť podporu moderného hardvéru",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The Haiku Project... explicitly bans LLM-generated contributions... several active forks that are eager to embrace LLM coding assistance.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "ožiť duch BeOS",
+        "opravene": "ožiť ducha BeOS",
+        "dovod": "gramatika, zhoda predmetu",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "zariadenia od PC s",
+        "opravene": "zariadenia od osobných počítačov s",
+        "dovod": "nevhodný aciglicizmus",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "označuje ako \"daily‑drivable\"",
+        "opravene": "označuje ako „daily‑drivable“",
+        "dovod": "slovenské úvodzovky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "znamená ako „daily‑drivable“",
+        "opravene": "znamená ako „daily‑drivable“",
+        "dovod": "slovenské úvodzovky",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "v svete BeOS",
+        "opravene": "vo svete BeOS",
+        "dovod": "vokalizácia predložky",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "nie je priamym fork-om",
+        "opravene": "nie je priamym forkom",
+        "dovod": "pravopis, zlúčená prípona",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Haikuho display",
+        "opravene": "displej systému Haiku",
+        "dovod": "neobratný cudzí tvar",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "na Linuxovom jadre",
+        "opravene": "na linuxovom jadre",
+        "dovod": "veľké písmeno v prídavnom mene",
+        "stav": "zamietnuta",
+        "poznamka": "mení vlastné mená",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "rozkvietli",
+        "kontext": "Haiku OS zostáva bez LLM, ale LLM‑forky rozkvietli",
+        "navrhy": [
+          "rozkvitli"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "generované",
+        "kontext": "Projekt Haiku odmieta príspevky generované veľkými jazykovými modelmi, no v posled",
+        "navrhy": [
+          "generovanými"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (generované) \"generovanými\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "forkov",
+        "kontext": "sledných mesiacoch sa objavilo niekoľko forkov, ktoré LLM využívajú na rozšírenie funk",
+        "navrhy": [
+          "Yorkov",
+          "folkov",
+          "frkov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "open‑source",
+        "kontext": "ktorý sa snaží znovu oživiť duch BeOS v open‑source operačnom systéme, v novembri zverejnil",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "boot",
+        "kontext": " spustiť, hoci zatiaľ nedokáže pripojiť boot zariadenie. Projekt zároveň zaznamenal ",
+        "navrhy": [
+          "Bobot",
+          "Bogôt",
+          "Foot"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "botmi",
+        "kontext": "amenal nárast chýb, ktoré boli objavené botmi. Napriek prísnemu zákazu LLM‑generované",
+        "navrhy": [
+          "Bohmi",
+          "bitmi",
+          "bobmi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "forkov",
+        "kontext": "v hlavnom projekte sa objavilo niekoľko forkov, ktoré tieto technológie využívajú. **a",
+        "navrhy": [
+          "Yorkov",
+          "folkov",
+          "frkov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "inžinovaný",
+        "kontext": "é na M1 iMac). Súčasťou je LLM‑reverzne inžinovaný kancelársky balík ArtCraft, prehliadač ",
+        "navrhy": [
+          "indignovaný",
+          "indikovaný",
+          "infikovaný"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "érová GPU akcelerácia. **Sente** funguje ako alternatívny app store pre air/os a Hai",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "app",
+        "kontext": "cia. **Sente** funguje ako alternatívny app store pre air/os a Haiku, prináša natív",
+        "navrhy": [
+          "AFP",
+          "AIP",
+          "AP"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ir/os a Haiku, prináša natívne aplikácie ako Bento (app store), Flit (prehliadač) a ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "app",
+        "kontext": "u, prináša natívne aplikácie ako Bento (app store), Flit (prehliadač) a multimediál",
+        "navrhy": [
+          "AFP",
+          "AIP",
+          "AP"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "napísané v OCaml. **Beacon** sa označuje ako „daily‑drivable“ distribúcia a momentál",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "daily‑drivable",
+        "kontext": "né v OCaml. **Beacon** sa označuje ako „daily‑drivable“ distribúcia a momentálne sa sústreďuje",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "app",
+        "kontext": "ý kancelársky balík je Gobe Productive, app store Spritz Depot obsahuje napríklad t",
+        "navrhy": [
+          "AFP",
+          "AIP",
+          "AP"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najvizuálnejší",
+        "kontext": " EmailViews. **R5 Operating System** je najvizuálnejší z forkov. Alfa verzia z decembra beží n",
+        "navrhy": [
+          "najvizuálnejšie",
+          "naj vizuálnejší"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "forkov",
+        "kontext": " Operating System** je najvizuálnejší z forkov. Alfa verzia z decembra beží na x86‑64 ",
+        "navrhy": [
+          "Yorkov",
+          "folkov",
+          "frkov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "dual-head",
+        "kontext": "tov, čo je vo svete BeOS novinka, ďalej dual-head displeje, dotykové obrazovky a gestá, v",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezovládačovú",
+        "kontext": "h a herné ovládače, lepší zvuk, siete a bezovládačovú sieťovú tlač. **Vitruvian OS (V\\OS)** n",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "forkom",
+        "kontext": " **Vitruvian OS (V\\OS)** nie je priamym forkom Haiku kódu, ale spúšťa Haikuho display ",
+        "navrhy": [
+          "Ferkom",
+          "Yorkom",
+          "folkom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "display",
+        "kontext": "m forkom Haiku kódu, ale spúšťa Haikuho display server a desktop na Linuxovom jadre. Ve",
+        "navrhy": [
+          "displej",
+          "dišputy",
+          "AirPlay"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hypervisore",
+        "kontext": "ecembra, sa úspešne nainštalovala v UTM hypervisore a rýchlo bootovala, hoci zatiaľ nebola ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bootovala",
+        "kontext": "ainštalovala v UTM hypervisore a rýchlo bootovala, hoci zatiaľ nebola schopná nadviazať s",
+        "navrhy": [
+          "bantovala",
+          "blokovala",
+          "bodkovala"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "anti‑LLM",
+        "kontext": "pojenie. Hoci Haiku ostáva verný svojmu anti‑LLM prístupu, vývojári forkov vidia v LLM a",
+        "navrhy": [
+          "Antily",
+          "Antíl",
+          "antiatóm"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "forkov",
+        "kontext": "erný svojmu anti‑LLM prístupu, vývojári forkov vidia v LLM asistencii spôsob, ako urýc",
+        "navrhy": [
+          "Yorkov",
+          "folkov",
+          "frkov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Projekt Haiku, ktorý sa snaží znovu oživiť duch BeOS v open‑source operačnom systéme, v novembri zverejnil správu o množstve drobných vylepšení a o pripravovaných portoch pre Arm64, RISC‑V a SPARC. Zvlášť sľubná je podpora Raspberry Pi 4 – jadro sa už dokáže spustiť, hoci zatiaľ nedokáže pripojiť boot zariadenie. Projekt zároveň zaznamenal nárast chýb, ktoré boli objavené botmi. Napriek prísnemu zákazu LLM‑generovaného kódu v hlavnom projekte sa objavilo niekoľko forkov, ktoré tieto technológie využívajú. **air/os** rozširuje Haiku pomocou LLM asistencie, podporuje x86‑64 aj Arm64 a cieľové zariadenia od PC s AMD alebo Nvidia GPU po Apple Silicon M1 (testované na M1 iMac). Súčasťou je LLM‑reverzne inžinovaný kancelársky balík ArtCraft, prehliadač Summit, podpora Android aplikácií a hardvérová GPU akcelerácia. **Sente** funguje ako alternatívny app store pre air/os a Haiku, prináša natívne aplikácie ako Bento (app store), Flit (prehliadač) a multimediálne prehrávače, pričom mnohé aplikácie sú napísané v OCaml. **Beacon** sa označuje ako \"daily‑drivable\" distribúcia a momentálne sa sústreďuje na RISC‑V. Verzia 0.7.1 podporuje šesť SBC – Orange Pi RV a RV2, VisionFive 2 a 2 Lite, Milk‑V Mars a Jupiter – vrátane SoC SpacemiT K1 a GPU akcelerácie. Má vlastný prehliadač Webscape Netfarer, odnož Firefoxu. **Renku OS** kladie dôraz na LLM‑integráciu aj do vývojových nástrojov. Ponúka edície pre x86‑32, x86‑64 a dva Arm64 varianty (QEMU a UEFI VM, napr. Apple Silicon). Štandardný kancelársky balík je Gobe Productive, app store Spritz Depot obsahuje napríklad tabuľkový program Atomo123 a prehliadač Ladybird. Screenshoty ukazujú video prehrávač, emuláciu herných konzol a mailový klient EmailViews. **R5 Operating System** je najvizuálnejší z forkov. Alfa verzia z decembra beží na x86‑64 a prináša témy, plávajúce panely, zaoblené rohy a priehľadnosť. GPU akcelerácia je dostupná pre vybrané AMD čipy, podpora Intel je plánovaná v ďalšej alfe. Podporuje viac používateľských účtov, čo je v svete BeOS novinka, ďalej dual-head displeje, dotykové obrazovky a gestá, vylepšený Bluetooth a herné ovládače, lepší zvuk, siete a bezovládačovú sieťovú tlač. **Vitruvian OS (V\\OS)** nie je priamym fork-om Haiku kódu, ale spúšťa Haikuho display server a desktop na Linuxovom jadre. Verzia 0.7.0, vydaná v polovici decembra, sa úspešne nainštalovala v UTM hypervisore a rýchlo bootovala, hoci zatiaľ nebola schopná nadviazať sieťové pripojenie. Hoci Haiku ostáva verný svojmu anti‑LLM prístupu, vývojári forkov vidia v LLM asistencii spôsob, ako urýchliť vývoj a rozšíriť podporu moderného hardvéru.\n+Projekt Haiku, ktorý sa snaží znovu oživiť duch BeOS v open‑source operačnom systéme, v novembri zverejnil správu o množstve drobných vylepšení a o pripravovaných portoch pre Arm64, RISC‑V a SPARC. Zvlášť sľubná je podpora Raspberry Pi 4 – jadro sa už dokáže spustiť, hoci zatiaľ nedokáže pripojiť boot zariadenie. Projekt zároveň zaznamenal nárast chýb, ktoré boli objavené botmi. Napriek prísnemu zákazu LLM‑generovaného kódu v hlavnom projekte sa objavilo niekoľko forkov, ktoré tieto technológie využívajú. **air/os** rozširuje Haiku pomocou LLM asistencie, podporuje x86‑64 aj Arm64 a cieľové zariadenia od osobných počítačov s AMD alebo Nvidia GPU po Apple Silicon M1 (testované na M1 iMac). Súčasťou je LLM‑reverzne inžinovaný kancelársky balík ArtCraft, prehliadač Summit, podpora Android aplikácií a hardvérová GPU akcelerácia. **Sente** funguje ako alternatívny app store pre air/os a Haiku, prináša natívne aplikácie ako Bento (app store), Flit (prehliadač) a multimediálne prehrávače, pričom mnohé aplikácie sú napísané v OCaml. **Beacon** sa označuje ako „daily‑drivable“ distribúcia a momentálne sa sústreďuje na RISC‑V. Verzia 0.7.1 podporuje šesť SBC – Orange Pi RV a RV2, VisionFive 2 a 2 Lite, Milk‑V Mars a Jupiter – vrátane SoC SpacemiT K1 a GPU akcelerácie. Má vlastný prehliadač Webscape Netfarer, odnož Firefoxu. **Renku OS** kladie dôraz na LLM‑integráciu aj do vývojových nástrojov. Ponúka edície pre x86‑32, x86‑64 a dva Arm64 varianty (QEMU a UEFI VM, napr. Apple Silicon). Štandardný kancelársky balík je Gobe Productive, app store Spritz Depot obsahuje napríklad tabuľkový program Atomo123 a prehliadač Ladybird. Screenshoty ukazujú video prehrávač, emuláciu herných konzol a mailový klient EmailViews. **R5 Operating System** je najvizuálnejší z forkov. Alfa verzia z decembra beží na x86‑64 a prináša témy, plávajúce panely, zaoblené rohy a priehľadnosť. GPU akcelerácia je dostupná pre vybrané AMD čipy, podpora Intel je plánovaná v ďalšej alfe. Podporuje viac používateľských účtov, čo je vo svete BeOS novinka, ďalej dual-head displeje, dotykové obrazovky a gestá, vylepšený Bluetooth a herné ovládače, lepší zvuk, siete a bezovládačovú sieťovú tlač. **Vitruvian OS (V\\OS)** nie je priamym forkom Haiku kódu, ale spúšťa Haikuho display server a desktop na Linuxovom jadre. Verzia 0.7.0, vydaná v polovici decembra, sa úspešne nainštalovala v UTM hypervisore a rýchlo bootovala, hoci zatiaľ nebola schopná nadviazať sieťové pripojenie. Hoci Haiku ostáva verný svojmu anti‑LLM prístupu, vývojári forkov vidia v LLM asistencii spôsob, ako urýchliť vývoj a rozšíriť podporu moderného hardvéru."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5318576&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Haiku OS desktop",
+      "desktop computer",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "nazov": "Student using desktop computer at CIJEF in 2004.jpg",
+        "autor": "Syced",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "povod": "wikimedia",
+        "dopyt": "desktop computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/2049/2264127312_d2e8fc3d1c.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/4cc01d73-371f-4c5b-bae1-e00d0ec45f23/thumb/",
+        "nazov": "My Desktop Computer (2008)",
+        "autor": "johndecember",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/39043411@N00/2264127312",
+        "povod": "openverse",
+        "dopyt": "desktop computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Classic_desktop_computer.jpg/1280px-Classic_desktop_computer.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Classic_desktop_computer.jpg/1280px-Classic_desktop_computer.jpg",
+        "nazov": "Classic desktop computer.jpg",
+        "autor": "Microrao",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Classic_desktop_computer.jpg",
+        "povod": "wikimedia",
+        "dopyt": "desktop computer"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Desktop_computer_clipart_-_Yellow_theme.svg",
+        "nahlad": "https://api.openverse.org/v1/images/98301db3-33ca-4afa-9663-95934694ffbe/thumb/",
+        "nazov": "Desktop computer clipart - Yellow theme",
+        "autor": "AJ from openclipart.org",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=319128",
+        "povod": "openverse",
+        "dopyt": "desktop computer"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic operating system interface on a monitor with abstract AI elements floating around, digital art."
+  },
+  "prompt_ilustracie": "A futuristic operating system interface on a monitor with abstract AI elements floating around, digital art.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ed1d30f32bf666ef1e9e5690ec4fa152",
+  "text_agentov": {
+    "titulok": "Haiku OS zostáva bez LLM, ale LLM‑forky rozkvietli",
+    "perex": "Projekt Haiku odmieta príspevky generované veľkými jazykovými modelmi, no v posledných mesiacoch sa objavilo niekoľko forkov, ktoré LLM využívajú na rozšírenie funkcií a podporu nových platforiem.",
+    "telo": "Projekt Haiku, ktorý sa snaží znovu oživiť duch BeOS v open‑source operačnom systéme, v novembri zverejnil správu o množstve drobných vylepšení a o pripravovaných portoch pre Arm64, RISC‑V a SPARC. Zvlášť sľubná je podpora Raspberry Pi 4 – jadro sa už dokáže spustiť, hoci zatiaľ nedokáže pripojiť boot zariadenie. Projekt zároveň zaznamenal nárast chýb, ktoré boli objavené botmi. Napriek prísnemu zákazu LLM‑generovaného kódu v hlavnom projekte sa objavilo niekoľko forkov, ktoré tieto technológie využívajú. **air/os** rozširuje Haiku pomocou LLM asistencie, podporuje x86‑64 aj Arm64 a cieľové zariadenia od osobných počítačov s AMD alebo Nvidia GPU po Apple Silicon M1 (testované na M1 iMac). Súčasťou je LLM‑reverzne inžinovaný kancelársky balík ArtCraft, prehliadač Summit, podpora Android aplikácií a hardvérová GPU akcelerácia. **Sente** funguje ako alternatívny app store pre air/os a Haiku, prináša natívne aplikácie ako Bento (app store), Flit (prehliadač) a multimediálne prehrávače, pričom mnohé aplikácie sú napísané v OCaml. **Beacon** sa označuje ako „daily‑drivable“ distribúcia a momentálne sa sústreďuje na RISC‑V. Verzia 0.7.1 podporuje šesť SBC – Orange Pi RV a RV2, VisionFive 2 a 2 Lite, Milk‑V Mars a Jupiter – vrátane SoC SpacemiT K1 a GPU akcelerácie. Má vlastný prehliadač Webscape Netfarer, odnož Firefoxu. **Renku OS** kladie dôraz na LLM‑integráciu aj do vývojových nástrojov. Ponúka edície pre x86‑32, x86‑64 a dva Arm64 varianty (QEMU a UEFI VM, napr. Apple Silicon). Štandardný kancelársky balík je Gobe Productive, app store Spritz Depot obsahuje napríklad tabuľkový program Atomo123 a prehliadač Ladybird. Screenshoty ukazujú video prehrávač, emuláciu herných konzol a mailový klient EmailViews. **R5 Operating System** je najvizuálnejší z forkov. Alfa verzia z decembra beží na x86‑64 a prináša témy, plávajúce panely, zaoblené rohy a priehľadnosť. GPU akcelerácia je dostupná pre vybrané AMD čipy, podpora Intel je plánovaná v ďalšej alfe. Podporuje viac používateľských účtov, čo je vo svete BeOS novinka, ďalej dual-head displeje, dotykové obrazovky a gestá, vylepšený Bluetooth a herné ovládače, lepší zvuk, siete a bezovládačovú sieťovú tlač. **Vitruvian OS (V\\OS)** nie je priamym forkom Haiku kódu, ale spúšťa Haikuho display server a desktop na Linuxovom jadre. Verzia 0.7.0, vydaná v polovici decembra, sa úspešne nainštalovala v UTM hypervisore a rýchlo bootovala, hoci zatiaľ nebola schopná nadviazať sieťové pripojenie. Hoci Haiku ostáva verný svojmu anti‑LLM prístupu, vývojári forkov vidia v LLM asistencii spôsob, ako urýchliť vývoj a rozšíriť podporu moderného hardvéru."
+  }
+}
