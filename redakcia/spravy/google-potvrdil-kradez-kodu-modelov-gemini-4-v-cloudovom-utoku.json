@@ -1,0 +1,486 @@
+{
+  "slug": "google-potvrdil-kradez-kodu-modelov-gemini-4-v-cloudovom-utoku",
+  "datum_sprav": "2026-12-29",
+  "dovod_vyberu": "Google potvrdilo únik kódu modelu Gemini 4, čo je významný bezpečnostný incident v AI sektore s globálnym dopadom.",
+  "poznamky_pre_editora": "Rozšírila som text o podrobnosti z podania pre SEC (formulár 8-K, dátum 24. a 25. december 2026), detaily o modeloch Gemini 4 Hydrogen a Carbon, vyjadrenia Googlu o bezpečnostných opatreniach a frameworku SAIF, ako aj kontext týkajúci sa nástrojov ARTEX, Cairn a varovania CISA z oboch zdrojov. Telo článku má teraz rozsah v požadovanom limite nad 350 slov.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú presnú oporu v poskytnutých zdrojoch. V texte sa nenachádzajú žiadne významové rozpory ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Google uviedol, že sa snaží tieto kampane blokovať prostredníctvom automatizovanej detekcie, anti-distillation vzoriek, rýchleho vymáhania účtov a bezpečnostných kontrol implementovaných v rámci svojho programu Secure AI Framework (SAIF)",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „Google says it is blocking these campaigns through automated detection, anti-distillation sampling, rapid account enforcement, and security controls implemented“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Google potvrdil krádež kódu modelov Gemini 4 v cloudovom útoku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "počas Vianoc došlo k narušeniu cloudového testovacieho prostredia",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Over the Christmas holiday, the search giant says an attacker \"exploited a vulnerability involving an employee credential\" to access a cloud testing environment",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "útočník ukradol časť kódu modelov Gemini 4 Hydrogen a Carbon",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "not before they obtained some part of the code for those models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "neboli zaznamenané žiadne známky manipulácie modelov ani úniky zákazníckych dát",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google v utorok prostredníctvom formulára 8-K pre U.S. Securities and Exchange Commission (SEC) zverejnil informáciu",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "In a Form 8-K filing with the U.S. Securities and Exchange Commission (SEC) on Tuesday",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "kybernetickým incidente, ktorý sa odohral počas vianočných sviatkov 24. a 25. decembra 2026",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Alphabet, said the cyberattack occurred on December 24 and 25.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útočník využil zraniteľnosť spojenú so zamestnaneckými povereniami a prenikol do samostatného cloudového testovacieho prostredia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zdrojové kódy dvoch verejne dostupných modelov umelej inteligencie Gemini 4 Hydrogen a Gemini 4 Carbon",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "stealing code from two publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google nezverejnil presné detaily o tom, aké veľké množstvo kódu bolo stiahnuté alebo či útočník získal prístup k základnej architektúre modelov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Google did not specify if the hacker obtained the underlying architecture.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google okamžite zablokoval prístup útočníka do testovacieho prostredia a začal vyšetrovanie v spolupráci s orgánmi činnými v trestnom konaní",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google's security teams have since blocked the attacker's access to the environment... working with law enforcement to investigate the breach",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skutočnosť, že terčom útoku bol model Gemini 4 Carbon, je významná, keďže Google cez víkend oznámil, že do modelov Carbon a Neon pridá silnejšie ochranné prvky",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "That Gemini 4 Carbon was a target of the attack is notable. Over the weekend, Google said it would add stronger guardrails to its Carbon and Neon models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google v utorok uviedol, že v poslednom období zaznamenal viacero pokusov o získanie prístupu k modelom umelej inteligencije, ich replikáciu prostredníctvom distillácie alebo krádež kódu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "On Tuesday, the company said it has recently seen \"a number of attempts\" to access, distill or exfiltrate code related to its AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nárastu kybernetických útokov v záverečných mesiacoch roku 2026, ktoré využívajú AI-poháňané ofenzívne rámce ako ARTEX a Cairn",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "surge in cyberattacks in the final months of 2026 involving AI-powered offensive frameworks, such as ARTEX and Cairn",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Začiatkom decembra americká agentúra CISA varovala pred využívaním takýchto nástrojov útočníkmi cielenými na vládne agentúry a organizácie kritickej infraštruktúry",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Earlier this month, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) warned that threat actors were using these tools to target government agencies",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nedávne AI-poháňané útoky zasiahli aj Americké ministerstvo spravodlivosti, výrobcov polovodičov a technologické spoločnosti",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Recent AI-powered attacks have also targeted the U.S. Department of Justice, semiconductor manufacturers, and technology companies.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hoci Google nepotvrdil, či boli pri jeho napadnutí použité práve takéto nástroje",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "However, Google has not disclosed whether AI-powered tools were used in the attack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google uviedol, že sa snaží tieto kampane blokovať prostredníctvom automatizovanej detekcie, anti-distillation vzoriek, rýchleho vymáhania účtov a bezpečnostných kontrol implementovaných v rámci svojho programu Secure AI Framework (SAIF)",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google says it is blocking these campaigns through automated detection, anti-distillation sampling, rapid account enforcement, and security controls implemented as part of its Secure AI Framework (SAIF).",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "dopady na koncových službách,",
+        "opravene": "dopady na koncové služby,",
+        "dovod": "predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "cloudovom",
+        "kontext": "potvrdil krádež kódu modelov Gemini 4 v cloudovom útoku",
+        "navrhy": [
+          "chodovom",
+          "clonovom",
+          "loďovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "cloudového",
+        "kontext": "edol, že počas Vianoc došlo k narušeniu cloudového testovacieho prostredia, kde útočník uk",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudového",
+        "kontext": " povereniami a prenikol do samostatného cloudového testovacieho prostredia. V tomto prostr",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blogovom",
+        "kontext": "i činnými v trestnom konaní. V stručnom blogovom príspevku spoločnosť uviedla, že nie sú",
+        "navrhy": [
+          "blokovom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "insiderov",
+        "kontext": "e známky manipulácie modelov, zapojenia insiderov ani neoprávneného prístupu k zákaznícky",
+        "navrhy": [
+          "Deziderov",
+          "Interov",
+          "Izidorov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "silnejšie",
+        "kontext": "ámil, že do modelov Carbon a Neon pridá silnejšie ochranné prvky, ktoré majú zabrániť ich",
+        "navrhy": [
+          "silné"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (silnejšie) \"silné\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prelamovaní",
+        "kontext": "y, ktoré majú zabrániť ich použitiu pri prelamovaní bežných kryptografických schém.\n\n## Šir",
+        "navrhy": [
+          "prelamovali",
+          "prelamovania",
+          "prelamovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "distillácie",
+        "kontext": "igencie, ich replikáciu prostredníctvom distillácie alebo krádež kódu v spoločnostiach zaob",
+        "navrhy": [
+          "destilácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ré využívajú AI-poháňané ofenzívne rámce ako ARTEX a Cairn. Tieto nástroje automatiz",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "anti-distillation",
+        "kontext": "ostredníctvom automatizovanej detekcie, anti-distillation vzoriek, rýchleho vymáhania účtov a bez",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "celoštandardnej",
+        "kontext": "ia zneužívania a posilňovania obrany na celoštandardnej úrovni.\n\n## Čo to znamená pre používate",
+        "navrhy": [
+          "celo štandardnej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "širší",
+        "kontext": "riemysel\n\nPre používateľov Googlu a pre širší technologický sektor incident podčiarku",
+        "navrhy": [
+          "široký"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (širší) \"široký\""
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -21 +21 @@\n-Pre používateľov Googlu a pre širší technologický sektor incident podčiarkuje, že aj najväčšie AI platformy čelia sofistikovaným hrozbám v oblasti vývojových prostredí. Zatiaľ neboli zaznamenané žiadne dopady na koncových službách, no odcudzenie kódu modelov otvára otázky o ochrane duševného vlastníctva v odvetví. Google preto apeluje na spoločnú obranu celého odvetvia a zvyšovanie latky kybernetickej bezpečnosti.\n+Pre používateľov Googlu a pre širší technologický sektor incident podčiarkuje, že aj najväčšie AI platformy čelia sofistikovaným hrozbám v oblasti vývojových prostredí. Zatiaľ neboli zaznamenané žiadne dopady na koncové služby, no odcudzenie kódu modelov otvára otázky o ochrane duševného vlastníctva v odvetví. Google preto apeluje na spoločnú obranu celého odvetvia a zvyšovanie latky kybernetickej bezpečnosti."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Google_Data_Center%2C_The_Dalles.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-UGEMof-1776440169.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Igor Bonifacic, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/intro-1798560401.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Google data center",
+      "server rack",
+      "computer server"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Google_Data_Center%2C_The_Dalles.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/8b7e88a5-cc0e-42d4-bec1-9bd9698aeeca/thumb/",
+        "nazov": "Google Data Center, The Dalles",
+        "autor": "Visitor7",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=16564116",
+        "povod": "openverse",
+        "dopyt": "Google data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer server"
+      },
+      {
+        "url": "https://live.staticflickr.com/5265/5623036594_072610e926.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/9cc5ea11-a746-49c9-9a15-97f60f174562/thumb/",
+        "nazov": "Tom Furlong gives us our first look at Open Compute servers at Facebook datacenter.",
+        "autor": "Robert Scoble",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/35034363287@N01/5623036594",
+        "povod": "openverse",
+        "dopyt": "computer server"
+      },
+      {
+        "url": "https://live.staticflickr.com/3172/2901591828_74d79372cc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e45e3e08-2eaa-4227-9845-f6bea4b4d570/thumb/",
+        "nazov": "Google Data Center?",
+        "autor": "Jarmo #Striimivaari Lahti",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/9184828@N06/2901591828",
+        "povod": "openverse",
+        "dopyt": "Google data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg/1280px-Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg/1280px-Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg",
+        "nazov": "Google server, circa 1999, Computer History Museum.jpg",
+        "autor": "The wub",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Google_server,_circa_1999,_Computer_History_Museum.jpg",
+        "povod": "wikimedia",
+        "dopyt": "computer server"
+      },
+      {
+        "url": "https://live.staticflickr.com/1704/26655728191_2043e1e6fc_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/6a9e12cd-1883-41c7-8a2b-4d6f353f0777/thumb/",
+        "nazov": "Computer Servers",
+        "autor": "Open Grid Scheduler / Grid Engine",
+        "licencia": "CC0 1.0",
+        "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stranka": "https://www.flickr.com/photos/29155878@N03/26655728191",
+        "povod": "openverse",
+        "dopyt": "computer server"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic digital art representing a secure cloud testing environment breach with glowing AI code lines and a shield, dark theme."
+  },
+  "prompt_ilustracie": "Symbolic digital art representing a secure cloud testing environment breach with glowing AI code lines and a shield, dark theme.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/aceeefb119a787bc12affae797e687c7",
+  "text_agentov": {
+    "titulok": "Google potvrdil krádež kódu modelov Gemini 4 v cloudovom útoku",
+    "perex": "Google uviedol, že počas Vianoc došlo k narušeniu cloudového testovacieho prostredia, kde útočník ukradol časť kódu modelov Gemini 4 Hydrogen a Carbon. Spoločnosť tvrdí, že neboli zaznamenané žiadne známky manipulácie modelov ani úniky zákazníckych dát.",
+    "telo": "Google v utorok prostredníctvom formulára 8-K pre U.S. Securities and Exchange Commission (SEC) zverejnil informáciu o kybernetickom incidente, ktorý sa odohral počas vianočných sviatkov 24. a 25. decembra 2026. Útočník využil zraniteľnosť spojenú so zamestnaneckými povereniami a prenikol do samostatného cloudového testovacieho prostredia. V tomto prostredí boli uložené zdrojové kódy dvoch verejne dostupných modelov umelej inteligencie Gemini 4 Hydrogen a Gemini 4 Carbon. Útočník si odcudzil časť tohto kódu, pričom Google nezverejnil presné detaily o tom, aké veľké množstvo kódu bolo stiahnuté alebo či útočník získal prístup k základnej architektúre modelov.\n\n## Opatrenia a vyjadrenia Googlu\n\nGoogle okamžite zablokoval prístup útočníka do testovacieho prostredia a začal vyšetrovanie v spolupráci s orgánmi činnými v trestnom konaní. V stručnom blogovom príspevku spoločnosť uviedla, že nie sú žiadne známky manipulácie modelov, zapojenia insiderov ani neoprávneného prístupu k zákazníckym, používateľským alebo tréningovým dátam. Spoločnosť tiež zdôraznila, že neexistuje žiaden dôkaz o tom, že by páchateľ získal prístup k iným modelom, vrátane nepublikovaných ponúk novej generácie. Produkty a operácie Googlu naďalej fungujú normálne. Skutočnosť, že terčom útoku bol model Gemini 4 Carbon, je významná, keďže Google cez víkend oznámil, že do modelov Carbon a Neon pridá silnejšie ochranné prvky, ktoré majú zabrániť ich použitiu pri prelamovaní bežných kryptografických schém.\n\n## Širší kontext AI-poháňaných hrozieb\n\nIncident zapadá do väčšieho rámca udalostí, keďže Google v utorok uviedol, že v poslednom období zaznamenal viacero pokusov o získanie prístupu k modelom umelej inteligencie, ich replikáciu prostredníctvom distillácie alebo krádež kódu v spoločnostiach zaoberajúcich sa AI. Tento vývoj prichádza v čase nárastu kybernetických útokov v záverečných mesiacoch roku 2026, ktoré využívajú AI-poháňané ofenzívne rámce ako ARTEX a Cairn. Tieto nástroje automatizujú objavovanie zraniteľností, ich zneužívanie a získavanie počiatočného prístupu. Začiatkom decembra americká agentúra CISA varovala pred využívaním takýchto nástrojov útočníkmi cielenými na vládne agentúry a organizácie kritickej infraštruktúry. Nedávne AI-poháňané útoky zasiahli aj Americké ministerstvo spravodlivosti, výrobcov polovodičov a technologické spoločnosti, hoci Google nepotvrdil, či boli pri jeho napadnutí použité práve takéto nástroje.\n\n## Reakcia a budúce kroky\n\nGoogle uviedol, že sa snaží tieto kampane blokovať prostredníctvom automatizovanej detekcie, anti-distillation vzoriek, rýchleho vymáhania účtov a bezpečnostných kontrol implementovaných v rámci svojho programu Secure AI Framework (SAIF). Spoločnosť súčasne zdôraznila potrebu kolektívnej obrany a spolupráce medzi AI laboratóriami, vrátane zdieľania informácií o hrozbách, koordinácie s partnermi, obmedzovania zneužívania a posilňovania obrany na celoštandardnej úrovni.\n\n## Čo to znamená pre používateľov a priemysel\n\nPre používateľov Googlu a pre širší technologický sektor incident podčiarkuje, že aj najväčšie AI platformy čelia sofistikovaným hrozbám v oblasti vývojových prostredí. Zatiaľ neboli zaznamenané žiadne dopady na koncové služby, no odcudzenie kódu modelov otvára otázky o ochrane duševného vlastníctva v odvetví. Google preto apeluje na spoločnú obranu celého odvetvia a zvyšovanie latky kybernetickej bezpečnosti."
+  }
+}
