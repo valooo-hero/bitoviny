@@ -3,15 +3,15 @@ title: Snapchat zavedie pre tínedžerov obmedzenia a zaplatí milióny
 perex: Spoločnosť Snap sa dohodla na urovnaní hromadnej žaloby spojenej s bezpečnosťou detí. V rámci dohody zaplatí milióny dolárov a prinesie prísnejšie pravidlá pre tínedžerov.
 sekcia: biznis
 tagy:
-- Snapchat
-- Snap
-- Meta
-- TikTok
-- YouTube
-publikovane: '2026-12-31T04:29:54+00:00'
+  - Snapchat
+  - Snap
+  - Meta
+  - TikTok
+  - YouTube
+publikovane: 2026-12-31T10:46:55Z
 obrazok:
   src: /obrazky/snapchat-zavedie-pre-tinedzerov-obmedzenia-a-zaplati-miliony.webp
-  alt: 'Ilustrácia k článku: Snapchat zavedie pre tínedžerov obmedzenia a zaplatí milióny'
+  alt: "Ilustrácia k článku: Snapchat zavedie pre tínedžerov obmedzenia a zaplatí milióny"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Verge: Snapchat will add a 90-minute time limit for teens as part of child safety settlement'
-  url: https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
-- nazov: 'Engadget: Snap has agreed to pay $350 million to settle suit involving underage social media addiction'
-  url: https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/
+  - nazov: "The Verge: Snapchat will add a 90-minute time limit for teens as part of child safety settlement"
+    url: https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+  - nazov: "Engadget: Snap has agreed to pay $350 million to settle suit involving underage social media addiction"
+    url: https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/
 ---
 
 Prevádzkovateľ populárnej sociálnej siete Snapchat uzavrel dohodu o urovnaní celoštátneho sporu týkajúceho sa bezpečnosti mladistvých. Ako uviedol portál The Verge, spoločnosť Snap súhlasila s vyplatením sumy 350 miliónov dolárov koalícii 39 amerických štátov a teritórií. Táto čiastka sa však môže podľa podrobností v správe pre americkú Komisiu pre cenné papiere a burzu, na ktorú upozornil portál Engadget, vyšplhať až na 500 miliónov dolárov, ak sa k dohode pripoja aj ďalšie štáty. Celkové finančné vyrovnanie bude spoločnosť uhrádzať postupne počas ôsmich rokov.
