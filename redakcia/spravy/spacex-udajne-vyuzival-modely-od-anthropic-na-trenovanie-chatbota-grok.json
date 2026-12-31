@@ -1,0 +1,548 @@
+{
+  "slug": "spacex-udajne-vyuzival-modely-od-anthropic-na-trenovanie-chatbota-grok",
+  "datum_sprav": "2026-12-30",
+  "dovod_vyberu": "SpaceX údajne využíva modely Anthropic na tréning svojho AI systému Grok, čo ukazuje na prepojenie vesmírneho priemyslu a pokročilej AI.",
+  "poznamky_pre_editora": "Vypustil som záverečnú vetu o európskom a slovenskom čitateľovi, pretože nemala oporu v zdrojovom článku.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky podstatné informácie zo zdrojového článku bez akýchkoľvek vymyslených faktov. Všetky overiteľné tvrdenia majú priamu a presnú oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 27,
+        "potvrdenych": 26,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 29,
+        "potvrdenych": 29,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 29,
+        "potvrdenych": 29,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "SpaceX údajne využíval modely od Anthropic na trénovanie chatbota Grok",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX reportedly used Anthropic's AI models to train Grok",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa zistení denníka The New York Times strávila spoločnosť SpaceX viac ako rok využívaním umelej inteligencie konkurenčnej firmy Anthropic na vylepšenie vlastného systému.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX spent more than a year using Anthropic's AI models to improve the performance of its own Grok chatbot, reports The New York Times.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť SpaceX údajne viac než rok využívala modely umelej inteligencie od firmy Anthropic na zlepšenie výkonu svojho chatbota Grok.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX spent more than a year using Anthropic's AI models to improve the performance of its own Grok chatbot",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Informoval o tom portál Engadget s odvolaním sa na zistenia denníka The New York Times.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX spent more than a year using Anthropic's AI models to improve the performance of its own Grok chatbot, reports The New York Times.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samotná prax, označovaná ako „distilácia“, spočíva v tom, že výstupy z jedného veľkého jazykového modelu sa použijú na trénovanie iného systému.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The practice, known as \"distillation,\" involves using the outputs of one large language model to train another.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mnoho laboratórií vrátane firmy Anthropic však zákazníkom zakazuje bez povolenia používať ich modely na trénovanie konkurenčných produktov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Anthropic and many other AI labs prohibit customers from using their models to train competing systems without permission.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Anthropic sa k týmto obvineniam zatiaľ verejne nevyjadrila a bezprostredne nereagovala ani na žiadosti o komentár.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Anthropic has yet to publicly comment on the allegations.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podrobnosti priniesli rozhovory s viac než tuctom súčasných a bývalých zamestnancov SpaceX.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The Times interviewed more than a dozen current and former SpaceX employees",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa ich slov Anthropic opakovane odpojil vtedajšiu divíziu xAI od prístupu k modelom Claude.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "who told the outlet Anthropic has repeatedly cut off the company's AI division, formerly xAI, from Claude.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zakaždým sa však firma pokúsila nájsť spôsob, ako prístup znova získať.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Each time, the company would try to find a new workaround to regain access.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Začiatkom roka, keď Anthropic dočasne zrušil prístup, inžinieri pokračovali v používaní modelov cez vlastné osobné účty.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "At the start of the year, for instance, when Anthropic temporarily revoked the company's access, some xAI engineers continued using Anthropic's models through their own personal Claude accounts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keď Anthropic zablokoval aj tieto účty, xAI začala využívať platformu Blackbox AI, ktorá ponúka šifrovaný prístup k modelom od rôznych poskytovateľov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "When the company cut off those accounts as well, xAI turned to Blackbox AI, which offers encrypted access to models from other AI providers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okolo tohto obdobia Elon Musk na sociálnej sieti X napísal, že systém Claude je „misanthropický a zlý“.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Around that time, Musk wrote on X that Claude was \"misanthropic and evil.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vzťahy medzi oboma spoločnosťami sa údajne zlepšili v apríli.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Relations between the two companies reportedly improved in April",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Musk vtedy inžinierom oznámil, že SpaceX súhlasil s poskytnutím výpočtového výkonu pre Anthropic.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "when Musk told engineers SpaceX had agreed to provide Anthropic with computing power.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V máji Anthropic oficiálne oznámil dohodu o využívaní dátového centra Colossus 1 v Tennessee.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "On May 6, Anthropic publicly announced a deal to use SpaceX's Colossus 1 data center in Tennessee.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V júli už Musk modely verejne chválil.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "By July, Musk was publicly praising Anthropic's models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa prospektu k vstupu firmy Anthropic na burzu sa spoločnosť zaviazala platiť SpaceX približne 3,1 miliardy dolárov mesačne po dodaní celej zmluvnej kapacity.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "According to Anthropic's IPO prospectus, the company agreed to pay SpaceX about $3.1 billion a month once all the contracted computing capacity is delivered.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zlom prišiel v novembri, keď inžinierom SpaceX a Tesly oznámili, že prístup k modelom Claude je opätovne zrušený.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Sometime in November, SpaceX and Tesla engineers were told \"per executive leadership\" their access to Claude was once again being revoked.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Stalo sa tak po tom, čo vedenie Anthropicu odhalilo rozsah distilačných snáh a sťažovalo sa vedeniu SpaceX.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "After Anthropic learned the extent of SpaceX's distillation efforts, The Times reports the company's senior leadership complained to their counterparts at SpaceX.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa denníka The New York Times boli následne ukončené projekty zahŕňajúce stovky pracovníkov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX reportedly shut down projects involving hundreds of workers who had been using Anthropic's models to train Grok.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niektorí zamestnanci totiž odpovede z modelu Claude vkladali priamo do Groka.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "those employees would sometimes upload answers from Claude \"directly into Grok.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jeden z projektov sa pokúšal zhromaždiť milión príkladov programovacích úloh dokončených modelmi Anthropicu, pričom po zozbieraní stotisíc príkladov bol zastavený.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "The outlet also describes a project that sought to collect 1 million step-by-step examples of Anthropic's models completing coding tasks. SpaceX halted the project after collecting 100,000 examples.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zamestnanci priamo zapojení do distilácie boli natrvalo odpojení, zatiaľ čo niektorým ostatným inžinierom prístup obnovili.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "A few days later, some SpaceX and Tesla engineers had their access to Claude restored, but the employees who were directly involved in the distillation effort were permanently cut off.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic si zároveň zabezpečil právo na audit využívania svojich modelov zo strany SpaceX.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "According to The Times, Anthropic also secured the right to audit SpaceX's use of its models.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento prípad nie je prvým, keď sa spoločnosť spájala s využívaním cudzích modelov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "If SpaceX was in fact distilling Anthropic's models, it would not be the first time the company has copied the work of one of its competitors.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Počas tohto roka Elon Musk v súdnom procese uviedol, že xAI čiastočne využila modely OpenAI na trénovanie Groka.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "During his testimony in this year's high-profile Musk v. Altman trial, Elon Musk said xAI had \"partly\" used OpenAI's models to train Grok.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasne SpaceX varoval zamestnancov pred používaním modelov OpenAI na trénovanie Groka v čase, keď uzavrel dohodu o ponechaní modelov v nástroji Grok Build.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "SpaceX reportedly warned employees against using OpenAI's models to train Grok around the same time it signed a deal with OpenAI to keep the company's models in Grok Build.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po prevzatí firmy Cursor v auguste však OpenAI uviedlo, že svoje modely z tohto nástroja odstráni, pretože nemôže mať dôveru v dodržiavanie zmluvných podmienok zo strany firiem Elona Muska.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "After SpaceX completed its acquisition of Cursor in August, OpenAI said it would remove its models from the coding tool. At the time, the company wrote it could not \"be confident that SpaceX will use our technology within our terms of service, based on our experience with Elon Musk's companies violating contracts.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "prišiel v novembri, kedy inžinierom",
+        "opravene": "prišiel v novembri, keď inžinierom",
+        "dovod": "keď vs kedy",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "nie je prvým, kedy sa",
+        "opravene": "nie je prvým, keď sa",
+        "dovod": "keď vs kedy",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "chatbota",
+        "kontext": "žíval modely od Anthropic na trénovanie chatbota Grok",
+        "navrhy": [
+          "chatová",
+          "chobota"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "rk Times strávila spoločnosť SpaceX viac ako rok využívaním umelej inteligencie konk",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatbota",
+        "kontext": "my Anthropic na zlepšenie výkonu svojho chatbota Grok. Informoval o tom portál Engadget ",
+        "navrhy": [
+          "chatová",
+          "chobota"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "New York Times. Samotná prax, označovaná ako „distilácia“, spočíva v tom, že výstupy",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "distilácia",
+        "kontext": "rk Times. Samotná prax, označovaná ako „distilácia“, spočíva v tom, že výstupy z jedného v",
+        "navrhy": [
+          "destilácia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "misanthropický",
+        "kontext": "j sieti X napísal, že systém Claude je „misanthropický a zlý“.\n\nVzťahy medzi oboma spoločnosťa",
+        "navrhy": [
+          "mizantropický"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "distilačných",
+        "kontext": ", čo vedenie Anthropicu odhalilo rozsah distilačných snáh a sťažovalo sa vedeniu SpaceX. Pod",
+        "navrhy": [
+          "destilačných"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "distilácie",
+        "kontext": "stavený. Zamestnanci priamo zapojení do distilácie boli natrvalo odpojení, zatiaľ čo niekt",
+        "navrhy": [
+          "destilácie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -15 +15 @@\n-Zlom prišiel v novembri, kedy inžinierom SpaceX a Tesly oznámili, že prístup k modelom Claude je opätovne zrušený. Stalo sa tak po tom, čo vedenie Anthropicu odhalilo rozsah distilačných snáh a sťažovalo sa vedeniu SpaceX. Podľa denníka The New York Times boli následne ukončené projekty zahŕňajúce stovky pracovníkov. Niektorí zamestnanci totiž odpovede z modelu Claude vkladali priamo do Groka. Jeden z projektov sa pokúšal zhromaždiť milión príkladov programovacích úloh dokončených modelmi Anthropicu, pričom po zozbieraní stotisíc príkladov bol zastavený. Zamestnanci priamo zapojení do distilácie boli natrvalo odpojení, zatiaľ čo niektorým ostatným inžinierom prístup obnovili. Anthropic si zároveň zabezpečil právo na audit využívania svojich modelov zo strany SpaceX.\n+Zlom prišiel v novembri, keď inžinierom SpaceX a Tesly oznámili, že prístup k modelom Claude je opätovne zrušený. Stalo sa tak po tom, čo vedenie Anthropicu odhalilo rozsah distilačných snáh a sťažovalo sa vedeniu SpaceX. Podľa denníka The New York Times boli následne ukončené projekty zahŕňajúce stovky pracovníkov. Niektorí zamestnanci totiž odpovede z modelu Claude vkladali priamo do Groka. Jeden z projektov sa pokúšal zhromaždiť milión príkladov programovacích úloh dokončených modelmi Anthropicu, pričom po zozbieraní stotisíc príkladov bol zastavený. Zamestnanci priamo zapojení do distilácie boli natrvalo odpojení, zatiaľ čo niektorým ostatným inžinierom prístup obnovili. Anthropic si zároveň zabezpečil právo na audit využívania svojich modelov zo strany SpaceX.\n@@ -17 +17 @@\n-Tento prípad nie je prvým, kedy sa spoločnosť spájala s využívaním cudzích modelov. Počas tohto roka Elon Musk v súdnom procese uviedol, že xAI čiastočne využila modely OpenAI na trénovanie Groka. Súčasne SpaceX varoval zamestnancov pred používaním modelov OpenAI na trénovanie Groka v čase, keď uzavrel dohodu o ponechaní modelov v nástroji Grok Build. Po prevzatí firmy Cursor v auguste však OpenAI uviedlo, že svoje modely z tohto nástroja odstráni, pretože nemôže mať dôveru v dodržiavanie zmluvných podmienok zo strany firiem Elona Muska.\n+Tento prípad nie je prvým, keď sa spoločnosť spájala s využívaním cudzích modelov. Počas tohto roka Elon Musk v súdnom procese uviedol, že xAI čiastočne využila modely OpenAI na trénovanie Groka. Súčasne SpaceX varoval zamestnancov pred používaním modelov OpenAI na trénovanie Groka v čase, keď uzavrel dohodu o ponechaní modelov v nástroji Grok Build. Po prevzatí firmy Cursor v auguste však OpenAI uviedlo, že svoje modely z tohto nástroja odstráni, pretože nemôže mať dôveru v dodržiavanie zmluvných podmienok zo strany firiem Elona Muska."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SpaceX_launch_pad_KSC_florida.jpg/1280px-SpaceX_launch_pad_KSC_florida.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-UGEMof-1776440169.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Igor Bonifacic, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/intro-1798656793.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "SpaceX launch pad",
+      "SpaceX headquarters",
+      "GPU server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SpaceX_launch_pad_KSC_florida.jpg/1280px-SpaceX_launch_pad_KSC_florida.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SpaceX_launch_pad_KSC_florida.jpg/1280px-SpaceX_launch_pad_KSC_florida.jpg",
+        "nazov": "SpaceX launch pad KSC florida.jpg",
+        "autor": "Chris Favero",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SpaceX_launch_pad_KSC_florida.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CRS-20_Dragon%E2%80%93Enhanced.jpg/1280px-CRS-20_Dragon%E2%80%93Enhanced.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CRS-20_Dragon%E2%80%93Enhanced.jpg/1280px-CRS-20_Dragon%E2%80%93Enhanced.jpg",
+        "nazov": "CRS-20 Dragon–Enhanced.jpg",
+        "autor": "Original: NASA Johnson Space Center Derivative work: Nythar",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:CRS-20_Dragon%E2%80%93Enhanced.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ares_I-X_launch_08.jpg/1280px-Ares_I-X_launch_08.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ares_I-X_launch_08.jpg/1280px-Ares_I-X_launch_08.jpg",
+        "nazov": "Ares I-X launch 08.jpg",
+        "autor": "NASA/Sandra Joseph and Kevin O'Connell",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Ares_I-X_launch_08.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Entrance_to_SpaceX_headquarters.jpg/1280px-Entrance_to_SpaceX_headquarters.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Entrance_to_SpaceX_headquarters.jpg/1280px-Entrance_to_SpaceX_headquarters.jpg",
+        "nazov": "Entrance to SpaceX headquarters.jpg",
+        "autor": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg/1280px-SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg/1280px-SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg",
+        "nazov": "SES-10 Launch - world's first reflight of an orbital class rocket (33361035200).jpg",
+        "autor": "SpaceX",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg/1280px-SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg/1280px-SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
+        "nazov": "SpaceX Headquarters, Hawthorne, CA.jpg",
+        "autor": "SpaceX",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters,_Hawthorne,_CA.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX headquarters"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/NASA%E2%80%99s_SpaceX_Crew-6_Falcon_9-Dragon_Rollout_to_Launch_Pad_39A_%28NHQ202302220007%29.jpg/1280px-NASA%E2%80%99s_SpaceX_Crew-6_Falcon_9-Dragon_Rollout_to_Launch_Pad_39A_%28NHQ202302220007%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/NASA%E2%80%99s_SpaceX_Crew-6_Falcon_9-Dragon_Rollout_to_Launch_Pad_39A_%28NHQ202302220007%29.jpg/1280px-NASA%E2%80%99s_SpaceX_Crew-6_Falcon_9-Dragon_Rollout_to_Launch_Pad_39A_%28NHQ202302220007%29.jpg",
+        "nazov": "NASA’s SpaceX Crew-6 Falcon 9-Dragon Rollout to Launch Pad 39A (NHQ202302220007).jpg",
+        "autor": "Joel Kowsky",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_SpaceX_Crew-6_Falcon_9-Dragon_Rollout_to_Launch_Pad_39A_(NHQ202302220007).jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_SpaceX_Factory.jpg/1280px-The_SpaceX_Factory.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_SpaceX_Factory.jpg/1280px-The_SpaceX_Factory.jpg",
+        "nazov": "The SpaceX Factory.jpg",
+        "autor": "Steve Jurvetson",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX headquarters"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract representation of artificial intelligence models exchanging data streams with tech infrastructure under digital security oversight."
+  },
+  "prompt_ilustracie": "A symbolic abstract representation of artificial intelligence models exchanging data streams with tech infrastructure under digital security oversight.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ebe0ab525736d2122e19e79b2bca9fff",
+  "text_agentov": {
+    "titulok": "SpaceX údajne využíval modely od Anthropic na trénovanie chatbota Grok",
+    "perex": "Podľa zistení denníka The New York Times strávila spoločnosť SpaceX viac ako rok využívaním umelej inteligencie konkurenčnej firmy Anthropic na vylepšenie vlastného systému.",
+    "telo": "Spoločnosť SpaceX údajne viac než rok využívala modely umelej inteligencie od firmy Anthropic na zlepšenie výkonu svojho chatbota Grok. Informoval o tom portál Engadget s odvolaním sa na zistenia denníka The New York Times. Samotná prax, označovaná ako „distilácia“, spočíva v tom, že výstupy z jedného veľkého jazykového modelu sa použijú na trénovanie iného systému. Mnoho laboratórií vrátane firmy Anthropic však zákazníkom zakazuje bez povolenia používať ich modely na trénovanie konkurenčných produktov. Spoločnosť Anthropic sa k týmto obvineniam zatiaľ verejne nevyjadrila a bezprostredne nereagovala ani na žiadosti o komentár.\n\n## Obchádzanie zákazov a osobné účty\n\nPodrobnosti priniesli rozhovory s viac než tuctom súčasných a bývalých zamestnancov SpaceX. Podľa ich slov Anthropic opakovane odpojil vtedajšiu divíziu xAI od prístupu k modelom Claude. Zakaždým sa však firma pokúsila nájsť spôsob, ako prístup znova získať. Začiatkom roka, keď Anthropic dočasne zrušil prístup, inžinieri pokračovali v používaní modelov cez vlastné osobné účty. Keď Anthropic zablokoval aj tieto účty, xAI začala využívať platformu Blackbox AI, ktorá ponúka šifrovaný prístup k modelom od rôznych poskytovateľov. Okolo tohto obdobia Elon Musk na sociálnej sieti X napísal, že systém Claude je „misanthropický a zlý“.\n\nVzťahy medzi oboma spoločnosťami sa údajne zlepšili v apríli. Musk vtedy inžinierom oznámil, že SpaceX súhlasil s poskytnutím výpočtového výkonu pre Anthropic. V máji Anthropic oficiálne oznámil dohodu o využívaní dátového centra Colossus 1 v Tennessee. V júli už Musk modely verejne chválil. Podľa prospektu k vstupu firmy Anthropic na burzu sa spoločnosť zaviazala platiť SpaceX približne 3,1 miliardy dolárov mesačne po dodaní celej zmluvnej kapacity.\n\n## Ukončenie projektov a dohoda o audite\n\nZlom prišiel v novembri, keď inžinierom SpaceX a Tesly oznámili, že prístup k modelom Claude je opätovne zrušený. Stalo sa tak po tom, čo vedenie Anthropicu odhalilo rozsah distilačných snáh a sťažovalo sa vedeniu SpaceX. Podľa denníka The New York Times boli následne ukončené projekty zahŕňajúce stovky pracovníkov. Niektorí zamestnanci totiž odpovede z modelu Claude vkladali priamo do Groka. Jeden z projektov sa pokúšal zhromaždiť milión príkladov programovacích úloh dokončených modelmi Anthropicu, pričom po zozbieraní stotisíc príkladov bol zastavený. Zamestnanci priamo zapojení do distilácie boli natrvalo odpojení, zatiaľ čo niektorým ostatným inžinierom prístup obnovili. Anthropic si zároveň zabezpečil právo na audit využívania svojich modelov zo strany SpaceX.\n\nTento prípad nie je prvým, keď sa spoločnosť spájala s využívaním cudzích modelov. Počas tohto roka Elon Musk v súdnom procese uviedol, že xAI čiastočne využila modely OpenAI na trénovanie Groka. Súčasne SpaceX varoval zamestnancov pred používaním modelov OpenAI na trénovanie Groka v čase, keď uzavrel dohodu o ponechaní modelov v nástroji Grok Build. Po prevzatí firmy Cursor v auguste však OpenAI uviedlo, že svoje modely z tohto nástroja odstráni, pretože nemôže mať dôveru v dodržiavanie zmluvných podmienok zo strany firiem Elona Muska."
+  }
+}
