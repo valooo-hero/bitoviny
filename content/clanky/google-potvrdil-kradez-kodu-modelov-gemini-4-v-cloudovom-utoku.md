@@ -3,15 +3,15 @@ title: Google potvrdil krádež kódu modelov Gemini 4 v cloudovom útoku
 perex: Google uviedol, že počas Vianoc došlo k narušeniu cloudového testovacieho prostredia, kde útočník ukradol časť kódu modelov Gemini 4 Hydrogen a Carbon. Spoločnosť tvrdí, že neboli zaznamenané žiadne známky manipulácie modelov ani úniky zákazníckych dát.
 sekcia: bezpecnost
 tagy:
-- Google
-- Gemini
-- kyberneticka-bezpecnost
-- hackeri
-- SEC
-publikovane: '2026-12-30T04:27:38+00:00'
+  - Google
+  - Gemini
+  - kyberneticka-bezpecnost
+  - hackeri
+  - SEC
+publikovane: 2026-12-31T10:48:14Z
 obrazok:
   src: /obrazky/google-potvrdil-kradez-kodu-modelov-gemini-4-v-cloudovom-utoku.webp
-  alt: 'Ilustrácia k článku: Google potvrdil krádež kódu modelov Gemini 4 v cloudovom útoku'
+  alt: "Ilustrácia k článku: Google potvrdil krádež kódu modelov Gemini 4 v cloudovom útoku"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach'
-  url: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
-- nazov: 'Engadget: Google says a hacker stole code from two of its Gemini AI models'
-  url: https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/
+  - nazov: "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach"
+    url: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+  - nazov: "Engadget: Google says a hacker stole code from two of its Gemini AI models"
+    url: https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/
 ---
 
 Google v utorok prostredníctvom formulára 8-K pre U.S. Securities and Exchange Commission (SEC) zverejnil informáciu o kybernetickom incidente, ktorý sa odohral počas vianočných sviatkov 24. a 25. decembra 2026. Útočník využil zraniteľnosť spojenú so zamestnaneckými povereniami a prenikol do samostatného cloudového testovacieho prostredia. V tomto prostredí boli uložené zdrojové kódy dvoch verejne dostupných modelov umelej inteligencie Gemini 4 Hydrogen a Gemini 4 Carbon. Útočník si odcudzil časť tohto kódu, pričom Google nezverejnil presné detaily o tom, aké veľké množstvo kódu bolo stiahnuté alebo či útočník získal prístup k základnej architektúre modelov.
