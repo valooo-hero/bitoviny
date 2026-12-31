@@ -31,6 +31,14 @@ Plný režim (vektorové vyradenie účinné) sa zapne premennou
 prostredia BITOVINY_KONTROLA_DUPLICIT_REZIM=plny; predvolená hodnota
 je pozorovaci.
 
+Vyhodnotenie prvého týždňa pozorovacieho režimu (25.–31. 12. 2026,
+47 tém v hlavnej fáze): pri pôvodných prahoch 0,72 / 0,62 s odstupom
+0,08 by Python priamo vyradil 7 tém, z toho 5 falošne (LLM ich pustil
+ako inú správu alebo nový vývoj); hraničné pásmo 23 tém (LLM vyradil
+1) a nové pod 0,55: 17 tém bez prešlej duplicity. Peter preto
+31. 12. 2026 schválil zdvihnutie prahu priameho vyradenia na 0,80
+a ďalší týždeň pozorovacieho režimu; plný režim sa nezapína.
+
 Kalibrácia na 118 publikovaných článkoch s aspoň dvoma zdrojmi
 (anglické titulky zdrojov ako vektory témy voči slovenskému titulku
 a perexu vlastného článku bez jeho zdrojov, cudzí archív celý):
@@ -68,8 +76,13 @@ OKNO = timedelta(days=14)
 # zostáva na lokálnom anglickom bge-small s vlastnými prahmi.
 MODEL_ARCHIVU = "BAAI/bge-m3"
 DEEPINFRA_URL = "https://api.deepinfra.com/v1/openai/embeddings"
-PRAH_VYSOKY = 0.72
-PRAH_DUPLICITA = 0.62
+# Priame vyradenie len od 0,80: vyhodnotenie pozorovacieho režimu
+# 25.–31. 12. 2026 ukázalo, že pri prahoch 0,72 / 0,62 s odstupom 0,08
+# by 5 zo 7 priamych vyradení bolo falošných (LLM tému pustil). Oba prahy
+# na 0,80 preto pravidlo odstupu pod 0,80 vypínajú; čo Python nevyradí
+# priamo, posúdi LLM v hraničnom pásme od PRAH_HRANICNY.
+PRAH_VYSOKY = 0.80
+PRAH_DUPLICITA = 0.80
 PRAH_ODSTUP = 0.08
 PRAH_HRANICNY = 0.55
 # Pozorovací režim je predvolený; plný zapne env premenná nižšie.
