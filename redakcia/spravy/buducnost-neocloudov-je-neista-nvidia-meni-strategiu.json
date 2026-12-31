@@ -1,0 +1,476 @@
+{
+  "slug": "buducnost-neocloudov-je-neista-nvidia-meni-strategiu",
+  "datum_sprav": "2026-12-30",
+  "dovod_vyberu": "Nvidia financuje množstvo AI startupov, čo mení dynamiku trhu a môže ovplyvniť investičné rozhodnutia v európskom technologickom sektore.",
+  "poznamky_pre_editora": "Opravila som tvrdenie o výdavkoch CoreWeave podľa nálezu tak, aby presne zodpovedalo zdroju a hovorilo o výdavkoch a spaľovaní hotovosti na budúci rok.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú priamu a presnú oporu v poskytnutých zdrojoch. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené špekulácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 16,
+        "potvrdenych": 15,
+        "chyb": 1,
+        "upozorneni": 1
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Nvidia investovala do firiem ako CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta či IREN.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „The chipmaker has invested in neoclods such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data.“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Technológia ko-zabalenej optiky prináša výrazne vyššiu energetickú efektivitu, čo umožňuje presmerovať viac energie priamo na grafické procesory.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „CPO is up to 3.5x more power efficient than a similarly specced pluggable switch. More power going to networking means there's more of it for GPUs“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Trh s takzvanými neocloudmi [...] čaká v roku 2027 náročné obdobie.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia investovala do firiem ako CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta či IREN.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The chipmaker has invested in neoclods such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia bola štvrtým najväčším zákazníkom CoreWeave a zachraňovala jej primárnu verejnú ponuku akcií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Nvidia, an investor, was also CoreWeave’s fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obchodný model neocloudov bol od začiatku sporný pre otázku, či marže z prenájmu výpočtového výkonu dokážu pokryť úroky z obrovských úverov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "The business model of neoclouds was a little questionable from the jump. In theory, renting compute could be a money maker. But the question has always been whether the margin on the compute they rent is enough to cover the interest on these companies’ loans.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mnohé firmy si požičiavajú miliardy dolárov na výstavbu dátových centier a záruku za tieto pôžičky často tvoria práve čipy od Nvidie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Many of the companies take on massive debt to build the data centers that house their server racks. Often that debt is backed by the Nvidia chips they buy",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dlh CoreWeave za posledný rok vzrástol viac než trojnásobne a budúci rok minie desiatky miliárd dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Over the last year, CoreWeave’s debt has more than tripled, and it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "CoreWeave nedávno ponúkla akcie v hodnote 3 miliardy dolárov, aby pokryla financovanie, keďže dlhové financovanie sa stáva drahším.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "That may explain why it recently offered $3 billion in equity, diluting current shareholders. “CoreWeave wouldn’t do equity if they could do debt,” says Griffel.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Microsoft, Google, Amazon či Meta budujú vlastné dátové centrá a vyvíjajú vlastné čipy, aby znížili závislosť od Nvidie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "All three of these companies are building their own data centers... Many of the big boys, in addition to building their own data centers, have been developing their own chips to make themselves less dependent on Nvidia.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Washington sprísnil pravidlá a vyžaduje licencie pre firmy obsluhujúce zákazníkov v USA, pričom ministerstvo obchodu situáciu aktívne monitoruje.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Washington also changed the rules for neoclouds, requiring US government licenses for companies to serve US customers. The Commerce Department said it would be “actively monitoring”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto neistota môže viesť k tomu, že Nvidia už nebude ochotná slúžiť ako záchranná sieť pre všetky tieto spoločnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "As long as Nvidia was willing to bail these companies out — functioning effectively as the neocloud central bank — that didn’t matter. But Nvidia’s appetite for that may have changed significantly.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Lambda začala vo svojich dátových centrách nasadzovať optické prepínače Quantum-X CPO od Nvidie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Earlier this year, Lambda began fielding Nvidia's Quantum-X CPO switches in its datacenters.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto systémy integrujú optické vysielače a prijímače priamo do čipu ASIC, čím nahrádzajú tradičné zásuvné moduly.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Copackaged optical switches move the optical transceivers... from pluggable modules that slot into the front plate of the switch to the ASIC package itself.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Technológia ko-zabalenej optiky prináša výrazne vyššiu energetickú efektivitu, čo umožňuje presmerovať viac energie priamo na grafické procesory.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "CPO is up to 3.5x more power efficient than a similarly specced pluggable switch. More power going to networking means there's more of it for GPUs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skúmanie v praxi ukázalo aj prekvapivé zníženie latencie pri väčších klastroch.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Beyond power and complexity, Lambda's early testing showed the surprising benefit of lower latency... observed a 3.8 percent reduction in latency using CPO, which grew to 10.1 percent with larger clusters.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prevádzkovatelia oceňujú možnosť ich hybridného nasadenia popri starších typoch zariadení, čo uľahčuje postupné rozširovanie infraštruktúry bez obmedzenia dodávateľského reťazca.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The thing that I love most about this is that it can go in hybrid mode... This gives Lambda freedom to deploy CPO where they'll benefit from it most, or opt for pluggable switches like Nvidia's Quantum X 800 if supply chains get tight",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "neocloudov",
+        "kontext": "Budúcnosť neocloudov je neistá, Nvidia mení stratégiu",
+        "navrhy": [
+          "nekľudov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neocloudmi",
+        "kontext": "Trh s takzvanými neocloudmi, ktoré nakupujú čipy od spoločnosti Nvi",
+        "navrhy": [
+          "nekľudmi",
+          "neoblomí",
+          "neoceľovými"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyvíjajúcim",
+        "kontext": "i Nvidia a ďalej ich prenajímajú firmám vyvíjajúcim modely umelej inteligencie, čaká v roku",
+        "navrhy": [
+          "vyvíjajúcimi",
+          "vyvíjajúc im"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ýrobcu čipov, ktorý investoval do firiem ako CoreWeave, Crusoe, Lambda, Nebius, Nsca",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": ". Nvidia pritom často vystupovala nielen ako investor a dodávateľ, ale aj ako zákazn",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " nielen ako investor a dodávateľ, ale aj ako zákazník. Príkladom je spoločnosť CoreW",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "neocloudov",
+        "kontext": "dný model a rastúci dlh\n\nObchodný model neocloudov bol od začiatku sporný pre otázku, či m",
+        "navrhy": [
+          "nekľudov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "marže",
+        "kontext": "v bol od začiatku sporný pre otázku, či marže z prenájmu výpočtového výkonu dokážu po",
+        "navrhy": [
+          "Mare",
+          "Marie",
+          "Marne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "\n\nSituáciu komplikujú aj samotní giganti ako Microsoft, Google, Amazon či Meta. Títo",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "hyperscaleri",
+        "kontext": ", Google, Amazon či Meta. Títo takzvaní hyperscaleri budujú vlastné dátové centrá a vyvíjajú",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "obsluhujúce",
+        "kontext": " pravidlá a vyžaduje licencie pre firmy obsluhujúce zákazníkov v USA, pričom ministerstvo o",
+        "navrhy": [
+          "obsluhujúc",
+          "obsluhujúca",
+          "obsluhujúci"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "tomu, že Nvidia už nebude ochotná slúžiť ako záchranná sieť pre všetky tieto spoločn",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ko-zabalenej",
+        "kontext": " spoločnosti Lambda prináša technológia ko-zabalenej optiky výrazne vyššiu energetickú efekt",
+        "navrhy": [
+          "nezabalenej",
+          "rozbalenej",
+          "zabalenej"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyššiu",
+        "kontext": "technológia ko-zabalenej optiky výrazne vyššiu energetickú efektivitu, čo umožňuje pre",
+        "navrhy": [
+          "vysokú"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (vyššiu) \"vysokú\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "klastroch",
+        "kontext": "rekvapivé zníženie latencie pri väčších klastroch. Hoci nové prepínače prinášajú výzvy v ",
+        "navrhy": [
+          "kláštoroch",
+          "klas troch",
+          "klast roch"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "zdroj_clanku": "The Verge",
+        "alt": "Bubble full of money about to be popped by a thumbtack.",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://image.theregister.com/?imageId=1683874&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Nvidia H100",
+      "server rack",
+      "data center"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 024.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_024.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_025.png",
+        "nahlad": "https://api.openverse.org/v1/images/83ccda72-f3f4-4860-b571-932f3f1cd15b/thumb/",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 025",
+        "autor": "极客湾Geekerwan",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=147108831",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 014.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_014.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_021.png",
+        "nahlad": "https://api.openverse.org/v1/images/ed7bc778-8766-43de-9c43-3a305c349c82/thumb/",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 021",
+        "autor": "极客湾Geekerwan",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=147108826",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract digital illustration representing artificial intelligence hardware, glowing fiber optic network switches, and financial data graphs in dark blue and green tones."
+  },
+  "prompt_ilustracie": "A symbolic abstract digital illustration representing artificial intelligence hardware, glowing fiber optic network switches, and financial data graphs in dark blue and green tones.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/03a0e7a6fbbfa9639222ae41a43c0eac",
+  "text_agentov": {
+    "titulok": "Budúcnosť neocloudov je neistá, Nvidia mení stratégiu",
+    "perex": "Budovanie dátových centier a nákup čipov Nvidia dostávajú trh pod tlak. Neocloudy čelia rastúcim nákladom na dlhy a prísnejšej regulácii.",
+    "telo": "Trh s takzvanými neocloudmi, ktoré nakupujú čipy od spoločnosti Nvidia a ďalej ich prenajímajú firmám vyvíjajúcim modely umelej inteligencie, čaká v roku 2027 náročné obdobie. Ako uviedol portál The Verge, tento sektor vyrástol s výraznou podporou samotného výrobcu čipov, ktorý investoval do firiem ako CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta či IREN. Nvidia pritom často vystupovala nielen ako investor a dodávateľ, ale aj ako zákazník. Príkladom je spoločnosť CoreWeave, kde bola Nvidia štvrtým najväčším zákazníkom a dokonca zachraňovala jej primárnu verejnú ponuku akcií. \n\n## Otázny obchodný model a rastúci dlh\n\nObchodný model neocloudov bol od začiatku sporný pre otázku, či marže z prenájmu výpočtového výkonu dokážu pokryť úroky z obrovských úverov. Mnohé firmy si požičiavajú miliardy dolárov na výstavbu dátových centier a záruku za tieto pôžičky často tvoria práve čipy od Nvidie. Podľa analytických odhadov spoločnosti Bloomberg vzrástol dlh CoreWeave za posledný rok viac než trojnásobne a budúci rok minie desiatky miliárd dolárov. CoreWeave nedávno ponúkla akcie v hodnote 3 miliardy dolárov, aby pokryla financovanie, keďže dlhové financovanie sa stáva drahším. \n\nSituáciu komplikujú aj samotní giganti ako Microsoft, Google, Amazon či Meta. Títo takzvaní hyperscaleri budujú vlastné dátové centrá a vyvíjajú vlastné čipy, aby znížili závislosť od Nvidie. Okrem toho Washington sprísnil pravidlá a vyžaduje licencie pre firmy obsluhujúce zákazníkov v USA, pričom ministerstvo obchodu situáciu aktívne monitoruje. Podľa odborníkov z odvetvia môže táto neistota viesť k tomu, že Nvidia už nebude ochotná slúžiť ako záchranná sieť pre všetky tieto spoločnosti.\n\n## Technologické inovácie v dátových centrách\n\nNapriek finančným a regulačným výzvam technologický vývoj neustále napreduje. Spoločnosť Lambda, jeden z pôvodných poskytovateľov výpočtového výkonu, začala vo svojich dátových centrách nasadzovať optické prepínače Quantum-X CPO od Nvidie, ako informoval portál The Register. Tieto systémy integrujú optické vysielače a prijímače priamo do čipu ASIC, čím nahrádzajú tradičné zásuvné moduly. \n\nPodľa vyjadrení zástupcov spoločnosti Lambda prináša technológia ko-zabalenej optiky výrazne vyššiu energetickú efektivitu, čo umožňuje presmerovať viac energie priamo na grafické procesory. Skúmanie v praxi ukázalo aj prekvapivé zníženie latencie pri väčších klastroch. Hoci nové prepínače prinášajú výzvy v prípade údržby a opráv, prevádzkovatelia oceňujú možnosť ich hybridného nasadenia popri starších typoch zariadení, čo uľahčuje postupné rozširovanie infraštruktúry bez obmedzenia dodávateľského reťazca."
+  }
+}
