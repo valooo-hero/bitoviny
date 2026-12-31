@@ -3,15 +3,15 @@ title: Decentralizovaná sieť Freenet 1.0 prichádza bez pôvodnej anonymity
 perex: Po dvadsiatich siedmich rokoch od začiatku vývoja bola vydaná stabilná verzia systému Freenet 1.0, ktorá prináša radikálnu zmenu v prístupe k súkromiu a real-time aplikáciám.
 sekcia: slovensko-eu
 tagy:
-- Freenet
-- Hyphanet
-- decentralizácia
-- anonymita
-- Rust
-publikovane: '2026-12-31T04:36:17+00:00'
+  - Freenet
+  - Hyphanet
+  - decentralizácia
+  - anonymita
+  - Rust
+publikovane: 2026-12-31T10:46:29Z
 obrazok:
   src: /obrazky/decentralizovana-siet-freenet-1-0-prichadza-bez-povodnej-anonymity.webp
-  alt: 'Ilustrácia k článku: Decentralizovaná sieť Freenet 1.0 prichádza bez pôvodnej anonymity'
+  alt: "Ilustrácia k článku: Decentralizovaná sieť Freenet 1.0 prichádza bez pôvodnej anonymity"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Register: Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee'
-  url: https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
+  - nazov: "The Register: Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee"
+    url: https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
 ---
 
 Po dvadsiatich siedmich rokoch od začiatku vývoja bola na Vianoce oficiálne vydaná verzia Freenet 1.0. Ako uviedol portál The Register, táto udalosť prichádza po roku testovania naživo a pre používateľov znamená predovšetkým milník spätnej kompatibility. Freenet funguje ako alternatíva ku klasickému internetu, pričom ide o decentralizovanú peer-to-peer sieť, kde počítač každého používateľa slúži ako uzol prenosu prevádzky bez potreby tradičných webových serverov.
