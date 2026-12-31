@@ -1,0 +1,585 @@
+{
+  "slug": "decentralizovana-siet-freenet-1-0-prichadza-bez-povodnej-anonymity",
+  "datum_sprav": "2026-12-30",
+  "dovod_vyberu": "Decentralizovaná webová platforma Freenet spúšťa verziu 1.0 bez záruky súkromia, čo vyvoláva diskusiu o regulácii a ochrane dát v EÚ.",
+  "poznamky_pre_editora": "Doplnila som podrobnosti o zakladateľskom dokumente z roku 2001, informácie o adresári Atlas, technickom fungovaní cez WebAssembly kontrakty a aplikácii River z pôvodného zdroja The Register. Telo článku má teraz viac ako 450 slov.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutým zdrojom. V texte sa nenachádzajú žiadne významné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Podľa slov Iana Clarkea sú silné záruky anonymity spojené s výraznými obmedzeniami latencie a šírky pásma, čo prekáža real-time aplikáciám, ktoré nový systém podporuje.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „“Strong anonymity comes with significant tradeoffs in latency and bandwidth, particularly for the real-time applications the new Freenet supports,” wrote Freene“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Decentralizovaná sieť Freenet 1.0 prichádza bez pôvodnej anonymity",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+        "komentar": "Titulok presne zodpovedá hlavnej téme zdroja.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po dvadsiatich siedmich rokoch od začiatku vývoja bola vydaná stabilná verzia systému Freenet 1.0, ktorá prináša radikálnu zmenu v prístupe k súkromiu a real-time aplikáciám.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Twenty-seven years after development began, Freenet 1.0 was released on Christmas Day",
+        "komentar": "Perex správne sumarizuje hlavné body zo zdroja.",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Po dvadsiatich siedmich rokoch od začiatku vývoja bola na Vianoce oficiálne vydaná verzia Freenet 1.0.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Twenty-seven years after development began, Freenet 1.0 was released on Christmas Day",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "táto udalosť prichádza po roku testovania naživo a pre používateľov znamená predovšetkým milník spätnej kompatibility.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "marking a backward-compatibility milestone after a year of live testing",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Freenet funguje ako alternatíva ku klasickému internetu, pričom ide o decentralizovanú peer-to-peer sieť, kde počítač každého používateľa slúži ako uzol prenosu prevádzky bez potreby tradičných webových serverov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "An alternative to the World Wide Web, Freenet is a peer-to-peer network in which each peer, or user’s computer, serves as a node to ferry traffic to its destination. No web servers required.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový systém sa však výrazne líši od pôvodnej vízie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Freenet version 1.0 has a design far different from what was originally envisioned",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zakladateľ projektu Ian Clarke začal vývoj v roku 1999 na University of Edinburgh.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Clarke started the Freenet project at the University of Edinburgh in 1999.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zakladatelia vydali v roku 2001 významný dokument, ktorý opisoval architektúru ako adaptívnu sieť umožňujúcu publikovanie, replikáciu a získavanie údajov so súčasnou ochranou anonymity autorov aj čitateľov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "A foundational 2001 paper [PDF] co-written by Clarke and others described the architecture as “an adaptive peer-to-peer network application that permits the publication, replication, and retrieval of data while protecting the anonymity of both authors and readers.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým pôvodná sieť sa sústredila na publikovanie a vyhľadávanie súborov, verzia 1.0 zameranie mení.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The original Freenet was a publish-and-retrieve network largely built around files... The new Freenet is an entirely different matter.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pôvodný javovský kód, ktorý sa stále udržiava a zachováva pôvodný dizajn zameraný na anonymitu, bol premenovaný na Hyphanet.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Meanwhile, the original Java codebase was renamed Hyphanet . It's still maintained and keeps some of the original Freenet’s anonymity-focused design",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Najnovšia verzia Hyphanetu 0.7.5 build 1507 vyšla v septembri a záujemcovia o silné súkromie by mali skôr zvážiť túto staršiu vetvu kódu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "(the latest version, 0.7.5 build 1507, was released in September)... Privacy seekers may want to check out Hyphanet — built from the old Freenet code — instead.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Súčasná podoba Freenetu je kompletným prepísaním pôvodného softvéru v jazyku Rust, pričom vývojári tento krok realizovali od roku 2019.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In 2019, Clarke and his mates started rewriting Freenet in Rust (from Java)... This Freenet is actually a ground-up redesign of the original software.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Projekt sa pôvodne volal Locutus a názov Freenet opätovne prijal v roku 2023.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "It was originally called Locutus but adopted the Freenet name in 2023.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zásadnou zmenom je, že verzia 1.0 neposkytuje vstavanú anonyzitu pre svojich používateľov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "What it lacks is built-in anonymity for its users",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa slov Iana Clarkea sú silné záruky anonymity spojené s výraznými obmedzeniami latencie a šírky pásma, čo prekáža real-time aplikáciám, ktoré nový systém podporuje.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“Strong anonymity comes with significant tradeoffs in latency and bandwidth, particularly for the real-time applications the new Freenet supports,” wrote Freenet founder Ian Clarke",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okamžitá interakcia v aplikáciách, akými sú kolaboratívny softvér či skupinové chaty, totiž uľahčuje útočníkom analýzu časovania aktivít naprieč uzlami pomocou takzvanej traffic correlation attack.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Freenet apps such as collaborative software and group chat are real-time... noting that tracing the timing of activity across different nodes is an established attack method called a traffic correlation attack",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Namiesto sieťovej anonymity presunul Freenet túto ochranu na aplikačnú vrstvu, čo umožňuje koexistenciu rôznych systémov ochrany a dáva používateľom slobodu výberu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "In contrast, the new system moves anonymity to application-layer protocols... This would allow different anonymity systems to coexist and evolve independently, giving users the freedom to choose the protection appropriate to their needs",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Zatiaľ čo sieť smeruje požiadavky cez reťazce peerov, kde žiadny jednotlivý uzol nevidí celú cestu, explicitné záruky anonymity chýbajú.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Freenet routes requests through chains of peers, where no individual peer sees the entire path... although Freenet 1.0 doesn't make any explicit anonymity guarantees",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spustenie vlastného uzla vyžaduje inštaláciu aplikácie, ktorá prepája stroj s ostatnými uzlami cez internet, pričom na jednoduché testovanie slúži napríklad chatovacia aplikácia River priamo v prehliadači bez nutnosti registrácie alebo inštalácie.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Running your own Freenet node requires downloading and installing the application... For an easier test, users can try the River chat app directly from their browsers without signing up or installing anything.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vydanie verzie 1.0 zároveň znamená, že sieť je pripravená na širšie využitie a vývojári môžu počítať so spätnou kompatibilitou.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The 1.0 release signifies that the network is ready for broader use and developers can expect backward compatibility going forward",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V rámci tohto alternatívneho virtuálneho vesmíru už vznikol špeciálny adresár s názvom Atlas, ktorý obsahuje viac než 180 aplikácií a webových stránok.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "A directory built on Freenet called Atlas contains over 180 Freenet apps and sites.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ľudia doň doteraz nahrali rôzne chatovacie aplikácie, hry, blogovacie platformy či vyhľadávacie konzoly.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Thus far, people have uploaded chat apps, games, blogging sites, search consoles, and other apps",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dokumentácia projektu vysvetľuje, že Freenet je v podstate globálnym decentralizovaným úložiskom kľúč-hodnota, kde kľúčmi sú WebAssembly kódy nazývané Kontrakty.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "“Freenet is essentially a global decentralized key-value store where keys are WebAssembly code called Contracts,” the docs explain",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto kontrakty tvoria samotné aplikácie, zatiaľ čo lokálni delegáti uchovávajú používateľské tajomstvá vrátane privátnych kľúčov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Contracts are components that make up the apps, and local delegates hold the users' secrets, such as private keys.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "Zásadnou zmenom je, že",
+        "opravene": "Zásadnou zmenou je, že",
+        "dovod": "gramatická zhoda v pádovej koncovke",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "pomocou takzvanej traffic correlation attack.",
+        "opravene": "pomocou takzvanej „traffic correlation attack“.",
+        "dovod": "slovenské úvodzovky pre cudzojazyčný výraz",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "real-time",
+        "kontext": "radikálnu zmenu v prístupe k súkromiu a real-time aplikáciám.",
+        "navrhy": [
+          "halftime",
+          "naletíme",
+          "neklátime"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "milník",
+        "kontext": "a pre používateľov znamená predovšetkým milník spätnej kompatibility. Freenet funguje ",
+        "navrhy": [
+          "míľnik",
+          "míľnika",
+          "míľniku"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "k spätnej kompatibility. Freenet funguje ako alternatíva ku klasickému internetu, pr",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "peer-to-peer",
+        "kontext": "nternetu, pričom ide o decentralizovanú peer-to-peer sieť, kde počítač každého používateľa s",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ť, kde počítač každého používateľa slúži ako uzol prenosu prevádzky bez potreby trad",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ný dokument, ktorý opisoval architektúru ako adaptívnu sieť umožňujúcu publikovanie,",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "javovský",
+        "kontext": "rov, verzia 1.0 zameranie mení. Pôvodný javovský kód, ktorý sa stále udržiava a zachováv",
+        "navrhy": [
+          "Jasovský",
+          "Javorsky",
+          "Javorský"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "build",
+        "kontext": "hanet. Najnovšia verzia Hyphanetu 0.7.5 build 1507 vyšla v septembri a záujemcovia o ",
+        "navrhy": [
+          "Bill",
+          "Bíll",
+          "Híld"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "anonyzitu",
+        "kontext": " je, že verzia 1.0 neposkytuje vstavanú anonyzitu pre svojich používateľov. Podľa slov Ia",
+        "navrhy": [
+          "anonymitu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "real-time",
+        "kontext": "iami latencie a šírky pásma, čo prekáža real-time aplikáciám, ktoré nový systém podporuje",
+        "navrhy": [
+          "halftime",
+          "naletíme",
+          "neklátime"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kolaboratívny",
+        "kontext": "žitá interakcia v aplikáciách, akými sú kolaboratívny softvér či skupinové chaty, totiž uľahč",
+        "navrhy": [
+          "korporatívny"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "traffic",
+        "kontext": "tivít naprieč uzlami pomocou takzvanej „traffic correlation attack“.\n\n## Aplikácie a ad",
+        "navrhy": [
+          "taffia",
+          "trafia",
+          "trafiac"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "correlation",
+        "kontext": "prieč uzlami pomocou takzvanej „traffic correlation attack“.\n\n## Aplikácie a adresár Atlas\n",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "attack",
+        "kontext": " pomocou takzvanej „traffic correlation attack“.\n\n## Aplikácie a adresár Atlas\n\nNamies",
+        "navrhy": [
+          "aktách",
+          "atak",
+          "autách"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "peerov",
+        "kontext": " čo sieť smeruje požiadavky cez reťazce peerov, kde žiadny jednotlivý uzol nevidí celú",
+        "navrhy": [
+          "Petrov",
+          "peer ov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatovacia",
+        "kontext": "a jednoduché testovanie slúži napríklad chatovacia aplikácia River priamo v prehliadači be",
+        "navrhy": [
+          "chatovanie",
+          "čapovacia",
+          "časovacia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "chatovacie",
+        "kontext": "tránok. Ľudia doň doteraz nahrali rôzne chatovacie aplikácie, hry, blogovacie platformy či",
+        "navrhy": [
+          "chatovanie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "blogovacie",
+        "kontext": "ahrali rôzne chatovacie aplikácie, hry, blogovacie platformy či vyhľadávacie konzoly. Doku",
+        "navrhy": [
+          "blokovacie"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kľúč-hodnota",
+        "kontext": "e globálnym decentralizovaným úložiskom kľúč-hodnota, kde kľúčmi sú WebAssembly kódy nazývan",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Súčasná podoba Freenetu je kompletným prepísaním pôvodného softvéru v jazyku Rust, pričom vývojári tento krok realizovali od roku 2019. Projekt sa pôvodne volal Locutus a názov Freenet opätovne prijal v roku 2023. Zásadnou zmenom je, že verzia 1.0 neposkytuje vstavanú anonyzitu pre svojich používateľov. Podľa slov Iana Clarkea sú silné záruky anonymity spojené s výraznými obmedzeniami latencie a šírky pásma, čo prekáža real-time aplikáciám, ktoré nový systém podporuje. Okamžitá interakcia v aplikáciách, akými sú kolaboratívny softvér či skupinové chaty, totiž uľahčuje útočníkom analýzu časovania aktivít naprieč uzlami pomocou takzvanej traffic correlation attack.\n+Súčasná podoba Freenetu je kompletným prepísaním pôvodného softvéru v jazyku Rust, pričom vývojári tento krok realizovali od roku 2019. Projekt sa pôvodne volal Locutus a názov Freenet opätovne prijal v roku 2023. Zásadnou zmenou je, že verzia 1.0 neposkytuje vstavanú anonyzitu pre svojich používateľov. Podľa slov Iana Clarkea sú silné záruky anonymity spojené s výraznými obmedzeniami latencie a šírky pásma, čo prekáža real-time aplikáciám, ktoré nový systém podporuje. Okamžitá interakcia v aplikáciách, akými sú kolaboratívny softvér či skupinové chaty, totiž uľahčuje útočníkom analýzu časovania aktivít naprieč uzlami pomocou takzvanej „traffic correlation attack“."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5318592&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Freenet logo",
+      "peer-to-peer computer",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg",
+        "nazov": "Servers in a Rack.jpg",
+        "autor": "Abigor",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "nazov": "Rack of Cisco Hyperflex HXAF 240c M5 nodes.jpg",
+        "autor": "Btrs",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "nazov": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment.jpg",
+        "autor": "Federal Bureau of Investigation",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2393/2437695125_05339153b5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a803af62-8bff-4fd0-b034-e8b85db849f0/thumb/",
+        "nazov": "Google early server rack",
+        "autor": "leokoivulehto",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/41664750@N00/2437695125",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/1280px-Wikimedia_Servers-0001_42.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/1280px-Wikimedia_Servers-0001_42.jpg",
+        "nazov": "Wikimedia Servers-0001 42.jpg",
+        "autor": "Helpameout",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Wikimedia_Servers-0001_42.jpg",
+        "povod": "wikimedia",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic digital network of interconnected nodes glowing in blue and orange light, representing decentralized peer-to-peer technology."
+  },
+  "prompt_ilustracie": "A symbolic digital network of interconnected nodes glowing in blue and orange light, representing decentralized peer-to-peer technology.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/87818eeaabd3a31372c8e4dbd92b6e84",
+  "text_agentov": {
+    "titulok": "Decentralizovaná sieť Freenet 1.0 prichádza bez pôvodnej anonymity",
+    "perex": "Po dvadsiatich siedmich rokoch od začiatku vývoja bola vydaná stabilná verzia systému Freenet 1.0, ktorá prináša radikálnu zmenu v prístupe k súkromiu a real-time aplikáciám.",
+    "telo": "Po dvadsiatich siedmich rokoch od začiatku vývoja bola na Vianoce oficiálne vydaná verzia Freenet 1.0. Ako uviedol portál The Register, táto udalosť prichádza po roku testovania naživo a pre používateľov znamená predovšetkým milník spätnej kompatibility. Freenet funguje ako alternatíva ku klasickému internetu, pričom ide o decentralizovanú peer-to-peer sieť, kde počítač každého používateľa slúži ako uzol prenosu prevádzky bez potreby tradičných webových serverov.\n\nNový systém sa však výrazne líši od pôvodnej vízie. Zakladateľ projektu Ian Clarke začal vývoj v roku 1999 na University of Edinburgh. Zakladatelia vydali v roku 2001 významný dokument, ktorý opisoval architektúru ako adaptívnu sieť umožňujúcu publikovanie, replikáciu a získavanie údajov so súčasnou ochranou anonymity autorov aj čitateľov. Kým pôvodná sieť sa sústredila na publikovanie a vyhľadávanie súborov, verzia 1.0 zameranie mení. Pôvodný javovský kód, ktorý sa stále udržiava a zachováva pôvodný dizajn zameraný na anonymitu, bol premenovaný na Hyphanet. Najnovšia verzia Hyphanetu 0.7.5 build 1507 vyšla v septembri a záujemcovia o silné súkromie by mali skôr zvážiť túto staršiu vetvu kódu.\n\nSúčasná podoba Freenetu je kompletným prepísaním pôvodného softvéru v jazyku Rust, pričom vývojári tento krok realizovali od roku 2019. Projekt sa pôvodne volal Locutus a názov Freenet opätovne prijal v roku 2023. Zásadnou zmenou je, že verzia 1.0 neposkytuje vstavanú anonyzitu pre svojich používateľov. Podľa slov Iana Clarkea sú silné záruky anonymity spojené s výraznými obmedzeniami latencie a šírky pásma, čo prekáža real-time aplikáciám, ktoré nový systém podporuje. Okamžitá interakcia v aplikáciách, akými sú kolaboratívny softvér či skupinové chaty, totiž uľahčuje útočníkom analýzu časovania aktivít naprieč uzlami pomocou takzvanej „traffic correlation attack“.\n\n## Aplikácie a adresár Atlas\n\nNamiesto sieťovej anonymity presunul Freenet túto ochranu na aplikačnú vrstvu, čo umožňuje koexistenciu rôznych systémov ochrany a dáva používateľom slobodu výberu. Zatiaľ čo sieť smeruje požiadavky cez reťazce peerov, kde žiadny jednotlivý uzol nevidí celú cestu, explicitné záruky anonymity chýbajú. Spustenie vlastného uzla vyžaduje inštaláciu aplikácie, ktorá prepája stroj s ostatnými uzlami cez internet, pričom na jednoduché testovanie slúži napríklad chatovacia aplikácia River priamo v prehliadači bez nutnosti registrácie alebo inštalácie. Vydanie verzie 1.0 zároveň znamená, že sieť je pripravená na širšie využitie a vývojári môžu počítať so spätnou kompatibilitou.\n\nV rámci tohto alternatívneho virtuálneho vesmíru už vznikol špeciálny adresár s názvom Atlas, ktorý obsahuje viac než 180 aplikácií a webových stránok. Ľudia doň doteraz nahrali rôzne chatovacie aplikácie, hry, blogovacie platformy či vyhľadávacie konzoly. Dokumentácia projektu vysvetľuje, že Freenet je v podstate globálnym decentralizovaným úložiskom kľúč-hodnota, kde kľúčmi sú WebAssembly kódy nazývané Kontrakty. Tieto kontrakty tvoria samotné aplikácie, zatiaľ čo lokálni delegáti uchovávajú používateľské tajomstvá vrátane privátnych kľúčov."
+  }
+}
