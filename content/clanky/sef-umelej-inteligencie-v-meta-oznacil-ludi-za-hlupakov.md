@@ -3,14 +3,14 @@ title: Šéf umelej inteligencie v Meta označil ľudí za hlupákov
 perex: Uniknutá nahrávka odhalila kontroverzné výroky šéfa umelej inteligencie v spoločnosti Meta Alexandra Wanga o neschopnosti ľudstva a budúcich rizikách.
 sekcia: ai
 tagy:
-- Meta
-- Alexandr Wang
-- umelá inteligencia
-- umelá všeobecná inteligencia
-publikovane: '2026-12-30T04:36:10+00:00'
+  - Meta
+  - Alexandr Wang
+  - umelá inteligencia
+  - umelá všeobecná inteligencia
+publikovane: 2026-12-31T10:47:37Z
 obrazok:
   src: /obrazky/sef-umelej-inteligencie-v-meta-oznacil-ludi-za-hlupakov.webp
-  alt: 'Ilustrácia k článku: Šéf umelej inteligencie v Meta označil ľudí za hlupákov'
+  alt: "Ilustrácia k článku: Šéf umelej inteligencie v Meta označil ľudí za hlupákov"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Verge: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work'
-  url: https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+  - nazov: "The Verge: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+    url: https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
 ---
 
 Šéf pre umelú inteligenciu v spoločnosti Meta Alexandr Wang sa ocitol v centre pozornosti po tom, čo denník The New York Times zverejnil nahrávku z jeho súkromného vystúpenia. Wang na nej hovoril o tom, že umelá inteligencia prekoná schopnosti ľudí a nahradí ich pri budovaní firiem či zarábaní peňazí.
