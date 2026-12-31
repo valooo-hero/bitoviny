@@ -84,12 +84,14 @@ def test_nizka_podobnost_je_nova_bez_llm():
     assert vysledok.verdikt == "nova" and vysledok.postupuje and "0.30" in vysledok.dovod
 
 
-def test_odstup_od_druheho_zaznamu_vyradi_temu_v_pythone():
+def test_odstup_pod_prahom_080_temu_v_pythone_nevyradi():
+    # Od 31. 12. 2026 je prah priameho vyradenia 0,80 a pravidlo odstupu
+    # pod ním je vypnuté: aj veľký odstup pri podobnosti 0,79 rozhoduje LLM.
     archiv = [Zaznam("a", "Výpadok služby"), Zaznam("b", "Iný článok")]
-    embedder = falosny_embedder({"Výpadok služby": 0.65, "Iný článok": 0.55}, "Service outage")
-    kontrola = KontrolaTem(RunnableLambda(lambda _: pytest.fail("LLM sa nesmie volať.")), embedder=embedder, rezim="plny")
-    vysledok = kontrola.over(Zaznam("t", "Service outage"), archiv)
-    assert vysledok.verdikt == "duplicita" and vysledok.zhoda == archiv[0]
+    embedder = falosny_embedder({"Výpadok služby": 0.79, "Iný článok": 0.55}, "Service outage")
+    model = RunnableLambda(lambda _: PosudenieTemy(verdikt="novy_vyvoj", odkaz_id="a", dovod="Nový fakt."))
+    vysledok = KontrolaTem(model, embedder=embedder, rezim="plny").over(Zaznam("t", "Service outage"), archiv)
+    assert vysledok.verdikt == "novy_vyvoj" and vysledok.postupuje
 
 
 def test_bez_odstupu_rozhoduje_llm():
