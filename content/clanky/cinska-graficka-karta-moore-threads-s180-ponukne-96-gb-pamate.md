@@ -3,15 +3,15 @@ title: Čínska grafická karta Moore Threads S180 ponúkne 96 GB pamäte
 perex: Spoločnosť Moore Threads predstavila novú vlajkovú loď S180 s architektúrou Huagang, ktorá cieli na moderné hry a lokálne modely umelej inteligencie.
 sekcia: hardver
 tagy:
-- Moore Threads
-- grafické karty
-- hardvér
-- umelá inteligencia
-- Čína
-publikovane: '2026-12-30T04:31:19+00:00'
+  - Moore Threads
+  - grafické karty
+  - hardvér
+  - umelá inteligencia
+  - Čína
+publikovane: 2026-12-31T10:48:02Z
 obrazok:
   src: /obrazky/cinska-graficka-karta-moore-threads-s180-ponukne-96-gb-pamate.webp
-  alt: 'Ilustrácia k článku: Čínska grafická karta Moore Threads S180 ponúkne 96 GB pamäte'
+  alt: "Ilustrácia k článku: Čínska grafická karta Moore Threads S180 ponúkne 96 GB pamäte"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI'
-  url: https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai
+  - nazov: "Tom's Hardware: Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI"
+    url: https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai
 ---
 
 Čínska spoločnosť zaoberajúca sa vývojom grafických kariet a akcelerátorov umelej inteligencie, Moore Threads, oficiálne odhalila svoju novú špičkovú grafickú kartu S180. Stalo sa tak počas vývojárskej konferencie MUSA Developer Conference. Podľa informácií, ktoré zverejnil portál Tom's Hardware, novinka kombinuje obrovskú kapacitu videopamäte s viacjadrovým dizajnom a cieli na náročných hráčov aj vývojárov lokálnych modelov umelej inteligencie. ## Špecifikácie a pamäť
