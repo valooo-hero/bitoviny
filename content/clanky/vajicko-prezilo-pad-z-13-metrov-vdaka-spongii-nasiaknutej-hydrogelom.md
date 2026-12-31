@@ -3,14 +3,14 @@ title: Vajíčko prežilo pád z 13 metrov vďaka špongii nasiaknutej hydrogél
 perex: Výskumníci z čínskej Tsinghajskej univerzity vyvinuli lacný hydrogél, ktorý po nasatí do bežnej špongie dokáže ochrániť vajíčko pri páde z výšky 13 metrov.
 sekcia: veda
 tagy:
-- veda
-- fyzika
-- materialy
-- vyzkum
-publikovane: '2026-12-30T04:47:26+00:00'
+  - veda
+  - fyzika
+  - materialy
+  - vyzkum
+publikovane: 2026-12-31T10:47:07Z
 obrazok:
   src: /obrazky/vajicko-prezilo-pad-z-13-metrov-vdaka-spongii-nasiaknutej-hydrogelom.webp
-  alt: 'Ilustrácia k článku: Vajíčko prežilo pád z 13 metrov vďaka špongii nasiaknutej hydrogélom'
+  alt: "Ilustrácia k článku: Vajíčko prežilo pád z 13 metrov vďaka špongii nasiaknutej hydrogélom"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,9 +19,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Ars Technica: Eggs survive 13-meter drop thanks to sponge soaked in hydrogel'
-  url: https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/
+  - nazov: "Ars Technica: Eggs survive 13-meter drop thanks to sponge soaked in hydrogel"
+    url: https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/
 ---
 
 Výskumníci z čínskej Tsinghajskej univerzity vyvinuli lacný hydrogél, ktorý po nasatí do bežnej špongie dokáže ochrániť vajíčko pri páde z výšky 13 metrov. Tento objav prináša nový rozmer do klasických fyzikálnych experimentov a ukazuje praktické využitie ne‑Newtonovských tekutín.
