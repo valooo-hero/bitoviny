@@ -3,15 +3,15 @@ title: Budúcnosť neocloudov je neistá, Nvidia mení stratégiu
 perex: Budovanie dátových centier a nákup čipov Nvidia dostávajú trh pod tlak. Neocloudy čelia rastúcim nákladom na dlhy a prísnejšej regulácii.
 sekcia: ai
 tagy:
-- Nvidia
-- neocloudy
-- umelá inteligencia
-- CoreWeave
-- dátové centrá
-publikovane: '2026-12-31T04:31:54+00:00'
+  - Nvidia
+  - neocloudy
+  - umelá inteligencia
+  - CoreWeave
+  - dátové centrá
+publikovane: 2026-12-31T10:46:42Z
 obrazok:
   src: /obrazky/buducnost-neocloudov-je-neista-nvidia-meni-strategiu.webp
-  alt: 'Ilustrácia k článku: Budúcnosť neocloudov je neistá, Nvidia mení stratégiu'
+  alt: "Ilustrácia k článku: Budúcnosť neocloudov je neistá, Nvidia mení stratégiu"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,11 +20,12 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'The Verge: Nvidia funded an explosion of AI companies — now it might leave them hanging'
-  url: https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
-- nazov: 'The Register: Less power, less complexity, less latency: Lambda sings praise for CPO switching'
-  url: https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
+  - nazov: "The Verge: Nvidia funded an explosion of AI companies — now it might leave them hanging"
+    url: https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+  - nazov: "The Register: Less power, less complexity, less latency: Lambda sings praise for CPO switching"
+    url: https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
 ---
 
 Trh s takzvanými neocloudmi, ktoré nakupujú čipy od spoločnosti Nvidia a ďalej ich prenajímajú firmám vyvíjajúcim modely umelej inteligencie, čaká v roku 2027 náročné obdobie. Ako uviedol portál The Verge, tento sektor vyrástol s výraznou podporou samotného výrobcu čipov, ktorý investoval do firiem ako CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta či IREN. Nvidia pritom často vystupovala nielen ako investor a dodávateľ, ale aj ako zákazník. Príkladom je spoločnosť CoreWeave, kde bola Nvidia štvrtým najväčším zákazníkom a dokonca zachraňovala jej primárnu verejnú ponuku akcií. 
