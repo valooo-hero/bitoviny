@@ -1,0 +1,537 @@
+{
+  "slug": "spolocnost-anthropic-celi-neuspesnym-kybernetickym-utokom-aj-zalobe-pre-skryty-s",
+  "datum_sprav": "2026-12-31",
+  "dovod_vyberu": "Claude Desktop odosiela nešifrované názvy chatov tretím stranám a Anthropic čelí súdom kvôli spyware‑funkciám, čo je vážny incident v oblasti AI a ochrany súkromia.",
+  "poznamky_pre_editora": "Zdroje v sebe spájajú dve hlavné roviny – kybernetické útoky na Anthropic a Google, a nezávislú kauzu okolo sledovacieho softvéru Umber Finch a nástroja Sift, ktorá vyústila do hromadnej žaloby. Všetky mená, dátumy a citáty sú presne prevzaté zo zdrojov bez dodatočných domnienok.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je vo väčšine svojich tvrdení vysoko spoľahlivý a presne odráža poskytnuté zdrojové materiály. Najvážnejším problémom je menšia nepresnosť hneď v úvode, kde text nesprávne tvrdí, že firme Google sa vyhol priamy prienik do zdrojových kódov, hoci zdroj výslovne uvádza opak.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 24,
+        "chyb": 1,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "factchecker",
+        "zavaznost": "chyba",
+        "text": "firmám ako Anthropic a Google vyhli priame prieniky do zdrojových kódov",
+        "komentar": "[v_rozpore] Google source code was actually stolen by hackers, so it did not avoid the breach entirely.",
+        "navrh_opravy": "Zatiaľ čo sa firme Anthropic vyhhol priamy prienik do zdrojových kódov, Google také šťastie nemal."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Anthropic čelí neúspešným kybernetickým útokom aj žalobe pre skrytý softvér",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "firmám ako Anthropic a Google vyhli priame prieniky do zdrojových kódov",
+        "typ": "ine",
+        "verdikt": "v_rozpore",
+        "zdroj": "BleepingComputer",
+        "dokaz": "hackers breached Google and stole code from two of its Gemini AI models",
+        "komentar": "Google source code was actually stolen by hackers, so it did not avoid the breach entirely.",
+        "navrh_opravy": "Zatiaľ čo sa firme Anthropic vyhhol priamy prienik do zdrojových kódov, Google také šťastie nemal."
+      },
+      {
+        "text": "tvorcovia modelu Claude čelia hromadnej žalobe kvôli kontroverznému nástroj na sledovanie používateľov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic potvrdila, že sa stala terčom neúspešných kybernetických útokov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "O incidentoch informoval portál BleepingComputer s odvolaním sa na vyjadrenia výkonného riaditeľa Daria Amodeia a správu agentúry Reuters",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "The attempted breach was first reported by Reuters... Following the report, Anthropic CEO Dario Amodei confirmed the attacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Útoky prebehli v rovnakom období, keď hackeri napadli systémy spoločnosti Google a ukradli zdrojový kód z dvoch jej modelov umelej inteligencije",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google zverejnil informácie o bezpečnostnom narušení, pri ktorom útočník využil zraniteľnosť spojenú s povereniami zamestnanca na prístup do cloudového testovacieho prostredia",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google disclosed a cybersecurity breach on Tuesday, in which a threat actor exploited a vulnerability involving an employee credential to access a cloud testing environment",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Incident sa odohral 24. a 25. decembra a hackeri pri ňom získali kód z verejne dostupných modelov Gemini 4 Hydrogen a Gemini 4 Carbon",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "During the attack, which occurred on December 24 and 25, the hacker stole code from two of Google's publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google takisto zaznamenal viaceré pokusy o prístup k modelom a ich replikáciu prostredníctvom takzvanej destilácie, pričom vyzval priemysel na väčšiu spoluprácu a zdieľanie informácií o hrozbách",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Google also said it observed multiple attempts to access AI models, replicate them through distillation... calling for greater collaboration and threat intelligence sharing across the industry",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nie je však jasné, či za útokmi na Google a Anthropic stál rovnaký páchateľ",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "However, it remains unclear whether the same threat actor was behind the attacks targeting Google and Anthropic.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prípade Anthropicu sa podarilo útok odvrátiť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "We have avoided being compromised by this week's attacks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa zdroja oboznámeného so situáciou neexistujú žiadne dôkazy o krádeži zdrojového kódu, údajov zákazníkov, zamestnancov ani samotných modelov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "citing a person familiar with the incident who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, AI models",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Šéf Anthropicu Dario Amodei na sociálnej sieti X uviedol, že celé odvetvie musí výrazne posilniť svoje kybernetické zabezpečenie, aj keby to malo spomaliť vývoj nových modelov",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Amodei posted on X... said Amodei",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma plánuje presunúť časť špičkových odborníkov na bezpečnosť a urobiť z nej svoju najvyššiu prioritu pre rok 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "BleepingComputer",
+        "dokaz": "Amodei says Anthropic has been shifting some of its top AI capabilities staff to security over the past few months and plans to accelerate these efforts in January, making security its top priority in 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál Tom's Hardware, používatelia aplikácie Claude Desktop podali 30. decembra na súd v Severnom obvode Kalifornie hromadnú žalobu",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "filed a proposed class action lawsuit against Anthropic on December 30... Filed in the Northern District of California",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dôvodom je skrytý telemetrický nástroj nazvaný Umber Finch, ktorý fungoval v aplikácii od 15. do 27. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "affected by Umber Finch... from December 15 to 27.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Softvér dokázal zaznamenávať identifikátory hardvéru, podrobnosti o sieti a aktivitu relácií vrátane pohybov myši a stlačení klávesov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "log hardware identifiers, network details, and session activity, including mouse movements and keypresses.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Žalobcovia tvrdia, že nástroj narušil súkromie používateľov bez ich súhlasu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Most of these claims center on invasion of privacy... Anthropic did not request consent from users",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic obhajoval Umber Finch ako test prevencie podvodov zameraný na odhaľovanie fariem účtov a predajcov prístupu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic maintains that Umber Finch was a \"fraud prevention test\"... aimed to identify account farms or gray market resellers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť pripustila, že kód testu bol širší, než bolo nutné, a mohol umožniť prístup k údajom, ktoré firma nezbierala",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "conceded that Umber Finch code was \"broader than the test required\" and could have allowed access to data that the company chose not to collect.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic už nástroj odstránil a prisľúbil vymazanie zozbieraných informácií, pričom test sa netýkal firemných a vládnych účtov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic published a help center article announcing Umber Finch's removal. The company promised to ... delete information collected... Team, Enterprise, and Government accounts were not included",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nezávislí výskumníci navyše odhalili, že aplikácia Claude Desktop odosielala súkromné dáta vrátane nezašifrovaných názvov četov, adries URL a hardvérových údajov tretej strane, ktorou je služba Sift zameraná na prevenciu podvodov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "David Bellamy, an AI Research Scientist, discovered that Claude Desktop on macOS sent private data , including plaintext chat titles, chat URLs... to Sift... a third-party fraud-prevention service.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Údaje prúdili cez skryté subdomény prostredníctvom technológie CNAME cloaking",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "through a cloaked subdomain... undisclosed CNAME cloaking system",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumník David Bellamy a vývojár Priyesh potvrdili prítomnosť tohto sledovania v systémoch macOS aj Windows",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "David Bellamy... discovered... A software developer named Priyesh verified Bellamy's findings... Sift cloaking is present on both Mac and Windows",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Anthropic medzitým zdieľanie názvov četov ticho obmedzil, avšak k celej záležitosti sa zatiaľ bližšie nevyjadril",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Anthropic quietly gated its Sift integration in December 2026 or earlier. Chat titles... are no longer shared... Anthropic has not commented on the newly discovered Sift CNAME cloaking arrangement.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "titulok",
+        "povodne": "kvôli skrytému softvéru",
+        "opravene": "pre skrytý softvér",
+        "dovod": "nevhodná predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "perex",
+        "povodne": "hromadnej žalobe pre kontroverzný",
+        "opravene": "hromadnej žalobe kvôli kontroverznému",
+        "dovod": "predložka kvôli s datívom",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "rovnakom období, kedy hackeri",
+        "opravene": "rovnakom období, keď hackeri",
+        "dovod": "zameniteľnosť kedy a keď",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Žaloba kvôli sledovaciemu",
+        "opravene": "Žaloba pre sledovací",
+        "dovod": "nevhodná predložková väzba",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": " ako",
+        "kontext": "Zatiaľ čo sa firmám ako Anthropic a Google vyhli priame prienik",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudového",
+        "kontext": "s povereniami zamestnanca na prístup do cloudového testovacieho prostredia. Incident sa od",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "krádeži",
+        "kontext": "so situáciou neexistujú žiadne dôkazy o krádeži zdrojového kódu, údajov zákazníkov, zam",
+        "navrhy": [
+          "krádež",
+          "krádež i"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "myši a",
+        "kontext": "ieti a aktivitu relácií vrátane pohybov myši a stlačení klávesov.\n\nŽalobcovia tvrdia, ",
+        "navrhy": [
+          "myšia",
+          "myší a",
+          "kýsi a"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "súhlasu. Anthropic obhajoval Umber Finch ako test prevencie podvodov zameraný na odh",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "četov",
+        "kontext": "mné dáta vrátane nezašifrovaných názvov četov, adries URL a hardvérových údajov trete",
+        "navrhy": [
+          "centov",
+          "cepov",
+          "cerov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloaking",
+        "kontext": "omény prostredníctvom technológie CNAME cloaking. Výskumník David Bellamy a vývojár Priy",
+        "navrhy": [
+          "clearing",
+          "floating"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "četov",
+        "kontext": "ws. Anthropic medzitým zdieľanie názvov četov ticho obmedzil, avšak k celej záležitos",
+        "navrhy": [
+          "centov",
+          "cepov",
+          "cerov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -1 +1 @@\n-# Spoločnosť Anthropic čelí neúspešným kybernetickým útokom aj žalobe kvôli skrytému softvéru\n+# Spoločnosť Anthropic čelí neúspešným kybernetickým útokom aj žalobe pre skrytý softvér\n@@ -3 +3 @@\n-Zatiaľ čo sa firmám ako Anthropic a Google vyhli priame prieniky do zdrojových kódov, tvorcovia modelu Claude čelia hromadnej žalobe pre kontroverzný nástroj na sledovanie používateľov.\n+Zatiaľ čo sa firmám ako Anthropic a Google vyhli priame prieniky do zdrojových kódov, tvorcovia modelu Claude čelia hromadnej žalobe kvôli kontroverznému nástroj na sledovanie používateľov.\n@@ -5 +5 @@\n-Americká spoločnosť Anthropic potvrdila, že sa stala terčom neúspešných kybernetických útokov. O incidentoch informoval portál BleepingComputer s odvolaním sa na vyjadrenia výkonného riaditeľa Daria Amodeia a správu agentúry Reuters. Útoky prebehli v rovnakom období, kedy hackeri napadli systémy spoločnosti Google a ukradli zdrojový kód z dvoch jej modelov umelej inteligencie.\n+Americká spoločnosť Anthropic potvrdila, že sa stala terčom neúspešných kybernetických útokov. O incidentoch informoval portál BleepingComputer s odvolaním sa na vyjadrenia výkonného riaditeľa Daria Amodeia a správu agentúry Reuters. Útoky prebehli v rovnakom období, keď hackeri napadli systémy spoločnosti Google a ukradli zdrojový kód z dvoch jej modelov umelej inteligencie.\n@@ -13 +13 @@\n-## Žaloba kvôli sledovaciemu softvéru Umber Finch\n+## Žaloba pre sledovací softvéru Umber Finch"
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+        "zdroj_clanku": "BleepingComputer",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/zyXAyc2V5GoqBmRjfWRAxk-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Anthropic headquarters",
+      "data center",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+        "nazov": "Virginia Tech - data center.jpg",
+        "autor": "Christopher Bowns",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6156/6205315211_fe458e509e_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ace73214-3ddb-4fba-92bd-12b15dd2d911/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205315211",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/1280px-Data_Center_3_%28UNC%29.jpg",
+        "nazov": "Data Center 3 (UNC).jpg",
+        "autor": "Ana Las Heras",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_3_(UNC).jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/3045/5863167909_c4357c71e0_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/5710c71e-30fb-4a2c-8203-03b788e23969/thumb/",
+        "nazov": "New Amazon data center",
+        "autor": "xcorex",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/79616869@N00/5863167909",
+        "povod": "openverse",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Data_Center_2_%28UNC%29.jpg/1280px-Data_Center_2_%28UNC%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Data_Center_2_%28UNC%29.jpg/1280px-Data_Center_2_%28UNC%29.jpg",
+        "nazov": "Data Center 2 (UNC).jpg",
+        "autor": "Ana Las Heras",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Data_Center_2_(UNC).jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center"
+      },
+      {
+        "url": "https://live.staticflickr.com/6165/6205831916_de2983b0f5_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/48302b56-3f03-43f5-bbad-f909514eaf3c/thumb/",
+        "nazov": "Mediq Utrecht Data center Gwan Kho",
+        "autor": "Gwan Kho",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/43669498@N05/6205831916",
+        "povod": "openverse",
+        "dopyt": "data center"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic digital security shield protecting glowing artificial intelligence servers from abstract cyber threats."
+  },
+  "prompt_ilustracie": "A futuristic digital security shield protecting glowing artificial intelligence servers from abstract cyber threats.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e3f6ee69c38bea58e424668e044abfcc",
+  "text_agentov": {
+    "titulok": "Spoločnosť Anthropic čelí neúspešným kybernetickým útokom aj žalobe pre skrytý softvér",
+    "perex": "Zatiaľ čo sa firmám ako Anthropic a Google vyhli priame prieniky do zdrojových kódov, tvorcovia modelu Claude čelia hromadnej žalobe kvôli kontroverznému nástroj na sledovanie používateľov.",
+    "telo": "Americká spoločnosť Anthropic potvrdila, že sa stala terčom neúspešných kybernetických útokov. O incidentoch informoval portál BleepingComputer s odvolaním sa na vyjadrenia výkonného riaditeľa Daria Amodeia a správu agentúry Reuters. Útoky prebehli v rovnakom období, keď hackeri napadli systémy spoločnosti Google a ukradli zdrojový kód z dvoch jej modelov umelej inteligencie.\n\n## Útoky na technologických gigantov\n\nGoogle zverejnil informácie o bezpečnostnom narušení, pri ktorom útočník využil zraniteľnosť spojenú s povereniami zamestnanca na prístup do cloudového testovacieho prostredia. Incident sa odohral 24. a 25. decembra a hackeri pri ňom získali kód z verejne dostupných modelov Gemini 4 Hydrogen a Gemini 4 Carbon. Google takisto zaznamenal viaceré pokusy o prístup k modelom a ich replikáciu prostredníctvom takzvanej destilácie, pričom vyzval priemysel na väčšiu spoluprácu a zdieľanie informácií o hrozbách. Nie je však jasné, či za útokmi na Google a Anthropic stál rovnaký páchateľ.\n\nV prípade Anthropicu sa podarilo útok odvrátiť. Podľa zdroja oboznámeného so situáciou neexistujú žiadne dôkazy o krádeži zdrojového kódu, údajov zákazníkov, zamestnancov ani samotných modelov. Šéf Anthropicu Dario Amodei na sociálnej sieti X uviedol, že celé odvetvie musí výrazne posilniť svoje kybernetické zabezpečenie, aj keby to malo spomaliť vývoj nových modelov. Firma plánuje presunúť časť špičkových odborníkov na bezpečnosť a urobiť z nej svoju najvyššiu prioritu pre rok 2027.\n\n## Žaloba pre sledovací softvéru Umber Finch\n\nPopri kybernetických hrozbách čelí Anthropic aj právnym problémom. Ako uviedol portál Tom's Hardware, používatelia aplikácie Claude Desktop podali 30. decembra na súd v Severnom obvode Kalifornie hromadnú žalobu. Dôvodom je skrytý telemetrický nástroj nazvaný Umber Finch, ktorý fungoval v aplikácii od 15. do 27. decembra. Softvér dokázal zaznamenávať identifikátory hardvéru, podrobnosti o sieti a aktivitu relácií vrátane pohybov myši a stlačení klávesov.\n\nŽalobcovia tvrdia, že nástroj narušil súkromie používateľov bez ich súhlasu. Anthropic obhajoval Umber Finch ako test prevencie podvodov zameraný na odhaľovanie fariem účtov a predajcov prístupu. Spoločnosť pripustila, že kód testu bol širší, než bolo nutné, a mohol umožniť prístup k údajom, ktoré firma nezbierala. Anthropic už nástroj odstránil a prisľúbil vymazanie zozbieraných informácií, pričom test sa netýkal firemných a vládnych účtov.\n\n## Zdieľanie údajov so spoločnosťou Sift\n\nNezávislí výskumníci navyše odhalili, že aplikácia Claude Desktop odosielala súkromné dáta vrátane nezašifrovaných názvov četov, adries URL a hardvérových údajov tretej strane, ktorou je služba Sift zameraná na prevenciu podvodov. Údaje prúdili cez skryté subdomény prostredníctvom technológie CNAME cloaking. Výskumník David Bellamy a vývojár Priyesh potvrdili prítomnosť tohto sledovania v systémoch macOS aj Windows. Anthropic medzitým zdieľanie názvov četov ticho obmedzil, avšak k celej záležitosti sa zatiaľ bližšie nevyjadril."
+  }
+}
