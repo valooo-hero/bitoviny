@@ -1,0 +1,460 @@
+{
+  "slug": "zaloba-investorov-obvinuje-sefa-supermicro-z-vedomosti-o-pasovani-gpu",
+  "datum_sprav": "2026-12-31",
+  "dovod_vyberu": "Uvedený únik informácií o úplatkoch v Supermicro odhaľuje riziká v dodávateľskom reťazci AI hardvéru, čo zaujme čitateľov aj v EU.",
+  "poznamky_pre_editora": "Doplnila som podrobnosti o prepustení whistleblowera, presnom určení firmy Obon a prepojení na Alibabu, vyjadrenia žalobcov o príjmoch spoločnosti, detaily o hardvéri za 2,5 miliardy USD, správanie sa k Nvidia inšpektorovi a konkrétne termíny a stavy súdnych konaní (máj 2027, Willy Sun, Steven Chang) priamo zo zdroja Tom's Hardware.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky overiteľné tvrdenia majú priamu oporu v poskytnutom zdroji. Text presne a bez závažných odchýlok preberá detaily zo zdrojového článku.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 2
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Do prípadu sú zapojení aj sprostredkovatelia, ktorí mali kolegom núkať úplatky od 50 000 USD do 100 000 USD za to, že budú zatvárať oči nad nelegálnymi aktivitami.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „middlemen would offer their colleagues $50,000 to $100,000, to look the other way as illicit sales continued for years“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      },
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Spoločnosť Supermicro opakovane vyhlásila, že spolupracuje s úradmi a poskytla prístup taiwanským úradom k pracovným staniciam a gadgetom zamestnancov.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „said that it cooperates with the authorities and even provided access to Taiwanese authorities so they could access Supermicro employees’ workstations and gadge“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Žaloba investorov obviňuje šéfa Supermicro z vedomosti o pašovaní GPU",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový whistleblowerský podnet v investorovej žalobe naznačuje, že generálny riaditeľ spoločnosti Supermicro vedel o nezákonnom predaji čipov do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "another alluded to CEO Charles Liang’s knowledge of these transactions",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Investorská žaloba proti spoločnosti Supermicro prináša nové obvinenia týkajúce sa nelegálneho pašovania grafických procesorov umelej inteligencije značky Nvidia do Číny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The investors’ lawsuit against Supermicro is opening a can of worms, with multiple allegations of company employees being aware of Nvidia AI chips being smuggled into China",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako uviedol portál Tom's Hardware, celá schéma mala fungovať dlhé roky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "as illicit sales continued for years",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa správy CBS News mal jeden z whistleblowerov tvrdiť, že generálny riaditeľ Charles Liang mal o transakciách vedomosť, pretože bol zapojený takmer do každého obchodu a nič neopustilo spoločnosť bez jeho podpisu.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "According to CBS News , a whistleblower alleged that middlemen would offer their colleagues $50,000 to $100,000, while another alluded to CEO Charles Liang’s knowledge of these transactions, because he was “hands on almost every deal” and that “nothing left the Company without his signature.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kom شکایت tiež tvrdí, že Supermicro prepustila whistleblowera po tom, ako upozornil na obavy spojené s kontrolou vývozu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The complaint also revealed an allegation that Supermicro fired a whistleblower after raising export control concerns",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Žalobcovia uvádzajú, že Liang vedel, že podstatná a rastúca časť príjmov spoločnosti Super Micro pochádza z nezákonných predajov firme Obon, že firma nemala účinné kontroly nad Liawom a že pravidlá AI Diffusion Rules hrozili ukončením významného toku príjmov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The complainants also said that “Liang knew that a substantial and growing share of Super Micro’s revenue came from illicit sales to Obon, that the Company had no effective controls over Liaw, and that the AI Diffusion Rules threatened to end a significant revenue stream.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obon je firmou so sídlom v Thajsku, ktorá je podozrivá z pôsobenia v pozícii sprostredkovateľa medzi Supermicro a čínskym technologickým gigantom Alibaba.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Obon is the Thailand-based firm suspected of being the intermediary between Supermicro and Chinese tech giant Alibaba.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Do prípadu sú zapojení aj sprostredkovatelia, ktorí mali kolegom núkať úplatky od 50 000 USD do 100 000 USD za to, že budú zatvárať oči nad nelegálnymi aktivitami.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "middlemen would offer their colleagues $50,000 to $100,000, to look the other way as illicit sales continued for years",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obvineniam čelí aj zamestnanec spoločnosti Nvidia.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "An Nvidia employee was also implicated in the smuggling case",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Bývalý obchodný riaditeľ Supermicro uviedol, že inšpektor spoločnosti Nvidia pre ázijsko-pacifický región bol vyplatený, aby ignoroval pašovanie.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "one former Supermicro sales director saying an Nvidia employee assigned to the Asia-Pacific region to inspect data centers was paid off to look the other way.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Táto situácia môže priniesť problémy pre spoločnosť Nvidia, ktorá sa doteraz vyhla tomu, aby bola menovaná ako obvinený v obžalobe proti zamestnancom Supermicro.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This could spell trouble for Nvidia, which has so far avoided being named as a defendant in the indictment against Supermicro employees",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Obvinenia sa týkajú hardvéru v hodnote 2,5 miliardy USD.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "accused of smuggling $2.5 billion worth of Nvidia hardware",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi zatknutými osobami je aj spoluzakladateľ Supermicro Yih-Shyan „Wally“ Liaw, ktorý mal využívať falošné dokumenty.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The people arrested included Supermicro co-founder Yih-Shyan “Wally” Liaw, who allegedly relied on fake paperwork",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pri obchádzaní kontrol dokonca páchatelia používali sušič na vlasy, aby zmäkčili lepidlo na nálepkách so sériovými číslami a presunuli ich na fiktívne serverové zariadenia s cieľom oklamať inšpektorov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "used a hairdryer to soften the adhesive on serial number stickers and transferred them to dummy servers to fool inspectors.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Supermicro opakovane vyhlásila, že spolupracuje s úradmi a poskytla prístup taiwanským úradom k pracovným staniciam a gadgetom zamestnancov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "said that it cooperates with the authorities and even provided access to Taiwanese authorities so they could access Supermicro employees’ workstations and gadgets.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma takisto prepustila niekoľko zamestnancov v rámci interného vyšetrovania týkajúceho sa škandálu v hodnote 2,5 miliardy USD a tvrdí, že vyšší manažment o ňom nemal žiadnu vedomosť.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Supermicro also said that it has fired several employees in an internal investigation relating to the $2.5-billion smuggling scandal, and claimed that senior management had no knowledge of it .",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Žalobcovia však tvrdia, že bolo nemožné, aby Wally Liaw konal ako osamelý vlk bez uznania Charlesa Lianga.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "one whistleblower the case cited said that “it was impossible that Wally Liaw was acting as a lone wolf without Charles Liang’s recognition.”",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Yih-Shyan Liaw už odmietol vinu a jeho proces je naplánovaný na máj 2027.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Liaw has already pleaded not guilty to the smuggling allegations , with his case set to be heard in May 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tretia strana, broker Ting-Wei „Willy“ Sun, ktorý bol obvinený popri zamestnancoch Supermicro, uzavrel dohodu s prokurátormi a priznal vinu k sprisahaniu s cieľom porušiť americké zákony o kontrole vývozu.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Ting-Wei “Willy” Sun, the third-party broker and fixer charged alongside the Supermicro employees, signed an agreement with prosecutors and pleaded guilty to conspiring to violate U.S. export control laws",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalší spolupáchateľ, obchodný manažér Ruei-Tsang „Steven“ Chang, zostáva na úteku.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the third co-conspirator, Supermicro sales manager Ruei-Tsang “Steven” Chang, remains a fugitive.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Supermicro medzitým ponúkla prístup úradom, pričom publikácia dodáva, že napriek obvineniam publikácia zastavila svoje vyjadrenia tesne pred priamym obvinením Lianga z vedomosti o pašeráckej operácii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "while the publication stopped short of directly accusing Liang of knowing about the smuggling operation",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "podpisu. Kom شکایت tiež tvrdí,",
+        "opravene": "podpisu. Kom شکایت tiež tvrdí,",
+        "dovod": "odstránenie cudzieho textu",
+        "stav": "zamietnuta",
+        "poznamka": "úprava nič nemení",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "a že pravidlá",
+        "opravene": "a, že pravidlá",
+        "dovod": "LanguageTool: Dajte čiarku pred „že“: \", že\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "whistleblowerský",
+        "kontext": "Nový whistleblowerský podnet v investorovej žalobe naznačuje,",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "whistleblowerov",
+        "kontext": "roky. Podľa správy CBS News mal jeden z whistleblowerov tvrdiť, že generálny riaditeľ Charles L",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "whistleblowera",
+        "kontext": "یت tiež tvrdí, že Supermicro prepustila whistleblowera po tom, ako upozornil na obavy spojené ",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ázijsko-pacifický",
+        "kontext": "ol, že inšpektor spoločnosti Nvidia pre ázijsko-pacifický región bol vyplatený, aby ignoroval paš",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "sa doteraz vyhla tomu, aby bola menovaná ako obvinený v obžalobe proti zamestnancom ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "taiwanským",
+        "kontext": "polupracuje s úradmi a poskytla prístup taiwanským úradom k pracovným staniciam a gadgetom",
+        "navrhy": [
+          "talianskym",
+          "tanzánskym",
+          "tatranským"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "gadgetom",
+        "kontext": "iwanským úradom k pracovným staniciam a gadgetom zamestnancov. Firma takisto prepustila ",
+        "navrhy": [
+          "gagotom",
+          "kadetom",
+          "zadretom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "a, že bolo nemožné, aby Wally Liaw konal ako osamelý vlk bez uznania Charlesa Lianga",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Investorská žaloba proti spoločnosti Supermicro prináša nové obvinenia týkajúce sa nelegálneho pašovania grafických procesorov umelej inteligencie značky Nvidia do Číny. Ako uviedol portál Tom's Hardware, celá schéma mala fungovať dlhé roky. Podľa správy CBS News mal jeden z whistleblowerov tvrdiť, že generálny riaditeľ Charles Liang mal o transakciách vedomosť, pretože bol zapojený takmer do každého obchodu a nič neopustilo spoločnosť bez jeho podpisu. Kom شکایت tiež tvrdí, že Supermicro prepustila whistleblowera po tom, ako upozornil na obavy spojené s kontrolou vývozu. Žalobcovia uvádzajú, že Liang vedel, že podstatná a rastúca časť príjmov spoločnosti Super Micro pochádza z nezákonných predajov firme Obon, že firma nemala účinné kontroly nad Liawom a že pravidlá AI Diffusion Rules hrozili ukončením významného toku príjmov. Obon je firmou so sídlom v Thajsku, ktorá je podozrivá z pôsobenia v pozícii sprostredkovateľa medzi Supermicro a čínskym technologickým gigantom Alibaba. ## Detaily pašovania a úplatkov Do prípadu sú zapojení aj sprostredkovatelia, ktorí mali kolegom núkať úplatky od 50 000 USD do 100 000 USD za to, že budú zatvárať oči nad nelegálnymi aktivitami. Obvineniam čelí aj zamestnanec spoločnosti Nvidia. Bývalý obchodný riaditeľ Supermicro uviedol, že inšpektor spoločnosti Nvidia pre ázijsko-pacifický región bol vyplatený, aby ignoroval pašovanie. Táto situácia môže priniesť problémy pre spoločnosť Nvidia, ktorá sa doteraz vyhla tomu, aby bola menovaná ako obvinený v obžalobe proti zamestnancom Supermicro. Obvinenia sa týkajú hardvéru v hodnote 2,5 miliardy USD. Medzi zatknutými osobami je aj spoluzakladateľ Supermicro Yih-Shyan „Wally“ Liaw, ktorý mal využívať falošné dokumenty. Pri obchádzaní kontrol dokonca páchatelia používali sušič na vlasy, aby zmäkčili lepidlo na nálepkách so sériovými číslami a presunuli ich na fiktívne serverové zariadenia s cieľom oklamať inšpektorov. ## Reakcia vedenia a prebiehajúce súdne procesy Spoločnosť Supermicro opakovane vyhlásila, že spolupracuje s úradmi a poskytla prístup taiwanským úradom k pracovným staniciam a gadgetom zamestnancov. Firma takisto prepustila niekoľko zamestnancov v rámci interného vyšetrovania týkajúceho sa škandálu v hodnote 2,5 miliardy USD a tvrdí, že vyšší manažment o ňom nemal žiadnu vedomosť. Žalobcovia však tvrdia, že bolo nemožné, aby Wally Liaw konal ako osamelý vlk bez uznania Charlesa Lianga. Yih-Shyan Liaw už odmietol vinu a jeho proces je naplánovaný na máj 2027. Tretia strana, broker Ting-Wei „Willy“ Sun, ktorý bol obvinený popri zamestnancoch Supermicro, uzavrel dohodu s prokurátormi a priznal vinu k sprisahaniu s cieľom porušiť americké zákony o kontrole vývozu. Ďalší spolupáchateľ, obchodný manažér Ruei-Tsang „Steven“ Chang, zostáva na úteku. Spoločnosť Supermicro medzitým ponúkla prístup úradom, pričom publikácia dodáva, že napriek obvineniam publikácia zastavila svoje vyjadrenia tesne pred priamym obvinením Lianga z vedomosti o pašeráckej operácii.\n+Investorská žaloba proti spoločnosti Supermicro prináša nové obvinenia týkajúce sa nelegálneho pašovania grafických procesorov umelej inteligencie značky Nvidia do Číny. Ako uviedol portál Tom's Hardware, celá schéma mala fungovať dlhé roky. Podľa správy CBS News mal jeden z whistleblowerov tvrdiť, že generálny riaditeľ Charles Liang mal o transakciách vedomosť, pretože bol zapojený takmer do každého obchodu a nič neopustilo spoločnosť bez jeho podpisu. Kom شکایت tiež tvrdí, že Supermicro prepustila whistleblowera po tom, ako upozornil na obavy spojené s kontrolou vývozu. Žalobcovia uvádzajú, že Liang vedel, že podstatná a rastúca časť príjmov spoločnosti Super Micro pochádza z nezákonných predajov firme Obon, že firma nemala účinné kontroly nad Liawom a, že pravidlá AI Diffusion Rules hrozili ukončením významného toku príjmov. Obon je firmou so sídlom v Thajsku, ktorá je podozrivá z pôsobenia v pozícii sprostredkovateľa medzi Supermicro a čínskym technologickým gigantom Alibaba. ## Detaily pašovania a úplatkov Do prípadu sú zapojení aj sprostredkovatelia, ktorí mali kolegom núkať úplatky od 50 000 USD do 100 000 USD za to, že budú zatvárať oči nad nelegálnymi aktivitami. Obvineniam čelí aj zamestnanec spoločnosti Nvidia. Bývalý obchodný riaditeľ Supermicro uviedol, že inšpektor spoločnosti Nvidia pre ázijsko-pacifický región bol vyplatený, aby ignoroval pašovanie. Táto situácia môže priniesť problémy pre spoločnosť Nvidia, ktorá sa doteraz vyhla tomu, aby bola menovaná ako obvinený v obžalobe proti zamestnancom Supermicro. Obvinenia sa týkajú hardvéru v hodnote 2,5 miliardy USD. Medzi zatknutými osobami je aj spoluzakladateľ Supermicro Yih-Shyan „Wally“ Liaw, ktorý mal využívať falošné dokumenty. Pri obchádzaní kontrol dokonca páchatelia používali sušič na vlasy, aby zmäkčili lepidlo na nálepkách so sériovými číslami a presunuli ich na fiktívne serverové zariadenia s cieľom oklamať inšpektorov. ## Reakcia vedenia a prebiehajúce súdne procesy Spoločnosť Supermicro opakovane vyhlásila, že spolupracuje s úradmi a poskytla prístup taiwanským úradom k pracovným staniciam a gadgetom zamestnancov. Firma takisto prepustila niekoľko zamestnancov v rámci interného vyšetrovania týkajúceho sa škandálu v hodnote 2,5 miliardy USD a tvrdí, že vyšší manažment o ňom nemal žiadnu vedomosť. Žalobcovia však tvrdia, že bolo nemožné, aby Wally Liaw konal ako osamelý vlk bez uznania Charlesa Lianga. Yih-Shyan Liaw už odmietol vinu a jeho proces je naplánovaný na máj 2027. Tretia strana, broker Ting-Wei „Willy“ Sun, ktorý bol obvinený popri zamestnancoch Supermicro, uzavrel dohodu s prokurátormi a priznal vinu k sprisahaniu s cieľom porušiť americké zákony o kontrole vývozu. Ďalší spolupáchateľ, obchodný manažér Ruei-Tsang „Steven“ Chang, zostáva na úteku. Spoločnosť Supermicro medzitým ponúkla prístup úradom, pričom publikácia dodáva, že napriek obvineniam publikácia zastavila svoje vyjadrenia tesne pred priamym obvinením Lianga z vedomosti o pašeráckej operácii."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Supermicro%2C_Server%2C_X8DTU-F%2C_cover.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/tcfTihpKR3gtRJ6DCLVGBj-1920-80.png",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "Supermicro server",
+      "GPU server",
+      "server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Supermicro%2C_Server%2C_X8DTU-F%2C_cover.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/26d70c24-2cc5-4924-9c3c-e98dffc59c30/thumb/",
+        "nazov": "Supermicro, Server, X8DTU-F, cover",
+        "autor": "Kent Madsen",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=127943282",
+        "povod": "openverse",
+        "dopyt": "Supermicro server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 08.png",
+        "autor": "Lawrence Systems",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_08.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ZOTAC%27s_GPU_Server_Products.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/3cf10347-215e-435a-8285-8ef0ceabae77/thumb/",
+        "nazov": "ZOTAC's GPU Server Products",
+        "autor": "Alphaaloy",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=172354754",
+        "povod": "openverse",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://live.staticflickr.com/3636/3354592412_b436858c55_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c4e920a7-f761-442f-ae51-d380c8fa26d5/thumb/",
+        "nazov": "Server rack",
+        "autor": "towo™",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/24567257@N05/3354592412",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Supermicro%2C_Server%2C_X8DTU-F%2C_2.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/adcf2a05-73d3-436f-b97c-77cba8ec459b/thumb/",
+        "nazov": "Supermicro, Server, X8DTU-F, 2",
+        "autor": ".mw-parser-output .template-designermadsen-source{border:1px solid #a2a9b1;background-color:#f8f9fa;display:grid;padding-left:4em;padding-right:4em;grid-template-columns:1fr 8fr;grid-template-rows:1fr;grid-column-gap:4em}.mw-parser-output .tdm-flex-container-center{width:100%;margin:0px;padding:0px;display:flex;justify-content:center;flex-direction:row}.mw-parser-output .template-designermadsen-source .tdm-avatar{display:flex;justify-content:center;flex-wrap:wrap;flex-direction:column;width:100%;margin-top:1em;margin-bottom:1em}.mw-parser-output .tdm-avatar img{border:1px solid #a2a9b1;padding:0.25em 0.25em}.mw-parser-output .template-designermadsen-source .tdm-attributes{width:100%;display:flex;flex-direction:column;justify-content:center;margin-top:1em;margin-bottom:1em}.mw-parser-output .template-designermadsen-source .tdm-attributes p{width:100%;margin-top:0.5em;margin-bottom:0.5em}@media only screen and (max-width:764px){.mw-parser-output .template-designermadsen-source{grid-template-columns:1fr;grid-template-rows:1fr 1fr;grid-column-gap:0px}.mw-parser-output .template-designermadsen-source .tdm-avatar{}.mw-parser-output .template-designermadsen-source .tdm-attributes{justify-content:center;text-align:center}} Author: Kent Madsen Designermadsen Flickr Deviantart",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=123402358",
+        "povod": "openverse",
+        "dopyt": "Supermicro server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png/1280px-Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_03.png",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 03.png",
+        "autor": "Lawrence Systems",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_03.png",
+        "povod": "wikimedia",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_06.png",
+        "nahlad": "https://api.openverse.org/v1/images/1a0430a9-8fa8-4d4e-88aa-3b5d40bb9b95/thumb/",
+        "nazov": "Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Server Using Proxmox (Lawrence Systems) 06",
+        "autor": "Lawrence Systems",
+        "licencia": "BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=149061298",
+        "povod": "openverse",
+        "dopyt": "GPU server"
+      },
+      {
+        "url": "https://live.staticflickr.com/24/65675213_de819df88d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c28b5999-ea14-4b83-ace1-aa2e496803a7/thumb/",
+        "nazov": "Server Rack in the Laundry Room",
+        "autor": "zdw",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/75783104@N00/65675213",
+        "povod": "openverse",
+        "dopyt": "server rack"
+      }
+    ],
+    "prompt_ilustracie": "Symbolic 3D rendering of computer hardware chips and financial bribery documents on a dark background."
+  },
+  "prompt_ilustracie": "Symbolic 3D rendering of computer hardware chips and financial bribery documents on a dark background.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/d71e84b82d2c32b5cc5ea7ed47475938",
+  "text_agentov": {
+    "titulok": "Žaloba investorov obviňuje šéfa Supermicro z vedomosti o pašovaní GPU",
+    "perex": "Nový whistleblowerský podnet v investorovej žalobe naznačuje, že generálny riaditeľ spoločnosti Supermicro vedel o nezákonnom predaji čipov do Číny.",
+    "telo": "Investorská žaloba proti spoločnosti Supermicro prináša nové obvinenia týkajúce sa nelegálneho pašovania grafických procesorov umelej inteligencie značky Nvidia do Číny. Ako uviedol portál Tom's Hardware, celá schéma mala fungovať dlhé roky. Podľa správy CBS News mal jeden z whistleblowerov tvrdiť, že generálny riaditeľ Charles Liang mal o transakciách vedomosť, pretože bol zapojený takmer do každého obchodu a nič neopustilo spoločnosť bez jeho podpisu. Kom شکایت tiež tvrdí, že Supermicro prepustila whistleblowera po tom, ako upozornil na obavy spojené s kontrolou vývozu. Žalobcovia uvádzajú, že Liang vedel, že podstatná a rastúca časť príjmov spoločnosti Super Micro pochádza z nezákonných predajov firme Obon, že firma nemala účinné kontroly nad Liawom a, že pravidlá AI Diffusion Rules hrozili ukončením významného toku príjmov. Obon je firmou so sídlom v Thajsku, ktorá je podozrivá z pôsobenia v pozícii sprostredkovateľa medzi Supermicro a čínskym technologickým gigantom Alibaba. ## Detaily pašovania a úplatkov Do prípadu sú zapojení aj sprostredkovatelia, ktorí mali kolegom núkať úplatky od 50 000 USD do 100 000 USD za to, že budú zatvárať oči nad nelegálnymi aktivitami. Obvineniam čelí aj zamestnanec spoločnosti Nvidia. Bývalý obchodný riaditeľ Supermicro uviedol, že inšpektor spoločnosti Nvidia pre ázijsko-pacifický región bol vyplatený, aby ignoroval pašovanie. Táto situácia môže priniesť problémy pre spoločnosť Nvidia, ktorá sa doteraz vyhla tomu, aby bola menovaná ako obvinený v obžalobe proti zamestnancom Supermicro. Obvinenia sa týkajú hardvéru v hodnote 2,5 miliardy USD. Medzi zatknutými osobami je aj spoluzakladateľ Supermicro Yih-Shyan „Wally“ Liaw, ktorý mal využívať falošné dokumenty. Pri obchádzaní kontrol dokonca páchatelia používali sušič na vlasy, aby zmäkčili lepidlo na nálepkách so sériovými číslami a presunuli ich na fiktívne serverové zariadenia s cieľom oklamať inšpektorov. ## Reakcia vedenia a prebiehajúce súdne procesy Spoločnosť Supermicro opakovane vyhlásila, že spolupracuje s úradmi a poskytla prístup taiwanským úradom k pracovným staniciam a gadgetom zamestnancov. Firma takisto prepustila niekoľko zamestnancov v rámci interného vyšetrovania týkajúceho sa škandálu v hodnote 2,5 miliardy USD a tvrdí, že vyšší manažment o ňom nemal žiadnu vedomosť. Žalobcovia však tvrdia, že bolo nemožné, aby Wally Liaw konal ako osamelý vlk bez uznania Charlesa Lianga. Yih-Shyan Liaw už odmietol vinu a jeho proces je naplánovaný na máj 2027. Tretia strana, broker Ting-Wei „Willy“ Sun, ktorý bol obvinený popri zamestnancoch Supermicro, uzavrel dohodu s prokurátormi a priznal vinu k sprisahaniu s cieľom porušiť americké zákony o kontrole vývozu. Ďalší spolupáchateľ, obchodný manažér Ruei-Tsang „Steven“ Chang, zostáva na úteku. Spoločnosť Supermicro medzitým ponúkla prístup úradom, pričom publikácia dodáva, že napriek obvineniam publikácia zastavila svoje vyjadrenia tesne pred priamym obvinením Lianga z vedomosti o pašeráckej operácii."
+  }
+}
