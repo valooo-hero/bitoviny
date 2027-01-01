@@ -1,0 +1,483 @@
+{
+  "slug": "americke-urady-potvrdili-slabiny-v-kryptografii-odhalene-umelou-inteligenciou",
+  "datum_sprav": "2026-12-31",
+  "dovod_vyberu": "AI odhaľuje slabiny v verejnej kryptografii, čo má zásadný dopad na bezpečnosť digitálnych komunikácií v EÚ.",
+  "poznamky_pre_editora": "Opravila som tvrdenie o spoločnostiach Anthropic a OpenAI, aby zodpovedalo zdroju (uvádzané ako údajný pôvodca správ), a vypustila nepodloženú časť o Slovensku a EÚ.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne preberá všetky podstatné informácie zo zdrojového článku bez akýchkoľvek významových chýb. Všetky overiteľné tvrdenia majú priamu a presnú oporu v texte.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 17,
+        "potvrdenych": 15,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 16,
+        "potvrdenych": 16,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 3,
+        "tvrdeni": 17,
+        "potvrdenych": 17,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Americké úrady potvrdili slabiny v kryptografii odhalené umelou inteligenciou",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "NSA, CISA a NIST varujú pred zraniteľnosťami",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "30. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "five U.S. federal agencies warned on December 30",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "päť popredných inštitúcií vrátane úradov ODNI, ONCD, NSA, CISA a NIST",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and National Institute of Standards and Technology (NIST)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vyhlásenie z 2. decembra",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "In a follow-up to a December 2 Joint Statement",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "hrozba pre tradičné metódy šifrovania nie je bezprostredná a rozšírená",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\"",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "štandard DSA, zastarané skupiny Diffie-Hellman, kryptografia založená na párovaní eliptických kriviek a algoritmy využívajúce eliptické krivky nad prvočíselnými poľami s výnimkou kriviek P-384 alebo P-521",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "mitigation of DSA , deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "RSA kryptografia, ktorá sa stále používa v službách ako Cloudflare Privacy Pass či iCloud Private Relay, sa v najnovšej správe nenachádzala",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "RSA cryptography , which is generally deprecated but still utilized in services like Cloudflare Privacy Pass and iCloud Private Relay, did not appear in the agencies' report.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nedávno objavené zraniteľnosti v RSA sa javili ako príliš nepraktické na uskutočnenie reálneho útoku",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Vulnerabilities recently discovered in RSA encryption , for example, appeared to be too impractical for an attack.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "zahrnutie algoritmu P-256 predstavuje významný zlom v doterajšom vývoji",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "though the inclusion of algorithms based on P-256 is a watershed moment.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "tvorí základ modernej bezpečnosti na internete, nachádza sa v hardvéri smartfónov či notebookov a chráni aj menšie zariadenia, akými sú Bluetooth slúchadlá alebo digitálne kľúče od automobilov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "P-256 is the backbone of modern cryptography — it's widely used by websites and institutions across the internet, it's built into smartphones and laptops at a hardware level, and it defends small devices that people rarely associate with cryptography, such as Bluetooth headphones or digital car keys.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pôvodné plány v roadmape NIST pritom počítali s vyradením P-256 a iných verejných kľúčových algoritmov až okolo roku 2035",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "NIST's roadmap previously projected that P-256 and other public-key algorithms should be disallowed by 2035.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cloudflare, Google a Mozilla zareagovali na situáciu s predstihom a už začiatkom decembra ohlásili skoršie termíny prechodu",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Several large companies, including Cloudflare, Google, and Mozilla, anticipated the P-256 recommendation and announced accelerated quantum-safe transition timelines in early December.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Chrome, Edge a Firefox plánujú prestať dôverovať certifikačným autoritám využívajúcim P-256 už 15. marca 2027",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Leading browsers, specifically Chrome, Edge, and Firefox, will no longer trust P-256 certificate authorities on March 15, 2027",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "o slabinách v public-key kryptografii mali údajne informovať spoločnosti ako Anthropic či OpenAI",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "public-key cryptography weaknesses reported by Anthropic or OpenAI",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "americká vláda nezverejnila, či tieto zraniteľnosti predstavujú formálne prelomenie alebo či ich útočníci vedia prakticky zneužiť",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The U.S. government did not reveal whether public-key cryptography weaknesses reported by Anthropic or OpenAI constitute a formal \"crack,\" or whether threat actors could utilize such weaknesses practically.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "menšie organizácie budú počas prechodného obdobia pravdepodobne potrebovať ďalšiu metodickú pomoc od Národného inštitútu pre štandardy a technológie a ďalších federálnych inštitúcií",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Smaller organizations will likely require guidance from NIST and other federal organizations during the PQC transition.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "na uskutočnenie reálneho útoky.",
+        "opravene": "na uskutočnenie reálneho útoku.",
+        "dovod": "gramatický pád",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "ako Bluetooth slúchadlá",
+        "opravene": "ako slúchadlá Bluetooth",
+        "dovod": "slovosled",
+        "stav": "nenajdena",
+        "poznamka": "úryvok sa v texte nenachádza",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "Firefox plánują prestať",
+        "opravene": "Firefox plánujú prestať",
+        "dovod": "diakritika",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "v public-key kryptografii",
+        "opravene": "v kryptografii s verejným kľúčom",
+        "dovod": "anglicizmus",
+        "stav": "zamietnuta",
+        "poznamka": "príliš veľká zmena, vyzerá to na prepis obsahu",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "postkvantové",
+        "kontext": "fii a žiadajú rýchlejší prechod na nové postkvantové štandardy.",
+        "navrhy": [
+          "post kvantové"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "postkvantovú",
+        "kontext": "ektor na výrazné urýchlenie prechodu na postkvantovú kryptografiu, hoci zároveň udržiavajú s",
+        "navrhy": [
+          "post kvantovú"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "mitigáciu",
+        "kontext": "ti, ktoré vyžadujú okamžitú pozornosť a mitigáciu. Medzi ohrozené kategórie patrí štandar",
+        "navrhy": [
+          "mitigácia"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prvočíselnými",
+        "kontext": "oritmy využívajúce eliptické krivky nad prvočíselnými poľami s výnimkou kriviek P-384 alebo P",
+        "navrhy": [
+          "prvo číselnými",
+          "prvočísel nými"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "rafia, ktorá sa stále používa v službách ako Cloudflare Privacy Pass či iCloud Priva",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "o objavené zraniteľnosti v RSA sa javili ako príliš nepraktické na uskutočnenie reál",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "významný",
+        "kontext": "\n\nZahrnutie algoritmu P-256 predstavuje významný zlom v doterajšom vývoji. Tento štandar",
+        "navrhy": [
+          "významnom"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (významný) \"významnom\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "smartfónov",
+        "kontext": "ti na internete, nachádza sa v hardvéri smartfónov či notebookov a chráni aj menšie zariad",
+        "navrhy": [
+          "Martinov",
+          "Marťanov",
+          "kartónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "roadmape",
+        "kontext": "afiou málokedy spájajú. Pôvodné plány v roadmape NIST pritom počítali s vyradením P-256 ",
+        "navrhy": [
+          "Radvane",
+          "Romane",
+          "radare"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "riešenia. Hlavné internetové prehliadače ako Chrome, Edge a Firefox plánujú prestať ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "public-key",
+        "kontext": " web k rýchlej adaptácii. O slabinách v public-key kryptografii mali údajne informovať spo",
+        "navrhy": [
+          "publicite",
+          "publicity",
+          "publicizmy"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "rafii mali údajne informovať spoločnosti ako Anthropic či OpenAI, avšak americká vlá",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -9 +9 @@\n-Nové varovanie presne špecifikuje oblasti, ktoré vyžadujú okamžitú pozornosť a mitigáciu. Medzi ohrozené kategórie patrí štandard DSA, zastarané skupiny Diffie-Hellman, kryptografia založená na párovaní eliptických kriviek a algoritmy využívajúce eliptické krivky nad prvočíselnými poľami s výnimkou kriviek P-384 alebo P-521. Samotná RSA kryptografia, ktorá sa stále používa v službách ako Cloudflare Privacy Pass či iCloud Private Relay, sa v najnovšej správe nenachádzala, pričom nedávno objavené zraniteľnosti v RSA sa javili ako príliš nepraktické na uskutočnenie reálneho útoky.\n+Nové varovanie presne špecifikuje oblasti, ktoré vyžadujú okamžitú pozornosť a mitigáciu. Medzi ohrozené kategórie patrí štandard DSA, zastarané skupiny Diffie-Hellman, kryptografia založená na párovaní eliptických kriviek a algoritmy využívajúce eliptické krivky nad prvočíselnými poľami s výnimkou kriviek P-384 alebo P-521. Samotná RSA kryptografia, ktorá sa stále používa v službách ako Cloudflare Privacy Pass či iCloud Private Relay, sa v najnovšej správe nenachádzala, pričom nedávno objavené zraniteľnosti v RSA sa javili ako príliš nepraktické na uskutočnenie reálneho útoku.\n@@ -15 +15 @@\n-Niektoré veľké technologické spoločnosti vrátane firiem Cloudflare, Google a Mozilla zareagovali na situáciu s predstihom a už začiatkom decembra ohlásili skoršie termíny prechodu na kvantovo bezpečné riešenia. Hlavné internetové prehliadače ako Chrome, Edge a Firefox plánują prestať dôverovať certifikačným autoritám využívajúcim P-256 už 15. marca 2027, čím prinútia celý web k rýchlej adaptácii. O slabinách v public-key kryptografii mali údajne informovať spoločnosti ako Anthropic či OpenAI, avšak americká vláda nezverejnila, či tieto zraniteľnosti predstavujú formálne prelomenie alebo či ich útočníci vedia prakticky zneužiť. Menšie organizácie budú počas prechodného obdobia pravdepodobne potrebovať ďalšiu metodickú pomoc od Národného inštitútu pre štandardy a technológie a ďalších federálnych inštitúcií.\n+Niektoré veľké technologické spoločnosti vrátane firiem Cloudflare, Google a Mozilla zareagovali na situáciu s predstihom a už začiatkom decembra ohlásili skoršie termíny prechodu na kvantovo bezpečné riešenia. Hlavné internetové prehliadače ako Chrome, Edge a Firefox plánujú prestať dôverovať certifikačným autoritám využívajúcim P-256 už 15. marca 2027, čím prinútia celý web k rýchlej adaptácii. O slabinách v public-key kryptografii mali údajne informovať spoločnosti ako Anthropic či OpenAI, avšak americká vláda nezverejnila, či tieto zraniteľnosti predstavujú formálne prelomenie alebo či ich útočníci vedia prakticky zneužiť. Menšie organizácie budú počas prechodného obdobia pravdepodobne potrebovať ďalšiu metodickú pomoc od Národného inštitútu pre štandardy a technológie a ďalších federálnych inštitúcií."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://live.staticflickr.com/23/29853810_57d94e782b_b.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Getty Images",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Fotografia agentúry alebo fotobanky (Getty)."
+      }
+    ],
+    "dopyty": [
+      "NSA building",
+      "cryptographic hardware",
+      "quantum computer"
+    ],
+    "alternativy": [
+      {
+        "url": "https://live.staticflickr.com/23/29853810_57d94e782b_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/94fa6820-ac48-42a2-a71f-7b52e732335a/thumb/",
+        "nazov": "NSA building",
+        "autor": "Josh Smith",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/56901372@N00/29853810",
+        "povod": "openverse",
+        "dopyt": "NSA building"
+      },
+      {
+        "url": "https://live.staticflickr.com/3283/2334027222_9b958e7d25_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/532b36a0-b7c0-4e89-8e2d-c2c5eab5ab8c/thumb/",
+        "nazov": "German / Deutsch Enigma Machine: World War II Museum, New Orleans, Lousiana, USA",
+        "autor": "Bogdan Migulski",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/20172348@N00/2334027222",
+        "povod": "openverse",
+        "dopyt": "cryptographic hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "nazov": "IQM Quantum Computer Espoo Finland.jpg",
+        "autor": "Ragsxl",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "povod": "wikimedia",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e7eb7c0b-87dd-4ce0-856b-1934932c8588/thumb/",
+        "nazov": "Quantum computing",
+        "autor": "kevin dooley",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/12836528@N00/35388675155",
+        "povod": "openverse",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/3822/33754144606_e639a03e2c_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/e773f1ad-a04d-4590-9c73-5cd69ff767ec/thumb/",
+        "nazov": "The NSA building in Tribeca",
+        "autor": "mild_swearwords",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/33008270@N00/33754144606",
+        "povod": "openverse",
+        "dopyt": "NSA building"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Roaming_Cryptographic_Authenticator.svg",
+        "nahlad": "https://api.openverse.org/v1/images/d8ff3b1a-fbfd-487a-b502-57e78f68ed51/thumb/",
+        "nazov": "Roaming Cryptographic Authenticator",
+        "autor": "Trscavo",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=81123350",
+        "povod": "openverse",
+        "dopyt": "cryptographic hardware"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg",
+        "nazov": "Quantum-computer-Chalmers 2017.jpg",
+        "autor": "Anita Fors (Chalmers)",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers_2017.jpg",
+        "povod": "wikimedia",
+        "dopyt": "quantum computer"
+      },
+      {
+        "url": "https://live.staticflickr.com/3798/14105339228_e6df180fd2_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ccb268ab-79f2-4fda-8012-559876c97aa4/thumb/",
+        "nazov": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing",
+        "autor": "jurvetson",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/44124348109@N01/14105339228",
+        "povod": "openverse",
+        "dopyt": "quantum computer"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic abstract representation of quantum computing and public-key cryptography vulnerability discovered by artificial intelligence."
+  },
+  "prompt_ilustracie": "A symbolic abstract representation of quantum computing and public-key cryptography vulnerability discovered by artificial intelligence.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/f663b6d23fe021ce076d425212cca3bc",
+  "text_agentov": {
+    "titulok": "Americké úrady potvrdili slabiny v kryptografii odhalené umelou inteligenciou",
+    "perex": "NSA, CISA a NIST varujú pred zraniteľnosťami v súčasnej verejnej kryptografii a žiadajú rýchlejší prechod na nové postkvantové štandardy.",
+    "telo": "Americké federálne úrady vydali varovanie týkajúce sa bezpečnosti súčasných šifrovacích metód. Podľa spoločného vyhlásenia, ktoré 30. decembra zverejnilo päť popredných inštitúcií vrátane úradov ODNI, ONCD, NSA, CISA a NIST v nadväznosti na skoršie vyhlásenie z 2. decembra, pokročilá umelá inteligencia odhalila doteraz nezverejnené slabiny v systémoch verejnej kryptografie. Úrady preto vyzvali súkromný sektor na výrazné urýchlenie prechodu na postkvantovú kryptografiu, hoci zároveň udržiavajú stanovisko, že hrozba pre tradičné metódy šifrovania nie je bezprostredná a rozšírená.\n\n## Ohrozené algoritmy a štandardy\n\nNové varovanie presne špecifikuje oblasti, ktoré vyžadujú okamžitú pozornosť a mitigáciu. Medzi ohrozené kategórie patrí štandard DSA, zastarané skupiny Diffie-Hellman, kryptografia založená na párovaní eliptických kriviek a algoritmy využívajúce eliptické krivky nad prvočíselnými poľami s výnimkou kriviek P-384 alebo P-521. Samotná RSA kryptografia, ktorá sa stále používa v službách ako Cloudflare Privacy Pass či iCloud Private Relay, sa v najnovšej správe nenachádzala, pričom nedávno objavené zraniteľnosti v RSA sa javili ako príliš nepraktické na uskutočnenie reálneho útoku.\n\nZahrnutie algoritmu P-256 predstavuje významný zlom v doterajšom vývoji. Tento štandard tvorí základ modernej bezpečnosti na internete, nachádza sa v hardvéri smartfónov či notebookov a chráni aj menšie zariadenia, akými sú Bluetooth slúchadlá alebo digitálne kľúče od automobilov, ktoré ľudia s kryptografiou málokedy spájajú. Pôvodné plány v roadmape NIST pritom počítali s vyradením P-256 a iných verejných kľúčových algoritmov až okolo roku 2035. Aktuálny postoj vládnych orgánov však naznačuje obavy, ktoré si vyžadujú podstatne rýchlejší, hoci neformálny harmonogram prechodu.\n\n## Reakcia technologického priemyslu\n\nNiektoré veľké technologické spoločnosti vrátane firiem Cloudflare, Google a Mozilla zareagovali na situáciu s predstihom a už začiatkom decembra ohlásili skoršie termíny prechodu na kvantovo bezpečné riešenia. Hlavné internetové prehliadače ako Chrome, Edge a Firefox plánujú prestať dôverovať certifikačným autoritám využívajúcim P-256 už 15. marca 2027, čím prinútia celý web k rýchlej adaptácii. O slabinách v public-key kryptografii mali údajne informovať spoločnosti ako Anthropic či OpenAI, avšak americká vláda nezverejnila, či tieto zraniteľnosti predstavujú formálne prelomenie alebo či ich útočníci vedia prakticky zneužiť. Menšie organizácie budú počas prechodného obdobia pravdepodobne potrebovať ďalšiu metodickú pomoc od Národného inštitútu pre štandardy a technológie a ďalších federálnych inštitúcií."
+  }
+}
