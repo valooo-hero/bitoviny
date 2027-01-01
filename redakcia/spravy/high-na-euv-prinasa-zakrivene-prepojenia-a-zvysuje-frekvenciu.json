@@ -1,0 +1,654 @@
+{
+  "slug": "high-na-euv-prinasa-zakrivene-prepojenia-a-zvysuje-frekvenciu",
+  "datum_sprav": "2026-12-31",
+  "dovod_vyberu": "Nová technológia High‑NA EUV umožňuje zakrivené prepojenia čipov a zvyšuje frekvencie, čo posúva európsky polovodičový priemysel dopredu.",
+  "poznamky_pre_editora": "Doplnil som detailné názvy metód vícenásobného vzorovania (LELE, SADP, SAQP), presné čísla k rozmerom a roztečiam (18nm rozteč, 13nm tip-to-tip, 43nm lokálny rozmer, 1,2 mm kumulatívna dĺžka) a zmienku o názore odborníka @lithos_graphein ohľadom možných defektov, všetko priamo zo zdroja Tom's Hardware.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne odráža všetky faktografické údaje zo zdrojového článku. Žiadne významné chyby ani nepodložené tvrdenia sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 23,
+        "potvrdenych": 23,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Pre porovnanie, bežná 0.33 NA EUV expozícia obvykle poskytuje 32nm rozteč.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „a conventional 0.33 NA EUV exposure typically gives a 32-nm pitch“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Spoločnosti Samsung, imec a ASML úspešne otestovali zakrivené kovové prepojenia vytvorené pomocou litografie High-NA EUV, čo prináša nárast frekvencie čipov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects... printed in a single exposure of a High-NA EUV scanner",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosti Samsung Electronics, imec a ASML nedávno predviedli komplexné zakrivené kovové prepojenia",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vodiče, ktoré sa vedia ohýbať namiesto bežného využívania výhradne rovných čiar označovaných ako štýl Manhattan",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "wiring that can bend, instead of running only using straight lines (commonly called Manhattan-style layouts)",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vytvorené v jedinej expozícii skenera High-NA EUV.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "printed in a single exposure of a High-NA EUV scanner",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento pokrok prináša nielen väčšiu slobodu pre konštruktérov čipov, ale podľa skorých údajov aj mierne zvýšenie ich výkonu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "This curvilinear metal interconnect might also unlock further freedom for chipmakers to innovate on designs, and according to early figures, make chips ever so slightly faster.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Keď rozteč kovových čiar klesne pod rozlíšenie litografického skenera, výrobcovia musia používať techniky ako LELE, teda Litho-Etch-Litho-Etch, kde sú susedné kovové trate priradené k rôznym maskám.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "When the pitch of metal lines falls below the resolution of a lithography scanner, chipmakers must use techniques such as: LELE (Litho-Etch-Litho-Etch) : adjacent metal tracks are assigned to different masks.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ďalšími možnosťami sú SADP, čiže Self-Aligned Double Patterning, a SAQP, teda Self-Aligned Quadruple Patterning, ktoré zdvojnásobujú alebo štvornásobne zvyšujú hustotu čiar pomocou dištančných vložiek.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "SADP (Self-Aligned Double Patterning) : spacer-based pattern formation doubles line density. SAQP (Self-Aligned Quadruple Patterning) : additional spacer formation quadruples line density.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tieto metódy síce predĺžili životnosť starších postupov DUV na 7nm uzly a konvenčnej EUV litografie s numerickou apertúrou 0.33 až do pod2nm technológií",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "extended the use of DUV to 7nm-class nodes and conventional EUV lithography with a 0.33 numerical aperture (NA) all the way to sub-2nm-class technology",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "vynucovali si pravidelné paralelné kovové trate a rovné usporiadanie, aby sa predišlo komplikáciám pri rozklade masiek a kontrole prekrývania.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "favor regular, parallel metal tracks and impose restrictive design rules. Since bends, branches, and connections between adjacent tracks complicate mask decomposition, overlay control",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prepojenie susedných tratí si preto často vyžadovalo využitie kovovej trate na inej vrstve a dvoch prepojovacích otvorov, čo predlžovalo elektrické dráhy a komplikovalo štruktúru čipu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "to connect two adjacent metal tracks, designers typically have to use a metal track on another layer and two vias, which increases electrical path lengths",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nevýhodou bol taktiež takzvaný pitch walk, teda systematické odchýlky vo vzdialenostiach medzi traťami, ktoré ovplyvňujú elektrické charakteristiky aj procesné marže.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "pitch walk — systematic variations in the distance between adjacent metal tracks that affect both electrical characteristics and lithographic process margins.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Skenery s numerickou apertúrou 0.55 prinášajú podstatne vyššie optické rozlíšenie než ich predchodcovia.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "With a numerical aperture of 0.55, High-NA EUV lithography scanners offer considerably higher optical resolution than their predecessors.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vďaka tomu dokážu opäť zaviesť dvojrozmerné geometrie prepojení do najjemnejších kovových vrstiev bez potreby viacerých expozícií.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "They can reintroduce complex two-dimensional interconnect geometries into the most aggressively scaled metal layers without multiple exposures.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Organizácia imec považuje 18nm rozteč vrstvy metal-0 za predpoklad pre svoje technológie logických procesov A10 triedy 1nm.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Imec regards an 18nm pitch of the metal-0 (M0) layer as a prerequisite for its A10 (1nm-class) and subsequent logic process technologies.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "S jedinou 0.55 NA EUV expozíciou predviedli usporiadania s 18nm roztečou, ktoré spĺňajú návrhové ciele pomeru 3:2, s ilustrovanou 13nm vzdialenosťou medzi špičkami a 43nm lokálnym rozmerom prvku.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "With a single 0.55 NA EUV exposure, the researchers demonstrated 18nm-pitch layouts that meet 3:2 gear-ratio design targets, with an illustrated 13nm tip-to-tip (T2T) spacing and a 43nm local feature dimension.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre porovnanie, bežná 0.33 NA EUV expozícia obvykle poskytuje 32nm rozteč.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "a conventional 0.33 NA EUV exposure typically gives a 32-nm pitch",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Štúdia organizácie imec týkajúca sa bloku Arm Cortex s M0 prepojeniami pre technológiu A10 ukázala približne 2,5-percentný nárast frekvencie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "An imec design study of an Arm Cortex block with curvilinear M0 interconnects for imec's A10 (1nm-class) technology indicated an approximately 2.5% frequency gain.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výskumníci taktiež preukázali výrazné zväčšenie procesnej marže pre vzorovú zakrivenú geometriu",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The researchers also demonstrated a considerable increase in the lithographic process margin for an example curvilinear geometry.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "a predviedli bezdefektné testovacie štruktúry ruténiových prepojení s 18nm roztečou a kumulatívnou dĺžkou kovovej línie 1,2 mm na viacerých čipoch.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Furthermore, the partners demonstrated defect-free 18nm metal pitch ruthenium interconnect test structures with a cumulative metal line length of 1.2 mm per test structure type on multiple dies.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Partneri využili jedinú High-NA EUV expozíciu spolu s darkfield fotomaskou, negatívnym kovovo-oxidovým rezistom a suchým vývojom, čím vyprodukovali menovite 9nm široké kovové línie.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Samsung, imec, and ASML used a single High-NA EUV exposure with a darkfield photomask, a dry-deposited metal oxide resist (MOR), and dry development to produce nominally 9nm-wide metal lines at an 18nm pitch.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Suchý vývoj zmierňuje riziko kolapsu vzoru v dôsledku kapilárnych síl.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Dry development mitigates the risk of pattern collapse due to capillary forces",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hoci odborníci, ako napríklad veterán priemyslu vystupujúci pod menom @lithos_graphein, upozorňujú, že komplexné zakrivené usporiadania môžu byť naďalej náchylné na defekty a chyby vzorovania, ide o významný krok vpred.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "complex curvilinear layouts seemingly remain susceptible to pattern defects, as noted by semiconductor industry veteran @lithos_graphein",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predstavený proces zostáva zatiaľ v experimentálnej rovine a otázka jeho nasadenia do sériovej veľkovýroby čipov zostáva otvorená.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "The demonstrated process remains experimental, and whether it will ever be adopted for high-volume chip production",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "až do pod2nm technológií, no",
+        "opravene": "až do pod 2nm technológií, no",
+        "dovod": "medzera za predponou",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      },
+      {
+        "pole": "telo",
+        "povodne": "približne 2,5-percentný nárast",
+        "opravene": "približne 2,5 % nárast",
+        "dovod": "medzera pred znakom percenta",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "gemini-3.5-flash-lite (google)"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "imec",
+        "kontext": "Spoločnosti Samsung, imec a ASML úspešne otestovali zakrivené kov",
+        "navrhy": [
+          "Imeľ",
+          "MEC",
+          "imel"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "imec",
+        "kontext": "sorov. Spoločnosti Samsung Electronics, imec a ASML nedávno predviedli komplexné zak",
+        "navrhy": [
+          "Imeľ",
+          "MEC",
+          "imel"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "vania výhradne rovných čiar označovaných ako štýl Manhattan, vytvorené v jedinej exp",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "nera, výrobcovia musia používať techniky ako LELE, teda Litho-Etch-Litho-Etch, kde s",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vložiek",
+        "kontext": "vyšujú hustotu čiar pomocou dištančných vložiek.\n\nTieto metódy síce predĺžili životnosť",
+        "navrhy": [
+          "úložiek"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "apertúrou",
+        "kontext": " konvenčnej EUV litografie s numerickou apertúrou 0.33 až do pod 2nm technológií, no záro",
+        "navrhy": [
+          "apretúrou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "prepojovacích",
+        "kontext": "ie kovovej trate na inej vrstve a dvoch prepojovacích otvorov, čo predlžovalo elektrické dráh",
+        "navrhy": [
+          "prepojovačoch",
+          "pripojovacích"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "pitch",
+        "kontext": "ru čipu. Nevýhodou bol taktiež takzvaný pitch walk, teda systematické odchýlky vo vzd",
+        "navrhy": [
+          "pich"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "walk",
+        "kontext": "u. Nevýhodou bol taktiež takzvaný pitch walk, teda systematické odchýlky vo vzdialen",
+        "navrhy": [
+          "hálk",
+          "kalk",
+          "talk"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "marže",
+        "kontext": " elektrické charakteristiky aj procesné marže.\n\n## Výhody technológie High-NA EUV\n\nSk",
+        "navrhy": [
+          "Mare",
+          "Marie",
+          "Marne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "apertúrou",
+        "kontext": "lógie High-NA EUV\n\nSkenery s numerickou apertúrou 0.55 prinášajú podstatne vyššie optické",
+        "navrhy": [
+          "apretúrou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "vyššie",
+        "kontext": "ckou apertúrou 0.55 prinášajú podstatne vyššie optické rozlíšenie než ich predchodcovi",
+        "navrhy": [
+          "vysoké"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (vyššie) \"vysoké\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "najjemnejších",
+        "kontext": "esť dvojrozmerné geometrie prepojení do najjemnejších kovových vrstiev bez potreby viacerých ",
+        "navrhy": [
+          "jemných"
+        ],
+        "dovod": "Nespravny tvar prídavného mena (najjemnejších) \"jemných\""
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "imec",
+        "kontext": "otreby viacerých expozícií. Organizácia imec považuje 18nm rozteč vrstvy metal-0 za ",
+        "navrhy": [
+          "Imeľ",
+          "MEC",
+          "imel"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "roztečou",
+        "kontext": "pozíciou predviedli usporiadania s 18nm roztečou, ktoré spĺňajú návrhové ciele pomeru 3:",
+        "navrhy": [
+          "roztečú",
+          "rozteč ou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "imec",
+        "kontext": "kytuje 32nm rozteč.\n\nŠtúdia organizácie imec týkajúca sa bloku Arm Cortex s M0 prepo",
+        "navrhy": [
+          "Imeľ",
+          "MEC",
+          "imel"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "marže",
+        "kontext": " preukázali výrazné zväčšenie procesnej marže pre vzorovú zakrivenú geometriu a predv",
+        "navrhy": [
+          "Mare",
+          "Marie",
+          "Marne"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "bezdefektné",
+        "kontext": "zorovú zakrivenú geometriu a predviedli bezdefektné testovacie štruktúry ruténiových prepoj",
+        "navrhy": [
+          "bez defektné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "ruténiových",
+        "kontext": "viedli bezdefektné testovacie štruktúry ruténiových prepojení s 18nm roztečou a kumulatívno",
+        "navrhy": [
+          "rutinových",
+          "ružencových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "roztečou",
+        "kontext": " štruktúry ruténiových prepojení s 18nm roztečou a kumulatívnou dĺžkou kovovej línie 1,2",
+        "navrhy": [
+          "roztečú",
+          "rozteč ou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "darkfield",
+        "kontext": "li jedinú High-NA EUV expozíciu spolu s darkfield fotomaskou, negatívnym kovovo-oxidovým ",
+        "navrhy": [
+          "Barnfield",
+          "Garfield",
+          "Mark Field"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "fotomaskou",
+        "kontext": "High-NA EUV expozíciu spolu s darkfield fotomaskou, negatívnym kovovo-oxidovým rezistom a ",
+        "navrhy": [
+          "foto maskou"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "kovovo-oxidovým",
+        "kontext": "polu s darkfield fotomaskou, negatívnym kovovo-oxidovým rezistom a suchým vývojom, čím vyproduk",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rezistom",
+        "kontext": " fotomaskou, negatívnym kovovo-oxidovým rezistom a suchým vývojom, čím vyprodukovali men",
+        "navrhy": [
+          "rezistor",
+          "režistov",
+          "rez istom"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "@lithos_graphein",
+        "kontext": "veterán priemyslu vystupujúci pod menom @lithos_graphein, upozorňujú, že komplexné zakrivené usp",
+        "navrhy": [],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -11 +11 @@\n-Tieto metódy síce predĺžili životnosť starších postupov DUV na 7nm uzly a konvenčnej EUV litografie s numerickou apertúrou 0.33 až do pod2nm technológií, no zároveň výrazne obmedzili dizajn čipov. Vynucovali si pravidelné paralelné kovové trate a rovné usporiadanie, aby sa predišlo komplikáciám pri rozklade masiek a kontrole prekrývania. Prepojenie susedných tratí si preto často vyžadovalo využitie kovovej trate na inej vrstve a dvoch prepojovacích otvorov, čo predlžovalo elektrické dráhy a komplikovalo štruktúru čipu. Nevýhodou bol taktiež takzvaný pitch walk, teda systematické odchýlky vo vzdialenostiach medzi traťami, ktoré ovplyvňujú elektrické charakteristiky aj procesné marže.\n+Tieto metódy síce predĺžili životnosť starších postupov DUV na 7nm uzly a konvenčnej EUV litografie s numerickou apertúrou 0.33 až do pod 2nm technológií, no zároveň výrazne obmedzili dizajn čipov. Vynucovali si pravidelné paralelné kovové trate a rovné usporiadanie, aby sa predišlo komplikáciám pri rozklade masiek a kontrole prekrývania. Prepojenie susedných tratí si preto často vyžadovalo využitie kovovej trate na inej vrstve a dvoch prepojovacích otvorov, čo predlžovalo elektrické dráhy a komplikovalo štruktúru čipu. Nevýhodou bol taktiež takzvaný pitch walk, teda systematické odchýlky vo vzdialenostiach medzi traťami, ktoré ovplyvňujú elektrické charakteristiky aj procesné marže.\n@@ -17 +17 @@\n-Štúdia organizácie imec týkajúca sa bloku Arm Cortex s M0 prepojeniami pre technológiu A10 ukázala približne 2,5-percentný nárast frekvencie. Výskumníci taktiež preukázali výrazné zväčšenie procesnej marže pre vzorovú zakrivenú geometriu a predviedli bezdefektné testovacie štruktúry ruténiových prepojení s 18nm roztečou a kumulatívnou dĺžkou kovovej línie 1,2 mm na viacerých čipoch. Partneri využili jedinú High-NA EUV expozíciu spolu s darkfield fotomaskou, negatívnym kovovo-oxidovým rezistom a suchým vývojom, čím vyprodukovali menovite 9nm široké kovové línie. Suchý vývoj zmierňuje riziko kolapsu vzoru v dôsledku kapilárnych síl. Hoci odborníci, ako napríklad veterán priemyslu vystupujúci pod menom @lithos_graphein, upozorňujú, že komplexné zakrivené usporiadania môžu byť naďalej náchylné na defekty a chyby vzorovania, ide o významný krok vpred.\n+Štúdia organizácie imec týkajúca sa bloku Arm Cortex s M0 prepojeniami pre technológiu A10 ukázala približne 2,5 % nárast frekvencie. Výskumníci taktiež preukázali výrazné zväčšenie procesnej marže pre vzorovú zakrivenú geometriu a predviedli bezdefektné testovacie štruktúry ruténiových prepojení s 18nm roztečou a kumulatívnou dĺžkou kovovej línie 1,2 mm na viacerých čipoch. Partneri využili jedinú High-NA EUV expozíciu spolu s darkfield fotomaskou, negatívnym kovovo-oxidovým rezistom a suchým vývojom, čím vyprodukovali menovite 9nm široké kovové línie. Suchý vývoj zmierňuje riziko kolapsu vzoru v dôsledku kapilárnych síl. Hoci odborníci, ako napríklad veterán priemyslu vystupujúci pod menom @lithos_graphein, upozorňujú, že komplexné zakrivené usporiadania môžu byť naďalej náchylné na defekty a chyby vzorovania, ide o významný krok vpred."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "povodny",
+      "url": "https://cdn.mos.cms.futurecdn.net/pSy7xJedzqveFGvQJgoiTj-1920-80.jpg",
+      "poznamka": "Pravdepodobne tlačový materiál. Editor musí potvrdiť pôvod."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/pSy7xJedzqveFGvQJgoiTj-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "ASML",
+        "licencia": "",
+        "zaradenie": "tlacove",
+        "dovod": "Kredit uvádza firmu, o ktorej je článok (ASML): pravdepodobne tlačový materiál."
+      }
+    ],
+    "dopyty": [
+      "ASML EUV",
+      "EUV lithography",
+      "semiconductor fab"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/ASML_2014_EUV_tool_roadmap.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/4f/ASML_2014_EUV_tool_roadmap.png",
+        "nazov": "ASML 2014 EUV tool roadmap.png",
+        "autor": "Guiding light",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ASML_2014_EUV_tool_roadmap.png",
+        "povod": "wikimedia",
+        "dopyt": "ASML EUV"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/ASML_EUV_Throughput_vs_Source_Power.png",
+        "nahlad": "https://api.openverse.org/v1/images/f504fe7f-286c-4292-8a48-4b64e4404923/thumb/",
+        "nazov": "ASML EUV Throughput vs Source Power",
+        "autor": "Guiding light",
+        "licencia": "BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=47217583",
+        "povod": "openverse",
+        "dopyt": "ASML EUV"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Electron_travel_%28Monte_Carlo%29.png",
+        "nahlad": "https://api.openverse.org/v1/images/895008a0-4fd1-4aa5-ae8b-f742c19da863/thumb/",
+        "nazov": "Electron travel (Monte Carlo)",
+        "autor": "Guiding light",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=88859118",
+        "povod": "openverse",
+        "dopyt": "EUV lithography"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/ASML_EUVL_blurred_NILS.PNG",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/4a/ASML_EUVL_blurred_NILS.PNG",
+        "nazov": "ASML EUVL blurred NILS.PNG",
+        "autor": "Guiding light at English Wikipedia",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:ASML_EUVL_blurred_NILS.PNG",
+        "povod": "wikimedia",
+        "dopyt": "ASML EUV"
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/53422037974_a5c5dbdd2b_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/ae89ca9a-51a0-47b1-8599-5a06b7693248/thumb/",
+        "nazov": "ASML: Advanced Semiconductor Materials Lithography",
+        "autor": "dullhunk",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/14829735@N00/53422037974",
+        "povod": "openverse",
+        "dopyt": "ASML EUV"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Rotated_EUV_illumination_through_slit.png",
+        "nahlad": "https://api.openverse.org/v1/images/c947454b-e9e8-456e-ac42-d1b9c5db8bbb/thumb/",
+        "nazov": "Rotated EUV illumination through slit",
+        "autor": "Guiding light",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=81490186",
+        "povod": "openverse",
+        "dopyt": "EUV lithography"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EUV_resist_shot_noise.png",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/5/57/EUV_resist_shot_noise.png",
+        "nazov": "EUV resist shot noise.png",
+        "autor": "Guiding light",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:EUV_resist_shot_noise.png",
+        "povod": "wikimedia",
+        "dopyt": "ASML EUV"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Defocus_pattern_shift_vs_wavelength.png",
+        "nahlad": "https://api.openverse.org/v1/images/c42df4c2-6318-4105-aa9b-9c39221b7b2e/thumb/",
+        "nazov": "Defocus pattern shift vs wavelength",
+        "autor": "Guiding light",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=88859135",
+        "povod": "openverse",
+        "dopyt": "EUV lithography"
+      }
+    ],
+    "prompt_ilustracie": "A futuristic semiconductor silicon wafer glowing with advanced curved nanoscale metal interconnects under a high-precision EUV lithography laser beam."
+  },
+  "prompt_ilustracie": "A futuristic semiconductor silicon wafer glowing with advanced curved nanoscale metal interconnects under a high-precision EUV lithography laser beam.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/ff4aac5243cb53e7ee985532f9ec23c5",
+  "text_agentov": {
+    "titulok": "High-NA EUV prináša zakrivené prepojenia a zvyšuje frekvenciu",
+    "perex": "Spoločnosti Samsung, imec a ASML úspešne otestovali zakrivené kovové prepojenia vytvorené pomocou litografie High-NA EUV, čo prináša nárast frekvencie čipov.",
+    "telo": "Nová technológia v oblasti výrobnej litografie otvára dvere k flexibilnejšiemu navrhovaniu procesorov. Spoločnosti Samsung Electronics, imec a ASML nedávno predviedli komplexné zakrivené kovové prepojenia, teda vodiče, ktoré sa vedia ohýbať namiesto bežného využívania výhradne rovných čiar označovaných ako štýl Manhattan, vytvorené v jedinej expozícii skenera High-NA EUV. Tento pokrok prináša nielen väčšiu slobodu pre konštruktérov čipov, ale podľa skorých údajov aj mierne zvýšenie ich výkonu.\n\n## Obmedzenia starších metód\n\nVývoj polovodičových technológií dlho narážal na limity fotolitografie, čo viedlo k nutnosti využívať techniky viacnásobného vzorovania na dosiahnutie cieľovej hustoty prepojení. Keď rozteč kovových čiar klesne pod rozlíšenie litografického skenera, výrobcovia musia používať techniky ako LELE, teda Litho-Etch-Litho-Etch, kde sú susedné kovové trate priradené k rôznym maskám. Ďalšími možnosťami sú SADP, čiže Self-Aligned Double Patterning, a SAQP, teda Self-Aligned Quadruple Patterning, ktoré zdvojnásobujú alebo štvornásobne zvyšujú hustotu čiar pomocou dištančných vložiek.\n\nTieto metódy síce predĺžili životnosť starších postupov DUV na 7nm uzly a konvenčnej EUV litografie s numerickou apertúrou 0.33 až do pod 2nm technológií, no zároveň výrazne obmedzili dizajn čipov. Vynucovali si pravidelné paralelné kovové trate a rovné usporiadanie, aby sa predišlo komplikáciám pri rozklade masiek a kontrole prekrývania. Prepojenie susedných tratí si preto často vyžadovalo využitie kovovej trate na inej vrstve a dvoch prepojovacích otvorov, čo predlžovalo elektrické dráhy a komplikovalo štruktúru čipu. Nevýhodou bol taktiež takzvaný pitch walk, teda systematické odchýlky vo vzdialenostiach medzi traťami, ktoré ovplyvňujú elektrické charakteristiky aj procesné marže.\n\n## Výhody technológie High-NA EUV\n\nSkenery s numerickou apertúrou 0.55 prinášajú podstatne vyššie optické rozlíšenie než ich predchodcovia. Vďaka tomu dokážu opäť zaviesť dvojrozmerné geometrie prepojení do najjemnejších kovových vrstiev bez potreby viacerých expozícií. Organizácia imec považuje 18nm rozteč vrstvy metal-0 za predpoklad pre svoje technológie logických procesov A10 triedy 1nm. S jedinou 0.55 NA EUV expozíciou predviedli usporiadania s 18nm roztečou, ktoré spĺňajú návrhové ciele pomeru 3:2, s ilustrovanou 13nm vzdialenosťou medzi špičkami a 43nm lokálnym rozmerom prvku. Pre porovnanie, bežná 0.33 NA EUV expozícia obvykle poskytuje 32nm rozteč.\n\nŠtúdia organizácie imec týkajúca sa bloku Arm Cortex s M0 prepojeniami pre technológiu A10 ukázala približne 2,5 % nárast frekvencie. Výskumníci taktiež preukázali výrazné zväčšenie procesnej marže pre vzorovú zakrivenú geometriu a predviedli bezdefektné testovacie štruktúry ruténiových prepojení s 18nm roztečou a kumulatívnou dĺžkou kovovej línie 1,2 mm na viacerých čipoch. Partneri využili jedinú High-NA EUV expozíciu spolu s darkfield fotomaskou, negatívnym kovovo-oxidovým rezistom a suchým vývojom, čím vyprodukovali menovite 9nm široké kovové línie. Suchý vývoj zmierňuje riziko kolapsu vzoru v dôsledku kapilárnych síl. Hoci odborníci, ako napríklad veterán priemyslu vystupujúci pod menom @lithos_graphein, upozorňujú, že komplexné zakrivené usporiadania môžu byť naďalej náchylné na defekty a chyby vzorovania, ide o významný krok vpred.\n\n## Čo to znamená do budúcna\n\nPredstavený proces zostáva zatiaľ v experimentálnej rovine a otázka jeho nasadenia do sériovej veľkovýroby čipov zostáva otvorená. Napriek tomu technológia ukazuje smer, akým by sa polovodičový priemysel mohol uberať pri ďalšom zmenšovaní tranzistorov a prekonávaní tradičných geometrických obmedzení."
+  }
+}
