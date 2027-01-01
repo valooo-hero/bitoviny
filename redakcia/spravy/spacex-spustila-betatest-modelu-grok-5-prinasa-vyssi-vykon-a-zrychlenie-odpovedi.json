@@ -1,0 +1,453 @@
+{
+  "slug": "spacex-spustila-betatest-modelu-grok-5-prinasa-vyssi-vykon-a-zrychlenie-odpovedi",
+  "datum_sprav": "2026-12-31",
+  "dovod_vyberu": "SpaceX spúšťa beta verziu AI Grok 5, čo je významný krok v rozvoji AI mimo tradičných technologických gigantov.",
+  "poznamky_pre_editora": "Opravené nálezy factcheckera: 1. Upravená formulácia o Claude Opus 5.6 – odstránené nepodložené tvrdenie o najvyššom skóre, uvedené presne podľa zdroja, že dosiahol skóre 65. 2. Zmenené „v priebehu mesiaca“ na presný preklad „začiatkom mesiaca“. 3. Vypustená nepodložená veta o dostupnosti a podmienkach pre Slovensko a EÚ. 4. a 5. Odstránené explicitné čísla 59 a 61, ktoré boli dopočítané v texte; formulácia teraz presne kopíruje zdroj („o jeden bod pred Gemini 4 Neon a o jeden bod za GPT-6.3 Astra“).",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je plne spoľahlivý, nakoľko všetky uvedené tvrdenia majú priamu a presnú oporu v poskytnutom zdrojovom článku. V texte sa nevyskytujú žiadne vecné chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 25,
+        "potvrdenych": 22,
+        "chyb": 5,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 24,
+        "potvrdenych": 24,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "SpaceX spustila betatest modelu Grok 5",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prístup k testovaniu získali predplatitelia programu Ultra.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prístup k novinke majú v prvej vlne predplatitelia programu Ultra a pozvaní testeri.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ostatní záujemcovia sa môžu prihlásiť do poradovníka prostredníctvom tlačidla na webovej stránke služby po prihlásení do svojho účtu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "visit Grok’s beta page, select Request beta, and sign in with your Grok account to apply.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V aplikácii Grok Bot sa čas do odoslania prvej odpovede skrátil približne o 60 percent.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Celková výmena správ v rámci jednej konverzácie je v porovnaní s predchádzajúcou verziou rýchlejšia o 25 až 40 percent.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "In early tests with Grok Bot, SpaceX says a full exchange was about 25% to 40% faster.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SpaceX navrhla Grok 5 najmä s ohľadom na programovanie a zložité inžinierske úlohy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "SpaceX designed Grok 5 for coding and engineering.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V rámci interného testovania model riešil konkrétne problémy, s ktorými sa inžinieri stretli pri vývoji riadiaceho systému pre opakovane použiteľnú raketu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "One of the company’s tests uses problems its own engineers had to solve when designing the guidance system for a reusable rocket.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V nezávislom hodnotení Artificial Analysis Intelligence Index získal Grok 5 skóre 60 bodov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "SpaceX puts Grok 5 at 60 on the Artificial Analysis Intelligence Index",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Grok 4.7, ktorý dosiahol 34 bodov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "up from 34 for Grok 4.7",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Novinka sa tým zaradila o jeden bod pred model Gemini 4 Neon od spoločnosti Google a o jeden bod za GPT-6.3 Astra od OpenAI.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "That’s one point ahead of Google’s Gemini 4 Neon and one point behind OpenAI’s GPT-6.3 Astra.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Claude Opus 5.6 od Anthropicu dosiahol skóre 65.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Anthropic’s Claude Opus 5.6 scored 65.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Samostatná aplikácia Grok Bot pre iPhone nedávno získala integráciu do správ iMessage",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Grok Bot is the separate iPhone app that added iMessage support last week.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "na počítačoch Mac dokáže spolupracovať s Mailom, Poznámkami či Správami.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On the Mac, it can work with Mail, Messages, Notes, and more.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Testeri môžu nový model používať aj vo vývojárskom prostredí Grok Build, predtým známom pod názvom Cursor.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Beta testers can also try Grok 5 in Grok Build, formerly Cursor.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tento nástroj začiatkom mesiaca získal funkciu spúšťania vývojového prostredia Xcode na virtuálnom Macu na tvorbu aplikácií pre iOS.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Earlier this month, Grok Build gained the ability to run Xcode on a virtual Mac to build and test iPhone apps.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Cena predplatného Ultra na webe Grok.com je stanovená na 200 dolárov mesačne.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Grok.com charges $200 a month for Ultra.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V americkom obchode App Store od Apple je predplatné v aplikácii Grok Build dostupné za 259,99 dolára mesačne",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Apple’s US App Store lists the monthly X Ultra subscription at $259.99 in Grok Build for iPhone and iPad.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "nákup cez web teda prináša úsporu takmer 60 dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "signing up on the web can save you nearly $60 a month.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Pre vývojárov využívajúcich rozhranie API je základná sadzba 2 doláre za milión vstupných a 6 dolárov za milión výstupných tokenov",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "SpaceX lists Grok 5 API pricing at $2 per million input tokens and $6 per million output tokens",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "pričom počas trvania beta prevádzky SpaceX ponúka 50-percentnú zľavu.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "with a 50% discount during the beta.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "trojrozmerná rekonštrukcia Manhattanu priamo v prehliadači.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "explore Manhattan in your browser... recreate more than 45,000 buildings",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Grok 5 na základe fotografií, lidarových skenov a mestských dát vymodeloval viac ako 45 000 budov vrátane funkčného systému podzemnej dráhy.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Grok 5 used photos, lidar scans, and city data to recreate more than 45,000 buildings. There’s even a working subway.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V prehliadači je možné zvoliť možnosť presunu priamo na námestie Times Square a virtuálne sa pohybovať v žltom taxíku, na bicykli, pešo alebo v helikoptére.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "choose Times Square, and take a yellow cab for a spin. You can also explore on foot, by bike, or by helicopter.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "titulok",
+        "text": "betatest",
+        "kontext": "SpaceX spustila betatest modelu Grok 5, prináša vyšší výkon a zr",
+        "navrhy": [
+          "beta test"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "testeri",
+        "kontext": "predplatitelia programu Ultra a pozvaní testeri. Ostatní záujemcovia sa môžu prihlásiť ",
+        "navrhy": [
+          "esteri",
+          "teáteri",
+          "t esteri"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "upných a 6 dolárov za milión výstupných tokenov, pričom počas trvania beta prevádzky Sp",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "lidarových",
+        "kontext": "hliadači. Grok 5 na základe fotografií, lidarových skenov a mestských dát vymodeloval viac",
+        "navrhy": [
+          "cigarových",
+          "cisárových",
+          "citarových"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "skenov",
+        "kontext": "rok 5 na základe fotografií, lidarových skenov a mestských dát vymodeloval viac ako 45",
+        "navrhy": [
+          "skečov",
+          "skonov",
+          "skínov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": " skenov a mestských dát vymodeloval viac ako 45 000 budov vrátane funkčného systému ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SpaceX_launch_pad_KSC_florida.jpg/1280px-SpaceX_launch_pad_KSC_florida.jpg",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "The SpaceX logo and Grok 5 lettering on a black background with rising red and blue curves.",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/af01c840dac8281fd5f1986a8504e54222700437fa19c3083e578c1ddf6386a6?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Zac Hall",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "SpaceX launch pad",
+      "SpaceX rocket",
+      "data center server"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SpaceX_launch_pad_KSC_florida.jpg/1280px-SpaceX_launch_pad_KSC_florida.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SpaceX_launch_pad_KSC_florida.jpg/1280px-SpaceX_launch_pad_KSC_florida.jpg",
+        "nazov": "SpaceX launch pad KSC florida.jpg",
+        "autor": "Chris Favero",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SpaceX_launch_pad_KSC_florida.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dragon_2_hover_test_%2824159153709%29.jpg/1280px-Dragon_2_hover_test_%2824159153709%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dragon_2_hover_test_%2824159153709%29.jpg/1280px-Dragon_2_hover_test_%2824159153709%29.jpg",
+        "nazov": "Dragon 2 hover test (24159153709).jpg",
+        "autor": "SpaceX Photos",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Dragon_2_hover_test_(24159153709).jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX rocket"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+        "nazov": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg",
+        "autor": "Lapalmauz",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ares_I-X_launch_08.jpg/1280px-Ares_I-X_launch_08.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ares_I-X_launch_08.jpg/1280px-Ares_I-X_launch_08.jpg",
+        "nazov": "Ares I-X launch 08.jpg",
+        "autor": "NASA/Sandra Joseph and Kevin O'Connell",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "stranka": "https://commons.wikimedia.org/wiki/File:Ares_I-X_launch_08.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg/1280px-2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg/1280px-2008_SpaceX%27s_Rocket_Development_facility%2C_McGregor%2C_TX.jpg",
+        "nazov": "2008 SpaceX's Rocket Development facility, McGregor, TX.jpg",
+        "autor": "SpaceX",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:2008_SpaceX%27s_Rocket_Development_facility,_McGregor,_TX.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX rocket"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+        "nazov": "BalticServers data center.jpg",
+        "autor": "BalticServers.com",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+        "povod": "wikimedia",
+        "dopyt": "data center server"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg/1280px-SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg/1280px-SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg",
+        "nazov": "SES-10 Launch - world's first reflight of an orbital class rocket (33361035200).jpg",
+        "autor": "SpaceX",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX launch pad"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/SpaceX_Testing_Merlin_1D_Engine_In_Texas.jpg",
+        "nahlad": "https://upload.wikimedia.org/wikipedia/commons/4/44/SpaceX_Testing_Merlin_1D_Engine_In_Texas.jpg",
+        "nazov": "SpaceX Testing Merlin 1D Engine In Texas.jpg",
+        "autor": "SpaceX",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "stranka": "https://commons.wikimedia.org/wiki/File:SpaceX_Testing_Merlin_1D_Engine_In_Texas.jpg",
+        "povod": "wikimedia",
+        "dopyt": "SpaceX rocket"
+      }
+    ],
+    "prompt_ilustracie": "Minimalistic futuristic 3D wireframe grid representing a cityscape and digital code streams in glowing cyan and gold tones."
+  },
+  "prompt_ilustracie": "Minimalistic futuristic 3D wireframe grid representing a cityscape and digital code streams in glowing cyan and gold tones.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/7e8cb3801e5877c53d10f9b107c64db8",
+  "text_agentov": {
+    "titulok": "SpaceX spustila betatest modelu Grok 5, prináša vyšší výkon a zrýchlenie odpovedí",
+    "perex": "Nová generácia umelej inteligencie cieli na zložité programovanie a inžinierstvo. Prístup k testovaniu získali predplatitelia programu Ultra.",
+    "telo": "Spoločnosť SpaceX sprístupnila testovaciu beta verziu svojho nového modelu umelej inteligencie Grok 5. Prístup k novinke majú v prvej vlne predplatitelia programu Ultra a pozvaní testeri. Ostatní záujemcovia sa môžu prihlásiť do poradovníka prostredníctvom tlačidla na webovej stránke služby po prihlásení do svojho účtu.\n\nPodľa údajov zverejnených spoločnosťou prináša nový model výrazné skrátenie odozvy. V aplikácii Grok Bot sa čas do odoslania prvej odpovede skrátil približne o 60 percent. Celková výmena správ v rámci jednej konverzácie je v porovnaní s predchádzajúcou verziou rýchlejšia o 25 až 40 percent.\n\n## Zameranie na inžinierske výpočty a nové rebríčky\n\nSpaceX navrhla Grok 5 najmä s ohľadom na programovanie a zložité inžinierske úlohy. V rámci interného testovania model riešil konkrétne problémy, s ktorými sa inžinieri stretli pri vývoji riadiaceho systému pre opakovane použiteľnú raketu.\n\nV nezávislom hodnotení Artificial Analysis Intelligence Index získal Grok 5 skóre 60 bodov, čo predstavuje výrazný posun oproti predchádzajúcemu modelu Grok 4.7, ktorý dosiahol 34 bodov. Novinka sa tým zaradila o jeden bod pred model Gemini 4 Neon od spoločnosti Google a o jeden bod za GPT-6.3 Astra od OpenAI. Claude Opus 5.6 od Anthropicu dosiahol skóre 65.\n\n## Integrácia do aplikácií a ceny predplatného\n\nOkrem samotného webu je Grok 5 prepojený aj s ekosystémom aplikácií. Samostatná aplikácia Grok Bot pre iPhone nedávno získala integráciu do správ iMessage a na počítačoch Mac dokáže spolupracovať s Mailom, Poznámkami či Správami. Testeri môžu nový model používať aj vo vývojárskom prostredí Grok Build, predtým známom pod názvom Cursor. Tento nástroj začiatkom mesiaca získal funkciu spúšťania vývojového prostredia Xcode na virtuálnom Macu na tvorbu aplikácií pre iOS.\n\nCena predplatného Ultra na webe Grok.com je stanovená na 200 dolárov mesačne. V americkom obchode App Store od Apple je predplatné v aplikácii Grok Build dostupné za 259,99 dolára mesačne, nákup cez web teda prináša úsporu takmer 60 dolárov. Pre vývojárov využívajúcich rozhranie API je základná sadzba 2 doláre za milión vstupných a 6 dolárov za milión výstupných tokenov, pričom počas trvania beta prevádzky SpaceX ponúka 50-percentnú zľavu.\n\n## Virtuálny Manhattan dostupný pre všetkých\n\nTechnologickou ukážkou schopností modelu, ktorú si môžu vyskúšať aj používatelia bez prístupu k samotnej jazykovej bete, je trojrozmerná rekonštrukcia Manhattanu priamo v prehliadači. Grok 5 na základe fotografií, lidarových skenov a mestských dát vymodeloval viac ako 45 000 budov vrátane funkčného systému podzemnej dráhy.\n\nV prehliadači je možné zvoliť možnosť presunu priamo na námestie Times Square a virtuálne sa pohybovať v žltom taxíku, na bicykli, pešo alebo v helikoptére."
+  }
+}
