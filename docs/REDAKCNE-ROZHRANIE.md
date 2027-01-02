@@ -5,7 +5,7 @@
 1. **Denný beh** (`.github/workflows/redakcia.yml`, krátko po polnoci) spustí zber a redakčný graf.
 2. Z každého konceptu vznikne **pull request** z vetvy `koncept/<dátum>-<slug>` s dvoma súbormi:
    - `content/clanky/<slug>.md`: článok so zástupným obrázkom,
-   - `redakcia/spravy/<slug>.json`: redakčná správa (factcheck, korektúra, obrázky, poznámky).
+   - `redakcia/spravy/<slug>.json`: redakčná správa (factcheck, korektúra, obrázky, poznámky, pôvod modelov).
 3. Editor otvorí **`/admin/`**, koncept si prečíta, upraví text, vyberie alebo vygeneruje obrázok.
 4. **Zverejniť** doplní čas a schválenie, zlúči pull request do `main` a Cloudflare Pages web znovu zostaví.
 
@@ -29,12 +29,15 @@ Pull requesty konceptov sa nezlučujú ručne na GitHube. Ak by sa to stalo, web
 | Obrázok | Aktuálny obrázok, obrázky zo zdrojov so zaradením, voľné náhrady, generovanie |
 | Factcheck | Hodnotenie, priebeh kôl, neuzavreté nálezy, tabuľka tvrdení s úryvkami |
 | Korektúra | Vykonané a zamietnuté úpravy, diff |
+| Modely | Ktorý model urobil ktorý krok článku: autor článku, autor promptu ilustrácie a chronologický zoznam krokov |
 
 **Výmena obrázka.** Použiť sa dá voľná náhrada alebo obrázok zo zdroja v stave `volne` či `tlacove`. Server to overuje, nestačí poslať ľubovoľnú adresu. Redakcia pripraví obrázok vo formáte JPG a uloží ho do vetvy konceptu spolu s popiskom, kreditom a licenciou. Pri prevode sa priehľadné časti vyplnia bielou.
 
 **Zmena stavu obrázka zo zdroja.** Automatické zaradenie je len odporúčanie, posledné slovo má editor. Tlačidlo „Zmeniť stav“ otvorí formulár so stavom, autorom, licenciou a dôvodom. Ak editor obrázok označí za použiteľný, dôvod, autor aj licencia sú povinné. Zmena sa zapíše do redakčnej správy spolu s pôvodným automatickým zaradením, menom editora a časom, takže je dohľadateľné, kto a prečo rozhodol.
 
 **Generovanie obrázka** má dva kroky. Prvé tlačidlo ukáže prompt, ktorý pripravila autorka, a dá sa upraviť. Editor vyberie model a tlačidlom **Odoslať** spustí generovanie. Predvolený FLUX.1-schnell na Cloudflare Workers AI vytvára obrázky 1024 × 1024 px. Druhý model, Meta Muse Image cez fal.ai, generuje JPEG v pomere 16 : 9 pri natívnom rozlíšení približne 2,5 Mpx. Tretí model, ChatGPT Images 2.0 cez fal.ai, generuje s kvalitou `low` v najbližšom podporovanom rozlíšení 1 152 × 656 px. Redakcia oreže 4 px zhora aj zdola na 1 152 × 648 px, zväčší filtrom Lanczos3 na 1 280 × 720 px. Štvrtý model, FLUX.2 [klein] 4B cez DeepInfra, generuje v rozlíšení 1 280 × 720 px. Výstup každého modelu sa pred uložením zakóduje ako WebP s kvalitou 75. Pri ukladaní sa odstránia metadáta vložené v súbore. Pôvod obrázka ostáva uvedený v údajoch článku. Výsledok sa zobrazí na náhľad s voľbami Použiť, Skúsiť znova a Zahodiť. Použitý obrázok je na webe označený ako vytvorený AI.
+
+**Pôvod modelov.** Karta **Modely** ukazuje, ktorý model urobil ktorý krok konceptu či zverejneného článku, aby sa dala spätne posúdiť kvalita jednotlivých modelov. Navrchu je autor článku a autor promptu ilustrácie (model posledného volania, ktoré vytvorilo finálny koncept; článok aj prompt vznikajú v tom istom volaní autorky, rozšírenia alebo opravy), pod tým chronologický zoznam: výber témy, kontrola duplicít (embeddingy aj LLM modely dávok), autorka, rozšírenie, factcheck po kolách, opravy, korektúra, fotoeditor, factcheck po korektúre a generovanie titulného obrázka, ak prebehli. Zaznamenáva sa skutočne úspešný model po zálohách, nie primárny z `config/modely.yaml`; zlyhanie kroku (napríklad LLM korektúra alebo fotoeditor) je v zozname tiež. Záznam sa po dokončení článku ukladá do redakčnej správy `redakcia/spravy/<slug>.json` pod kľúč `modely` a ostáva pri článku aj po zverejnení. Do článku pre web sa nedostane a čitateľom sa nezobrazuje. Koncepty a články spred tejto funkcie záznam nemajú a karta to pri nich oznámi; meno modelu sa spätne neodhaduje.
 
 **Zverejnenie** je zablokované, kým článok nemá obrázok, kým sú v texte neuložené zmeny a kým editor nezaškrtne potvrdenie. Neuzavreté nálezy factchecku sa zobrazia ako upozornenie, nezablokujú.
 

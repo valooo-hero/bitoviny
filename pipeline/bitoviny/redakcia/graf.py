@@ -19,7 +19,7 @@ from ..llm import KOREN, model_pre
 from .factcheck import Factcheck, treba_opravit, zostav_nalezy
 from .korektura import Korektura, languagetool, pevne_pravidla, rozdiel, vykonaj
 from .obrazky import Dopyty, hladaj_alternativy, odporucanie, posud_obrazky
-from .modely import Koncept, StavClanku, VyberTem
+from .modely import Koncept, StavClanku, VyberTem, autor_modelu, rozbal_zdroj, zaznam_modelu
 
 PROMPTY = Path(__file__).parent / "prompty"
 ZASADY = KOREN / "docs" / "REDAKCNE-ZASADY.md"
@@ -60,17 +60,20 @@ def vyber_temy(
     if len(viac) >= pocet:
         kandidati = viac
     limit = len(kandidati) if s_rezervou else pocet
-    model = model or model_pre("vyber_tem", VyberTem)
-    vyber: VyberTem = model.invoke(
+    model = model or model_pre("vyber_tem", VyberTem, so_zdrojom=True)
+    vyber, zdroj = rozbal_zdroj(model.invoke(
         [SystemMessage(_prompt("vyber_tem")), HumanMessage(sprava_vyberu(kandidati, limit))], config=config
-    )
+    ))
     stavy, pouzite = [], set()
     for v in vyber.vybrane:
         # Model môže vrátiť číslo mimo rozsahu alebo duplicitu: také položky zahodíme.
         if not (1 <= v.cislo <= len(kandidati)) or v.cislo in pouzite:
             continue
         pouzite.add(v.cislo)
-        stavy.append(StavClanku(tema=kandidati[v.cislo - 1], sekcia_navrh=v.sekcia, dovod_vyberu=v.dovod))
+        stavy.append(StavClanku(
+            tema=kandidati[v.cislo - 1], sekcia_navrh=v.sekcia, dovod_vyberu=v.dovod,
+            modely=[zaznam_modelu("vyber_temy", "Výber témy", "vyber_tem", zdroj)],
+        ))
     return stavy[:limit]
 
 
@@ -127,13 +130,31 @@ def skontroluj_koncept(k: Koncept, tema: dict) -> tuple[Koncept, list[str]]:
     return k, upozornenia
 
 
+def _zaznam_konceptu(stav: StavClanku, krok: str, nazov: str, zdroj: dict | None,
+                     *, kolo: int | None = None, poznamka: str | None = None) -> dict:
+    """Záznam kroku, ktorý vytvoril finálny Koncept, aj so súhrnnými autormi.
+
+    Článok aj prompt ilustrácie vznikajú v tom istom volaní (pole
+    prompt_ilustracie schémy Koncept), preto majú rovnaký zdroj; ukladajú sa
+    však zvlášť, aby karta Modely nemusela nič odhadovať.
+    """
+    autor = autor_modelu(zdroj)
+    return {
+        "modely": [*stav.get("modely", []),
+                   zaznam_modelu(krok, nazov, "autorka", zdroj, kolo=kolo, poznamka=poznamka)],
+        "model_autora_clanku": autor,
+        "model_autora_promptu": dict(autor),
+    }
+
+
 def uzol_autorka(model: Any | None = None) -> Callable[[StavClanku], dict]:
     def autorka(stav: StavClanku) -> dict:
-        m = model or model_pre("autorka", Koncept)
+        m = model or model_pre("autorka", Koncept, so_zdrojom=True)
         system = _prompt("autorka").replace("{zasady}", ZASADY.read_text(encoding="utf-8"))
-        koncept: Koncept = m.invoke([SystemMessage(system), HumanMessage(sprava_autorky(stav))])
+        koncept, zdroj = rozbal_zdroj(m.invoke([SystemMessage(system), HumanMessage(sprava_autorky(stav))]))
         koncept, upozornenia = skontroluj_koncept(koncept, stav["tema"])
-        return {"koncept": koncept, "upozornenia": upozornenia}
+        return {"koncept": koncept, "upozornenia": upozornenia,
+                **_zaznam_konceptu(stav, "autorka", "Autorka – prvý koncept", zdroj)}
 
     return autorka
 
@@ -155,17 +176,27 @@ def uzol_rozsirenie(model: Any | None = None) -> Callable[[StavClanku], dict]:
         pred = stav["koncept"]
         slov_pred = pocet_slov(pred)
         try:
-            m = model or model_pre("autorka", Koncept)
+            m = model or model_pre("autorka", Koncept, so_zdrojom=True)
             system = _prompt("rozsirenie").replace("{zasady}", ZASADY.read_text(encoding="utf-8"))
             sprava = "\n".join([sprava_autorky(stav), koncept_ako_text(pred), f"Koncept má teraz {slov_pred} slov."])
-            koncept: Koncept = m.invoke([SystemMessage(system), HumanMessage(sprava)])
+            koncept, zdroj = rozbal_zdroj(m.invoke([SystemMessage(system), HumanMessage(sprava)]))
         except Exception as e:  # rozšírenie je bonus, jeho zlyhanie článok nezastaví
-            return {"rozsirene": True, "upozornenia": [*stav.get("upozornenia", []), f"Rozšírenie krátkeho konceptu zlyhalo: {str(e)[:150]}"]}
-        # Model občas text skráti alebo prepíše na niečo iné: také rozšírenie sa zahodí.
+            return {"rozsirene": True,
+                    "upozornenia": [*stav.get("upozornenia", []), f"Rozšírenie krátkeho konceptu zlyhalo: {str(e)[:150]}"],
+                    "modely": [*stav.get("modely", []), zaznam_modelu(
+                        "rozsirenie", "Rozšírenie konceptu", "autorka", None,
+                        poznamka=f"rozšírenie zlyhalo: {str(e)[:150]}")]}
+        # Model občas text skráti alebo prepíše na niečo iné: také rozšírenie sa zahodí
+        # a autorom článku aj promptu ostáva predchádzajúce volanie.
         if pocet_slov(koncept) <= slov_pred:
-            return {"rozsirene": True}
+            return {"rozsirene": True,
+                    "modely": [*stav.get("modely", []), zaznam_modelu(
+                        "rozsirenie", "Rozšírenie konceptu", "autorka", zdroj,
+                        poznamka="výsledok sa zahodil, nebol dlhší než pôvodný koncept")]}
         koncept, upozornenia = skontroluj_koncept(koncept, stav["tema"])
-        return {"koncept": koncept, "upozornenia": upozornenia, "rozsirene": True, "slov_pred_rozsirenim": slov_pred}
+        return {"koncept": koncept, "upozornenia": upozornenia, "rozsirene": True,
+                "slov_pred_rozsirenim": slov_pred,
+                **_zaznam_konceptu(stav, "rozsirenie", "Rozšírenie konceptu", zdroj)}
 
     return rozsirenie
 
@@ -182,16 +213,16 @@ def koncept_ako_text(k: Koncept) -> str:
     return "\n".join(["<koncept>", f"Titulok: {k.titulok}", "", f"Perex: {k.perex}", "", k.telo, "</koncept>"])
 
 
-def uzol_factcheck(model: Any | None = None) -> Callable[[StavClanku], dict]:
+def uzol_factcheck(model: Any | None = None, *, po_korekture: bool = False) -> Callable[[StavClanku], dict]:
     def factcheck(stav: StavClanku, llm_config: RunnableConfig | None = None) -> dict:
-        m = model or model_pre("factcheck", Factcheck)
+        m = model or model_pre("factcheck", Factcheck, so_zdrojom=True)
         k = stav["koncept"]
         sprava = "\n".join([sprava_autorky(stav), koncept_ako_text(k)])
         try:
-            fc: Factcheck = m.invoke(
+            fc, zdroj = rozbal_zdroj(m.invoke(
                 [SystemMessage(_prompt("factcheck")), HumanMessage(sprava)],
                 **({"config": llm_config} if llm_config else {}),
-            )
+            ))
         except Exception as e:
             raise RuntimeError(f"Povinný factcheck zlyhal: {e}") from e
         nalezy = zostav_nalezy(fc, k, zdrojove_texty(stav["tema"]))
@@ -203,12 +234,16 @@ def uzol_factcheck(model: Any | None = None) -> Callable[[StavClanku], dict]:
             "chyb": sum(n.zavaznost == "chyba" for n in nalezy),
             "upozorneni": sum(n.zavaznost == "upozornenie" for n in nalezy),
         }
+        krok, nazov = ("factcheck_po_korekture", "Factcheck po korektúre") if po_korekture else ("factcheck", "Factcheck")
         return {
             "factcheck": fc,
             "nalezy": nalezy,
             "overeny_text": (k.titulok, k.perex, k.telo),
             "kolo": kolo,
             "historia": stav.get("historia", []) + [zaznam],
+            "modely": [*stav.get("modely", []),
+                       zaznam_modelu(krok, nazov, "factcheck", zdroj,
+                                     kolo=None if po_korekture else kolo)],
         }
 
     return factcheck
@@ -233,11 +268,13 @@ def sprava_opravy(stav: StavClanku) -> str:
 
 def uzol_oprava(model: Any | None = None) -> Callable[[StavClanku], dict]:
     def oprava(stav: StavClanku) -> dict:
-        m = model or model_pre("autorka", Koncept)
+        m = model or model_pre("autorka", Koncept, so_zdrojom=True)
         system = _prompt("oprava").replace("{zasady}", ZASADY.read_text(encoding="utf-8"))
-        koncept: Koncept = m.invoke([SystemMessage(system), HumanMessage(sprava_opravy(stav))])
+        koncept, zdroj = rozbal_zdroj(m.invoke([SystemMessage(system), HumanMessage(sprava_opravy(stav))]))
         koncept, upozornenia = skontroluj_koncept(koncept, stav["tema"])
-        return {"koncept": koncept, "upozornenia": upozornenia}
+        poradie = 1 + sum(1 for z in stav.get("modely", []) if z.get("krok") == "oprava")
+        return {"koncept": koncept, "upozornenia": upozornenia,
+                **_zaznam_konceptu(stav, "oprava", "Oprava po factchecke", zdroj, kolo=poradie)}
 
     return oprava
 
@@ -256,10 +293,13 @@ def uzol_korektura(model: Any | None = None, jazykova_sluzba: Callable | None = 
     def korektura(stav: StavClanku) -> dict:
         pred = stav["koncept"]
         aktualny, vysledky, chyba = pred, [], ""
+        zdroj_modelu = None
         try:
             m = model or model_pre("korektura", Korektura, so_zdrojom=True)
-            odpoved = m.invoke([SystemMessage(_prompt("korektura")), HumanMessage(clanok_ako_text(pred))])
-            navrh, zdroj = odpoved if isinstance(odpoved, tuple) else (odpoved, "LLM – model nezaznamenaný")
+            navrh, zdroj_modelu = rozbal_zdroj(
+                m.invoke([SystemMessage(_prompt("korektura")), HumanMessage(clanok_ako_text(pred))]))
+            zdroj = (f"{zdroj_modelu['model']} ({zdroj_modelu['provider']})"
+                     if zdroj_modelu else "LLM – model nezaznamenaný")
             aktualny, vysledky = vykonaj(aktualny, navrh, zdroj=zdroj)
         except Exception as e:  # výpadok korektorky nesmie zahodiť overený článok
             chyba = f"Jazykový model neprebehol: {str(e)[:200]}"
@@ -277,7 +317,13 @@ def uzol_korektura(model: Any | None = None, jazykova_sluzba: Callable | None = 
         }
         if chyba:
             vysledok["chyba"] = chyba
-        return {"koncept": aktualny, "korektura": vysledok}
+        zaznam = zaznam_modelu(
+            "korektura", "Korektúra (LLM)", "korektura", zdroj_modelu,
+            poznamka=(f"LLM korektúra zlyhala, bežali len pevné pravidlá a LanguageTool: {chyba}"
+                      if chyba else None),
+        )
+        return {"koncept": aktualny, "korektura": vysledok,
+                "modely": [*stav.get("modely", []), zaznam]}
 
     return korektura
 
@@ -289,14 +335,20 @@ def uzol_fotoeditor(model: Any | None = None, hladac: Callable[[list[str]], list
     def fotoeditor(stav: StavClanku) -> dict:
         k = stav["koncept"]
         povodne = posud_obrazky(stav["tema"], firmy=set(k.tagy))
+        zdroj, poznamka = None, None
         try:
-            m = model or model_pre("fotoeditor", Dopyty)
+            m = model or model_pre("fotoeditor", Dopyty, so_zdrojom=True)
             vstup = f"Titulok: {k.titulok}\nPerex: {k.perex}\nTagy: {', '.join(k.tagy)}"
-            dopyty = [d.strip() for d in m.invoke([SystemMessage(_prompt("fotoeditor")), HumanMessage(vstup)]).dopyty if d.strip()]
+            odpoved, zdroj = rozbal_zdroj(m.invoke([SystemMessage(_prompt("fotoeditor")), HumanMessage(vstup)]))
+            dopyty = [d.strip() for d in odpoved.dopyty if d.strip()]
         except Exception:
             dopyty = k.tagy[:2]  # bez modelu hľadáme aspoň podľa tagov
+            poznamka = "model zlyhal, vyhľadávacie výrazy sú tagy článku"
         alternativy = (hladac or hladaj_alternativy)(dopyty)
         return {
+            "modely": [*stav.get("modely", []), zaznam_modelu(
+                "fotoeditor", "Fotoeditor – výrazy do fotobánk", "fotoeditor", zdroj,
+                poznamka=poznamka)],
             "obrazky": {
                 "odporucanie": odporucanie(povodne, alternativy),
                 "povodne": [p.model_dump() for p in povodne],

@@ -16,7 +16,8 @@ MAX_BAJTOV = 6 * 1024 * 1024
 log = logging.getLogger(__name__)
 
 
-def vygeneruj_titulny(prompt: str, *, klient: httpx.Client | None = None) -> bytes:
+def vygeneruj_titulny(prompt: str, *, klient: httpx.Client | None = None) -> tuple[bytes, dict]:
+    """Vráti (WebP obrázok, zdroj) – zdroj je skutočný provider a model po zálohe."""
     prompt = prompt.strip()
     if not prompt:
         raise RuntimeError("Koncept nemá zadanie na titulnú ilustráciu.")
@@ -27,7 +28,7 @@ def vygeneruj_titulny(prompt: str, *, klient: httpx.Client | None = None) -> byt
 
     prompt = prompt[:2048]
     try:
-        return _workers_ai(klient, prompt)
+        return _workers_ai(klient, prompt), {"provider": "cloudflare", "model": MODEL}
     except (RuntimeError, httpx.RequestError) as chyba:
         token = os.getenv("DEEPINFRA_API_KEY", "").strip()
         if not token:
@@ -35,7 +36,7 @@ def vygeneruj_titulny(prompt: str, *, klient: httpx.Client | None = None) -> byt
 
         log.warning("Workers AI zlyhal (%s). Používam DeepInfra %s.", chyba, DEEPINFRA_MODEL)
         try:
-            return _deepinfra(klient, prompt, token)
+            return _deepinfra(klient, prompt, token), {"provider": "deepinfra", "model": DEEPINFRA_MODEL}
         except (RuntimeError, httpx.RequestError) as zaloha:
             raise RuntimeError(f"Workers AI: {chyba} Záložný generátor: {zaloha}") from zaloha
 

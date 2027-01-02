@@ -88,6 +88,8 @@ def redakcna_sprava(fm: dict, slug: str, telo: str = "") -> dict:
         "factcheck": k.get("factcheck"),
         "korektura": k.get("korektura"),
         "obrazky": k.get("obrazky"),
+        # Pôvod modelov len pre redakčné rozhranie; clanok_pre_web ho nepúšťa von.
+        "modely": k.get("modely"),
         "prompt_ilustracie": k.get("prompt_ilustracie", ""),
         "trace": fm.get("trace"),
         # Text tak, ako ho odovzdali agenti. Porovnaním so zverejnenou verziou
