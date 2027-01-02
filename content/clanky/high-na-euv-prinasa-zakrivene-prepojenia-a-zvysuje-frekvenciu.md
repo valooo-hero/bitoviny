@@ -3,15 +3,15 @@ title: High-NA EUV prináša zakrivené prepojenia a zvyšuje frekvenciu
 perex: Spoločnosti Samsung, imec a ASML úspešne otestovali zakrivené kovové prepojenia vytvorené pomocou litografie High-NA EUV, čo prináša nárast frekvencie čipov.
 sekcia: hardver
 tagy:
-- High-NA EUV
-- Samsung
-- imec
-- ASML
-- procesory
-publikovane: '2027-01-01T04:32:37+00:00'
+  - High-NA EUV
+  - Samsung
+  - imec
+  - ASML
+  - procesory
+publikovane: 2027-01-02T13:30:08Z
 obrazok:
   src: /obrazky/high-na-euv-prinasa-zakrivene-prepojenia-a-zvysuje-frekvenciu.webp
-  alt: 'Ilustrácia k článku: High-NA EUV prináša zakrivené prepojenia a zvyšuje frekvenciu'
+  alt: "Ilustrácia k článku: High-NA EUV prináša zakrivené prepojenia a zvyšuje frekvenciu"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: High-NA EUV unlocks curved chip interconnects that improve chip frequencies'
-  url: https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process
+  - nazov: "Tom's Hardware: High-NA EUV unlocks curved chip interconnects that improve chip frequencies"
+    url: https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process
 ---
 
 Nová technológia v oblasti výrobnej litografie otvára dvere k flexibilnejšiemu navrhovaniu procesorov. Spoločnosti Samsung Electronics, imec a ASML nedávno predviedli komplexné zakrivené kovové prepojenia, teda vodiče, ktoré sa vedia ohýbať namiesto bežného využívania výhradne rovných čiar označovaných ako štýl Manhattan, vytvorené v jedinej expozícii skenera High-NA EUV. Tento pokrok prináša nielen väčšiu slobodu pre konštruktérov čipov, ale podľa skorých údajov aj mierne zvýšenie ich výkonu.
