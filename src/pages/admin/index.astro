@@ -50,6 +50,7 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
         <button class="karta-tl" role="tab" data-karta="obrazok" aria-selected="false">Obrázok</button>
         <button class="karta-tl" role="tab" data-karta="factcheck" aria-selected="false">Factcheck</button>
         <button class="karta-tl" role="tab" data-karta="korektura" aria-selected="false">Korektúra</button>
+        <button class="karta-tl" role="tab" data-karta="modely" aria-selected="false">Modely</button>
       </div>
 
       <div class="panel" data-panel="clanok">
@@ -190,6 +191,11 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
         <pre id="kor-diff" class="diff"></pre>
       </div>
 
+      <div class="panel" data-panel="modely" hidden>
+        <p class="meta">Ktorý model urobil ktorý krok tohto článku. Záznam je len v redakčnej správe, čitateľom sa nezobrazuje.</p>
+        <div id="modely"></div>
+      </div>
+
       <div class="zverejnenie" id="blok-zverejneny" hidden>
         <p id="stav-zverejnenia"></p>
         <div class="riadok">
@@ -318,6 +324,11 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
   .tabulka-obal { overflow-x: auto; }
   #fc-tvrdenia { border-collapse: collapse; font-size: 0.85rem; width: 100%; min-width: 760px; }
   #fc-tvrdenia th, #fc-tvrdenia td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  .modely-suhrn { font-size: 1rem; }
+  .modely-suhrn p { margin: 0 0 8px; }
+  .modely-tabulka { border-collapse: collapse; font-size: 0.9rem; width: 100%; min-width: 560px; }
+  .modely-tabulka th, .modely-tabulka td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  .modely-tabulka td.model { font-family: var(--mono); font-size: 0.85rem; word-break: break-all; }
   .nalez { border-left: 3px solid var(--zle); padding: 6px 12px; margin-bottom: 10px; font-size: 0.95rem; }
   .nalez.upozornenie { border-left-color: var(--pozor); }
   .diff { font-family: var(--mono); font-size: 0.85rem; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px; overflow-x: auto; white-space: pre-wrap; }
@@ -581,6 +592,7 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
     vykresliObrazky();
     vykresliFactcheck(sprava?.factcheck);
     vykresliKorekturu(sprava?.korektura);
+    vykresliModely(sprava?.modely);
     aktualizujPrekazky();
   }
 
@@ -907,6 +919,46 @@ import { FLUX, GPT_IMAGE, KLEIN, MUSE } from '../../../functions-lib/modely-obra
     $('kor-diff').replaceChildren(
       ...String(k.diff || 'Bez zmien.').split('\n').map((r) => el('div', { class: r.startsWith('+') ? 'plus' : r.startsWith('-') ? 'minus' : '' }, r || ' ')),
     );
+  }
+
+  // ---------- modely ----------
+
+  // Pôvod modelov z redakčnej správy. Staré koncepty a články záznam nemajú;
+  // meno modelu sa spätne neodhaduje.
+  function nazovModelu(z: any): string {
+    if (!z?.model) return 'model nezaznamenaný';
+    return z.provider ? `${z.model} (${z.provider})` : z.model;
+  }
+
+  function vykresliModely(m: any) {
+    const ciel = $('modely');
+    if (!m || !Array.isArray(m.kroky)) {
+      ciel.replaceChildren(el('p', { class: 'meta' },
+        stav.zverejneny
+          ? 'Pri tomto článku sa modely ešte nezaznamenávali. Záznam vzniká pri nových konceptoch.'
+          : 'Pri tomto koncepte sa modely ešte nezaznamenávali. Záznam vzniká pri nových konceptoch.'));
+      return;
+    }
+    const suhrn = el('div', { class: 'modely-suhrn' },
+      el('p', {}, el('strong', {}, 'Autor článku: '), nazovModelu(m.autor_clanku),
+        m.autor_clanku?.poznamka && m.autor_clanku?.model ? el('span', { class: 'meta' }, ` (${m.autor_clanku.poznamka})`) : ''),
+      el('p', {}, el('strong', {}, 'Autor promptu ilustrácie: '), nazovModelu(m.autor_promptu_ilustracie),
+        m.autor_promptu_ilustracie?.poznamka && m.autor_promptu_ilustracie?.model
+          ? el('span', { class: 'meta' }, ` (${m.autor_promptu_ilustracie.poznamka})`) : ''),
+    );
+    const tabulka = el('table', { class: 'modely-tabulka' },
+      el('tr', {}, ...['Krok', 'Model', 'Provider', 'Poznámka'].map((h) => el('th', {}, h))),
+      ...m.kroky.map((z: any) =>
+        el('tr', {},
+          el('td', {}, z.kolo ? `${z.nazov || z.krok} ${z.kolo}` : (z.nazov || z.krok)),
+          el('td', { class: 'model' }, z.model || '—'),
+          el('td', {}, z.provider || '—'),
+          el('td', { class: 'meta' }, z.poznamka || ''),
+        )),
+    );
+    ciel.replaceChildren(suhrn,
+      el('h2', { class: 'nadpis-bloku' }, 'Všetky kroky v poradí'),
+      el('div', { class: 'tabulka-obal' }, tabulka));
   }
 
   // ---------- text ----------

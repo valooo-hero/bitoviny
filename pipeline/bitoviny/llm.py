@@ -125,7 +125,11 @@ def _pokus_modelu(model, rola: str, provider: str, nazov: str):
 
 
 def model_pre(rola: str, schema: Any | None = None, *, so_zdrojom: bool = False, over_vystup=None):
-    """Model pre danú rolu. Ak je daná schéma, vracia overený štruktúrovaný výstup."""
+    """Model pre danú rolu. Ak je daná schéma, vracia overený štruktúrovaný výstup.
+
+    So so_zdrojom vracia dvojicu (výstup, {"provider": ..., "model": ...})
+    skutočne úspešného modelu po zálohách.
+    """
     cfg = konfiguracia()[rola]
     teplota = cfg.get("teplota", 0.3)
     modely = []
@@ -154,8 +158,9 @@ def model_pre(rola: str, schema: Any | None = None, *, so_zdrojom: bool = False,
 
             m = RunnableLambda(over)
         if so_zdrojom:
-            # Zdroj sa pripája až po úspešnom overení výstupu konkrétneho modelu.
-            zdroj = f"{s['model']} ({s['provider']})"
+            # Zdroj sa pripája až po úspešnom overení výstupu konkrétneho modelu,
+            # takže po zálohách nesie skutočne úspešný model, nie primárny.
+            zdroj = {"provider": s["provider"], "model": s["model"]}
             m = m | RunnableLambda(lambda vystup, zdroj=zdroj: (vystup, zdroj))
         modely.append(_pokus_modelu(m, rola, s["provider"], s["model"]))
     if not modely:

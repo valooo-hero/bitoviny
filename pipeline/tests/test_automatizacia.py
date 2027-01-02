@@ -31,7 +31,9 @@ def test_workers_ai_pripravi_webp(monkeypatch):
         return httpx.Response(200, json=data)
 
     with httpx.Client(transport=httpx.MockTransport(odpoved)) as klient:
-        obrazok = Image.open(BytesIO(vygeneruj_titulny("A blue square", klient=klient)))
+        bajty, zdroj = vygeneruj_titulny("A blue square", klient=klient)
+        assert zdroj == {"provider": "cloudflare", "model": MODEL}
+        obrazok = Image.open(BytesIO(bajty))
         assert obrazok.size == (1200, 675)
         assert obrazok.format == "WEBP"
 
@@ -74,7 +76,9 @@ def test_deepinfra_pripravi_webp_po_zlyhani_workers_ai(monkeypatch, porucha):
         return httpx.Response(200, json={"data": [{"b64_json": base64.b64encode(jpeg.getvalue()).decode()}]})
 
     with httpx.Client(transport=httpx.MockTransport(odpoved)) as klient:
-        with Image.open(BytesIO(vygeneruj_titulny("A blue square", klient=klient))) as obrazok:
+        bajty, zdroj = vygeneruj_titulny("A blue square", klient=klient)
+        assert zdroj == {"provider": "deepinfra", "model": DEEPINFRA_MODEL}
+        with Image.open(BytesIO(bajty)) as obrazok:
             assert obrazok.size == (1200, 675)
             assert obrazok.format == "WEBP"
 
@@ -164,7 +168,7 @@ def test_workflow_overi_upraveny_text_aj_pripravi_obrazok(tmp_path, monkeypatch,
 
     def ilustracia(prompt):
         volania.append(prompt)
-        return b"webp"
+        return b"webp", {"provider": "cloudflare", "model": MODEL}
 
     def pr(subor, gh, **kwargs):
         volania.append(kwargs)
@@ -175,7 +179,7 @@ def test_workflow_overi_upraveny_text_aj_pripravi_obrazok(tmp_path, monkeypatch,
     monkeypatch.setattr(redakcia.ArchivGitHub, "nacitaj", lambda _: Snimka([], set()))
     monkeypatch.setattr(redakcia, "vyber_temy", lambda *a, **kw: [{"tema": tema}])
     monkeypatch.setattr(redakcia, "zostav_graf", Graf)
-    monkeypatch.setattr(redakcia, "uzol_factcheck", lambda: factcheck_final)
+    monkeypatch.setattr(redakcia, "uzol_factcheck", lambda **kw: factcheck_final)
     monkeypatch.setattr(redakcia, "vygeneruj_titulny", ilustracia)
     monkeypatch.setattr(redakcia, "prekazka_zapisu", lambda *a: None)
     monkeypatch.setattr(redakcia, "publikuj", pr)

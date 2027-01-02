@@ -66,6 +66,7 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from pydantic import BaseModel, Field
 
 from ..llm import model_pre
+from .modely import rozbal_zdroj, zaznam_modelu
 
 log = logging.getLogger("duplicity")
 
@@ -203,6 +204,8 @@ class Vysledok:
     verdikt: str
     dovod: str
     zhoda: Zaznam | None = None
+    # Záznamy o modeloch kontroly tejto témy pre redakčnú správu (karta Modely).
+    modely: tuple[dict, ...] = ()
 
     @property
     def postupuje(self) -> bool:
@@ -237,6 +240,9 @@ class KontrolaTem:
     def __init__(self, model: Any = None, embedder: Embedder | None = None, rezim: str | None = None):
         self.model = model
         self.embedder = embedder
+        # Len vlastný embedder je DeepInfra BGE-M3; vložený (testy) zdroj nemá.
+        self._embedder_z_api = embedder is None
+        self.posledne_modely: list[dict] = []
         self.prompt = PROMPT.read_text(encoding="utf-8")
         self._vektory: dict[str, np.ndarray] = {}
         zvoleny = (rezim or os.getenv(REZIM_PREMENNA, REZIM_POZOROVACI)).strip().lower()
@@ -252,14 +258,27 @@ class KontrolaTem:
         return self.rezim == REZIM_POZOROVACI
 
     def over(self, tema: Zaznam, archiv: list[Zaznam], *, config: dict | None = None) -> Vysledok:
+        self.posledne_modely = []
+        vysledok = self._over(tema, archiv, config=config)
+        return Vysledok(vysledok.verdikt, vysledok.dovod, vysledok.zhoda,
+                        modely=tuple(self.posledne_modely))
+
+    def _zaznam(self, zdroj: dict | None, *, poznamka: str | None = None) -> None:
+        self.posledne_modely.append(zaznam_modelu(
+            "kontrola_duplicit", "Kontrola duplicít", "kontrola_duplicit", zdroj,
+            poznamka=poznamka))
+
+    def _over(self, tema: Zaznam, archiv: list[Zaznam], *, config: dict | None = None) -> Vysledok:
         for zaznam in archiv:
             if tie_iste_zdroje(tema, zaznam):
+                self._zaznam(None, poznamka="rozhodla zhoda zdrojových URL, bez modelu")
                 vysledok = Vysledok("duplicita", "Všetky zdrojové URL už boli použité.", zaznam)
                 self._zaloguj_porovnanie(tema, archiv, python_verdikt="duplicita_url",
                                           najpodobnejsi=zaznam, llm_verdikt=None,
                                           vysledok=vysledok)
                 return vysledok
         if not archiv:
+            self._zaznam(None, poznamka="archív bol prázdny, bez modelu")
             vysledok = Vysledok("nova", "Archív je prázdny.")
             self._zaloguj_porovnanie(tema, archiv, python_verdikt="nova",
                                       llm_verdikt=None, vysledok=vysledok)
@@ -270,6 +289,10 @@ class KontrolaTem:
         except Exception as e:
             # Embedding nesmie ticho prepustiť duplicity: návrat k LLM
             # posúdeniu celého archívu po dávkach ako pred vektorovou kontrolou.
+            self.posledne_modely.append(zaznam_modelu(
+                "kontrola_duplicit_embeddingy", "Kontrola duplicít – embeddingy",
+                "kontrola_duplicit", None,
+                poznamka=f"embeddingy zlyhali, posudzoval LLM celý archív: {str(e)[:150]}"))
             log.warning("Vektorová kontrola duplicít zlyhala (%s), posudzuje LLM archív po dávkach.", e)
             vysledok = self._over_llm(tema, archiv, config)
             self._zaloguj_porovnanie(tema, archiv, python_verdikt="chyba",
@@ -277,6 +300,12 @@ class KontrolaTem:
                                       chyba=str(e))
             return vysledok
 
+        self.posledne_modely.append(zaznam_modelu(
+            "kontrola_duplicit_embeddingy", "Kontrola duplicít – embeddingy",
+            "kontrola_duplicit",
+            {"provider": "deepinfra", "model": MODEL_ARCHIVU} if self._embedder_z_api else None,
+            poznamka=("pozorovací režim: vektorový verdikt sa len zalogoval, rozhodoval LLM"
+                      if self.pozorovaci else None)))
         zoradene = sorted(zip(podobnosti, archiv), key=lambda p: p[0], reverse=True)
         najvyssia, najpodobnejsi = zoradene[0]
         druha = zoradene[1][0] if len(zoradene) > 1 else 0.0
@@ -301,6 +330,7 @@ class KontrolaTem:
             return vysledok
 
         if python_verdikt == "duplicita":
+            self._zaznam(None, poznamka="rozhodla vektorová podobnosť v Pythone, LLM neprebehol")
             vysledok = Vysledok(
                 "duplicita",
                 f"Vektorová podobnosť {najvyssia:.2f} s existujúcim záznamom "
@@ -315,6 +345,7 @@ class KontrolaTem:
             return vysledok
         kandidati = [z for p, z in zoradene if p >= PRAH_HRANICNY][:DAVKA]
         if not kandidati:
+            self._zaznam(None, poznamka="vektorová podobnosť pod hraničným prahom, LLM neprebehol")
             vysledok = Vysledok(
                 "nova",
                 f"Najvyššia vektorová podobnosť {najvyssia:.2f} je pod hraničným "
@@ -408,24 +439,40 @@ class KontrolaTem:
 
     def _over_llm(self, tema: Zaznam, zaznamy: list[Zaznam], config: dict | None) -> Vysledok:
         vysledok = Vysledok("nova", "V skontrolovaných záznamoch sa nenašla zhoda.")
+        zdroje: list[dict | None] = []
+
+        def zapis_zdroje() -> None:
+            # Skutočné modely dávok, unikátne v poradí prvého použitia.
+            videne: list[dict | None] = []
+            for zdroj in zdroje:
+                if zdroj not in videne:
+                    videne.append(zdroj)
+                    self._zaznam(zdroj)
         for zaciatok in range(0, len(zaznamy), DAVKA):
             davka = zaznamy[zaciatok:zaciatok + DAVKA]
             vstup = {"tema": tema.pre_model(), "existujuce": [z.pre_model() for z in davka]}
             spravy = [SystemMessage(self.prompt), HumanMessage(json.dumps(vstup, ensure_ascii=False))]
             try:
                 if self.model is None:
-                    self.model = model_pre("kontrola_duplicit", PosudenieTemy, over_vystup=self._over_odkaz)
-                odpoved = self.model.invoke(spravy, **({"config": config} if config else {}))
+                    self.model = model_pre("kontrola_duplicit", PosudenieTemy,
+                                           over_vystup=self._over_odkaz, so_zdrojom=True)
+                odpoved, zdroj = rozbal_zdroj(
+                    self.model.invoke(spravy, **({"config": config} if config else {})))
+                zdroje.append(zdroj)
             except Exception:
+                zapis_zdroje()
+                self._zaznam(None, poznamka="LLM kontrola duplicít zlyhala, téma je neoverená")
                 return Vysledok(
                     "neoverena", "Kontrola duplicít nedostupná. Téma vyžaduje ručné posúdenie.",
                 )
             self._over_odkaz(odpoved, spravy)
             zhoda = next((z for z in davka if z.id == odpoved.odkaz_id), None)
             if odpoved.verdikt == "duplicita":
+                zapis_zdroje()
                 return Vysledok(odpoved.verdikt, odpoved.dovod, zhoda)
             if odpoved.verdikt == "nejasna" or (odpoved.verdikt == "novy_vyvoj" and vysledok.verdikt == "nova"):
                 vysledok = Vysledok(odpoved.verdikt, odpoved.dovod, zhoda)
+        zapis_zdroje()
         return vysledok
 
     @staticmethod

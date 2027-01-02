@@ -24,7 +24,7 @@ from .archiv import ArchivGitHub, prekazka_zapisu
 from .duplicity import KontrolaTem, Zaznam, popis_vysledku, z_temy
 from .factcheck import cisty_factcheck
 from .graf import uzol_factcheck, vyber_temy, zostav_graf
-from .modely import Koncept, StavClanku
+from .modely import Koncept, StavClanku, autor_modelu, zaznam_modelu
 from .publikacia import GitHub, publikuj
 from .titulny import vygeneruj_titulny
 
@@ -41,6 +41,31 @@ def slug(text: str) -> str:
     t = unicodedata.normalize("NFD", text)
     t = "".join(c for c in t if unicodedata.category(c) != "Mn").lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:80].rstrip("-")
+
+
+def modely_do_spravy(stav: StavClanku) -> dict:
+    """Pôvod modelov pre redakčnú správu; do článku pre web sa nedostane.
+
+    Súhrnní autori sa berú z explicitného záznamu stavu (posledné volanie,
+    ktoré vytvorilo finálny Koncept). Ak chýba, odvodia sa z posledného
+    prijatého kroku autorky/rozšírenia/opravy v chronologickom zozname.
+    """
+    kroky = list(stav.get("modely", []))
+    autor_clanku = stav.get("model_autora_clanku")
+    autor_promptu = stav.get("model_autora_promptu")
+    if not autor_clanku or not autor_promptu:
+        prijate = [z for z in kroky if z.get("krok") in {"autorka", "rozsirenie", "oprava"}
+                   and "zahodil" not in (z.get("poznamka") or "")
+                   and "zlyhal" not in (z.get("poznamka") or "")]
+        zdroj = ({"provider": prijate[-1].get("provider"), "model": prijate[-1].get("model")}
+                 if prijate and prijate[-1].get("model") else None)
+        autor_clanku = autor_clanku or autor_modelu(zdroj)
+        autor_promptu = autor_promptu or autor_modelu(zdroj)
+    return {
+        "autor_clanku": autor_clanku,
+        "autor_promptu_ilustracie": autor_promptu,
+        "kroky": kroky,
+    }
 
 
 def koncept_na_markdown(k: Koncept, stav: StavClanku, den: date, trace: str | None) -> str:
@@ -63,6 +88,7 @@ def koncept_na_markdown(k: Koncept, stav: StavClanku, den: date, trace: str | No
             "factcheck": factcheck_do_spravy(stav),
             "korektura": stav.get("korektura"),
             "obrazky": stav.get("obrazky"),
+            "modely": modely_do_spravy(stav),
         },
     }
     import yaml
@@ -150,6 +176,7 @@ def spusti(
         zapis = log.warning if nalez.verdikt == "neoverena" else log.info
         zapis("Róbert | %s | %s", tema.titulok, popis_vysledku(nalez))
         if nalez.postupuje:
+            stav = {**stav, "modely": [*stav.get("modely", []), *nalez.modely]}
             schvalene.append((stav, tema))
 
     log.info("Róbert schválil tém: %d.", len(schvalene))
@@ -189,30 +216,47 @@ def spusti(
                 try:
                     novy_factcheck, _ = s_trasovanim(
                         "factcheck-po-korekture", {"tema": titulok},
-                        lambda cfg: uzol_factcheck()({**stav, **vysledok}, llm_config=cfg) if cfg else uzol_factcheck()({**stav, **vysledok}),
+                        lambda cfg: uzol_factcheck(po_korekture=True)({**stav, **vysledok}, llm_config=cfg)
+                        if cfg else uzol_factcheck(po_korekture=True)({**stav, **vysledok}),
                     )
                     vysledok.update(novy_factcheck)
                 except Exception as e:
                     upozornenie = "Kontrolu po korektúre sa nepodarilo dokončiť."
                     vysledok["upozornenia"] = [*vysledok.get("upozornenia", []), upozornenie]
+                    vysledok["modely"] = [*vysledok.get("modely", []), zaznam_modelu(
+                        "factcheck_po_korekture", "Factcheck po korektúre", "factcheck", None,
+                        poznamka=f"factcheck po korektúre zlyhal: {str(e)[:150]}")]
                     log.warning("%s %s: %s", upozornenie, id_clanku, e)
 
         if automaticky or titulne_obrazky:
             prompt = k.prompt_ilustracie.strip() or f"Symbolic editorial illustration without text: {k.titulok}"
             try:
-                ilustracia = vygeneruj_titulny(prompt)
+                ilustracia, zdroj_obrazka = vygeneruj_titulny(prompt)
+                vysledok["modely"] = [*vysledok.get("modely", []), zaznam_modelu(
+                    "titulny_obrazok", "Generovanie titulného obrázka", "titulny_obrazok",
+                    zdroj_obrazka)]
             except (RuntimeError, httpx.HTTPError) as e:
                 neuspechy += 1
                 vysledok["upozornenia"] = [
                     *vysledok.get("upozornenia", []), "Titulnú ilustráciu sa nepodarilo pripraviť.",
                 ]
+                vysledok["modely"] = [*vysledok.get("modely", []), zaznam_modelu(
+                    "titulny_obrazok", "Generovanie titulného obrázka", "titulny_obrazok", None,
+                    poznamka=f"generovanie titulného obrázka zlyhalo: {str(e)[:150]}")]
                 log.error("Titulný obrázok pre %s: %s", id_clanku, e)
 
         if pr:
+            kontrola.posledne_modely = []
             prekazka = prekazka_zapisu(archiv, kontrola, id_clanku, tema, snimka.zaznamy)
             if prekazka:
                 log.warning("Róbert | %s | %s", k.titulok, prekazka)
                 continue
+            # Druhá kontrola duplicít pred zápisom je tiež krok článku.
+            vysledok["modely"] = [*vysledok.get("modely", []), *(
+                {**z, "krok": z["krok"] + "_pred_zapisom",
+                 "nazov": z["nazov"].replace("Kontrola duplicít", "Kontrola duplicít pred zápisom", 1)}
+                for z in kontrola.posledne_modely
+            )]
         subor = vystup_dir / f"{id_clanku}.md"
         subor.write_text(koncept_na_markdown(k, {**stav, **vysledok}, den, trace), encoding="utf-8")
         hotove.append(subor)
