@@ -1,0 +1,476 @@
+{
+  "slug": "plaud-celi-uniku-dat-utocnik-ziskal-pristup-k-nahravkam-a-prepisom-pouzivatelov",
+  "datum_sprav": "2027-01-01",
+  "dovod_vyberu": "Plaud oznámil únik nahrávok a AI súhrnov, čo je významný bezpečnostný incident pre používateľov komunikačných služieb.",
+  "poznamky_pre_editora": "Na základe pripomienky factcheckera som vypustila vetu špekulujúcu o dosahu na používateľov na Slovensku a v Európskej únii, keďže zdroje tieto regióny konkrétne nespomínajú.",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý, nakoľko každé jedno overiteľné tvrdenie má presnú a priamu oporu v poskytnutých zdrojových článkoch. V texte sa nenachádzajú žiadne nepravdivé informácie ani závažné nepresnosti.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 28,
+        "potvrdenych": 27,
+        "chyb": 1,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 25,
+        "potvrdenych": 25,
+        "chyb": 0,
+        "upozorneni": 1
+      }
+    ],
+    "otvorene_nalezy": [
+      {
+        "povod": "kontrola_dokazu",
+        "zavaznost": "upozornenie",
+        "text": "Rovnako nie je známe, ako dlho mal útočník k úložisku prístup pred odhalením.",
+        "komentar": "Factchecker cituje úryvok, ktorý sa v zdrojoch doslova nenachádza: „We do not know how many customers or files were affected, how long hackers had access before Plaud notices“",
+        "navrh_opravy": "Overiť v zdrojoch ručne."
+      }
+    ],
+    "tvrdenia": [
+      {
+        "text": "Plaud čelí úniku dát: Útočník získal prístup k nahrávkam a prepisom používateľov",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Výrobca populárnych hlasových záznamníkov s umelou inteligenciou oznámil bezpečnostný incident.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Plaud just announced a data breach",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Neautorizovaná osoba prenikla do cloudového úložiska s nahrávkami a AI zhrnutiami.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "certain recordings, transcriptions, and AI summaries belonging to a subset of our customers were accessed by the unauthorized actor",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Plaud, známa výrobou prenosných hardvérových záznamníkov s umelou inteligenciou...",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Problém sa týkal cloudového úložiska Amazon Web Services (AWS), kde firma dáta spracováva a uchováva.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "potential unauthorized activity in a limited portion of [its] AWS cloud storage",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa vyjadrenia spoločnosti bola neoprávnená aktivita v obmedzenej časti jej úložiska AWS zistená 15. decembra 2026.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On December 15, 2026, we discovered potential unauthorized activity in a limited portion of our AWS cloud storage.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Plaud následne podnikol kroky na zamedzenie ďalšieho prístupu, informoval orgány činné v trestnom konaní a najal nezávislých expertov na kybernetickú bezpečnosť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "promptly launched an investigation, shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Až 31. decembra 2026 však firma vyhodnotila, že útočník sa skutočne dostal ku konkrétnym súborom v pracovných priestoroch časti používateľov.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "On December 31, 2026, we determined that certain files belonging to a subset of our customer workspaces were affected by this incident.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rozsah zasiahnutých informácií sa podľa výrobcu líši od používateľa k používateľovi.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The information affected varies by individual.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma tvrdí, že útočníkov prístup bol definitívne odstránený a samotné fyzické zariadenia zostávajú bezpečné.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Plaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "„Do dnešného dňa nemáme žiadne dôkazy o tom, že by dotknuté údaje boli akokoľvek zneužité,“ uviedla spoločnosť vo svojom oficiálnom oznámení.",
+        "typ": "citat",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "To date, we have no evidence that the affected data has been misused in any way.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Plaud začal používateľov kontaktovať prostredníctvom e-mailov. Správy posiela tak dotknutým klientom, ako aj tým, ktorých účty útok nezasiahol.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "The company is emailing both affected and unaffected customers with details about what happened.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tí neovplyvnení dostali potvrdenie, že ich pracovný priestor nebol narušený a nemusia podnikať žiadne kroky.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "For unaffected accounts, the email confirms that their workspace was not affected and that no action is needed.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť zatiaľ presne nespresnila, ktoré konkrétne nahrávky boli odcudzené.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Engadget",
+        "dokaz": "Plaud hasn't yet provided customers with information on the specific files of theirs that were accessed",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Prisľúbila však, že tieto podrobnosti používateľom sprístupní priamo v mobilnej aplikácii Plaud v blízkej budúcnosti.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "We expect to be able to deliver this information within the Plaud application in the near future",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako kompenzáciu ponúka zasiahnutým zákazníkom bezplatný 90-dňový prístup k prémiovým službám.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "offering affected customers 90 days of membership at no cost",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V závislosti od ich existujúceho balíka ide o aktiváciu úrovne Pro pre používateľov bezplatného plánu Starter alebo o predĺženie programov Pro, Unlimited a Team.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "either as Pro access for Starter users or an extension of their existing Pro, Unlimited, or Team plan.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Presný počet zasiahnutých ľudí však zostáva neznámy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Plaud is not saying how many customers are affected",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hovorkyňa spoločnosti Stella Hall na priamu otázku novinárov neodpovedala a odmietla uviesť, koľkých účtov či súborov sa incident dotkol.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "spokesperson Stella Hall declined to answer that question when we reached out.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rovnako nie je známe, ako dlho mal útočník k úložisku prístup pred odhalením.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "We do not know how many customers or files were affected, how long hackers had access before Plaud notices",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Značka Plaud patrí k predným výrobcom hardvérových AI záznamníkov na trhu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vo svojom portfóliu má zariadenia vo formáte kreditnej karty, pripínacie AI piny aj záznamové bezdrôtové slúchadlá.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť uvádza, že má celosvetovo viac ako tri milióny používateľov a jej celkové tržby mohli nedávno prekročiť pol miliardy dolárov.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "says it has over 3 million users worldwide... may have recently crossed half a billion dollars in total sales",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Závažným aspektom tohto úniku je skutočnosť, že ohrození nemusia byť iba samotní majitelia zariadení. Na nahrávkach a v prepisoch sa totiž nachádzajú aj rozhovory ďalších osôb, ktoré boli zaznamenané bez toho, aby mali možnosť takýto záznam ovplyvniť alebo sa z neho odhlásiť.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Verge",
+        "dokaz": "that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud. As we’ve discussed again and again, you can’t opt-out of being recorded by devices like these.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Plaud odporúča zákazníkom dbať na opatrnosť pri akejkoľvek neočakávanej komunikácii, hovoroch či správach súvisiacich s incidentom.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "9to5Mac",
+        "dokaz": "Plaud also advises customers to be cautious of unexpected emails, calls, or messages about the incident.",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "cloudového",
+        "kontext": "ident. Neautorizovaná osoba prenikla do cloudového úložiska s nahrávkami a AI zhrnutiami.",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "perex",
+        "text": "zhrnutiami",
+        "kontext": "o cloudového úložiska s nahrávkami a AI zhrnutiami.",
+        "navrhy": [
+          "zhrnutia mi"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "zhrnutiam",
+        "kontext": "ch textovým prepisom a vygenerovaným AI zhrnutiam, ktoré patrili časti jej zákazníkov. Pr",
+        "navrhy": [
+          "zhrnutia",
+          "zhrnutím",
+          "zhrnutia m"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudového",
+        "kontext": " časti jej zákazníkov. Problém sa týkal cloudového úložiska Amazon Web Services (AWS), kde",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "cloudového",
+        "kontext": "racováva a uchováva.\n\n## Preniknutie do cloudového úložiska\n\nPodľa vyjadrenia spoločnosti ",
+        "navrhy": [
+          "chodového",
+          "clonového",
+          "loďového"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "piny",
+        "kontext": " formáte kreditnej karty, pripínacie AI piny aj záznamové bezdrôtové slúchadlá. Spol",
+        "navrhy": [
+          "INY",
+          "Niny",
+          "Pisy"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "poločnosť uvádza, že má celosvetovo viac ako tri milióny používateľov a jej celkové ",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Filio_mobile_voice_note_to_text_workflow_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/plaud.jpg?quality=82&strip=all&w=800",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://secure.gravatar.com/avatar/bb78cec603180c1a17605af3930b21e40c59b276cb679e543c98215204aaf0f1?s=96&d=mm&r=r",
+        "zdroj_clanku": "9to5Mac",
+        "alt": "",
+        "popisok": "Marcus Mendes",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.looper.com/img/uploads/embed/it-xsQaO9-1776280763.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "Photo of Cheyenne MacDonald, author for Engadget.com",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/intro-1798821958.jpg",
+        "zdroj_clanku": "Engadget",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,3.4707365942178,100,93.058526811564",
+        "zdroj_clanku": "The Verge",
+        "alt": "An image of the Plaud Note Pro",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      }
+    ],
+    "dopyty": [
+      "Plaud voice recorder",
+      "AI voice recorder",
+      "data center server rack"
+    ],
+    "alternativy": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Filio_mobile_voice_note_to_text_workflow_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/99d7e41e-e5d3-4fa6-84ee-07d44bcc0a66/thumb/",
+        "nazov": "Filio mobile voice note to text workflow illustration",
+        "autor": "Filio Corp",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=202968795",
+        "povod": "openverse",
+        "dopyt": "AI voice recorder"
+      },
+      {
+        "url": "https://live.staticflickr.com/3273/3025911233_fb4e7ace9f_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/a66c5af0-00c5-4778-a1ef-7404a97cbadf/thumb/",
+        "nazov": "Awaiting servers",
+        "autor": "bugeaters",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/45778851@N00/3025911233",
+        "povod": "openverse",
+        "dopyt": "data center server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/2054/2414578731_82c451232d_b.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/81351986-cac1-4ca4-bdaf-2e22ff7ca3e2/thumb/",
+        "nazov": "Virginia Tech - data center",
+        "autor": "cbowns",
+        "licencia": "BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "stranka": "https://www.flickr.com/photos/15417585@N00/2414578731",
+        "povod": "openverse",
+        "dopyt": "data center server rack"
+      },
+      {
+        "url": "https://live.staticflickr.com/3595/3594831893_932307ae3f.jpg",
+        "nahlad": "https://api.openverse.org/v1/images/c025bb1a-e95b-435f-bd74-750ded7ff096/thumb/",
+        "nazov": "IMG_9372",
+        "autor": "NeoSpire",
+        "licencia": "BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+        "stranka": "https://www.flickr.com/photos/39131599@N06/3594831893",
+        "povod": "openverse",
+        "dopyt": "data center server rack"
+      }
+    ],
+    "prompt_ilustracie": "A sleek minimalist portable voice recorder device emitting digital sound waves with a glowing digital padlock icon on a dark surface, symbolizing cyber security."
+  },
+  "prompt_ilustracie": "A sleek minimalist portable voice recorder device emitting digital sound waves with a glowing digital padlock icon on a dark surface, symbolizing cyber security.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/d6f1b49b6ae77fa330753ac77261258f",
+  "text_agentov": {
+    "titulok": "Plaud čelí úniku dát: Útočník získal prístup k nahrávkam a prepisom používateľov",
+    "perex": "Výrobca populárnych hlasových záznamníkov s umelou inteligenciou oznámil bezpečnostný incident. Neautorizovaná osoba prenikla do cloudového úložiska s nahrávkami a AI zhrnutiami.",
+    "telo": "Spoločnosť Plaud, známa výrobou prenosných hardvérových záznamníkov s umelou inteligenciou, oficiálne oznámila bezpečnostný incident. Neautorizovaný útočník získal prístup k citlivým zvukovým nahrávkam, ich textovým prepisom a vygenerovaným AI zhrnutiam, ktoré patrili časti jej zákazníkov. Problém sa týkal cloudového úložiska Amazon Web Services (AWS), kde firma dáta spracováva a uchováva.\n\n## Preniknutie do cloudového úložiska\n\nPodľa vyjadrenia spoločnosti bola neoprávnená aktivita v obmedzenej časti jej úložiska AWS zistená 15. decembra 2026. Plaud následne podnikol kroky na zamedzenie ďalšieho prístupu, informoval orgány činné v trestnom konaní a najal nezávislých expertov na kybernetickú bezpečnosť.\n\nAž 31. decembra 2026 však firma vyhodnotila, že útočník sa skutočne dostal ku konkrétnym súborom v pracovných priestoroch časti používateľov. Rozsah zasiahnutých informácií sa podľa výrobcu líši od používateľa k používateľovi. Firma tvrdí, že útočníkov prístup bol definitívne odstránený a samotné fyzické zariadenia zostávajú bezpečné. „Do dnešného dňa nemáme žiadne dôkazy o tom, že by dotknuté údaje boli akokoľvek zneužité,“ uviedla spoločnosť vo svojom oficiálnom oznámení.\n\n## Kompenzácia a nejasný počet obetí\n\nPlaud začal používateľov kontaktovať prostredníctvom e-mailov. Správy posiela tak dotknutým klientom, ako aj tým, ktorých účty útok nezasiahol. Tí neovplyvnení dostali potvrdenie, že ich pracovný priestor nebol narušený a nemusia podnikať žiadne kroky.\n\nSpoločnosť zatiaľ presne nespresnila, ktoré konkrétne nahrávky boli odcudzené. Prisľúbila však, že tieto podrobnosti používateľom sprístupní priamo v mobilnej aplikácii Plaud v blízkej budúcnosti. Ako kompenzáciu ponúka zasiahnutým zákazníkom bezplatný 90-dňový prístup k prémiovým službám. V závislosti od ich existujúceho balíka ide o aktiváciu úrovne Pro pre používateľov bezplatného plánu Starter alebo o predĺženie programov Pro, Unlimited a Team.\n\nPresný počet zasiahnutých ľudí však zostáva neznámy. Hovorkyňa spoločnosti Stella Hall na priamu otázku novinárov neodpovedala a odmietla uviesť, koľkých účtov či súborov sa incident dotkol. Rovnako nie je známe, ako dlho mal útočník k úložisku prístup pred odhalením.\n\n## Dosah na súkromie a tretie strany\n\nZnačka Plaud patrí k popredným výrobcom hardvérových AI záznamníkov na trhu. Vo svojom portfóliu má zariadenia vo formáte kreditnej karty, pripínacie AI piny aj záznamové bezdrôtové slúchadlá. Spoločnosť uvádza, že má celosvetovo viac ako tri milióny používateľov a jej celkové tržby mohli nedávno prekročiť pol miliardy dolárov.\n\nZávažným aspektom tohto úniku je skutočnosť, že ohrození nemusia byť iba samotní majitelia zariadení. Na nahrávkach a v prepisoch sa totiž nachádzajú aj rozhovory ďalších osôb, ktoré boli zaznamenané bez toho, aby mali možnosť takýto záznam ovplyvniť alebo sa z neho odhlásiť. Plaud odporúča zákazníkom dbať na opatrnosť pri akejkoľvek neočakávanej komunikácii, hovoroch či správach súvisiacich s incidentom."
+  }
+}
