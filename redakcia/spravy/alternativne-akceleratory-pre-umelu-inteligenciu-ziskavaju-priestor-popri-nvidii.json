@@ -1,0 +1,457 @@
+{
+  "slug": "alternativne-akceleratory-pre-umelu-inteligenciu-ziskavaju-priestor-popri-nvidii",
+  "datum_sprav": "2027-01-01",
+  "dovod_vyberu": "Report ukazuje, že Google TPU sa stáva hlavnou konkurenciou Nvidie v AI výpočtoch, čo mení dynamiku trhu.",
+  "poznamky_pre_editora": "Opravené nálezy od factcheckera: 1. Upravený nepresný preklad 'celodolátkovými' na 'čipmi na celom waferi' pri spoločnosti Cerebras. 2. Odstránená nepodložená zmienka o európskych inštitúciách a dátových centrách v závere článku, veta upravená podľa návrhu na 'To znamená širšie možnosti pri výbere hardvéru pre špecifické záťaže.'",
+  "upozornenia": [],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a všetky tvrdenia v ňom sú plne podložené poskytnutými zdrojmi. Žiadne vecné chyby ani nepodložené informácie sa v texte nenachádzajú.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 20,
+        "potvrdenych": 18,
+        "chyb": 2,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 22,
+        "potvrdenych": 22,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Alternatívne akcelerátory pre umelú inteligenciu získavajú priestor popri Nvidii",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "the rise of the alt AI accelerators",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nvidia si v oblasti výpočtov pre umelú inteligenciu naďalej udržiava prvenstvo, no čoraz viac priestoru získavajú vlastné čipy od Googlu aj špecializované architektúry menších firiem.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Dominancia spoločnosti Nvidia v segmente akcelerátorov pre umelú inteligenciu čelí narastajúcej konkurencii.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Google is the AI accelerator company chipping away at Nvidia's AI compute market share",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "klesol podiel Nvidie na teoretickom výpočtovom výkone v druhom štvrťroku 2026 na 62,5 percenta z predchádzajúcich 68 percent v prvom štvrťroku.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia came out on top at 62.5% in the second quarter of 2026... 68%... 62.5%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "spoločnosť Google posilnila z 18,5 percenta na 25,4 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Google 18.5% 25.4%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Metrika organizácie pritom vychádza z teoretickej priepustnosti v hustých výpočtoch FP8 prepočítaných na jednotky zodpovedajúce čipu Nvidia H100.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "based on the dense FP8 compute throughput available from each vendor... H100-equivalent compute capabilities metric",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Google v apríli uviedol na trh ôsmu generáciu svojich procesorov TPU",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Google rolled out its eighth-generation TPU family in April",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "v novembri ponuku rozšíril o varianty TPU 8tx pre regulované odvetvia a TPU 8i Max pre komplexné agentické úlohy.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "in November with the TPU 8tx for confidential inference in regulated industries and the TPU 8i Max, which stitches two 8i TPUs together for long-context agentic workflows.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podľa analytickej správy DigiTimes by mali dodávky zákazkových akcelerátorov v nasledujúcom roku vôbec po prvý raz prekonať bežné grafické procesory určené pre umelú inteligenciu.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Epoch AI's estimates align with a DigiTimes report that suggests shipments of custom AI accelerators will surpass shipments of AI GPUs for the first time next year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Správa tiež predpovedá, že Google v roku 2027 spotrebuje 33,3 percenta svetových dodávok pamätí HBM, kým Nvidia 38,6 percenta.",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "Nvidia will gobble up 38.6% of global HBM supply and Google will be close behind at 33.3%",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vlastné čipy navyše vyvíjajú aj ďalšie technologické firmy, napríklad OpenAI v spolupráci so spoločnosťou Broadcom predstavila zákazkový ASIC čip Jalapeño.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Tom's Hardware",
+        "dokaz": "OpenAI debuted its Jalapeño ASIC earlier this year alongside Broadcom",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Okrem technologických gigantov sa presadzujú aj menší nezávislí výrobcovia, ktorí sa nesnažia Nvidii konkurovať priamo v univerzálnych úlohách.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "None of them is claiming to replace the general-purpose accelerator. The pitches are narrower",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Ako zhrnul technologický portál The Register na základe konferencie SC26, ich stratégia spočíva v zameraní sa na špecifické vedecké kódy, energetickú efektivitu a generovanie tokenov pri odvodzovaní.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "certain scientific codes, certain inference patterns, or certain efficiency targets",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Medzi najvýraznejších hráčov patrí spoločnosť Cerebras so svojimi čipmi na celom waferi.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Cerebras (founded 2016) has arguably turned its wafer-scale chips with extreme memory bandwidth",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť zaznamenala medziročný nárast tržieb o 70 percent",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Revenue has grown 70 percent over the past year",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "presadzuje takzvané rozdelené odvodzovanie, kde bežné grafické karty pripravujú vstupné dáta a jej vlastný systém zabezpečuje rýchle generovanie tokenov.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "The latest move is disaggregated inference: conventional GPUs handle prefill, their systems handle token generation.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Firma NextSilicon zase nasadila svoje rekonfigurovateľné akcelerátory Maverick-2 v amerických národných laboratóriách Los Alamos a Sandia, kde sa zameriava na vybrané jadrá vysoko výkonných výpočtov.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "NextSilicon (founded 2017) uses a reconfigurable accelerator... It has Maverick-2 systems running at Los Alamos and earlier deployments at Sandia.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "SambaNova stavia na architektúre rekonfigurovateľného dátového toku a na konferencii SC26 demonštrovala vzduchom chladené zostavy prepájajúce jej procesory SN50 s kartami od Intelu, čo vyhovuje dátovým centrám bez dodatočných investícií do vodného chladenia.",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "SambaNova (founded 2017) has been shipping successive generations of its reconfigurable dataflow units... At SC26 it showed an air-cooled setup with Intel's new D-series cards doing prefill and its own SN50 systems doing decode.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Spoločnosť Inspire Semiconductor zasa vyvíja procesor Thunderbird založený na jadrách RISC-V so zameraním na natívne výpočty v presnosti FP64, pričom plnohodnotnú novú verziu očakáva v máji 2027.",
+        "typ": "datum",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Inspire Semiconductor (founded 2020) is building a dense array of RISC-V cores... The current Thunderbird design has been taped out and is in validation; a fuller next version is expected in May 2027.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Grafické procesory od lídrov, teda Nvidie a AMD, sú pre mnohé organizácie ťažko dostupné, dodacie lehoty bývajú dlhé a zákazníci musia plniť plné katalógové ceny.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "it's damned hard to get your mitts on fresh GPUs from either Nvidia or AMD. And if you can, you'll likely pay full boat prices and wait by your loading dock doors longer than you think for delivery.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Kým v minulosti zákazníkov viazal softvérový ekosystém CUDA spoločnosti Nvidia, nástroje na tvorbu kódu s asistenciou umelej inteligencie uľahčujú optimalizáciu a prenos existujúcich programov na alternatívne platformy.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "Most of these companies still face some version of a software barrier relative to CUDA... improvement in AI-assisted coding tools... Better tools for porting and optimizing existing codes do not erase those barriers, but they do lower them to some extent.",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "To znamená širšie možnosti pri výbere hardvéru pre špecifické záťaže.",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "The Register",
+        "dokaz": "some workloads which used to have only one practical answer now have a second or third option worth measuring",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "agentické",
+        "kontext": "ané odvetvia a TPU 8i Max pre komplexné agentické úlohy. Podľa analytickej správy DigiTim",
+        "navrhy": [
+          "agentiek",
+          "agentke",
+          "agentské"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "startupy",
+        "kontext": "ý ASIC čip Jalapeño.\n\n## Špecializované startupy cielia na úzke úlohy\n\nOkrem technologic",
+        "navrhy": [
+          "statusy",
+          "štartový",
+          "štartu"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "y, energetickú efektivitu a generovanie tokenov pri odvodzovaní.\n\nMedzi najvýraznejších",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "waferi",
+        "kontext": "nosť Cerebras so svojimi čipmi na celom waferi. Spoločnosť zaznamenala medziročný nára",
+        "navrhy": [
+          "Safari",
+          "afér",
+          "aféra"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "tokenov",
+        "kontext": "ý systém zabezpečuje rýchle generovanie tokenov. Firma NextSilicon zase nasadila svoje ",
+        "navrhy": [
+          "eocénov",
+          "hokejov",
+          "kokónov"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rekonfigurovateľné",
+        "kontext": ". Firma NextSilicon zase nasadila svoje rekonfigurovateľné akcelerátory Maverick-2 v amerických ná",
+        "navrhy": [
+          "re konfigurovateľné"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "rekonfigurovateľného",
+        "kontext": "čtov.\n\nSambaNova stavia na architektúre rekonfigurovateľného dátového toku a na konferencii SC26 dem",
+        "navrhy": [
+          "re konfigurovateľného"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "záťaže",
+        "kontext": "osti pri výbere hardvéru pre špecifické záťaže.",
+        "navrhy": [
+          "zakáže",
+          "zamaže",
+          "zaťaté"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": ""
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "alternativa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+      "poznamka": "Voľná náhrada. Editor musí overiť licenciu na stránke pôvodu."
+    },
+    "povodne": [
+      {
+        "url": "https://image.theregister.com/?imageId=5313334&width=800",
+        "zdroj_clanku": "The Register",
+        "alt": "",
+        "popisok": "",
+        "kredit": "",
+        "licencia": "",
+        "zaradenie": "nejasne",
+        "dovod": "Bez kreditu a licencie. Predvolene sa považuje za chránené."
+      },
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/9yjpJGx28XVepArU3M5vBD-1920-80.jpg",
+        "zdroj_clanku": "Tom's Hardware",
+        "alt": "",
+        "popisok": "",
+        "kredit": "Google",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: Google."
+      }
+    ],
+    "dopyty": [
+      "Nvidia H100 GPU",
+      "Google TPU",
+      "AI accelerator"
+    ],
+    "alternativy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 024.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_024.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Huang_yasasi_tek_yonga_cikarim_basarimi_tr.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/e3833438-8236-4a53-8bf5-63a7962c9732/thumb/",
+        "nazov": "Huang yasasi tek yonga cikarim basarimi tr",
+        "autor": "Oğuz Ergin",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/204401009",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Amortized_hardware_and_energy_cost_to_train_frontier_AI_models_over_time.png",
+        "nahlad": "https://api.openverse.org/v1/images/1e3d19d6-62cd-48af-81f5-ccfdd2b39a5c/thumb/",
+        "nazov": "Amortized hardware and energy cost to train frontier AI models over time",
+        "autor": "Epoch AI",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=153108468",
+        "povod": "openverse",
+        "dopyt": "Google TPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Raspberry_Pi_5_Hailo_AI_Accelerator_Module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/2f2a8e92-470e-48ac-82b3-e2dc4947d104/thumb/",
+        "nazov": "Raspberry Pi 5 Hailo AI Accelerator Module",
+        "autor": "RetroEditor",
+        "licencia": "BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+        "stranka": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149564777",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_014.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 014.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_014.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/TSUBAME4.0_P5160984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "nahlad": "https://api.openverse.org/v1/images/ed75437b-b872-4a78-b6df-af04cf7a6e4e/thumb/",
+        "nazov": "TSUBAME4.0 P5160984",
+        "autor": "Fukumoto",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=192576725",
+        "povod": "openverse",
+        "dopyt": "Nvidia H100 GPU"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/AI_Accelerators_Component_hardware-Pic_for_use.png",
+        "nahlad": "https://api.openverse.org/v1/images/109bf8da-7bde-442e-981b-f1a2ca229cee/thumb/",
+        "nazov": "AI Accelerators Component hardware-Pic for use",
+        "autor": "BobbyJSmith1972",
+        "licencia": "BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "stranka": "https://commons.wikimedia.org/w/index.php?curid=177844380",
+        "povod": "openverse",
+        "dopyt": "AI accelerator"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_002.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_002.png",
+        "nahlad": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_002.png/1280px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_002.png",
+        "nazov": "NVIDIA H100 (极客湾Geekerwan) 002.png",
+        "autor": "极客湾Geekerwan",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "stranka": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_002.png",
+        "povod": "wikimedia",
+        "dopyt": "Nvidia H100 GPU"
+      }
+    ],
+    "prompt_ilustracie": "A symbolic futuristic comparison of glowing silicon microchips and modular accelerators arranged on a sleek dark circuit board."
+  },
+  "prompt_ilustracie": "A symbolic futuristic comparison of glowing silicon microchips and modular accelerators arranged on a sleek dark circuit board.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/e0a507e57a28f2cf77ec85ca20030018",
+  "text_agentov": {
+    "titulok": "Alternatívne akcelerátory pre umelú inteligenciu získavajú priestor popri Nvidii",
+    "perex": "Nvidia si v oblasti výpočtov pre umelú inteligenciu naďalej udržiava prvenstvo, no čoraz viac priestoru získavajú vlastné čipy od Googlu aj špecializované architektúry menších firiem.",
+    "telo": "## Google sa stáva hlavným rivalom s vlastnými TPU\n\nDominancia spoločnosti Nvidia v segmente akcelerátorov pre umelú inteligenciu čelí narastajúcej konkurencii. Podľa odhadov neziskovej výskumnej organizácie Epoch AI, o ktorých informoval portál Tom's Hardware, klesol podiel Nvidie na teoretickom výpočtovom výkone v druhom štvrťroku 2026 na 62,5 percenta z predchádzajúcich 68 percent v prvom štvrťroku. Naopak, spoločnosť Google posilnila z 18,5 percenta na 25,4 percenta. Metrika organizácie pritom vychádza z teoretickej priepustnosti v hustých výpočtoch FP8 prepočítaných na jednotky zodpovedajúce čipu Nvidia H100.\n\nGoogle v apríli uviedol na trh ôsmu generáciu svojich procesorov TPU a v novembri ponuku rozšíril o varianty TPU 8tx pre regulované odvetvia a TPU 8i Max pre komplexné agentické úlohy. Podľa analytickej správy DigiTimes by mali dodávky zákazkových akcelerátorov v nasledujúcom roku vôbec po prvý raz prekonať bežné grafické procesory určené pre umelú inteligenciu. Správa tiež predpovedá, že Google v roku 2027 spotrebuje 33,3 percenta svetových dodávok pamätí HBM, kým Nvidia 38,6 percenta. Vlastné čipy navyše vyvíjajú aj ďalšie technologické firmy, napríklad OpenAI v spolupráci so spoločnosťou Broadcom predstavila zákazkový ASIC čip Jalapeño.\n\n## Špecializované startupy cielia na úzke úlohy\n\nOkrem technologických gigantov sa presadzujú aj menší nezávislí výrobcovia, ktorí sa nesnažia Nvidii konkurovať priamo v univerzálnych úlohách. Ako zhrnul technologický portál The Register na základe konferencie SC26, ich stratégia spočíva v zameraní sa na špecifické vedecké kódy, energetickú efektivitu a generovanie tokenov pri odvodzovaní.\n\nMedzi najvýraznejších hráčov patrí spoločnosť Cerebras so svojimi čipmi na celom waferi. Spoločnosť zaznamenala medziročný nárast tržieb o 70 percent a presadzuje takzvané rozdelené odvodzovanie, kde bežné grafické karty pripravujú vstupné dáta a jej vlastný systém zabezpečuje rýchle generovanie tokenov. Firma NextSilicon zase nasadila svoje rekonfigurovateľné akcelerátory Maverick-2 v amerických národných laboratóriách Los Alamos a Sandia, kde sa zameriava na vybrané jadrá vysoko výkonných výpočtov.\n\nSambaNova stavia na architektúre rekonfigurovateľného dátového toku a na konferencii SC26 demonštrovala vzduchom chladené zostavy prepájajúce jej procesory SN50 s kartami od Intelu, čo vyhovuje dátovým centrám bez dodatočných investícií do vodného chladenia. Spoločnosť Inspire Semiconductor zasa vyvíja procesor Thunderbird založený na jadrách RISC-V so zameraním na natívne výpočty v presnosti FP64, pričom plnohodnotnú novú verziu očakáva v máji 2027.\n\n## Problémy s dodávkami nahrávajú novým prístupom\n\nZáujem o alternatívne riešenia poháňa aj praktická realita na trhu. Grafické procesory od lídrov, teda Nvidie a AMD, sú pre mnohé organizácie ťažko dostupné, dodacie lehoty bývajú dlhé a zákazníci musia plniť plné katalógové ceny.\n\nZároveň sa postupne znižuje bariéra prechodu na nový hardvér. Kým v minulosti zákazníkov viazal softvérový ekosystém CUDA spoločnosti Nvidia, nástroje na tvorbu kódu s asistenciou umelej inteligencie uľahčujú optimalizáciu a prenos existujúcich programov na alternatívne platformy. To znamená širšie možnosti pri výbere hardvéru pre špecifické záťaže."
+  }
+}
