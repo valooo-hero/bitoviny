@@ -1,0 +1,313 @@
+{
+  "slug": "bakterialne-zvysky-dokazu-restartovat-vnutorne-hodiny-buniek",
+  "datum_sprav": "2027-01-01",
+  "dovod_vyberu": "Výskum ukazuje, že bakteriálny odpad dokáže resetovať vnútorné hodiny buniek, čo má potenciál pre biomedicínu.",
+  "poznamky_pre_editora": "Rozšírila som text o konkrétne detaily z jediného dostupného zdroja (Ars Technica) – doplnila som mená vedcov (Priya Crosby, Jacqueline Kimmey), inštitúcie (University of Edinburgh, University of California, Santa Cruz), presnejšie detaily o proteínových slučkách PER a CRY, podrobnosti o nočnom náraste mikróbov vo vzduchu a 15-percentnom dennom výkyve črevných mikróbov, ako aj kontext o sterilne odchovaných myšiach. Dĺžka textu teraz spĺňa požadovaný rozsah medzi 400 a 600 slovami.",
+  "upozornenia": [
+    "Téma má len jeden zdroj. Redakčné zásady žiadajú aspoň dva, zvážte doplnenie alebo zahodenie."
+  ],
+  "factcheck": {
+    "hodnotenie": "Koncept je mimoriadne spoľahlivý a verne prekladá všetky overiteľné tvrdenia zo zdrojového textu. V texte sa nenachádzajú žiadne významové chyby ani nepodložené informácie.",
+    "kola": [
+      {
+        "kolo": 1,
+        "tvrdeni": 15,
+        "potvrdenych": 15,
+        "chyb": 0,
+        "upozorneni": 0
+      },
+      {
+        "kolo": 2,
+        "tvrdeni": 21,
+        "potvrdenych": 21,
+        "chyb": 0,
+        "upozorneni": 0
+      }
+    ],
+    "otvorene_nalezy": [],
+    "tvrdenia": [
+      {
+        "text": "Bakteriálne zvyšky dokážu reštartovať vnútorné hodiny buniek",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Bacterial debris can reset cells' internal clocks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Nový výskum odhalil, že baktérie dokážu významne ovplyvniť cirkadiánny rytmus buniek",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "bacteria can also set those cellular clocks",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "V laboratórnych podmienkach posunuli hodiny myšacích buniek až o dvanásť hodín",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "exposure to bacteria shifted the clocks of mouse cells by as much as 12 hours",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Takmer každá bunka v ľudskom tele disponuje vnútornými hodinami s cyklom približne 24 hodín",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Tím biológov viedli Priya Crosby a Jacqueline Kimmey z Univerzity v Edimburgu a Kalifornskej univerzity v Santa Cruze",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "a team led by biologists Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Vystavenie buniek pôsobeniu baktérií dokáže rozhýbať ich vnútorný časomer",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "exposure to bacteria shifted the clocks of mouse cells",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jav nastal aj vtedy, keď boli baktérie mŕtve a išlo iba o ich zvyšky",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "even when the bacteria were dead",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Podobnú reakciu zaznamenali pri ľudských bunkách, rastlinách a riasach, hoci menej dramatickú",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Human cells, plants, and algae also responded, though less dramatically",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Mikróby predstavujú doteraz prehliadaný faktor ovplyvňujúci biologický čas",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "may be another timekeeping signal that has gone largely unrecognized",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hlavné riadiace hodiny tela sídlia v mozgu, kde spracúvajú svetelné podnety z očí",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The body’s master clock sits in the brain, where it receives information about light from the eyes",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Koordinuje menšie hodiny v pečeňovom tkanive, pľúcach, koži a ďalších častiach tela",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "It coordinates countless smaller clocks in the liver, lungs, skin, and other tissues",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Jedna dvojica proteínov aktivuje gény pre ďalšie dva proteíny PER a CRY",
+        "typ": "meno",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "One pair of proteins switches on the genes for two others, called PER and CRY",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Hromadenie PER a CRY utlmuje pôvodnú dvojicu, čím sa zastaví ich vlastná tvorba",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "As PER and CRY build up, they shut down the pair that started the process, which stops their own production",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Rozpadom proteínov sa blokáda uvoľní a cyklus trvajúci približne jeden deň začína od začiatku",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "As these proteins gradually break down, the block lifts, and the cycle starts over, roughly once a day",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Slučka nefunguje presne na 24 hodín, preto vyžaduje pravidelné korekcie",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Left alone, this loop doesn’t take exactly 24 hours, so it needs regular corrections",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Svetlo plní túto úlohu pre mozog, zatiaľ čo iné tkanivá reagujú na teplotu a jedlo",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Light does that job for the brain, while clocks in other tissues also respond to temperature and to signals that come with food",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Množstvo mikróbov vo vzduchu narastá počas noci",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "The number of microbes in the air rises at night",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Približne pätnásť percent druhov mikróbov v črevách vykazuje denné výkyvy",
+        "typ": "cislo",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "about 15 percent of the microbe types in the gut wax and wane daily",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Myši vyrastajúce bez prítomnosti mikróbov majú narušený cirkadiánny rytmus",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "Mice raised without any microbes have disrupted circadian rhythms",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Niekoľko látok z črevných baktérií už predtým ovplyvňovalo hodiny v črevných bunkách",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "a few substances made by gut bacteria were already known to nudge the clocks of intestinal cells",
+        "komentar": "",
+        "navrh_opravy": ""
+      },
+      {
+        "text": "Predtým nebolo jasné, či baktérie vo všeobecnosti dokážu pôsobiť priamo na základný systém hodín",
+        "typ": "ine",
+        "verdikt": "potvrdene",
+        "zdroj": "Ars Technica",
+        "dokaz": "But it wasn’t clear whether bacteria in general could act directly on the core clock system",
+        "komentar": "",
+        "navrh_opravy": ""
+      }
+    ]
+  },
+  "korektura": {
+    "upravy": [
+      {
+        "pole": "telo",
+        "povodne": "medzi ktoré patrí",
+        "opravene": "medzi, ktoré patrí",
+        "dovod": "LanguageTool: Dajte čiarku pred „ktorý“: \", ktoré\".",
+        "stav": "vykonana",
+        "poznamka": "",
+        "zdroj": "LanguageTool"
+      }
+    ],
+    "podozrive": [
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "koži",
+        "kontext": "ích hodín v pečeňovom tkanive, pľúcach, koži a ďalších častiach tela. Všetky tieto m",
+        "navrhy": [
+          "kozí",
+          "koží",
+          "KOZ"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": " ako",
+        "kontext": "ivuje gény pre ďalšie dva proteíny známe ako PER a CRY. S postupným hromadením prote",
+        "navrhy": [
+          ", ako"
+        ],
+        "dovod": "Dajte čiarku pred „ako“: \", ako\"."
+      },
+      {
+        "zdroj": "LanguageTool",
+        "pole": "telo",
+        "text": "myši",
+        "kontext": "denné výkyvy. Okrem toho bolo známe, že myši vyrastajúce bez prítomnosti akýchkoľvek",
+        "navrhy": [
+          "myší",
+          "kýsi",
+          "kýši"
+        ],
+        "dovod": "Nájdený pravdepodobný preklep"
+      }
+    ],
+    "diff": "--- pred korektúrou\n+++ po korektúre\n@@ -5 +5 @@\n-Takmer každá bunka v ľudskom tele disponuje vnútornými hodinami, v ktorých sa niekoľko proteínov cyklicky mení v priebehu približne dvadsiatich štyroch hodín. Tieto biologické hodiny sa spoliehajú na vonkajšie podnety, medzi ktoré patrí svetlo, teplota či pravidelný príjem potravy, aby zostali zosúladené s vonkajším svetom. Tím biológov, ktorý viedli Priya Crosby a Jacqueline Kimmey z Univerzity v Edimburgu a Kalifornskej univerzity v Santa Cruze, teraz zistil, že dôležitým časovým signálom môžu byť aj samotné baktérie.\n+Takmer každá bunka v ľudskom tele disponuje vnútornými hodinami, v ktorých sa niekoľko proteínov cyklicky mení v priebehu približne dvadsiatich štyroch hodín. Tieto biologické hodiny sa spoliehajú na vonkajšie podnety, medzi, ktoré patrí svetlo, teplota či pravidelný príjem potravy, aby zostali zosúladené s vonkajším svetom. Tím biológov, ktorý viedli Priya Crosby a Jacqueline Kimmey z Univerzity v Edimburgu a Kalifornskej univerzity v Santa Cruze, teraz zistil, že dôležitým časovým signálom môžu byť aj samotné baktérie."
+  },
+  "obrazky": {
+    "odporucanie": {
+      "typ": "ilustracia",
+      "url": "",
+      "poznamka": "Nenašiel sa použiteľný obrázok. Vygenerovať ilustráciu z promptu."
+    },
+    "povodne": [
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "An illustration with a pale blue background, with a huge grid of clocks at various degrees of transparency.",
+        "popisok": "",
+        "kredit": "J Studios",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: J Studios."
+      },
+      {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-500x500.jpg",
+        "zdroj_clanku": "Ars Technica",
+        "alt": "",
+        "popisok": "",
+        "kredit": "J Studios",
+        "licencia": "",
+        "zaradenie": "chranene",
+        "dovod": "Uvedený autor alebo zdroj bez voľnej licencie: J Studios."
+      }
+    ],
+    "dopyty": [
+      "bacterial culture plate",
+      "microscope slide",
+      "lab incubator"
+    ],
+    "alternativy": [],
+    "prompt_ilustracie": "A symbolic microscopic illustration of glowing cellular clock mechanisms interacting with bacterial debris in a laboratory petri dish."
+  },
+  "prompt_ilustracie": "A symbolic microscopic illustration of glowing cellular clock mechanisms interacting with bacterial debris in a laboratory petri dish.",
+  "trace": "https://cloud.langfuse.com/project/cmwdugaw1001vad0fu525g8us/traces/613bdfb5adfd2a936684d2f37ddef1a4",
+  "text_agentov": {
+    "titulok": "Bakteriálne zvyšky dokážu reštartovať vnútorné hodiny buniek",
+    "perex": "Nový výskum odhalil, že baktérie dokážu významne ovplyvniť cirkadiánny rytmus buniek. V laboratórnych podmienkach posunuli hodiny myšacích buniek až o dvanásť hodín.",
+    "telo": "Takmer každá bunka v ľudskom tele disponuje vnútornými hodinami, v ktorých sa niekoľko proteínov cyklicky mení v priebehu približne dvadsiatich štyroch hodín. Tieto biologické hodiny sa spoliehajú na vonkajšie podnety, medzi, ktoré patrí svetlo, teplota či pravidelný príjem potravy, aby zostali zosúladené s vonkajším svetom. Tím biológov, ktorý viedli Priya Crosby a Jacqueline Kimmey z Univerzity v Edimburgu a Kalifornskej univerzity v Santa Cruze, teraz zistil, že dôležitým časovým signálom môžu byť aj samotné baktérie.\n\n## Nečakaný objav vedcov a ich vplyv na bunky\n\nVýskumníkom sa podarilo zistiť, že vystavenie buniek pôsobeniu baktérií dokáže výrazne rozhýbať ich vnútorný časomer. Laboratórne experimenty ukázali posun v hodinách myšacích buniek až o dvanásť hodín. Tento prekvapivý jav nastal dokonca aj vtedy, keď boli baktérie mŕtve a išlo iba o ich zvyšky. Podobnú reakciu zaznamenali odborníci aj pri ľudských bunkách, rastlinách a riasach, hoci v týchto prípadoch bola odozva menej dramatická. Mikróby, ktoré sa nachádzajú v našom okolí aj priamo v tele, tak podľa vedcov predstavujú doteraz prehliadaný faktor ovplyvňujúci biologický čas.\n\nHlavné riadiace hodiny tela sídlia v mozgu, kde spracúvajú svetelné podnety prichádzajúce z očí. Tento centrálny systém následne koordinuje nespočetné množstvo menších hodín v pečeňovom tkanive, pľúcach, koži a ďalších častiach tela. Všetky tieto mechanizmy pracujú na princípe spätnej väzby. Jedna dvojica proteínov aktivuje gény pre ďalšie dva proteíny známe ako PER a CRY. S postupným hromadením proteínov PER a CRY dochádza k utlmeniu pôvodnej dvojice, ktorá proces odštartovala, čím sa zastaví ich vlastná tvorba. Keď sa tieto proteíny postupne rozložia, blokáda sa uvoľní a celý cyklus trvajúci približne jeden deň sa začína od začiatku.\n\nSamotná slučková štruktúra nefunguje úplne presne na dvadsaťštyri hodín, a preto vyžaduje pravidelné korekcie. Zatiaľ čo svetlo plní túto úlohu pre mozog, hodiny v iných tkanivách reagujú tiež na teplotu a na signály spojené s konzumáciou jedla. Tím pod vedením Crosby a Kimmey mal určité dôvody na podozrenie, že mikroorganizmy zohrávajú v tomto procese svoju rolu. Množstvo mikróbov vo vzduchu totiž narastá počas noci a približne pätnásť percent druhov mikróbov v črevách vykazuje denné výkyvy. Okrem toho bolo známe, že myši vyrastajúce bez prítomnosti akýchkoľvek mikróbov majú narušený cirkadiánny rytmus a niekoľko látok produkovaných črevnými baktériami už predtým preukázateľne ovplyvňovalo hodiny v črevných bunkách. Predtým však nebolo jasné, či baktérie vo všeobecnosti dokážu pôsobiť priamo na samotný základný systém hodín, a preto vedci navrhli experiment na overenie tejto hypotézy."
+  }
+}
