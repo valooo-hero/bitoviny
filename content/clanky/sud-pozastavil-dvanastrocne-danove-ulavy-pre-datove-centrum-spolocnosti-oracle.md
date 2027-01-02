@@ -3,15 +3,15 @@ title: Súd pozastavil dvanásťročné daňové úľavy pre dátové centrum sp
 perex: Projekt obrieho dátového centra spoločnosti Oracle v hodnote 43 miliárd dolárov v americkom štáte Michigan naráža na odpor miestnych obyvateľov a právne spory.
 sekcia: biznis
 tagy:
-- Oracle
-- dátové centrá
-- Michigan
-- dane
-- umelá inteligencia
-publikovane: '2027-01-01T04:35:32+00:00'
+  - Oracle
+  - dátové centrá
+  - Michigan
+  - dane
+  - umelá inteligencia
+publikovane: 2027-01-02T13:29:54Z
 obrazok:
   src: /obrazky/sud-pozastavil-dvanastrocne-danove-ulavy-pre-datove-centrum-spolocnosti-oracle.webp
-  alt: 'Ilustrácia k článku: Súd pozastavil dvanásťročné daňové úľavy pre dátové centrum spoločnosti Oracle'
+  alt: "Ilustrácia k článku: Súd pozastavil dvanásťročné daňové úľavy pre dátové centrum spoločnosti Oracle"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -20,9 +20,10 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'Tom''s Hardware: Oracle’s $43 billion Michigan data center has 12-year tax break halted'
-  url: https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect
+  - nazov: "Tom's Hardware: Oracle’s $43 billion Michigan data center has 12-year tax break halted"
+    url: https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect
 ---
 
 Projekt masívneho dátového centra spoločnosti Oracle v hodnote 43 miliárd dolárov v americkom štáte Michigan čelí ďalším výrazným komplikáciám. Súd totiž tesne pred nadobudnutím účinnosti dočasne zablokoval dvanásťročnú daňovú úľavu, ktorú technologickému gigantovi pôvodne schválila miestna samospráva. Rozhodnutie prišlo po tom, ako miestna vlastníčka nehnuteľnosti Kathryn Haushalterová podala oficiálne odvolanie sprevádzané samostatnou žalobou.
