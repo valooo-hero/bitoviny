@@ -3,14 +3,14 @@ title: Spoločnosť Anthropic čelí neúspešným kybernetickým útokom aj ža
 perex: Zatiaľ čo sa firmám ako Anthropic a Google vyhli priame prieniky do zdrojových kódov, tvorcovia modelu Claude čelia hromadnej žalobe kvôli kontroverznému nástroj na sledovanie používateľov.
 sekcia: bezpecnost
 tagy:
-- Anthropic
-- Google
-- Claude
-- bezpecnost
-publikovane: '2027-01-01T04:28:22+00:00'
+  - Anthropic
+  - Google
+  - Claude
+  - bezpecnost
+publikovane: 2027-01-02T13:30:33Z
 obrazok:
   src: /obrazky/spolocnost-anthropic-celi-neuspesnym-kybernetickym-utokom-aj-zalobe-pre-skryty-s.webp
-  alt: 'Ilustrácia k článku: Spoločnosť Anthropic čelí neúspešným kybernetickým útokom aj žalobe pre skrytý softvér'
+  alt: "Ilustrácia k článku: Spoločnosť Anthropic čelí neúspešným kybernetickým útokom aj žalobe pre skrytý softvér"
   popisok: Ilustračný obrázok.
   kredit: Bitoviny / FLUX.1-schnell
   licencia: vygenerované AI
@@ -19,13 +19,14 @@ redaktori:
   autor: klara
   factcheck: tomas
   korektura: ciarka
+  schvalil: sefredaktor
 zdroje:
-- nazov: 'BleepingComputer: Anthropic confirms failed cyberattacks amid Google AI breach'
-  url: https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
-- nazov: 'Tom''s Hardware: Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware'
-  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27
-- nazov: 'Tom''s Hardware: Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain'
-  url: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
+  - nazov: "BleepingComputer: Anthropic confirms failed cyberattacks amid Google AI breach"
+    url: https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+  - nazov: "Tom's Hardware: Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware"
+    url: https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27
+  - nazov: "Tom's Hardware: Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain"
+    url: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
 ---
 
 Americká spoločnosť Anthropic potvrdila, že sa stala terčom neúspešných kybernetických útokov. O incidentoch informoval portál BleepingComputer s odvolaním sa na vyjadrenia výkonného riaditeľa Daria Amodeia a správu agentúry Reuters. Útoky prebehli v rovnakom období, keď hackeri napadli systémy spoločnosti Google a ukradli zdrojový kód z dvoch jej modelov umelej inteligencie.
